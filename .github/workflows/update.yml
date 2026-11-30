@@ -7,7 +7,7 @@ on:
   workflow_dispatch: # Actions 画面の「Run workflow」で手動実行
   push:
     branches: [main]
-    paths: ["site/**", "scripts/**", ".github/workflows/**"]
+    paths: ["site/**", "scripts/**", ".github/workflows/update.yml", "requirements.txt"]
 
 permissions:
   contents: read
@@ -16,12 +16,12 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

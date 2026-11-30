@@ -1,0 +1,43 @@
+name: 銘柄の追加リクエスト
+
+# ページの「追加をリクエスト」から開いた issue（タイトル「add ティッカー」）を受けて、
+# watchlist.txt に追記し、データ更新を走らせる。リポジトリの持ち主が開いた issue だけ受け付ける。
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  add:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'add')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: add
+        name: ウォッチリストに追加
+        env:
+          TITLE: ${{ github.event.issue.title }}
+        run: python scripts/add_ticker.py "$TITLE"
+      - name: コミット
+        if: steps.add.outputs.added != ''
+        env:
+          ADDED: ${{ steps.add.outputs.added }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add watchlist.txt
+          git commit -m "ウォッチリストに追加: $ADDED"
+          git push
+      - name: データ更新を始めて issue を閉じる
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ADDED: ${{ steps.add.outputs.added }}
+          MSG: ${{ steps.add.outputs.msg }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          if [ -n "$ADDED" ]; then gh workflow run update.yml --ref main -R "$GITHUB_REPOSITORY"; fi
+          gh issue close "$NUM" --comment "$MSG" -R "$GITHUB_REPOSITORY"

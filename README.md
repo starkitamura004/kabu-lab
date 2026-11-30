@@ -1,6 +1,6 @@
 # マイ株ラボ
 
-米国株109銘柄のヒートマップ・朝レポート・銘柄分析（チャート／判定／業績／割安度）を、毎朝自動で更新するページです。
+S&P500・NASDAQ100（約520銘柄）＋追加した銘柄のヒートマップ・朝レポート・銘柄分析（チャート／判定／業績／割安度）を、毎朝自動で更新するページです。
 
 - 毎朝 6:30（日本時間、火〜土）に GitHub Actions が Yahoo Finance からデータを取り、GitHub Pages に公開します。
 - 見る場所：`https://<ユーザー名>.github.io/kabu-lab/`
@@ -15,11 +15,18 @@
 
 | ファイル | 役割 |
 |---|---|
-| `scripts/fetch.py` | 株価（3年の日足）・決算・アナリスト予想・目標株価・オプションIVを取得して `site/data/data.json` を作る |
-| `site/index.html` | 画面。`data/data.json` を読んで指標を計算・表示（無いときはサンプルデータで表示） |
+| `scripts/fetch.py` | 構成銘柄（Wikipedia）・株価（3年の日足）・決算・予想・目標株価・IVを取得して `site/data/` に書き出す |
+| `site/index.html` | 画面。`data/market.json` で市場全体、`data/t/<銘柄>.json` で銘柄ごとの分析を表示 |
+| `site/data/profiles.json` | 主要109社の事業概要（日本語） |
+| `watchlist.txt` | 追加で見たい銘柄（1行に1つ。日本株は `7203.T`） |
 | `.github/workflows/update.yml` | 毎朝の自動実行と公開 |
+| `.github/workflows/add-ticker.yml` | 画面の「追加をリクエスト」（issue）から watchlist.txt に追記 |
 
-銘柄を増やす・減らすときは `scripts/fetch.py` の `UNIVERSE` を編集します。
+## 銘柄の追加
+
+画面の検索で見つからない銘柄は「追加をリクエスト」ボタンから。GitHubで issue（タイトル `add ティッカー`）が開くので、そのまま作成すると10〜30分後に追加されます。持ち主のアカウントから作った issue だけ受け付けます。
+
+決算データは、銘柄ごとに週1回と決算発表の前後だけ取り直します（取得先に負担をかけないため）。
 
 ## 注意
 

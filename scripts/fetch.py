@@ -1,50 +1,73 @@
 #!/usr/bin/env python3
-"""毎朝の株価・業績データを Yahoo Finance（yfinance）から取得して site/data/data.json に書き出す。
+"""毎朝の株価・業績データを Yahoo Finance（yfinance）から取得して site/data/ に書き出す。
 
+対象：S&P500 と NASDAQ100 の構成銘柄（Wikipedia から毎回取得）＋ watchlist.txt の追加銘柄。
+
+書き出すファイル
+  site/data/market.json   … 全銘柄の直近260日の終値・出来高と、軽い業績指標（ヒートマップ・朝レポ用）
+  site/data/t/<銘柄>.json … 1銘柄の3年分の四本値と決算（銘柄を開いたときに読む）
+  site/data/fund.json     … 決算データの保存用（次回の取得で使い回す）
+
+決算データは、銘柄ごとに週1回と決算発表の前後だけ取り直す（取得先に負担をかけないため）。
 GitHub Actions から毎朝実行される。手元で試すときは:
     pip install -r requirements.txt
     python scripts/fetch.py
 """
 import datetime as dt
+import io
 import json
-import os
-import urllib.request
 import math
+import os
 import pathlib
+import re
 import sys
 import time
 import traceback
+import urllib.request
+import zlib
 
 import pandas as pd
+import requests
 import yfinance as yf
 
-# 監視する銘柄（セクター|ティッカー 表示名,...）。増やすときはここに足すだけ。
-UNIVERSE = """半導体|NVDA NVIDIA,AVGO Broadcom,TSM TSMC,AMD AMD,MU Micron,INTC Intel,QCOM Qualcomm,AMAT Applied_Materials,TXN Texas_Instruments,LRCX Lam_Research,ARM Arm,KLAC KLA,ADI Analog_Devices,MRVL Marvell
-ソフトウェア|MSFT Microsoft,PLTR Palantir,ORCL Oracle,CRM Salesforce,SHOP Shopify,NOW ServiceNow,INTU Intuit,ADBE Adobe,PANW Palo_Alto,CRWD CrowdStrike,SNOW Snowflake
-ハードウェア|AAPL Apple,CSCO Cisco,IBM IBM,ANET Arista,DELL Dell
-通信・ネット|GOOGL Alphabet,META Meta,NFLX Netflix,TMUS T-Mobile,DIS Disney,T AT&T,VZ Verizon
-一般消費|AMZN Amazon,TSLA Tesla,HD Home_Depot,MCD McDonald's,UBER Uber,BKNG Booking,TJX TJX,LOW Lowe's,NKE Nike,SBUX Starbucks
-生活必需品|WMT Walmart,COST Costco,PG P&G,KO Coca-Cola,PM Philip_Morris,PEP PepsiCo,MDLZ Mondelez,CL Colgate
-金融|BRK.B Berkshire,JPM JPMorgan,V Visa,MA Mastercard,BAC Bank_of_America,WFC Wells_Fargo,GS Goldman_Sachs,MS Morgan_Stanley,AXP AmEx,C Citigroup,BLK BlackRock,SCHW Schwab,SPGI S&P_Global
-ヘルスケア|LLY Eli_Lilly,JNJ J&J,ABBV AbbVie,UNH UnitedHealth,MRK Merck,ABT Abbott,TMO Thermo_Fisher,ISRG Intuitive_Surgical,AMGN Amgen,PFE Pfizer,DHR Danaher,GILD Gilead,VRTX Vertex
-資本財|GE GE_Aerospace,CAT Caterpillar,RTX RTX,GEV GE_Vernova,BA Boeing,ETN Eaton,HON Honeywell,UNP Union_Pacific,DE Deere,LMT Lockheed,UPS UPS
-エネルギー|XOM Exxon,CVX Chevron,COP ConocoPhillips,EOG EOG
-公益|NEE NextEra,CEG Constellation,SO Southern,DUK Duke,VST Vistra
-素材|LIN Linde,SHW Sherwin-Williams,APD Air_Products,FCX Freeport
-不動産|PLD Prologis,WELL Welltower,AMT American_Tower,EQIX Equinix"""
-
-OUT = pathlib.Path(__file__).resolve().parent.parent / "site" / "data" / "data.json"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "site" / "data"
 INDEX = "SPY"  # RSライン（市場との比較）に使う指数ETF
+MKT_DAYS = 260  # market.json に入れる日数（200日線・52週高値の計算に足りる長さ）
+IV_TOP = 200  # オプションIVを取る銘柄数（時価総額の大きい順）＋追加銘柄
+UA = {"User-Agent": "Mozilla/5.0 (kabu-lab; personal research)"}
+
+# 日本語の短い表示名（無い銘柄は英語の社名）
+JA_NAME = {"NVDA": "NVIDIA", "AVGO": "Broadcom", "TSM": "TSMC", "AMD": "AMD", "MU": "Micron", "INTC": "Intel",
+           "MSFT": "Microsoft", "AAPL": "Apple", "GOOGL": "Alphabet", "GOOG": "Alphabet (C)", "META": "Meta",
+           "AMZN": "Amazon", "TSLA": "Tesla", "BRK.B": "Berkshire", "JPM": "JPMorgan", "LLY": "Eli Lilly"}
+FALLBACK = ["NVDA", "AVGO", "TSM", "AMD", "MU", "INTC", "QCOM", "AMAT", "TXN", "LRCX", "ARM", "KLAC", "ADI", "MRVL",
+            "MSFT", "PLTR", "ORCL", "CRM", "SHOP", "NOW", "INTU", "ADBE", "PANW", "CRWD", "SNOW", "AAPL", "CSCO",
+            "IBM", "ANET", "DELL", "GOOGL", "META", "NFLX", "TMUS", "DIS", "T", "VZ", "AMZN", "TSLA", "HD", "MCD",
+            "UBER", "BKNG", "TJX", "LOW", "NKE", "SBUX", "WMT", "COST", "PG", "KO", "PM", "PEP", "MDLZ", "CL",
+            "BRK.B", "JPM", "V", "MA", "BAC", "WFC", "GS", "MS", "AXP", "C", "BLK", "SCHW", "SPGI", "LLY", "JNJ",
+            "ABBV", "UNH", "MRK", "ABT", "TMO", "ISRG", "AMGN", "PFE", "DHR", "GILD", "VRTX", "GE", "CAT", "RTX",
+            "GEV", "BA", "ETN", "HON", "UNP", "DE", "LMT", "UPS", "XOM", "CVX", "COP", "EOG", "NEE", "CEG", "SO",
+            "DUK", "VST", "LIN", "SHW", "APD", "FCX", "PLD", "WELL", "AMT", "EQIX"]
+
+GICS = {"Communication Services": "通信・ネット", "Consumer Discretionary": "一般消費", "Consumer Staples": "生活必需品",
+        "Financials": "金融", "Health Care": "ヘルスケア", "Industrials": "資本財", "Energy": "エネルギー",
+        "Utilities": "公益", "Materials": "素材", "Real Estate": "不動産"}
+YSEC = {"Healthcare": "ヘルスケア", "Financial Services": "金融", "Consumer Cyclical": "一般消費",
+        "Communication Services": "通信・ネット", "Industrials": "資本財", "Consumer Defensive": "生活必需品",
+        "Energy": "エネルギー", "Utilities": "公益", "Real Estate": "不動産", "Basic Materials": "素材"}
 
 
-def universe():
-    out = []
-    for line in UNIVERSE.strip().splitlines():
-        sector, rest = line.split("|")
-        for item in rest.split(","):
-            t, name = item.strip().split(" ", 1)
-            out.append((t, name.replace("_", " "), sector))
-    return out
+def sector_ja(sector, sub=""):
+    """GICS または Yahoo のセクター名を、画面の13区分に直す。"""
+    sub = sub or ""
+    if sector in ("Information Technology", "Technology"):
+        if "Semiconductor" in sub:
+            return "半導体"
+        if any(k in sub for k in ("Software", "IT Consulting", "Internet", "Data Processing", "Information Technology Services")):
+            return "ソフトウェア"
+        return "ハードウェア"
+    return GICS.get(sector) or YSEC.get(sector) or "資本財"
 
 
 def r(x, nd=2):
@@ -59,7 +82,97 @@ def r(x, nd=2):
 
 
 def ysym(t):
-    return t.replace(".", "-")  # BRK.B → BRK-B（Yahooの表記）
+    """Yahooの表記に直す。種類株（BRK.B）は BRK-B、取引所の印（7203.T など）はそのまま。"""
+    return t.replace(".", "-") if re.fullmatch(r"[A-Z]+\.[ABC]", t) else t
+
+
+def get_json(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as res:
+            return json.load(res)
+    except Exception as e:
+        print(f"読み込めません {url}: {e}", file=sys.stderr)
+        return None
+
+
+def site_base():
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if "/" not in repo:
+        return None
+    owner, name = repo.split("/", 1)
+    return f"https://{owner.lower()}.github.io/{name}/data/"
+
+
+def wiki_tables(url):
+    html = requests.get(url, headers=UA, timeout=60).text
+    return pd.read_html(io.StringIO(html))
+
+
+def build_universe():
+    """S&P500・NASDAQ100・ウォッチリストの銘柄 → {ティッカー: {name, sector, ix}}"""
+    uni = {}
+    try:
+        df = next(t for t in wiki_tables("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies") if "Symbol" in t.columns)
+        for _, x in df.iterrows():
+            t = str(x["Symbol"]).strip().upper()
+            uni[t] = {"name": str(x["Security"]), "sector": sector_ja(x["GICS Sector"], x.get("GICS Sub-Industry", "")), "ix": "s"}
+    except Exception:
+        traceback.print_exc()
+    try:
+        df = next(t for t in wiki_tables("https://en.wikipedia.org/wiki/Nasdaq-100") if "Ticker" in t.columns and "GICS Sector" in t.columns)
+        for _, x in df.iterrows():
+            t = str(x["Ticker"]).strip().upper()
+            if t in uni:
+                uni[t]["ix"] += "n"
+            else:
+                uni[t] = {"name": str(x["Company"]), "sector": sector_ja(x["GICS Sector"], x.get("GICS Sub-Industry", "")), "ix": "n"}
+    except Exception:
+        traceback.print_exc()
+    if len(uni) < 300:  # 取得に失敗したときの予備
+        print("構成銘柄の取得に失敗したため、予備の銘柄リストを使います", file=sys.stderr)
+        for t in FALLBACK:
+            uni.setdefault(t, {"name": t, "sector": None, "ix": "s"})
+    wl = ROOT / "watchlist.txt"
+    if wl.exists():
+        for line in wl.read_text(encoding="utf-8").splitlines():
+            t = line.split("#")[0].strip().upper()
+            if re.fullmatch(r"[A-Z0-9][A-Z0-9.\-]{0,11}", t or ""):
+                uni.setdefault(t, {"name": t, "sector": None, "ix": ""})
+                uni[t]["ix"] += "w"
+    for t, v in uni.items():
+        if t in JA_NAME:
+            v["name"] = JA_NAME[t]
+    return uni
+
+
+def prices(tickers):
+    """3年分の日足。指数ETFの取引日にそろえる。"""
+    frames, dates, idx = {}, None, None
+    for i in range(0, len(tickers), 100):
+        chunk = tickers[i:i + 100]
+        df = yf.download([ysym(t) for t in chunk] + [INDEX], period="3y", interval="1d", auto_adjust=True,
+                         group_by="ticker", threads=True, progress=False)
+        if dates is None:
+            ix = df[INDEX].dropna(subset=["Close"])
+            dates, idx = ix.index, [r(v) for v in ix["Close"]]
+        for t in chunk:
+            try:
+                frames[t] = df[ysym(t)].reindex(dates)
+            except Exception:
+                print(f"skip {t}: 株価なし", file=sys.stderr)
+    out = {}
+    for t, d in frames.items():
+        valid = d["Close"].notna()
+        if valid.sum() < 300:  # 指標の計算に1年以上の日足が必要
+            print(f"skip {t}: データが足りない（{int(valid.sum())}日）", file=sys.stderr)
+            continue
+        ipo = int(valid.values.argmax())  # 上場が3年より最近の銘柄は、最初の取引日の位置
+        d = d.ffill().bfill()
+        out[t] = {k: [r(v) for v in d[c]] for k, c in (("o", "Open"), ("h", "High"), ("l", "Low"), ("c", "Close"))}
+        vol = [r(v / 1e6, 2) for v in d["Volume"].fillna(0)]  # 百万株
+        out[t]["v"] = [0 if i < ipo else v for i, v in enumerate(vol)]
+        out[t]["ipo"] = ipo
+    return dates, idx, out
 
 
 def row(df, *names):
@@ -78,35 +191,10 @@ def cell(series, col, scale=1.0, nd=3):
     return None if pd.isna(v) else r(float(v) / scale, nd)
 
 
-def prices(tickers):
-    syms = [ysym(t) for t in tickers] + [INDEX]
-    df = yf.download(syms, period="3y", interval="1d", auto_adjust=True,
-                     group_by="ticker", threads=True, progress=False)
-    idx = df[INDEX].dropna(subset=["Close"])
-    dates = idx.index
-    out = {}
-    for t in tickers:
-        try:
-            d = df[ysym(t)].reindex(dates)
-            valid = d["Close"].notna()
-            if valid.sum() < 300:  # 指標の計算に1年以上の日足が必要
-                print(f"skip {t}: データが足りない（{int(valid.sum())}日）", file=sys.stderr)
-                continue
-            ipo = int(valid.values.argmax())  # 上場が3年より最近の銘柄は、最初の取引日の位置
-            d = d.ffill().bfill()  # 上場前は最初の値で埋める（画面側では表示しない）
-            out[t] = {k: [r(v) for v in d[c]] for k, c in
-                      (("o", "Open"), ("h", "High"), ("l", "Low"), ("c", "Close"))}
-            vol = [r(v / 1e6, 2) for v in d["Volume"].fillna(0)]  # 百万株
-            out[t]["v"] = [0 if i < ipo else v for i, v in enumerate(vol)]
-            out[t]["ipo"] = ipo
-        except Exception:
-            traceback.print_exc()
-    return dates, [r(v) for v in idx["Close"]], out
-
-
-def implied_vol(tk, price):
+def implied_vol(t, price):
     """約1か月先の満期で、現在値に近い行使価格のコール・プットのIV平均（年率%）。"""
     try:
+        tk = yf.Ticker(ysym(t))
         exps = tk.options
         if not exps:
             return None
@@ -122,7 +210,7 @@ def implied_vol(tk, price):
         return None
 
 
-def fundamentals(t, price):
+def fundamentals(t):
     tk = yf.Ticker(ysym(t))
     f = {}
     info = {}
@@ -130,15 +218,17 @@ def fundamentals(t, price):
         info = tk.info or {}
     except Exception:
         traceback.print_exc()
+    f["name"] = info.get("shortName")
+    f["sec"] = sector_ja(info.get("sector"), info.get("industry")) if info.get("sector") else None
+    f["ind"] = info.get("industry")
+    f["sum"] = (info.get("longBusinessSummary") or "")[:900]
     f["cap"] = info.get("marketCap")
     f["shares"] = info.get("sharesOutstanding")
     f["pe"] = {"t": r(info.get("trailingPE")), "f": r(info.get("forwardPE"))}
-    f["an"] = {
-        "n": info.get("numberOfAnalystOpinions"),
-        "mean": r(info.get("targetMeanPrice")), "med": r(info.get("targetMedianPrice")),
-        "lo": r(info.get("targetLowPrice")), "hi": r(info.get("targetHighPrice")),
-        "rt": r(info.get("recommendationMean")),
-    }
+    f["an"] = {"n": info.get("numberOfAnalystOpinions"),
+               "mean": r(info.get("targetMeanPrice")), "med": r(info.get("targetMedianPrice")),
+               "lo": r(info.get("targetLowPrice")), "hi": r(info.get("targetHighPrice")),
+               "rt": r(info.get("recommendationMean"))}
 
     # 四半期決算（売上・粗利・EPS・フリーCF）
     q = []
@@ -152,13 +242,12 @@ def fundamentals(t, price):
             for col in sorted(rev.index):
                 if pd.isna(rev[col]):
                     continue
-                q.append({"d": col.strftime("%Y-%m-%d"), "rev": cell(rev, col, 1e9),
-                          "gp": cell(gp, col, 1e9), "eps": cell(eps, col, 1, 2),
-                          "fcf": cell(fcf, col, 1e9)})
+                q.append({"d": col.strftime("%Y-%m-%d"), "rev": cell(rev, col, 1e9), "gp": cell(gp, col, 1e9),
+                          "eps": cell(eps, col, 1, 2), "fcf": cell(fcf, col, 1e9)})
     except Exception:
         traceback.print_exc()
 
-    # 決算発表日と、調整後EPS（会社発表の実績）
+    # 決算発表日と、調整後EPS・発表前の市場予想EPS
     f["ed"] = None
     try:
         ed = tk.get_earnings_dates(limit=16)
@@ -178,7 +267,7 @@ def fundamentals(t, price):
                     if "Reported EPS" in m.columns:
                         x["adj"] = r(m["Reported EPS"].iloc[0])
                     if "EPS Estimate" in m.columns:
-                        x["eest"] = r(m["EPS Estimate"].iloc[0])  # 発表前の市場予想EPS
+                        x["eest"] = r(m["EPS Estimate"].iloc[0])
     except Exception:
         traceback.print_exc()
     f["q"] = q
@@ -191,15 +280,13 @@ def fundamentals(t, price):
         eps = row(ai, "Diluted EPS", "Basic EPS")
         if rev is not None:
             for col in sorted(rev.index):
-                if pd.isna(rev[col]):
-                    continue
-                a.append({"d": col.strftime("%Y-%m-%d"), "rev": cell(rev, col, 1e9),
-                          "eps": cell(eps, col, 1, 2)})
+                if not pd.isna(rev[col]):
+                    a.append({"d": col.strftime("%Y-%m-%d"), "rev": cell(rev, col, 1e9), "eps": cell(eps, col, 1, 2)})
     except Exception:
         traceback.print_exc()
     f["a"] = a
 
-    # アナリスト予想（今期・来期）
+    # アナリスト予想（今期・来期・今の四半期）
     est = {}
     try:
         re_, ee = tk.revenue_estimate, tk.earnings_estimate
@@ -211,23 +298,7 @@ def fundamentals(t, price):
     except Exception:
         traceback.print_exc()
     f["est"] = est
-    return f, implied_vol(tk, price)
-
-
-def previous_estimates():
-    """前回公開したデータから「売上予想の記録」を読み込む（売上の予想比を出すため毎日ためていく）。"""
-    repo = os.environ.get("GITHUB_REPOSITORY", "")
-    if "/" not in repo:
-        return {}
-    owner, name = repo.split("/", 1)
-    url = f"https://{owner.lower()}.github.io/{name}/data/data.json"
-    try:
-        with urllib.request.urlopen(url, timeout=60) as res:
-            old = json.load(res)
-        return {s["t"]: s.get("f", {}).get("elog", {}) for s in old.get("stocks", [])}
-    except Exception as e:
-        print(f"前回データなし: {e}", file=sys.stderr)
-        return {}
+    return f
 
 
 def month_key(d):
@@ -240,8 +311,7 @@ def log_estimates(f, elog):
     q = f.get("q") or []
     rev0q = (f.get("est") or {}).get("rev0q")
     if q and rev0q:
-        nxt = (pd.Timestamp(q[-1]["d"]) + pd.offsets.MonthEnd(3))
-        elog[month_key(nxt)] = rev0q
+        elog[month_key(pd.Timestamp(q[-1]["d"]) + pd.offsets.MonthEnd(3))] = rev0q
     for x in q:
         d = pd.Timestamp(x["d"])
         for k in (month_key(d), month_key(d + pd.offsets.MonthEnd(1)), month_key(d - pd.offsets.MonthEnd(1))):
@@ -251,41 +321,101 @@ def log_estimates(f, elog):
     f["elog"] = dict(sorted(elog.items())[-12:])
 
 
-def main():
-    uni = universe()
-    prev = previous_estimates()
-    dates, idx, px = prices([t for t, _, _ in uni])
-    stocks = []
-    for t, name, sector in uni:
-        if t not in px:
-            continue
-        last = px[t]["c"][-1]
-        try:
-            f, iv = fundamentals(t, last)
-        except Exception:
-            traceback.print_exc()
-            f, iv = {}, None
-        try:
-            log_estimates(f, prev.get(t))
-        except Exception:
-            traceback.print_exc()
-        stocks.append({"t": t, "name": name, "sector": sector, **px[t],
-                       "iv": iv, "ed": f.pop("ed", None), "f": f})
-        print(f"ok {t}", flush=True)
-        time.sleep(0.3)  # 取得先に負担をかけないよう少し待つ
+def need_refresh(t, old, today):
+    """決算データを取り直すか：初めて／8日以上前／決算発表の前後／曜日の割り当て日。"""
+    if not old or not old.get("f"):
+        return True
+    try:
+        ts = dt.date.fromisoformat(old.get("ts", "2000-01-01"))
+    except ValueError:
+        return True
+    if (today - ts).days >= 8:
+        return True
+    ed = old["f"].get("ed")
+    if ed and dt.date.fromisoformat(ed) <= today + dt.timedelta(days=2) and ts < today:
+        return True
+    return ts < today and zlib.crc32(t.encode()) % 5 == today.weekday() % 5
 
-    if len(stocks) < 50:
-        sys.exit(f"取得できた銘柄が {len(stocks)} 件しかないので中止します")
-    data = {
-        "asof": dates[-1].strftime("%Y-%m-%d"),
-        "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "dates": [d.strftime("%Y-%m-%d") for d in dates],
-        "idx": idx,
-        "stocks": stocks,
-    }
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"wrote {OUT} ({OUT.stat().st_size / 1e6:.1f} MB, {len(stocks)} 銘柄)")
+
+def light(f, price, cap):
+    """market.json 用の軽い指標：予想PER・PSR・直近12か月の売上・売上成長率。"""
+    q = [x for x in (f.get("q") or []) if x.get("rev")]
+    rev = sum(x["rev"] for x in q[-4:]) if len(q) >= 4 else None
+    est, pe = f.get("est") or {}, f.get("pe") or {}
+    e1 = est.get("eps+1y")
+    fwd = pe.get("f") or (price / e1 if e1 and e1 > 0 else None)
+    a = [x for x in (f.get("a") or []) if x.get("rev")]
+    if len(q) >= 8:
+        g = rev / sum(x["rev"] for x in q[-8:-4]) - 1
+    elif len(a) >= 2:
+        g = a[-1]["rev"] / a[-2]["rev"] - 1
+    else:
+        g = None
+    return {"fwd": r(fwd, 1), "pe": r(pe.get("t"), 1), "psr": r(cap / 1e9 / rev, 1) if rev and cap else None,
+            "rev": r(rev, 2), "g": r(g, 3)}
+
+
+def main():
+    today = dt.date.today()
+    uni = build_universe()
+    print(f"対象 {len(uni)} 銘柄", flush=True)
+    base = site_base()
+    cache = (get_json(base + "fund.json") if base else None) or {}
+    print(f"前回の決算データ {len(cache)} 銘柄", flush=True)
+
+    dates, idx, px = prices(sorted(uni))
+    caps = {t: ((cache.get(t) or {}).get("f") or {}).get("cap") or 0 for t in px}
+    iv_set = set(sorted(px, key=lambda t: -caps[t])[:IV_TOP]) | {t for t in px if "w" in uni[t]["ix"]}
+
+    fund, refreshed = {}, 0
+    for t in px:
+        old = cache.get(t)
+        if need_refresh(t, old, today):
+            try:
+                f = fundamentals(t)
+                log_estimates(f, ((old or {}).get("f") or {}).get("elog"))
+                fund[t] = {"f": f, "ts": today.isoformat()}
+                refreshed += 1
+            except Exception:
+                traceback.print_exc()
+                fund[t] = old or {"f": {}, "ts": "2000-01-01"}
+            time.sleep(0.25)  # 取得先に負担をかけないよう少し待つ
+        else:
+            fund[t] = old
+    print(f"決算を取り直した銘柄 {refreshed}", flush=True)
+
+    n = len(dates)
+    (OUT / "t").mkdir(parents=True, exist_ok=True)
+    market = []
+    for t in sorted(px):
+        p, f = px[t], fund[t]["f"]
+        price = p["c"][-1]
+        iv = implied_vol(t, price) if t in iv_set else None
+        cap = f.get("cap") or 0
+        u = uni[t]
+        name = u["name"] if u["name"] != t else (f.get("name") or t)
+        sector = u["sector"] or f.get("sec") or "資本財"
+        (OUT / "t" / f"{t}.json").write_text(json.dumps(
+            {"t": t, "ipo": p["ipo"], **{k: p[k] for k in "ohlcv"}, "f": {k: v for k, v in f.items() if k != "elog"}},
+            ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        if p["ipo"] > n - MKT_DAYS:
+            continue  # 1年分そろわない銘柄は、市場一覧から外す（銘柄ページは見られる）
+        market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap,
+                       "c": p["c"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:], "iv": iv, "ed": f.get("ed"),
+                       "lf": light(f, price, cap)})
+
+    if len(market) < 50:
+        sys.exit(f"取得できた銘柄が {len(market)} 件しかないので中止します")
+    data = {"asof": dates[-1].strftime("%Y-%m-%d"),
+            "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+            "dates": [d.strftime("%Y-%m-%d") for d in dates], "idx": idx, "stocks": market}
+    (OUT / "market.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "fund.json").write_text(json.dumps(fund, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    old = OUT / "data.json"
+    if old.exists():
+        old.unlink()
+    size = (OUT / "market.json").stat().st_size / 1e6
+    print(f"wrote market.json ({size:.1f} MB, {len(market)} 銘柄) / 銘柄ファイル {len(px)}")
 
 
 if __name__ == "__main__":
