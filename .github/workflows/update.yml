@@ -10,7 +10,7 @@ on:
     paths: ["site/**", "scripts/**", ".github/workflows/update.yml", "requirements.txt"]
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -33,6 +33,15 @@ jobs:
         env:
           DEEPL_KEY: ${{ secrets.DEEPL_KEY }} # 任意：ニュース見出しの和訳用（Settings → Secrets に登録）
         run: python scripts/fetch.py
+      - name: ニュースをリポジトリに保存（Claude が読んで要約する）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news/raw.json
+          if ! git diff --cached --quiet; then
+            git commit -m "ニュースを更新 $(date -u +%F)"
+            git pull --rebase origin main && git push || echo "ニュースの保存に失敗（次回に再試行）"
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

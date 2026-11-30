@@ -107,7 +107,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
   <h1 id="rTitle">モーニングレポート</h1>
   <p class="lead">相場の要点と注目銘柄を、開始前に1ページで。</p>
   <div class="card"><h2>本日のポイント</h2><ul class="pts" id="pts"></ul></div>
-  <div class="card"><h2>主要ニュース</h2><ul class="pts" id="news"></ul><p class="note" id="newsNote"></p></div>
+  <div class="card"><h2 id="newsH">主要ニュース</h2><ul class="pts" id="news"></ul><p class="note" id="newsNote"></p></div>
   <div class="card"><h2>注目スクリーニング Top10</h2>
     <p class="note" style="margin:0 0 6px">決めたルールで加点・減点した「材料が多く揃っている順」です。買うべき順位ではありません。</p>
     <details><summary style="min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer">スコアの加点・減点ルール</summary><ul class="note" id="rules"></ul></details>
@@ -336,7 +336,7 @@ function renderMarket(){calcSecs();const adv=S.filter(o=>o.chg>0).length,best=[.
   $('#cal').innerHTML=days.map(k=>{const d=new Date(TODAY);d.setDate(d.getDate()+k);const m=S.filter(o=>o.earn===k).sort((a,b)=>b.cap-a.cap);return`<div><b>${md(d)}（${'日月火水木金土'[d.getDay()]}）</b>${m.slice(0,7).map(o=>tk(o.t)).join('')}${m.length>7?`<span class="note">ほか${m.length-7}</span>`:m.length?'':'<span class="note">—</span>'}</div>`}).join('')}
 
 /* ---------- 主要指数・ニュース ---------- */
-let IXS=[],NEWS=[],IXR=63;
+let IXS=[],NEWS=[],IXR=63,NJA=null;
 function demoIdx(){const names=[['^GSPC','S&P500',5900],['^IXIC','NASDAQ総合',19500],['^DJI','NYダウ',44000],['^RUT','ラッセル2000',2350],['^VIX','VIX（恐怖指数）',16],['^TNX','米10年金利',4.2],['^N225','日経平均',39000],['JPY=X','ドル円',152]];
   const d=DATES.slice(-250).map(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`);
   return names.map(([s,name,base])=>{const r=rng(s);let p=1;const c=d.map(()=>p*=Math.exp((r()-.48)*(s==='^VIX'?.06:.012)));const k=base/c[c.length-1];return{s,name,d,c:c.map(v=>+(v*k).toFixed(3))}})}
@@ -349,7 +349,15 @@ function renderIdx(){if(!IXS.length){$('#ixg').innerHTML='<p class="note">指数
     const X=j=>j/(n-1)*W,Y=v=>3+(hi-v)/((hi-lo)||1)*(H-6),d=c.map((v,j)=>(j?'L':'M')+X(j).toFixed(1)+','+Y(v).toFixed(1)).join('');
     return`<path d="${d}L${W},${H}L0,${H}Z" fill="var(--${up?'up':'dn'})" opacity=".12"/><path d="${d}" fill="none" stroke="var(--${up?'up':'dn'})" stroke-width="1.6"/>`}));
   const last=IXS.map(x=>x.d[x.d.length-1]).sort().pop();$('#ixNote').textContent=`${LIVE?'':'サンプル。'}各市場の最終取引日の終値（最新 ${last}）。米10年金利の変化はポイント差。`}
-function renderNews(){const el=$('#news'),N=NEWS.filter(x=>typeof x.url==='string'&&x.url.startsWith('https://'));
+function renderNewsJa(){const J=NJA,g=new Date(J.generated),ok=x=>typeof x.url==='string'&&x.url.startsWith('https://');
+  const tm=d=>d&&!isNaN(d)?`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`:'';
+  $('#newsH').textContent='主要ニュース（Claudeの要約）';
+  $('#news').innerHTML=(Array.isArray(J.digest)&&J.digest.length?`<li style="display:block;background:var(--bg);border-radius:12px;padding:10px 12px;margin-bottom:6px"><b style="font-size:14px">今朝のまとめ</b><ul style="margin:4px 0 0;padding-left:1.2em;font-size:15px">${J.digest.slice(0,4).map(l=>`<li>${esc(l)}</li>`).join('')}</ul></li>`:'')+
+    (J.items||[]).filter(ok).slice(0,15).map(x=>`<li><span class="tag" style="background:var(--${x.t?'b1':'mute'})">${x.t?esc(x.t):'市場'}</span><span><a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:inherit;font-weight:600;text-decoration:none">${esc(x.title||'')}</a>
+      ${Array.isArray(x.lines)?`<ul style="margin:3px 0 0;padding-left:1.1em;font-size:14px">${x.lines.slice(0,3).map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}<span class="note" style="display:block;margin:2px 0 0">${esc(x.src||'')}${x.time?'・'+tm(new Date(x.time)):''}</span></span></li>`).join('');
+  $('#newsNote').textContent=`Claudeが見出しと記事の要約文を読んで日本語にまとめたもの（${tm(g)}作成）。記事の本文までは読んでいないので、詳しくは元記事で確認してね。`}
+function renderNews(){if(NJA&&NJA.generated&&(Date.now()-new Date(NJA.generated))<40*36e5&&Array.isArray(NJA.items)&&NJA.items.length){renderNewsJa();return}
+  $('#newsH').textContent='主要ニュース';const el=$('#news'),N=NEWS.filter(x=>typeof x.url==='string'&&x.url.startsWith('https://'));
   if(!N.length){el.innerHTML='';$('#newsNote').textContent=LIVE?'ニュースを取得できませんでした。':'サンプル表示ではニュースはありません（GitHub版で表示されます）。';return}
   el.innerHTML=N.slice(0,15).map(x=>{const d=x.time?new Date(x.time):null,tm=d&&!isNaN(d)?`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`:'';
     return`<li><span class="tag" style="background:var(--${x.t?'b1':'mute'})">${x.t?esc(x.t):'市場'}</span><span><a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.ja||x.title)}</a><span class="note" style="display:block;margin:2px 0 0">${esc(x.src||'')}${tm?'・'+tm:''}</span></span></li>`}).join('');
@@ -662,6 +670,7 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
       F:{fwd:lf.fwd,psrNow:lf.psr,revTTM:lf.rev,g:lf.g,perT:lf.pe}}});
   if(S.length<20)throw new Error('few');S.forEach(o=>analyze(o));IXS=(j.indices||[]).filter(x=>Array.isArray(x.c)&&x.c.length>21&&x.c.every(v=>typeof v==='number'));NEWS=Array.isArray(j.news)?j.news:[];LIVE=true}
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
+  try{const r=await fetch('data/news_ja.json',{cache:'no-cache'});if(r.ok)NJA=await r.json()}catch(e){NJA=null}
   try{const r=await fetch('data/market.json',{cache:'no-cache'});if(r.ok)buildLive(await r.json())}catch(e){LIVE=false}
   if(!LIVE){buildDemo();IXS=demoIdx();NEWS=[]}
   {const a=[...S].sort((x,y)=>x.r6m-y.r6m);a.forEach((o,i)=>o.rsr=Math.max(1,Math.round(i/(a.length-1)*99)))}

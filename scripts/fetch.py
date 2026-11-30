@@ -409,7 +409,8 @@ def _news_item(n, t):
         tm = dt.datetime.fromtimestamp(c["providerPublishTime"], dt.timezone.utc).isoformat()
     if not title or not url or not str(url).startswith("https://"):
         return None
-    return {"t": t, "title": str(title)[:200], "src": str(src or "")[:40], "time": tm, "url": url}
+    summary = re.sub(r"<[^>]+>", "", str(c.get("summary") or c.get("description") or "")).strip()[:700]
+    return {"t": t, "title": str(title)[:200], "src": str(src or "")[:40], "time": tm, "url": url, "sum": summary}
 
 
 def translate(texts):
@@ -505,6 +506,12 @@ def main():
     data = {"asof": dates[-1].strftime("%Y-%m-%d"), "indices": indices(), "news": news(movers),
             "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "dates": [d.strftime("%Y-%m-%d") for d in dates], "idx": idx, "stocks": market}
+    # Claude が毎朝読んで日本語にまとめるための、ニュースの元データ（リポジトリに保存する）
+    (ROOT / "news").mkdir(exist_ok=True)
+    (ROOT / "news" / "raw.json").write_text(json.dumps({"generated": data["generated"], "asof": data["asof"], "items": data["news"]},
+                                                       ensure_ascii=False, indent=1), encoding="utf-8")
+    for x in data["news"]:
+        x.pop("sum", None)  # 画面用のデータには要約文を入れない（軽くするため）
     (OUT / "market.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "fund.json").write_text(json.dumps(fund, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     old = OUT / "data.json"
