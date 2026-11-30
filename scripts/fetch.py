@@ -86,13 +86,17 @@ def prices(tickers):
     for t in tickers:
         try:
             d = df[ysym(t)].reindex(dates)
-            if d["Close"].isna().sum() > 10:
-                print(f"skip {t}: 欠損が多い", file=sys.stderr)
+            valid = d["Close"].notna()
+            if valid.sum() < 300:  # 指標の計算に1年以上の日足が必要
+                print(f"skip {t}: データが足りない（{int(valid.sum())}日）", file=sys.stderr)
                 continue
-            d = d.ffill().bfill()
+            ipo = int(valid.values.argmax())  # 上場が3年より最近の銘柄は、最初の取引日の位置
+            d = d.ffill().bfill()  # 上場前は最初の値で埋める（画面側では表示しない）
             out[t] = {k: [r(v) for v in d[c]] for k, c in
                       (("o", "Open"), ("h", "High"), ("l", "Low"), ("c", "Close"))}
-            out[t]["v"] = [r(v / 1e6, 2) for v in d["Volume"].fillna(0)]  # 百万株
+            vol = [r(v / 1e6, 2) for v in d["Volume"].fillna(0)]  # 百万株
+            out[t]["v"] = [0 if i < ipo else v for i, v in enumerate(vol)]
+            out[t]["ipo"] = ipo
         except Exception:
             traceback.print_exc()
     return dates, [r(v) for v in idx["Close"]], out

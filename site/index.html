@@ -351,8 +351,8 @@ function renderHead(o){const L=ND-1;
   <div><span>時価総額</span><b>${oku(o.cap)}</b></div><div><span>PER（実績）</span><b>${xf(o.F.perT)}</b></div><div><span>${o.F.fwdLab}</span><b>${xf(o.F.fwd)}</b></div></div>`}
 
 /* ---------- 銘柄：ロウソク足 ---------- */
-function view(o){if(RANGE==='W'){const W=o.w;return{weekly:true,st:0,d:W.d,O:W.o,H:W.h,L:W.l,C:W.c,V:W.v,vma:W.vma,rs:W.rs,rsi:W.rsi,macd:W.macd,sig:W.sig,ma:[[W.ma10,'--acc','10週線'],[W.ma40,'--b2','40週線']]}}
-  const st=ND-RANGE,sl=a=>a.slice(st);return{weekly:false,st,d:sl(o.d),O:sl(o.o),H:sl(o.h),L:sl(o.l),C:sl(o.c),V:sl(o.v),vma:sl(o.vma),rs:sl(o.rs),rsi:sl(o.rsi),macd:sl(o.macd),sig:sl(o.sig),ma:[[sl(o.ma20),'--acc','20日線'],[sl(o.ma50),'--b1','50日線'],[sl(o.ma200),'--b2','200日線']]}}
+function view(o){const ip=o.ipo||0;if(RANGE==='W'){const W=o.w,ws=Math.max(0,W.d.findIndex(d=>d>=o.d[ip])),s=a=>a.slice(ws);return{weekly:true,st:0,d:s(W.d),O:s(W.o),H:s(W.h),L:s(W.l),C:s(W.c),V:s(W.v),vma:s(W.vma),rs:s(W.rs),rsi:s(W.rsi),macd:s(W.macd),sig:s(W.sig),ma:[[s(W.ma10),'--acc','10週線'],[s(W.ma40),'--b2','40週線']]}}
+  const st=Math.max(ND-RANGE,ip),sl=a=>a.slice(st);return{weekly:false,st,d:sl(o.d),O:sl(o.o),H:sl(o.h),L:sl(o.l),C:sl(o.c),V:sl(o.v),vma:sl(o.vma),rs:sl(o.rs),rsi:sl(o.rsi),macd:sl(o.macd),sig:sl(o.sig),ma:[[sl(o.ma20),'--acc','20日線'],[sl(o.ma50),'--b1','50日線'],[sl(o.ma200),'--b2','200日線']]}}
 let G=null;
 function drawChart(W,H){const o=byT(CUR),v=view(o),n=v.C.length,pl=4,pr=54,pH=Math.round(H*.52),vT=pH+6,vH=Math.round(H*.11),rT=vT+vH+20,rH=Math.round(H*.12),mT=rT+rH+20,mH=H-mT-20;
   const cw=(W-pl-pr)/n,X=i=>pl+cw*(i+.5);let lo=Math.min(...v.L),hi=Math.max(...v.H);
@@ -427,7 +427,7 @@ function demoF(o){const F=fund(o),Q=F.Q,ytdRev=sum(Q.slice(12,15).map(q=>q.rev))
     an:F.an,dip:F.dip>=7&&F.dip<15?ql(Q[F.dip]).replace('|',' '):null}}
 const qlab=d=>`${String(d.getFullYear()).slice(2)}年|${['1-3','4-6','7-9','10-12'][Math.floor(d.getMonth()/3)]}月`;
 const dt=s=>new Date(s+'T00:00:00');
-function priceAt(o,d){let i=-1;for(let k=0;k<ND;k++){if(o.d[k]<=d)i=k;else break}return i>=20?o.c[i]:null}
+function priceAt(o,d){let i=-1;for(let k=0;k<ND;k++){if(o.d[k]<=d)i=k;else break}return i>=(o.ipo||0)+20?o.c[i]:null}
 function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
   const q=(R.q||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>{const d=dt(x.d);return{d,y:d.getFullYear(),lab:qlab(d),rev:x.rev,gm:x.gp!=null?x.gp/x.rev:null,eps:x.adj!=null?x.adj:x.eps,gaap:x.eps,fcf:x.fcf,seg:null,rd:x.rd?dt(x.rd):null}});
   const n=q.length,l4=q.slice(-4),revTTM=n>=4?sum(l4.map(x=>x.rev)):null,epsTTM=n>=4&&l4.every(x=>x.gaap!=null)?sum(l4.map(x=>x.gaap)):null;
@@ -558,7 +558,7 @@ function buildDemo(){ND=760;TODAY=new Date(2026,10,30);DATES=(()=>{const o=[],d=
   S.forEach(o=>{const r=rng(o.t+'i');analyze(o);o.iv=o.hv*(.85+r()*.9)*(o.earn<=10?1.3:1);analyze(o);o.F=demoF(o)})}
 function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('short');DATES=D;ND=D.length;IDX=j.idx;const n=new Date();TODAY=new Date(n.getFullYear(),n.getMonth(),n.getDate());
   S=j.stocks.filter(x=>Array.isArray(x.c)&&x.c.length===ND&&['o','h','l','c'].every(k=>x[k].every(v=>v!=null&&v>0))).map(x=>{const ed=x.ed?dt(x.ed):null,f=x.f||{};
-    return{t:String(x.t),name:String(x.name),sector:SEC[x.sector]?x.sector:'資本財',cap:Math.max((f.cap||0)/1e9,1),d:DATES,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v.map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:typeof x.iv==='number'?x.iv:null,raw:f}});
+    return{t:String(x.t),name:String(x.name),sector:SEC[x.sector]?x.sector:'資本財',cap:Math.max((f.cap||0)/1e9,1),d:DATES,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v.map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:typeof x.iv==='number'?x.iv:null,ipo:Math.max(0,x.ipo|0),raw:f}});
   if(S.length<20)throw new Error('few');S.forEach(o=>{analyze(o);o.F=liveF(o)});LIVE=true}
 async function start(){try{const r=await fetch('data/data.json',{cache:'no-cache'});if(r.ok)buildLive(await r.json())}catch(e){LIVE=false}
   if(!LIVE)buildDemo();
