@@ -60,7 +60,8 @@ YSEC = {"Healthcare": "ヘルスケア", "Telecommunications": "通信・ネッ�
 
 def sector_ja(sector, sub=""):
     """GICS または Yahoo のセクター名を、画面の13区分に直す。"""
-    sub = sub or ""
+    sub = sub if isinstance(sub, str) else ""
+    sector = sector if isinstance(sector, str) else ""
     if sector in ("Information Technology", "Technology"):
         if "Semiconductor" in sub:
             return "半導体"
