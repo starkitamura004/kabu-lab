@@ -53,7 +53,7 @@ FALLBACK = ["NVDA", "AVGO", "TSM", "AMD", "MU", "INTC", "QCOM", "AMAT", "TXN", "
 GICS = {"Communication Services": "通信・ネット", "Consumer Discretionary": "一般消費", "Consumer Staples": "生活必需品",
         "Financials": "金融", "Health Care": "ヘルスケア", "Industrials": "資本財", "Energy": "エネルギー",
         "Utilities": "公益", "Materials": "素材", "Real Estate": "不動産"}
-YSEC = {"Healthcare": "ヘルスケア", "Financial Services": "金融", "Consumer Cyclical": "一般消費",
+YSEC = {"Healthcare": "ヘルスケア", "Telecommunications": "通信・ネット", "Financial Services": "金融", "Consumer Cyclical": "一般消費",
         "Communication Services": "通信・ネット", "Industrials": "資本財", "Consumer Defensive": "生活必需品",
         "Energy": "エネルギー", "Utilities": "公益", "Real Estate": "不動産", "Basic Materials": "素材"}
 
@@ -64,7 +64,7 @@ def sector_ja(sector, sub=""):
     if sector in ("Information Technology", "Technology"):
         if "Semiconductor" in sub:
             return "半導体"
-        if any(k in sub for k in ("Software", "IT Consulting", "Internet", "Data Processing", "Information Technology Services")):
+        if any(k in sub for k in ("Software", "IT Consulting", "Internet", "Data Processing", "Information Technology Services", "Computer Services")):
             return "ソフトウェア"
         return "ハードウェア"
     return GICS.get(sector) or YSEC.get(sector) or "資本財"
@@ -119,13 +119,19 @@ def build_universe():
     except Exception:
         traceback.print_exc()
     try:
-        df = next(t for t in wiki_tables("https://en.wikipedia.org/wiki/Nasdaq-100") if "Ticker" in t.columns and "GICS Sector" in t.columns)
+        tabs = wiki_tables("https://en.wikipedia.org/wiki/Nasdaq-100")
+        df = next(t for t in tabs if ({"Ticker", "Symbol"} & set(t.columns)) and len(t) >= 90)
+        col = lambda *names: next((c for c in names if c in df.columns), None)
+        tc, nc = col("Ticker", "Symbol"), col("Company", "Security", "Name")
+        sc, bc = col("GICS Sector", "ICB Industry", "Sector", "Industry"), col("GICS Sub-Industry", "ICB Subsector", "Subsector")
         for _, x in df.iterrows():
-            t = str(x["Ticker"]).strip().upper()
+            t = str(x[tc]).strip().upper().replace("-", ".")
             if t in uni:
                 uni[t]["ix"] += "n"
             else:
-                uni[t] = {"name": str(x["Company"]), "sector": sector_ja(x["GICS Sector"], x.get("GICS Sub-Industry", "")), "ix": "n"}
+                sec = sector_ja(x[sc], x[bc] if bc else "") if sc else None
+                uni[t] = {"name": str(x[nc]) if nc else t, "sector": sec, "ix": "n"}
+        print(f"NASDAQ100 {len(df)} 銘柄", flush=True)
     except Exception:
         traceback.print_exc()
     if len(uni) < 300:  # 取得に失敗したときの予備
