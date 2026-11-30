@@ -1,183 +1,178 @@
 {
- "generated": "2026-11-30T08:29:58+00:00",
- "basis": "2026-11-30T08:28:25+00:00",
+ "generated": "2026-11-30T22:41:07+00:00",
+ "basis": "2026-11-30T22:39:47+00:00",
  "digest": [
-  "今週はNVIDIAのフアンCEOの議会公聴会と、マーベル・セールスフォースなどの決算が焦点。",
-  "インフレと雇用の強さから、12月の利上げの可能性も意識されている。",
-  "メモリーは需給の強さに注目が集まる一方、AI投資の減速・関税・バブル論への警戒も根強い。"
+  "30日の米国株は上昇。アルファベットなどAI関連株が売られた後の戻りを続けた。",
+  "今週はエヌビディアのフアンCEOの議会公聴会と、金曜の11月雇用統計に注目。",
+  "モルガン・スタンレーが半導体の首位推奨をブロードコムに変更。記憶装置株も大きく上昇。"
  ],
  "items": [
   {
-   "t": "NVDA",
-   "src": "Benzinga",
-   "time": "2026-11-30T04:09:53Z",
-   "url": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-040953085.html",
-   "title": "アイブス氏「フアンCEOのワシントン訪問は、ハイテク株の重しを払う機会」",
+   "t": "GOOGL",
+   "src": "Reuters",
+   "time": "2026-11-30T21:25:51Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html",
+   "title": "米国株は上昇して終了、アルファベットなどAI株が反発",
    "lines": [
-    "NVIDIAのフアンCEOが今週ワシントンを訪れる。",
-    "アナリストのダン・アイブス氏は「ハイテク株にとって再び正念場の週」と指摘。",
-    "中国との関係をめぐる疑問に答えられれば、ハイテク株の不安が晴れるとの見方。"
+    "30日の米国株は上昇して取引を終えた。",
+    "アルファベットが大きく上がり、ほかのAI関連株も最近の売りからの戻りを続けた。"
    ]
   },
   {
    "t": "NVDA",
-   "src": "Stocktwits",
-   "time": "2026-11-30T06:15:00Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-congress-hearings-reports-from-marvell-and-salesforce-to-keep-ai-investors-busy-this-week/cNR45u1R9FG",
-   "title": "今週はフアンCEOの議会公聴会と、マーベル・セールスフォースの決算",
+   "src": "TipRanks",
+   "time": "2026-11-30T21:40:01Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html",
+   "title": "今週の焦点はフアンCEOの議会公聴会と11月雇用統計",
    "lines": [
-    "NVIDIAには司法省や自社の取締役会による調査が続いている。",
-    "今週はフアン氏の議会公聴会に加え、マーベルとセールスフォースが決算を発表。",
-    "AI関連の投資家にとって材料の多い週になりそう。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Barchart",
-   "time": "2026-11-29T18:00:02Z",
-   "url": "https://www.barchart.com/story/news/9049495/rate-hike-bets-nvidia-testimony-and-other-key-things-to-watch-this-week",
-   "title": "利上げ観測とNVIDIAの議会訪問、今週の注目点",
-   "lines": [
-    "根強いインフレと底堅い雇用データを受け、12月の利上げの可能性を織り込む動きが出ている。",
-    "NVIDIAの議会訪問と合わせて、材料の多い1週間に。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Stocktwits",
-   "time": "2026-11-29T08:41:35Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-nov-29-2026/cNR5bmkR9n1",
-   "title": "今週の予定：MRVL・OKTA・MDB・CRMの決算、雇用統計など",
-   "lines": [
-    "テクノロジー・小売・暗号資産関連の注目企業が決算を発表。",
-    "米国の成長率やインフレに関する経済指標も出る。",
-    "週内には雇用統計も予定されている。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "TIKR",
-   "time": "2026-11-29T12:06:00Z",
-   "url": "https://www.tikr.com/blog/marvells-worst-november-since-2000-is-lumentums-problem-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261129-jwrwj7wg",
-   "title": "マーベル株、11月は2000年以来で最悪の下げ",
-   "lines": [
-    "株価は11月に28%下落し、2000年以来で最悪の11月になるペース。",
-    "12月1日に決算発表を控える。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "TIKR",
-   "time": "2026-11-29T18:58:18Z",
-   "url": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2",
-   "title": "サムスン、マスク氏からのメモリー工場への資金提供の申し出を断る",
-   "lines": [
-    "サムスンの李在鎔会長が、テスラ向けの長期購入の約束と新工場への資金提供というマスク氏の提案を断ったとWSJが報道。",
-    "大口の買い手でも供給を確保できず、メモリー各社が条件を決められる状況。",
-    "マイクロンやSKハイニックスには追い風との見方。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "TIKR",
-   "time": "2026-11-29T17:47:39Z",
-   "url": "https://www.tikr.com/blog/goldman-sees-memory-taking-nearly-40-of-hyperscaler-capex-in-2028-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-qj5hmjf3",
-   "title": "ゴールドマン「2028年、メモリーはクラウド大手の設備投資の約4割」",
-   "lines": [
-    "DRAM価格の下落で、比率は2027年の約44%から2028年は約40%に下がる見込み。",
-    "ただし設備投資全体は増え続け、メタなどはより安い価格で多くのメモリーを買う。",
-    "数量が増える点でマイクロンに好材料との見方。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "Motley Fool",
-   "time": "2026-11-29T09:07:02Z",
-   "url": "https://www.fool.com/investing/2026/11/29/micron-stock-has-fallen-about-47-since-june-here-s-my-price-target-for-the-end-of-2030/",
-   "title": "マイクロン株、6月から約47%下落",
-   "lines": [
-    "マイクロンの株価は6月から約47%下げている。",
-    "筆者は2030年までに一度メモリーの不況が来る前提で、2030年末の目標株価を試算。"
-   ]
-  },
-  {
-   "t": "META",
-   "src": "TIKR",
-   "time": "2026-11-29T17:08:30Z",
-   "url": "https://www.tikr.com/blog/steve-eisman-a-slowdown-could-return-hyperscalers-to-positive-cash-flow-by-the-end-of-2027-good-news-for-meta?ref=yahoofinance&tlnk=yf-261129-pgxfvfgw",
-   "title": "アイズマン氏「AI投資の減速で、クラウド大手は2027年末にフリーCFが黒字に戻りうる」",
-   "lines": [
-    "スティーブ・アイズマン氏は、AIデータセンターの建設が10〜30%減速すると予想。",
-    "そうなればクラウド大手は2027年末までにフリーCFが黒字に戻る可能性。",
-    "設備投資が売上の伸びを上回り、四半期のフリーCFが赤字のメタが最も恩恵を受けうる。"
-   ]
-  },
-  {
-   "t": "ANET",
-   "src": "Simply Wall St.",
-   "time": "2026-11-29T18:07:22Z",
-   "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html",
-   "title": "新たな関税は、Arista・HPE・Super Microにどう響くか",
-   "lines": [
-    "米国の新たな輸入関税が、AI・データセンター投資と正面からぶつかっている。",
-    "ハードウェアのコストが上がる企業がある一方、主要なAIチップは対象外で供給が続く。",
-    "影響を受けやすいAIインフラ株として3社を取り上げている。"
+    "先週のハイテク株の回復を受け、30日朝の株価指数先物は上昇。",
+    "投資家はエヌビディアのフアンCEOの議会公聴会と、金曜の11月雇用統計に注目。",
+    "公聴会では、中国のスパイと疑われる女性との関係が国の安全に危険だったかが問われる。"
    ]
   },
   {
    "t": "NVDA",
-   "src": "TIKR",
-   "time": "2026-11-29T12:35:19Z",
-   "url": "https://www.tikr.com/blog/nomura-lifts-its-2027-nvidia-rack-forecast-to-75000-mostly-on-spacex-can-spacex-pay-for-10-more-gigawatts?ref=yahoofinance&tlnk=yf-261129-r59qx8cr",
-   "title": "野村、2027年のNVIDIAのラック出荷予想を7.5万台に引き上げ",
+   "src": "Yahoo Finance Video",
+   "time": "2026-11-30T18:55:17Z",
+   "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
+   "title": "フアン氏の議会証言、エヌビディアの重しになるか",
    "lines": [
-    "予想を6.6万台から引き上げた。主な理由はSpaceXのAI計算能力の拡大計画。",
-    "SpaceXは2027年末までに13ギガワット以上のAI計算能力を目指している。",
-    "SpaceXはAlphabetやAnthropicに計算資源を貸し出している。"
+    "Yahoo Financeの番組がフアン氏の議会証言を前に議論。",
+    "エヌビディアに6〜12か月の重しがかかれば、AMDやアマゾンの半導体、ファーウェイに機会が出るかを話し合った。"
+   ]
+  },
+  {
+   "t": "AVGO",
+   "src": "TipRanks",
+   "time": "2026-11-30T21:32:00Z",
+   "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html",
+   "title": "モルガン・スタンレー、半導体の首位推奨をエヌビディアからブロードコムへ",
+   "lines": [
+    "ジョセフ・ムーア氏が目標株価505ドルを設定。11月27日終値から61.7%の上昇余地との見方。",
+    "ブロードコムは中国や中国のオープンウェイトAIモデルからのリスクが小さいと指摘。",
+    "今年は出遅れており、差を埋める余地があるとの見方。"
    ]
   },
   {
    "t": "",
+   "src": "GuruFocus.com",
+   "time": "2026-11-30T18:34:48Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-10-stocks-183448848.html",
+   "title": "モルガン・スタンレー、半導体株の力強い復活を予想",
+   "lines": [
+    "強気相場が次の段階に入るとして、買うべき10銘柄を挙げた。",
+    "半導体株が力強く巻き返すとの見方。"
+   ]
+  },
+  {
+   "t": "GOOGL",
    "src": "Investor's Business Daily",
-   "time": "2026-11-29T14:02:34Z",
-   "url": "https://www.investors.com/news/coreweave-nebius-nasdaq-100-reconstitution-nvidia-anthropic-gm-strategy/?src=A00220&yptr=yahoo",
-   "title": "NVIDIAが出資するCoreWeave・Nebius、NASDAQ100から外れる見込み",
+   "time": "2026-11-30T21:52:38Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/?src=A00220&yptr=yahoo",
+   "title": "ダウ上昇、アンソロピックとアルファベットが急伸",
    "lines": [
-    "苦戦が続くAI向けクラウドの新興企業（ネオクラウド）に、さらに悪い知らせ。"
+    "30日はダウ平均が上昇し、アンソロピックとアルファベットが大きく上がった。",
+    "投資家のビル・アックマン氏が強気の見方を示した。"
+   ]
+  },
+  {
+   "t": "ANT",
+   "src": "TipRanks",
+   "time": "2026-11-30T21:19:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html",
+   "title": "アンソロピック株、IPO価格を再び上回る",
+   "lines": [
+    "史上最大のIPOで公開価格は83ドル、11月19日の初値は111.50ドル。",
+    "2日間公開価格を下回った後、金曜は11%上げて91.88ドルに。",
+    "IPO価格を上回っても買いとは限らない、との筆者の見方。"
    ]
   },
   {
    "t": "",
-   "src": "24/7 Wall St.",
-   "time": "2026-11-29T17:17:40Z",
-   "url": "https://247wallst.com/investing/2026/11/29/jordi-visser-expects-a-v-bottom-for-stocks-not-a-long-slump/",
-   "title": "株価は長い低迷ではなく「V字の底」との見方",
+   "src": "Benzinga Prediction Markets",
+   "time": "2026-11-30T22:00:06Z",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63730572/tom-lee-2027-stock-market-forecast?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+   "title": "トム・リー氏、2027年末のS&P500目標を8,900に",
    "lines": [
-    "厳しい1か月の後、株価は大きく反発した。",
-    "ジョルディ・ヴィサー氏は、長い低迷ではなくV字の底になると予想。",
-    "インフレとFRBのタカ派姿勢が、回復の形を左右しうる。"
+    "ファンドストラットのリー氏は、最近の売りは終わりに近いとの見方。",
+    "2027年はS&P500が20%上がる可能性があり、目標8,900は金曜終値より約22%高い水準。"
    ]
   },
   {
-   "t": "",
-   "src": "24/7 Wall St.",
-   "time": "2026-11-29T13:47:57Z",
-   "url": "https://247wallst.com/investing/2026/11/29/barrons-jack-hough-says-the-ai-boom-has-a-playbook-the-dot-com-bubble/",
-   "title": "AIブームはドットコムバブルと同じ筋書き？",
+   "t": "STX",
+   "src": "Barrons.com",
+   "time": "2026-11-30T18:56:00Z",
+   "url": "https://www.barrons.com/articles/seagate-stock-price-hard-drive-demand-518e468b?siteid=yhoof2&yptr=yahoo",
+   "title": "シーゲイト急伸、格上げでHDD需要に再び注目",
    "lines": [
-    "バロンズのジャック・ハウ氏は、AIブームはおなじみの展開をたどっていると指摘。",
-    "2000年当時より、退職世代がはるかに大きなリスクを抱えていると警告。"
+    "シーゲイト株は「アウトパフォーム」への格上げを受けて大きく上昇。",
+    "AIにはハードディスクが欠かせないと市場が思い出した、との見方（バロンズ）。"
    ]
   },
   {
-   "t": "SHOP",
+   "t": "STX",
+   "src": "GuruFocus.com",
+   "time": "2026-11-30T18:33:27Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-stocks-soar-10-183327360.html",
+   "title": "シーゲイト10.36%高、記憶装置株の上昇が加速",
+   "lines": [
+    "11月に21%下げた後、記憶装置株の上昇を主導。",
+    "過去最高の14.8億ドルのフリーキャッシュフローが支えとの見方。"
+   ]
+  },
+  {
+   "t": "WDC",
+   "src": "GuruFocus.com",
+   "time": "2026-11-30T18:19:44Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-surge-8-181944185.html",
+   "title": "ウエスタンデジタル8.96%高、記憶装置株の戻り続く",
+   "lines": [
+    "メモリーと記憶装置株の上昇に加わった。",
+    "KB証券が「AI需要は過小評価されている」との見方を示したのがきっかけ。"
+   ]
+  },
+  {
+   "t": "MU",
    "src": "Motley Fool",
-   "time": "2026-11-29T06:13:02Z",
-   "url": "https://www.fool.com/investing/2026/11/29/is-shopify-stock-a-buy-after-black-friday-online-sales-jumped-11/",
-   "title": "ブラックフライデーのネット売上は11%増、Shopifyは買いか",
+   "time": "2026-11-30T20:21:33Z",
+   "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/",
+   "title": "マイクロン株が動く、シティはNAND需要の減速なしとの見方",
    "lines": [
-    "年末商戦は好調な出だしで、ネット売上は11%増えた。",
-    "ただしShopifyの成長率はその2倍以上ある。"
+    "シティはNAND型メモリーの需要に減速は見られないとの見方。",
+    "マイクロンにとって良いニュースとされる。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "GuruFocus.com",
+   "time": "2026-11-30T18:17:37Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-shares-jump-unveiling-major-181737824.html",
+   "title": "クラウドストライク、AIセキュリティ強化を発表し株価上昇",
+   "lines": [
+    "Falconプラットフォームを大きく広げ、AIを使った脅威への対策を強化すると発表。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "TipRanks",
+   "time": "2026-11-30T21:25:00Z",
+   "url": "https://finance.yahoo.com/technology/articles/crowdstrike-crwd-44-billion-zscaler-212500940.html",
+   "title": "クラウドストライクのゼットスケーラー買収、長期では実を結ぶか",
+   "lines": [
+    "11月23日に439億ドルの株式交換でゼットスケーラーを買収すると発表。",
+    "ネットワークセキュリティにも領域を広げるねらい。",
+    "発表直後は投資家が納得せず株価は約9%下落。長期では大きな上昇余地との筆者の見方。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "Yahoo Finance Video",
+   "time": "2026-11-30T22:06:21Z",
+   "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html",
+   "title": "GPUの借り賃は上昇、AIトークン費用は低下",
+   "lines": [
+    "セオリー・ベンチャーズのトマシュ・トゥングズ氏は、GPUの借り賃が上がる一方でAIのトークン費用は下がっていると説明。",
+    "供給過剰の状態になりつつあるとの見方を示した。"
    ]
   }
  ]
