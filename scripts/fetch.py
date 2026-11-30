@@ -377,6 +377,78 @@ def light(f, price, cap):
             "rev": r(rev, 2), "g": r(g, 3)}
 
 
+INDICES = [("^GSPC", "S&P500"), ("^IXIC", "NASDAQ総合"), ("^DJI", "NYダウ"), ("^RUT", "ラッセル2000"),
+           ("^VIX", "VIX（恐怖指数）"), ("^TNX", "米10年金利"), ("^N225", "日経平均"), ("JPY=X", "ドル円")]
+
+
+def indices():
+    """主要指数の1年分の終値 → [{s, name, d, c}]（指数ごとに取引日が違うので日付も持つ）"""
+    out = []
+    try:
+        df = yf.download([s for s, _ in INDICES], period="1y", interval="1d", auto_adjust=True, group_by="ticker", progress=False)
+        for s, name in INDICES:
+            try:
+                c = df[s]["Close"].dropna()
+                if len(c) > 20:
+                    out.append({"s": s, "name": name, "d": [d.strftime("%Y-%m-%d") for d in c.index], "c": [r(v, 3) for v in c]})
+            except Exception:
+                print(f"指数なし {s}", file=sys.stderr)
+    except Exception:
+        traceback.print_exc()
+    return out
+
+
+def _news_item(n, t):
+    """yfinance のニュース（新旧どちらの形式でも）→ {t, title, src, time, url}"""
+    c = n.get("content") or n
+    title = c.get("title")
+    url = ((c.get("canonicalUrl") or {}).get("url") or (c.get("clickThroughUrl") or {}).get("url") or c.get("link"))
+    src = (c.get("provider") or {}).get("displayName") or c.get("publisher")
+    tm = c.get("pubDate") or c.get("displayTime")
+    if not tm and c.get("providerPublishTime"):
+        tm = dt.datetime.fromtimestamp(c["providerPublishTime"], dt.timezone.utc).isoformat()
+    if not title or not url or not str(url).startswith("https://"):
+        return None
+    return {"t": t, "title": str(title)[:200], "src": str(src or "")[:40], "time": tm, "url": url}
+
+
+def translate(texts):
+    """DEEPL_KEY（GitHubのSecrets）があれば日本語に訳す。無ければ None のリスト。"""
+    key = os.environ.get("DEEPL_KEY")
+    if not key or not texts:
+        return [None] * len(texts)
+    try:
+        host = "api-free.deepl.com" if key.endswith(":fx") else "api.deepl.com"
+        res = requests.post(f"https://{host}/v2/translate", headers={"Authorization": f"DeepL-Auth-Key {key}"},
+                            data={"text": texts, "target_lang": "JA"}, timeout=60)
+        res.raise_for_status()
+        return [x["text"] for x in res.json()["translations"]]
+    except Exception:
+        traceback.print_exc()
+        return [None] * len(texts)
+
+
+def news(movers):
+    """市場全体（SPY・QQQ）と、値動きの大きい銘柄のニュース。新しい順に最大24本。"""
+    items, seen = [], set()
+    for t in ["SPY", "QQQ"] + movers:
+        try:
+            for n in (yf.Ticker(ysym(t)).news or [])[:6]:
+                x = _news_item(n, "" if t in ("SPY", "QQQ") else t)
+                if x and x["title"] not in seen:
+                    seen.add(x["title"])
+                    items.append(x)
+        except Exception:
+            print(f"ニュースなし {t}", file=sys.stderr)
+        time.sleep(0.2)
+    items.sort(key=lambda x: x["time"] or "", reverse=True)
+    items = items[:24]
+    for x, ja in zip(items, translate([x["title"] for x in items])):
+        if ja:
+            x["ja"] = ja
+    return items
+
+
 def main():
     today = dt.date.today()
     uni = build_universe()
@@ -428,7 +500,9 @@ def main():
 
     if len(market) < 50:
         sys.exit(f"取得できた銘柄が {len(market)} 件しかないので中止します")
-    data = {"asof": dates[-1].strftime("%Y-%m-%d"),
+    big = [m for m in market if (m["cap"] or 0) > 50e9 and len(m["c"]) > 1]
+    movers = [m["t"] for m in sorted(big, key=lambda m: -abs(m["c"][-1] / m["c"][-2] - 1))[:8]]
+    data = {"asof": dates[-1].strftime("%Y-%m-%d"), "indices": indices(), "news": news(movers),
             "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "dates": [d.strftime("%Y-%m-%d") for d in dates], "idx": idx, "stocks": market}
     (OUT / "market.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

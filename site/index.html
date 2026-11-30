@@ -61,6 +61,9 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
+.ixg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ixc{background:var(--bg);border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;gap:1px}.ixc>span{font-size:12px;color:var(--mute)}.ixc>b{font:600 18px "Space Grotesk",sans-serif;white-space:nowrap}.ixc .fig{min-height:54px;margin:4px 0}
+@media(min-width:601px){.ixg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.brd{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;font-size:14px;margin:2px 0 6px}.brd b{font:600 18px "Space Grotesk",sans-serif}.brdbar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin-bottom:10px;background:var(--bg)}.brdbar i{display:block;height:100%}
 .cal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.cal div{background:var(--bg);border-radius:10px;padding:8px 2px;text-align:center;font-size:13px;min-height:90px}.cal b{display:block;font-size:12px;color:var(--mute);margin-bottom:4px}.cal a{display:block;padding:3px 0}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .mv{list-style:none;padding:0;margin:0;font-size:14px}.mv li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)}
@@ -88,8 +91,10 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 <section class="view" id="v-market">
   <h1 id="mTitle">市場の全体像</h1>
   <p class="lead" id="mLead"></p>
+  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0">主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="21">1か月</button><button data-n="63" class="on">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0" id="hmTitle">ヒートマップ</h2>
     <div style="display:flex;gap:6px;flex-wrap:wrap"><div class="seg" id="hmIx"><button data-x="s" class="on">S&amp;P500</button><button data-x="n">NASDAQ100</button></div><div class="seg" id="hmMode"><button data-m="d" class="on">前日比</button><button data-m="m">1か月</button><button data-m="a">50日線比</button></div></div></div>
+    <div id="hmBreadth"></div>
     <div class="fig" id="hmWrap" style="min-height:0;aspect-ratio:1/1.25"><svg id="hm" role="img" aria-label="銘柄ヒートマップ"></svg></div>
     <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><p class="note" id="hmNote">面積＝時価総額、色＝前日比。タップで銘柄分析へ。</p><button class="tg" id="hmBig" aria-pressed="false">大きく表示</button></div></div>
   <div class="card two"><div><h2>値上がり Top5</h2><ul class="mv" id="win"></ul></div><div><h2>値下がり Top5</h2><ul class="mv" id="lose"></ul></div></div>
@@ -102,6 +107,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
   <h1 id="rTitle">モーニングレポート</h1>
   <p class="lead">相場の要点と注目銘柄を、開始前に1ページで。</p>
   <div class="card"><h2>本日のポイント</h2><ul class="pts" id="pts"></ul></div>
+  <div class="card"><h2>主要ニュース</h2><ul class="pts" id="news"></ul><p class="note" id="newsNote"></p></div>
   <div class="card"><h2>注目スクリーニング Top10</h2>
     <p class="note" style="margin:0 0 6px">決めたルールで加点・減点した「材料が多く揃っている順」です。買うべき順位ではありません。</p>
     <details><summary style="min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer">スコアの加点・減点ルール</summary><ul class="note" id="rules"></ul></details>
@@ -317,16 +323,63 @@ function heatSVG(W,H){const[fv,sc]=HMV[HM],top=[];split(secs,0,0,W,H,top);let g=
       g+=`<g data-t="${esc(c.o.t)}" style="cursor:pointer"><rect x="${c.x+.5}" y="${c.y+.5}" width="${Math.max(c.w-1,0)}" height="${Math.max(c.h-1,0)}" fill="${mix('#3c4b55',v>=0?'#0f9d58':'#d93040',Math.min(Math.abs(v)/sc,1))}"/>`+
       (big?`<text x="${c.x+c.w/2}" y="${c.y+c.h/2-1}" text-anchor="middle" fill="#fff" style="font:600 ${fs}px 'Space Grotesk',sans-serif">${esc(c.o.t)}</text><text x="${c.x+c.w/2}" y="${c.y+c.h/2+fs*.8}" text-anchor="middle" fill="#fff" style="font:${Math.max(9,fs*.62)}px Inter,sans-serif">${pct(v)}</text>`:
        c.w>22&&c.h>12?`<text x="${c.x+c.w/2}" y="${c.y+c.h/2+3.5}" text-anchor="middle" fill="#fff" style="font:600 9px Inter,sans-serif">${esc(c.o.t)}</text>`:'')+`</g>`}}return g}
-function calcSecs(){const M=S.filter(o=>!LIVE||(o.ix||'').includes(HX));secs=[...new Set(M.map(o=>o.sector))].map(s=>{const m=M.filter(o=>o.sector===s),cap=sum(m.map(o=>o.cap));return{s,m,v:cap,chg:sum(m.map(o=>o.chg*o.cap))/cap}}).sort((a,b)=>b.v-a.v);$('#hmTitle').textContent=(HX==='s'?'S&P500':'NASDAQ100')+'のヒートマップ（'+M.length+'銘柄）'}
+function calcSecs(){const M=S.filter(o=>!LIVE||(o.ix||'').includes(HX));secs=[...new Set(M.map(o=>o.sector))].map(s=>{const m=M.filter(o=>o.sector===s),cap=sum(m.map(o=>o.cap));return{s,m,v:cap,chg:sum(m.map(o=>o.chg*o.cap))/cap}}).sort((a,b)=>b.v-a.v);$('#hmTitle').textContent=(HX==='s'?'S&P500':'NASDAQ100')+'のヒートマップ（'+M.length+'銘柄）';const up=M.filter(o=>o.chg>0).length,dn=M.filter(o=>o.chg<0).length,fl=M.length-up-dn,W_=v=>(v/(M.length||1)*100).toFixed(1);
+  $('#hmBreadth').innerHTML=`<div class="brd"><span class="up">上昇 <b>${up}</b></span><span class="dn">下落 <b>${dn}</b></span><span class="note" style="margin:0">変わらず ${fl}・値上がり率 ${Math.round(up/(M.length||1)*100)}%（前日比）</span></div><div class="brdbar"><i style="width:${W_(up)}%;background:var(--up)"></i><i style="width:${W_(fl)}%;background:var(--line)"></i><i style="width:${W_(dn)}%;background:var(--dn)"></i></div>`}
 function renderMarket(){calcSecs();const adv=S.filter(o=>o.chg>0).length,best=[...secs].sort((a,b)=>b.chg-a.chg)[0],worst=[...secs].sort((a,b)=>a.chg-b.chg)[0],ic=(IDX[ND-1]/IDX[ND-2]-1)*100;
   $('#mTitle').textContent=`${best.s}が${pct(best.chg)}で先導、上昇は${adv}／${S.length}銘柄`;
   $('#mLead').innerHTML=`加重平均の指数は<b class="${cls(ic)}">${pct(ic,2)}</b>。${Math.round(S.filter(o=>o.up).length/S.length*100)}%が上昇トレンド。いちばん弱いのは${esc(worst.s)}（${pct(worst.chg)}）。`;
   mount($('#hm'),heatSVG);const srt=[...S].sort((a,b)=>b.chg-a.chg),li=o=>`<li>${tk(o.t)}<span class="r ${cls(o.chg)}">${pct(o.chg,2)}</span></li>`;
   $('#win').innerHTML=srt.slice(0,5).map(li).join('');$('#lose').innerHTML=srt.slice(-5).reverse().map(li).join('');
   const mx=Math.max(...secs.map(s=>Math.abs(s.chg)),.5);
-  $('#sec').innerHTML=[...secs].sort((a,b)=>b.chg-a.chg).map(s=>{const w=Math.abs(s.chg)/mx*50;return`<div class="bar"><span>${esc(s.s)}</span><span class="t"><i style="left:${s.chg>=0?50:50-w}%;width:${w}%;background:var(--${s.chg>=0?'up':'dn'})"></i></span><span class="r ${cls(s.chg)}">${pct(s.chg,2)}</span></div>`}).join('');
+  $('#sec').innerHTML=[...secs].sort((a,b)=>b.chg-a.chg).map(s=>{const w=Math.abs(s.chg)/mx*50;return`<div class="bar"><span>${esc(s.s)}<small style="display:block;font-size:11px;color:var(--mute);line-height:1.2">↑${s.m.filter(o=>o.chg>0).length} ↓${s.m.filter(o=>o.chg<0).length}</small></span><span class="t"><i style="left:${s.chg>=0?50:50-w}%;width:${w}%;background:var(--${s.chg>=0?'up':'dn'})"></i></span><span class="r ${cls(s.chg)}">${pct(s.chg,2)}</span></div>`}).join('');
   const days=[];for(let k=0;days.length<5&&k<10;k++){const d=new Date(TODAY);d.setDate(d.getDate()+k);if(d.getDay()%6)days.push(k)}
   $('#cal').innerHTML=days.map(k=>{const d=new Date(TODAY);d.setDate(d.getDate()+k);const m=S.filter(o=>o.earn===k).sort((a,b)=>b.cap-a.cap);return`<div><b>${md(d)}（${'日月火水木金土'[d.getDay()]}）</b>${m.slice(0,7).map(o=>tk(o.t)).join('')}${m.length>7?`<span class="note">ほか${m.length-7}</span>`:m.length?'':'<span class="note">—</span>'}</div>`}).join('')}
+
+/* ---------- 主要指数・ニュース ---------- */
+let IXS=[],NEWS=[],IXR=63;
+function demoIdx(){const names=[['^GSPC','S&P500',5900],['^IXIC','NASDAQ総合',19500],['^DJI','NYダウ',44000],['^RUT','ラッセル2000',2350],['^VIX','VIX（恐怖指数）',16],['^TNX','米10年金利',4.2],['^N225','日経平均',39000],['JPY=X','ドル円',152]];
+  const d=DATES.slice(-250).map(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`);
+  return names.map(([s,name,base])=>{const r=rng(s);let p=1;const c=d.map(()=>p*=Math.exp((r()-.48)*(s==='^VIX'?.06:.012)));const k=base/c[c.length-1];return{s,name,d,c:c.map(v=>+(v*k).toFixed(3))}})}
+const ixVal=(x,v)=>x.s==='^TNX'?v.toFixed(2)+'%':x.s==='JPY=X'?v.toFixed(2)+'円':v>=1000?Math.round(v).toLocaleString():v.toFixed(2);
+function renderIdx(){if(!IXS.length){$('#ixg').innerHTML='<p class="note">指数のデータがありません。</p>';return}
+  $('#ixg').innerHTML=IXS.map((x,i)=>{const c=x.c,L=c.length-1,k=Math.max(0,L-IXR),dc=x.s==='^TNX'?(c[L]-c[L-1]):(c[L]/c[L-1]-1)*100,pc=(c[L]/c[k]-1)*100;
+    const dTxt=x.s==='^TNX'?`${dc>=0?'+':''}${dc.toFixed(2)}pt`:pct(dc,2);
+    return`<div class="ixc"><span>${esc(x.name)}</span><b>${ixVal(x,c[L])}</b><span class="${cls(dc)}" style="font-weight:600">${dTxt}</span><div class="fig"><svg id="ixs${i}"></svg></div><span>${IXR>=250?'1年':IXR>=63?'3か月':'1か月'} <b class="${cls(pc)}" style="font-size:13px">${pct(pc)}</b></span></div>`}).join('');
+  IXS.forEach((x,i)=>mount($('#ixs'+i),(W,H)=>{const c=x.c.slice(-IXR-1),lo=Math.min(...c),hi=Math.max(...c),n=c.length,up=c[n-1]>=c[0];
+    const X=j=>j/(n-1)*W,Y=v=>3+(hi-v)/((hi-lo)||1)*(H-6),d=c.map((v,j)=>(j?'L':'M')+X(j).toFixed(1)+','+Y(v).toFixed(1)).join('');
+    return`<path d="${d}L${W},${H}L0,${H}Z" fill="var(--${up?'up':'dn'})" opacity=".12"/><path d="${d}" fill="none" stroke="var(--${up?'up':'dn'})" stroke-width="1.6"/>`}));
+  const last=IXS.map(x=>x.d[x.d.length-1]).sort().pop();$('#ixNote').textContent=`${LIVE?'':'サンプル。'}各市場の最終取引日の終値（最新 ${last}）。米10年金利の変化はポイント差。`}
+function renderNews(){const el=$('#news'),N=NEWS.filter(x=>typeof x.url==='string'&&x.url.startsWith('https://'));
+  if(!N.length){el.innerHTML='';$('#newsNote').textContent=LIVE?'ニュースを取得できませんでした。':'サンプル表示ではニュースはありません（GitHub版で表示されます）。';return}
+  el.innerHTML=N.slice(0,15).map(x=>{const d=x.time?new Date(x.time):null,tm=d&&!isNaN(d)?`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`:'';
+    return`<li><span class="tag" style="background:var(--${x.t?'b1':'mute'})">${x.t?esc(x.t):'市場'}</span><span><a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.ja||x.title)}</a><span class="note" style="display:block;margin:2px 0 0">${esc(x.src||'')}${tm?'・'+tm:''}</span></span></li>`}).join('');
+  $('#newsNote').textContent=N.some(x=>x.ja)?'見出しは機械翻訳です。タップで元の記事（英語）を開きます。':'見出しは英語のままです（和訳は翻訳キーの設定で有効になります）。タップで元の記事を開きます。'}
+
+/* ---------- ファンダメンタル判定 ---------- */
+function fundScore(o){const F=o.F,q=F.q||[],n=q.length,last=q[n-1],ya=n>=5?q[n-5]:null,ax=[];
+  const g=last&&ya?(last.rev/ya.rev-1):F.g,eA=(F.yr||[]).filter(x=>x.kind==='a'),eE=(F.yr||[]).filter(x=>x.kind==='e'),gN=eA.length&&eE.length?eE[0].rev/eA[eA.length-1].rev-1:null;
+  if(g!=null&&isFinite(g)){let s=g>=.3?20:g>=.15?16:g>=.08?12:g>=.03?8:g>=0?5:1;s+=gN==null?2:gN>=.15?5:gN>=.05?3:gN>=0?1:0;ax.push(['成長性',Math.min(25,s),25,`売上 前年比 ${pct(g*100)}${gN!=null?`、今期予想 ${pct(gN*100)}`:''}`])}else ax.push(['成長性',null,25,'データ不足']);
+  if(last&&last.gm!=null){const lv=last.gm>=.6?12:last.gm>=.4?9:last.gm>=.25?6:3,d=ya&&ya.gm!=null?(last.gm-ya.gm)*100:null;ax.push(['収益性',lv+(d==null?4:d>=2?8:d>=-2?5:2),20,`粗利率 ${Math.round(last.gm*100)}%${d!=null?`（前年比 ${(d>0?'+':'')+d.toFixed(1)}pt）`:''}`])}
+  else{const e=last?last.gaap:null;ax.push(['収益性',e==null?null:e>0?12:3,20,e==null?'データ不足':e>0?'黒字（粗利率の開示なし）':'赤字'])}
+  const wq=q.filter(x=>x.eest!=null&&x.eps!=null);if(wq.length){const lw=wq[wq.length-1],sp=surp(lw.eps,lw.eest),k4=wq.slice(-4),b4=k4.filter(x=>x.eps>=x.eest).length;let s=(sp>=5?10:sp>=0?7:2)+Math.round(b4/k4.length*10);const rs=last&&last.rest!=null?surp(last.rev,last.rest):null;if(rs!=null)s=Math.round(s*.8+(rs>=0?4:0));
+    ax.push(['決算の質',Math.min(20,s),20,`EPS 予想比 ${pct(sp)}、直近${k4.length}回中${b4}回予想超え${rs!=null?`、売上 予想比 ${pct(rs)}`:''}`])}else ax.push(['決算の質',null,20,'予想データなし']);
+  const ph=F.peHist||[],ap=ph.length?avg(ph.map(x=>x.v)):null,pf=S.filter(x=>x.sector===o.sector&&x.t!==o.t&&x.F&&x.F.fwd>0).map(x=>x.F.fwd).sort((a,b)=>a-b),pm=pf.length?pf[pf.length>>1]:null;
+  if(F.fwd>0){const refs=[ap,pm].filter(v=>v>0),ref=refs.length?avg(refs):null,r=ref?F.fwd/ref:null,s=r==null?8:r<=.8?15:r<=1?11:r<=1.2?7:r<=1.5?4:1;
+    ax.push(['割安度',s,15,`予想PER ${F.fwd.toFixed(1)}倍${ap||pm?'（':''}${ap?`過去平均 ${ap.toFixed(1)}倍`:''}${ap&&pm?'、':''}${pm?`同業の中央値 ${pm.toFixed(1)}倍`:''}${ap||pm?'）':''}`])}else ax.push(['割安度',F.fwd==null?null:2,15,F.fwd==null?'データ不足':'予想利益が赤字'])
+  const f4=q.slice(-4).map(x=>x.fcf),p4=n>=8?q.slice(-8,-4).map(x=>x.fcf):null;
+  if(f4.length===4&&f4.every(v=>v!=null)){const fc=sum(f4),rv=sum(q.slice(-4).map(x=>x.rev)),pp=p4&&p4.every(v=>v!=null)?sum(p4):null;ax.push(['キャッシュ',(fc>0?5:0)+(fc/rv>.15?3:fc/rv>.05?1:0)+(pp==null?1:fc>pp?2:0),10,`直近12か月のフリーCF ${oku(fc)}（売上比 ${Math.round(fc/rv*100)}%）${pp!=null?`、前年 ${oku(pp)}`:''}`])}else ax.push(['キャッシュ',null,10,'データ不足']);
+  const A=F.an;if(A&&A.mean){const up=(A.mean/o.last-1)*100;ax.push(['アナリスト',(up>=25?6:up>=10?4:up>=0?2:0)+(A.rt<2?4:A.rt<2.6?3:A.rt<3.2?1:0),10,`目標株価の平均まで ${pct(up)}、評価 ${A.rt.toFixed(2)}（${A.n}人）`])}else ax.push(['アナリスト',null,10,'データなし']);
+  const av=ax.filter(a=>a[1]!=null),mx=sum(av.map(a=>a[2])),total=mx>=40?Math.round(sum(av.map(a=>a[1]))/mx*100):null;
+  return{ax,total,lab:total==null?'データ不足':total>=70?'良好（業績・評価とも強い）':total>=50?'標準':'弱め（注意点が多い）',partial:av.length<ax.length}}
+function fundCard(o){const f=fundScore(o);
+  return`<div class="card"><h2>ファンダメンタル判定　${f.total==null?'—':f.total+' / 100'} <span class="chip ${f.total>=70?'':f.total>=50?'n':'neg'}" style="vertical-align:3px">${f.lab}</span></h2>
+   <p class="lead">売上の伸び・利益率・決算の出来・割安さ・お金の流れ・アナリストの見方を、決めたルールで点数にしたもの。</p>
+   ${f.ax.map(([nm,v,m,t])=>`<div class="ax6"><span>${nm}（${m}）</span><span class="t"><i style="width:${v==null?0:v/m*100}%;background:var(--up)"></i></span><b class="r">${v==null?'—':v+' / '+m}</b></div><p class="note" style="margin:-2px 0 6px">${esc(t)}</p>`).join('')}
+   <details><summary style="min-height:40px;display:flex;align-items:center;font-weight:600;cursor:pointer;font-size:14px">点数のつけ方</summary><ul class="note">
+    <li>成長性：直近四半期の売上の前年比（30%以上で満点に近い）＋今期の売上予想の伸び</li><li>収益性：粗利率の高さ（60%以上が最高）＋前年からの改善幅</li>
+    <li>決算の質：直近のEPSが予想をどれだけ上回ったか＋直近4回の予想超えの回数（売上の予想比があれば加味）</li><li>割安度：予想PERを、自社の過去平均と同業の中央値の平均と比べる（低いほど高得点）</li>
+    <li>キャッシュ：直近12か月のフリーCFが黒字か、売上に対する割合、前年より増えたか</li><li>アナリスト：目標株価の平均までの上昇余地と、評価の平均</li></ul></details>
+   ${f.partial?'<p class="note">データの無い項目は除いて、100点満点に換算しています。</p>':''}<p class="note">機械的な集計で、売買の推奨ではありません。</p></div>`}
 
 /* ---------- 朝レポ ---------- */
 const RULES=[['+2','上昇トレンド（終値と50日線が200日線より上）'],['+3','押し目候補（上昇中に20日線を割り50日線付近）'],['+3','トレンドライン上抜け（高値を結んだ線を5日以内に終値で突破）'],['+2','MACDゴールデンクロス（3日以内）'],['+1','200日線タッチ（±3%）'],['+1','RSIが40〜65'],['−1','RSI 70超／決算7日以内／IVが実績の1.5倍超'],['−2','下降トレンド']];
@@ -390,7 +443,7 @@ function renderChart(o){const P=[];if(o.up)P.push(['上昇トレンド','']);if(
 
 /* ---------- 銘柄：判定 ---------- */
 function stance(o){const F=o.F,q=F.q,n=q.length,last=q[n-1],ya=n>=5?q[n-5]:null,yoy=last&&ya?(last.rev/ya.rev-1)*100:F.g!=null?F.g*100:null,pAvg=F.peHist.length?avg(F.peHist.map(x=>x.v)):null;
-  const st=o.tech>=60&&(F.g||0)>.1?['注目（材料が多い）','var(--up)']:o.techLab.startsWith('CAUTION')?['CAUTION（警戒）','var(--dn)']:['WATCH（観察継続）','var(--b1)'];
+  const fs=fundScore(o).total,st=o.techLab.startsWith('CAUTION')?['CAUTION（警戒）','var(--dn)']:o.tech>=55&&fs!=null&&fs>=65?['注目（チャート・業績とも強い）','var(--up)']:fs!=null&&fs<40?['慎重（業績面に弱さ）','var(--s3)']:['WATCH（観察継続）','var(--b1)'];
   let good=last?`${last.lab.replace('|','')}期の売上 ${oku(last.rev)}${yoy!=null?`（前年比 ${pct(yoy)}）`:''}。`:'決算データなし。';
   if(last&&ya&&F.segs&&last.seg&&ya.seg)good+=`${esc(F.segs[0])}が ${oku(last.seg[0])}（${pct((last.seg[0]/ya.seg[0]-1)*100)}）${last.seg[0]===Math.max(...q.filter(x=>x.seg).map(x=>x.seg[0]))?'で過去最高':''}。`;
   else if(last&&last.gm!=null)good+=`売上総利益率は ${Math.round(last.gm*100)}%。`;
@@ -406,6 +459,7 @@ function renderJudge(o){const s=stance(o),L=ND-1,w=o.w,wl=w.c.length-1,mx=o.macd
    <div style="background:var(--bg)"><span style="background:var(--mute)">株価</span><span style="color:inherit;background:none;text-align:left;font-size:15px;font-weight:400">${s.px_}</span></div></div>
    <div class="kpi" style="grid-template-columns:repeat(4,minmax(0,1fr))">${[['1年','r1y'],['年初来','ytd'],['3か月','r3m'],['1か月','r1m']].map(([a,k])=>`<div><span>${a}</span><b class="${cls(o[k])}">${pct(o[k])}</b></div>`).join('')}</div>
    <p class="note">スタンスは機械的な観測分類で、売買の推奨ではありません。</p></div>
+  ${fundCard(o)}
   <div class="card"><h2>テクニカル判定　${o.tech} / 100 <span class="chip ${o.techLab.startsWith('CAUTION')?'neg':o.tech>=65?'':'n'}" style="vertical-align:3px">${o.techLab}</span></h2>
    <p class="lead">${o.up?'長い時間軸の上昇は続く':'長い時間軸の上昇は崩れている'}。足元は${o.offHi<-10?`高値から ${pct(o.offHi)} 下げている。`:o.offHi>-3?'高値圏で推移。':`高値から ${pct(o.offHi)}。`}</p>
    <h3>6軸スコア</h3>${o.ax.map(([n,v,m])=>`<div class="ax6"><span>${n}（${m}）</span><span class="t"><i style="width:${v/m*100}%"></i></span><b class="r">${v} / ${m}</b></div>`).join('')}
@@ -584,6 +638,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a)
   const b=e.target.closest('[data-copy]');if(b){const q=JSON.parse($('#aiList').dataset.q)[+b.dataset.copy];navigator.clipboard.writeText(q).then(()=>{b.textContent='コピー済み'},()=>{b.textContent='失敗'});setTimeout(()=>b.textContent='コピー',1600)}});
 $('#find').addEventListener('submit',e=>{e.preventDefault();const s=$('#q').value.trim();if(!s)return;const u=s.split(/\s+/)[0].toUpperCase();let m=byT(u);
   if(!m){const l=s.toLowerCase();m=[...S].sort((a,b)=>b.cap-a.cap).find(o=>o.name.toLowerCase().includes(l))}CUR=m?m.t:u;$('#q').blur();if(location.hash!=='#stock')location.hash='#stock';else renderStock()});
+$('#ixRng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;IXR=+b.dataset.n;$('#ixRng').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderIdx()});
 $('#hmIx').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;HX=b.dataset.x;$('#hmIx').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderMarket()});
 $('#sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;SUB=b.dataset.s;renderStock()});
 $('#rng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;RANGE=b.dataset.n==='W'?'W':+b.dataset.n;$('#rng').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderChart(CO)});
@@ -605,17 +660,17 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
   S=j.stocks.filter(x=>Array.isArray(x.c)&&x.c.length>=260&&x.c.length<=ND&&x.c.every(v=>v!=null&&v>0)).map(x=>{const ed=x.ed?dt(x.ed):null,c=x.c,lf=x.lf||{};
     return{t:String(x.t),name:String(x.name),sector:SEC[x.sector]?x.sector:'資本財',ix:String(x.ix||''),cap:Math.max((x.cap||0)/1e9,.5),off:ND-c.length,d:DATES.slice(ND-c.length),o:c,h:c,l:c,c,v:x.v.map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:typeof x.iv==='number'?x.iv:null,
       F:{fwd:lf.fwd,psrNow:lf.psr,revTTM:lf.rev,g:lf.g,perT:lf.pe}}});
-  if(S.length<20)throw new Error('few');S.forEach(o=>analyze(o));LIVE=true}
+  if(S.length<20)throw new Error('few');S.forEach(o=>analyze(o));IXS=(j.indices||[]).filter(x=>Array.isArray(x.c)&&x.c.length>21&&x.c.every(v=>typeof v==='number'));NEWS=Array.isArray(j.news)?j.news:[];LIVE=true}
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
   try{const r=await fetch('data/market.json',{cache:'no-cache'});if(r.ok)buildLive(await r.json())}catch(e){LIVE=false}
-  if(!LIVE)buildDemo();
+  if(!LIVE){buildDemo();IXS=demoIdx();NEWS=[]}
   {const a=[...S].sort((x,y)=>x.r6m-y.r6m);a.forEach((o,i)=>o.rsr=Math.max(1,Math.round(i/(a.length-1)*99)))}
   try{const s=localStorage.getItem('kabu-t');if(s&&byT(s))CUR=s}catch(e){}
   if(!byT(CUR))CUR=S[0].t;
   const D=DATES[ND-1];$('#asof').textContent=LIVE?`${D.getFullYear()}/${md(D)}（${'日月火水木金土'[D.getDay()]}）終値・毎朝自動更新`:'サンプルデータ（架空の値動き）';
   document.querySelectorAll('.src').forEach(e=>e.textContent=LIVE?'※ データ：Yahoo Finance（yfinance経由で毎朝自動取得）。数字は誤りを含むことがあります。機械的な集計で、投資助言ではありません。':'※ 値動き・業績・目標株価はすべて架空のサンプルデータです。投資助言ではありません。');
   $('#status').textContent=LIVE?`実データで動いています（${D.getFullYear()}/${md(D)}終値、${S.length}銘柄）。`:'いまはサンプルデータで表示しています（data/market.json が見つからないため）。';
-  renderMarket();renderMorning();renderSel();window.addEventListener('hashchange',route);route()}
+  renderIdx();renderNews();renderMarket();renderMorning();renderSel();window.addEventListener('hashchange',route);route()}
 start();
 }
 </script>

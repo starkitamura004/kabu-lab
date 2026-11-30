@@ -30,6 +30,8 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: 株価・業績を取得
+        env:
+          DEEPL_KEY: ${{ secrets.DEEPL_KEY }} # 任意：ニュース見出しの和訳用（Settings → Secrets に登録）
         run: python scripts/fetch.py
       - uses: actions/upload-pages-artifact@v3
         with:
