@@ -121,9 +121,14 @@ def build_universe():
         traceback.print_exc()
     try:
         tabs = wiki_tables("https://en.wikipedia.org/wiki/Nasdaq-100")
-        df = next(t for t in tabs if ({"Ticker", "Symbol"} & set(t.columns)) and len(t) >= 90)
+        for t in tabs:  # 見出しが2段の表は下の段の名前にそろえる
+            t.columns = [str(c[-1] if isinstance(c, tuple) else c).strip() for c in t.columns]
+        cands = [t for t in tabs if any(c in ("Ticker", "Symbol", "Ticker symbol") for c in t.columns) and len(t) >= 90]
+        if not cands:
+            print("NASDAQ100の表が見つかりません:", [(list(t.columns)[:6], len(t)) for t in tabs if len(t) >= 50], file=sys.stderr)
+        df = max(cands, key=len)
         col = lambda *names: next((c for c in names if c in df.columns), None)
-        tc, nc = col("Ticker", "Symbol"), col("Company", "Security", "Name")
+        tc, nc = col("Ticker", "Symbol", "Ticker symbol"), col("Company", "Security", "Name")
         sc, bc = col("GICS Sector", "ICB Industry", "Sector", "Industry"), col("GICS Sub-Industry", "ICB Subsector", "Subsector")
         for _, x in df.iterrows():
             t = str(x[tc]).strip().upper().replace("-", ".")
