@@ -120,7 +120,9 @@ def build_universe():
     except Exception:
         traceback.print_exc()
     try:
-        tabs = wiki_tables("https://en.wikipedia.org/wiki/Nasdaq-100")
+        res = requests.get("https://en.wikipedia.org/wiki/Nasdaq-100", headers=UA, timeout=60)
+        tabs = pd.read_html(io.StringIO(res.text))
+        print("Wikipedia NASDAQ100:", res.status_code, len(res.text), [(list(t.columns)[:5], len(t)) for t in tabs][:12], file=sys.stderr)
         for t in tabs:  # 見出しが2段の表は下の段の名前にそろえる
             t.columns = [str(c[-1] if isinstance(c, tuple) else c).strip() for c in t.columns]
         cands = [t for t in tabs if any(c in ("Ticker", "Symbol", "Ticker symbol") for c in t.columns) and len(t) >= 90]
