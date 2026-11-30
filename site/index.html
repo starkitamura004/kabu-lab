@@ -187,7 +187,7 @@ const RAW=`半導体|NVDA NVIDIA 5000 200,AVGO Broadcom 1600 340,TSM TSMC 1500 4
 不動産|PLD Prologis 110 115,WELL Welltower 110 165,AMT American_Tower 90 190,EQIX Equinix 85 870`;
 const U=RAW.split('\n').flatMap(l=>{const[s,r]=l.split('|');return r.split(',').map(x=>{const[t,n,c,p]=x.split(' ');return{t,name:n.replace(/_/g,' '),sector:s,cap:+c,price:+p}})});
 /* ---------- 計算の道具 ---------- */
-let ND=760,TODAY=new Date(2026,10,30),DATES=[],IDX=[],S=[],secs=[],LIVE=false;
+let ND=760,TODAY=new Date(2026,10,30),DATES=[],IDX=[],S=[],secs=[],LIVE=false,PROF={};
 const rng=seed=>{let a=7;for(const ch of seed)a=(a*31+ch.charCodeAt(0))|0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
 const gauss=r=>{let u=0;for(let i=0;i<6;i++)u+=r();return(u-3)/Math.sqrt(.5)};
 const sma=(a,n)=>{let s=0;return a.map((v,i)=>{s+=v;if(i>=n)s-=a[i-n];return i>=n-1?s/n:null})};
@@ -392,7 +392,8 @@ function stance(o){const F=o.F,q=F.q,n=q.length,last=q[n-1],ya=n>=5?q[n-5]:null,
   let good=last?`${last.lab.replace('|','')}期の売上 ${oku(last.rev)}${yoy!=null?`（前年比 ${pct(yoy)}）`:''}。`:'決算データなし。';
   if(last&&ya&&F.segs&&last.seg&&ya.seg)good+=`${esc(F.segs[0])}が ${oku(last.seg[0])}（${pct((last.seg[0]/ya.seg[0]-1)*100)}）${last.seg[0]===Math.max(...q.filter(x=>x.seg).map(x=>x.seg[0]))?'で過去最高':''}。`;
   else if(last&&last.gm!=null)good+=`売上総利益率は ${Math.round(last.gm*100)}%。`;
-  let bad=last&&ya&&last.fcf!=null&&ya.fcf!=null&&ya.fcf>0&&last.fcf<ya.fcf*.85?`フリーCFが ${oku(last.fcf)} に減少（前年同期 ${oku(ya.fcf)}）。`:F.fwd&&pAvg&&F.fwd>pAvg*1.2?`予想PER ${F.fwd.toFixed(1)}倍は過去平均 ${pAvg.toFixed(1)}倍を ${Math.round((F.fwd/pAvg-1)*100)}% 上回る。`:yoy!=null&&yoy<3?`売上の伸びが ${pct(yoy)} と鈍い。`:`株価は52週高値から ${pct(o.offHi)}。`;
+  if(last&&last.eest!=null){const s=surp(last.eps,last.eest);if(s>=0)good+=`EPSは予想を ${pct(s)} 上回った。`}
+  let bad=last&&last.eest!=null&&last.eps<last.eest?`EPSが予想を ${pct(surp(last.eps,last.eest))} 下回った。`:last&&ya&&last.fcf!=null&&ya.fcf!=null&&ya.fcf>0&&last.fcf<ya.fcf*.85?`フリーCFが ${oku(last.fcf)} に減少（前年同期 ${oku(ya.fcf)}）。`:F.fwd&&pAvg&&F.fwd>pAvg*1.2?`予想PER ${F.fwd.toFixed(1)}倍は過去平均 ${pAvg.toFixed(1)}倍を ${Math.round((F.fwd/pAvg-1)*100)}% 上回る。`:yoy!=null&&yoy<3?`売上の伸びが ${pct(yoy)} と鈍い。`:`株価は52週高値から ${pct(o.offHi)}。`;
   if(o.ed&&o.earn>=0&&o.earn<=10)bad+=`決算発表が ${md(o.ed)} に控える。`;
   const px_=`52週高値から ${pct(o.offHi)}。20日線の${o.vs20>=0?'上':'下'}・50日線の${o.vs50>=0?'上':'下'}、200日線比 ${pct(o.vs200)}。ATR（値動きの目安）は株価の ${(o.atr/o.last*100).toFixed(1)}%。`;return{st,good,bad,px_,yoy}}
 function renderJudge(o){const s=stance(o),L=ND-1,w=o.w,wl=w.c.length-1,mx=o.macd[L],sg=o.sig[L];
@@ -420,7 +421,7 @@ function renderJudge(o){const s=stance(o),L=ND-1,w=o.w,wl=w.c.length-1,mx=o.macd
 
 /* ---------- 業績データを共通の形に ---------- */
 function demoF(o){const F=fund(o),Q=F.Q,ytdRev=sum(Q.slice(12,15).map(q=>q.rev));
-  return{demo:true,segs:F.segs,q:Q.slice(3,15).map(q=>({y:q.y,lab:ql(q),rev:q.rev,gm:q.gm,eps:q.eps,gaap:q.gaap,fcf:q.fcf,seg:q.seg})),qNext:{lab:ql(Q[15]),rev:Q[15].rev},
+  return{demo:true,segs:F.segs,q:Q.slice(3,15).map((q,i)=>{const r=rng(o.t+'s'+i);return{y:q.y,lab:ql(q),rev:q.rev,gm:q.gm,eps:q.eps,gaap:q.gaap,fcf:q.fcf,seg:q.seg,eest:q.eps*(1-(r()-.35)*.12),rest:q.rev*(1-(r()-.4)*.06)}}),qNext:{lab:ql(Q[15]),rev:Q[15].rev},
     yr:[...[2021,2022,2023,2024,2025].map(y=>({lab:String(y),rev:F.rev[y],eps:F.epsY[y],kind:'a'})),{lab:'2026|見通し込み',rev:ytdRev+Q[15].rev,part:ytdRev,eps:F.epsY[2026],kind:'e'},{lab:'2027(予)|市場予想',rev:F.rev[2027],eps:F.epsY[2027],kind:'e'}],
     g:F.g,perT:F.perT,fwd:F.fwd,fwdLab:'予想PER（27年）',psrNow:F.psrNow,revTTM:F.revTTM,perD:F.perD,fwdD:F.fwdD,
     peHist:[2021,2022,2023,2024,2025].map(y=>({lab:y+'年末',v:F.fper[y]})),peLab:'予想PER',psrHist:[2021,2022,2023,2024,2025].map(y=>({lab:y+'年末',v:F.psr[y]})),
@@ -429,7 +430,7 @@ const qlab=d=>`${String(d.getFullYear()).slice(2)}年|${['1-3','4-6','7-9','10-1
 const dt=s=>new Date(s+'T00:00:00');
 function priceAt(o,d){let i=-1;for(let k=0;k<ND;k++){if(o.d[k]<=d)i=k;else break}return i>=(o.ipo||0)+20?o.c[i]:null}
 function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
-  const q=(R.q||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>{const d=dt(x.d);return{d,y:d.getFullYear(),lab:qlab(d),rev:x.rev,gm:x.gp!=null?x.gp/x.rev:null,eps:x.adj!=null?x.adj:x.eps,gaap:x.eps,fcf:x.fcf,seg:null,rd:x.rd?dt(x.rd):null}});
+  const q=(R.q||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>{const d=dt(x.d);return{d,y:d.getFullYear(),lab:qlab(d),rev:x.rev,gm:x.gp!=null?x.gp/x.rev:null,eps:x.adj!=null?x.adj:x.eps,eest:x.eest!=null?x.eest:null,rest:x.rest!=null?x.rest:null,gaap:x.eps,fcf:x.fcf,seg:null,rd:x.rd?dt(x.rd):null}});
   const n=q.length,l4=q.slice(-4),revTTM=n>=4?sum(l4.map(x=>x.rev)):null,epsTTM=n>=4&&l4.every(x=>x.gaap!=null)?sum(l4.map(x=>x.gaap)):null;
   const sh=R.shares?R.shares/1e9:o.cap/o.last;
   const yr=(R.a||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>({lab:'FY'+x.d.slice(0,4),y:+x.d.slice(0,4),d:dt(x.d),rev:x.rev,eps:x.eps,kind:'a'}));
@@ -448,12 +449,40 @@ function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
 const xf=(v,d=1,s='倍')=>v==null||!isFinite(v)?'—':v.toFixed(d)+s;
 
 /* ---------- 銘柄：業績 ---------- */
+function profileCard(o){const P=PROF[o.t];if(!P)return'';
+  return`<div class="card"><h2>事業概要と収益構造</h2><p style="margin:0 0 8px;font-size:15px">${esc(P.s)}</p>
+   <div class="stance"><div style="background:var(--bg)"><span style="background:var(--b1)">稼ぎ方</span><span style="color:inherit;background:none;text-align:left;font-size:15px;font-weight:400">${esc(P.m)}</span></div></div>
+   <h3>主な事業</h3>${(P.g||[]).map((g,k)=>`<div class="srow" style="grid-template-columns:minmax(0,1fr)"><span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${SC[k%4]};margin-right:6px"></i><b>${esc(g[0])}</b>${g[1]?`<span class="note" style="margin:0 0 0 8px">${esc(g[1])}</span>`:''}</span></div>`).join('')}
+   <p class="note">Claudeによる解説（2026年半ばまでの公開情報）。最新の決算資料で確認してください。</p></div>`}
+const surp=(a,e)=>a!=null&&e!=null&&e!==0?(a-e)/Math.abs(e)*100:null;
+function beatCard(o){const F=o.F,q=F.q,n=q.length;if(!n)return'';const q8=q.slice(-8),off=n-q8.length,last=q[n-1],ya=n>=5?q[n-5]:null,pv=n>=2?q[n-2]:null;
+  const es=surp(last.eps,last.eest),rs=surp(last.rev,last.rest);let streak=0;for(let i=n-1;i>=0&&q[i].eest!=null;i--){if(q[i].eps>=q[i].eest)streak++;else break}
+  const word=v=>v==null?'':v>=0?`<b class="up">予想を ${pct(v)} 上回った</b>`:`<b class="dn">予想を ${pct(v)} 下回った</b>`;
+  const gmY=last.gm!=null&&ya&&ya.gm!=null?(last.gm-ya.gm)*100:null,gmQ=last.gm!=null&&pv&&pv.gm!=null?(last.gm-pv.gm)*100:null,pt=v=>v==null?'—':(v>0?'+':'')+v.toFixed(1)+'pt';
+  const lines=[];
+  lines.push(es!=null?`EPS（1株利益）は $${last.eps.toFixed(2)} で、${word(es)}（予想 $${last.eest.toFixed(2)}）。${streak>=2?`${streak}四半期連続で予想超え。`:''}`:'EPSの予想データはありません。');
+  lines.push(rs!=null?`売上は ${oku(last.rev)} で、${word(rs)}（予想 ${oku(last.rest)}）。`:`売上の予想比は、記録が貯まる次の決算から表示されます。`);
+  if(last.gm!=null)lines.push(`売上総利益率は ${Math.round(last.gm*100)}%。前年同期比 <b class="${cls(gmY)}">${pt(gmY)}</b>、前の四半期比 <b class="${cls(gmQ)}">${pt(gmQ)}</b>。`);
+  const td=(v,f,c)=>`<td class="r ${c||''}">${v==null||!isFinite(v)?'—':f(v)}</td>`,sg=(a,e)=>{const s=surp(a,e);return td(s,v=>pct(v),cls(s))};
+  return`<div class="card"><h2>決算は予想に対してどうだったか</h2><p class="lead" style="margin-bottom:6px">${last.lab.replace('|','')}期の結果</p>
+   <ul class="pts">${lines.map(l=>`<li><span>${l}</span></li>`).join('')}</ul>
+   <div class="scroll" style="margin-top:8px"><table class="wide" style="min-width:${120+q8.length*70}px"><thead><tr><th></th>${q8.map(x=>`<th class="r">${x.lab.replace('|',' ')}</th>`).join('')}</tr></thead><tbody>
+    <tr><td>EPS 予想</td>${q8.map(x=>td(x.eest,v=>'$'+v.toFixed(2))).join('')}</tr>
+    <tr><td>EPS 実績</td>${q8.map(x=>td(x.eps,v=>'$'+v.toFixed(2))).join('')}</tr>
+    <tr><td>EPS 予想比</td>${q8.map(x=>sg(x.eps,x.eest)).join('')}</tr>
+    <tr><td>売上 予想（億ドル）</td>${q8.map(x=>td(x.rest,v=>(v*10).toFixed(1))).join('')}</tr>
+    <tr><td>売上 実績（億ドル）</td>${q8.map(x=>td(x.rev,v=>(v*10).toFixed(1))).join('')}</tr>
+    <tr><td>売上 予想比</td>${q8.map(x=>sg(x.rev,x.rest)).join('')}</tr>
+    <tr><td>売上総利益率</td>${q8.map(x=>td(x.gm,v=>Math.round(v*100)+'%')).join('')}</tr>
+    <tr><td>粗利率 前年比</td>${q8.map((x,j)=>{const y=q[j+off-4];const v=x.gm!=null&&y&&y.gm!=null?(x.gm-y.gm)*100:null;return td(v,pt,cls(v))}).join('')}</tr></tbody></table></div>
+   <p class="note">予想は発表前の市場予想の平均（Yahoo Finance）。EPSは会社発表の調整後ベース。${F.demo?'（サンプル値）':'売上の予想は毎朝の記録から付けるため、過去の四半期は空欄です。'}</p></div>`}
+
 function donut(vals,cols,center,sub){const C=2*Math.PI*42,t=sum(vals);let off=0;return`<svg viewBox="0 0 110 110" style="width:100%;height:auto">`+vals.map((v,i)=>{const l=v/t*C,s=`<circle cx="55" cy="55" r="42" fill="none" stroke="${cols[i]}" stroke-width="16" stroke-dasharray="${l-1} ${C-l+1}" stroke-dashoffset="${-off}" transform="rotate(-90 55 55)"/>`;off+=l;return s}).join('')+
   `<text x="55" y="55" text-anchor="middle" style="font:600 15px 'Space Grotesk',sans-serif;fill:var(--ink)">${center}</text><text x="55" y="70" text-anchor="middle" class="ax" style="font-size:8px">${sub}</text></svg>`}
 function renderFund(o){const F=o.F,q=F.q,n=q.length,el=$('#s-fund');
   if(!n){el.innerHTML=`<div class="card"><h2>業績</h2><p class="lead">この銘柄の決算データが取れませんでした。翌朝の更新で入ることがあります。</p></div>`;return}
   const q8=q.slice(-8),off=n-q8.length,last=q[n-1],ya=n>=5?q[n-5]:null,yoy=i=>i>=4&&q[i-4].rev?(q[i].rev/q[i-4].rev-1)*100:null,hasSeg=!!(F.segs&&last.seg&&ya&&ya.seg);
-  let h=`<div class="card"><h2>事業の中身と収益構造</h2>`;
+  let h=profileCard(o)+beatCard(o)+`<div class="card"><h2>四半期の売上の推移</h2>`;
   if(hasSeg){const s0=last.seg[0]/last.rev,s0y=ya.seg[0]/ya.rev;h+=`<p class="lead">${last.lab.replace('|','')}期は売上の<b>${Math.round(s0*100)}%</b>が${esc(F.segs[0])}。1年前の${Math.round(s0y*100)}%から${s0>s0y?'比率が上がった':'比率が下がった'}。</p>`}
   else h+=`<p class="lead">直近の${last.lab.replace('|','')}期の売上は<b>${oku(last.rev)}</b>${ya?`、前年同期比 <b class="${cls(yoy(n-1))}">${pct(yoy(n-1))}</b>`:''}。${F.demo?'':'部門別の売上は無料データでは取れないため、合計で表示しています。'}</p>`;
   h+=`<h3>四半期の${hasSeg?'部門別':''}売上${F.qNext?'と次の四半期の予想':''}（億ドル）</h3><div class="fig" style="min-height:250px"><svg id="fq"></svg></div><div class="legend">`+
@@ -560,7 +589,8 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
   S=j.stocks.filter(x=>Array.isArray(x.c)&&x.c.length===ND&&['o','h','l','c'].every(k=>x[k].every(v=>v!=null&&v>0))).map(x=>{const ed=x.ed?dt(x.ed):null,f=x.f||{};
     return{t:String(x.t),name:String(x.name),sector:SEC[x.sector]?x.sector:'資本財',cap:Math.max((f.cap||0)/1e9,1),d:DATES,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v.map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:typeof x.iv==='number'?x.iv:null,ipo:Math.max(0,x.ipo|0),raw:f}});
   if(S.length<20)throw new Error('few');S.forEach(o=>{analyze(o);o.F=liveF(o)});LIVE=true}
-async function start(){try{const r=await fetch('data/data.json',{cache:'no-cache'});if(r.ok)buildLive(await r.json())}catch(e){LIVE=false}
+async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
+  try{const r=await fetch('data/data.json',{cache:'no-cache'});if(r.ok)buildLive(await r.json())}catch(e){LIVE=false}
   if(!LIVE)buildDemo();
   {const a=[...S].sort((x,y)=>x.r6m-y.r6m);a.forEach((o,i)=>o.rsr=Math.max(1,Math.round(i/(a.length-1)*99)))}
   secs=[...new Set(S.map(o=>o.sector))].map(s=>{const m=S.filter(o=>o.sector===s),cap=sum(m.map(o=>o.cap));return{s,m,v:cap,chg:sum(m.map(o=>o.chg*o.cap))/cap}}).sort((a,b)=>b.v-a.v);

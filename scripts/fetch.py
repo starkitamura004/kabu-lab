@@ -7,6 +7,8 @@ GitHub Actions から毎朝実行される。手元で試すときは:
 """
 import datetime as dt
 import json
+import os
+import urllib.request
 import math
 import pathlib
 import sys
@@ -175,6 +177,8 @@ def fundamentals(t, price):
                     x["rd"] = m.index[0].strftime("%Y-%m-%d")
                     if "Reported EPS" in m.columns:
                         x["adj"] = r(m["Reported EPS"].iloc[0])
+                    if "EPS Estimate" in m.columns:
+                        x["eest"] = r(m["EPS Estimate"].iloc[0])  # 発表前の市場予想EPS
     except Exception:
         traceback.print_exc()
     f["q"] = q
@@ -210,8 +214,46 @@ def fundamentals(t, price):
     return f, implied_vol(tk, price)
 
 
+def previous_estimates():
+    """前回公開したデータから「売上予想の記録」を読み込む（売上の予想比を出すため毎日ためていく）。"""
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if "/" not in repo:
+        return {}
+    owner, name = repo.split("/", 1)
+    url = f"https://{owner.lower()}.github.io/{name}/data/data.json"
+    try:
+        with urllib.request.urlopen(url, timeout=60) as res:
+            old = json.load(res)
+        return {s["t"]: s.get("f", {}).get("elog", {}) for s in old.get("stocks", [])}
+    except Exception as e:
+        print(f"前回データなし: {e}", file=sys.stderr)
+        return {}
+
+
+def month_key(d):
+    return d.strftime("%Y-%m")
+
+
+def log_estimates(f, elog):
+    """未発表の四半期（直近決算の3か月後）の売上予想を記録し、発表済みの四半期に予想を付ける。"""
+    elog = dict(elog or {})
+    q = f.get("q") or []
+    rev0q = (f.get("est") or {}).get("rev0q")
+    if q and rev0q:
+        nxt = (pd.Timestamp(q[-1]["d"]) + pd.offsets.MonthEnd(3))
+        elog[month_key(nxt)] = rev0q
+    for x in q:
+        d = pd.Timestamp(x["d"])
+        for k in (month_key(d), month_key(d + pd.offsets.MonthEnd(1)), month_key(d - pd.offsets.MonthEnd(1))):
+            if k in elog:
+                x["rest"] = elog[k]  # 発表前に記録した売上予想（十億ドル）
+                break
+    f["elog"] = dict(sorted(elog.items())[-12:])
+
+
 def main():
     uni = universe()
+    prev = previous_estimates()
     dates, idx, px = prices([t for t, _, _ in uni])
     stocks = []
     for t, name, sector in uni:
@@ -223,6 +265,10 @@ def main():
         except Exception:
             traceback.print_exc()
             f, iv = {}, None
+        try:
+            log_estimates(f, prev.get(t))
+        except Exception:
+            traceback.print_exc()
         stocks.append({"t": t, "name": name, "sector": sector, **px[t],
                        "iv": iv, "ed": f.pop("ed", None), "f": f})
         print(f"ok {t}", flush=True)
