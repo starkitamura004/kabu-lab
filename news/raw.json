@@ -1,198 +1,198 @@
 {
- "generated": "2026-11-30T22:42:51+00:00",
- "asof": "2026-11-30",
+ "generated": "2026-12-01T23:17:22+00:00",
+ "asof": "2026-12-01",
  "items": [
   {
-   "t": "GOOGL",
-   "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
-   "src": "Yahoo Finance Video",
-   "time": "2026-11-30T22:06:21Z",
-   "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html",
-   "sum": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold."
-  },
-  {
-   "t": "",
-   "title": "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027—But How Reliable Are His Calls?",
-   "src": "Benzinga Prediction Markets",
-   "time": "2026-11-30T22:00:06Z",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63730572/tom-lee-2027-stock-market-forecast?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "sum": "Fundstrat co-founder Tom Lee predicts the recent stock market sell-off is nearing its end and 2027 could deliver S&P 500 gains of 20%. Lee’s annual outlook, published Monday, sets a 2027 year-end target of 8,900, approximately 22% above Friday’s close..."
-  },
-  {
-   "t": "PANW",
-   "title": "Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+   "t": "BE",
+   "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
    "src": "Investor's Business Daily",
-   "time": "2026-11-30T21:52:38Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/?src=A00220&yptr=yahoo",
-   "sum": "Stock Market Today: The Dow Jones index gains Monday while Anthropic and Alphabet surge. Investor Bill Ackman makes a bullish call."
+   "time": "2026-12-01T23:10:45Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
+   "sum": "Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers."
   },
   {
    "t": "",
-   "title": "U.S. Stock Futures Build on Last Week’s Tech Recovery; All Eyes on Huang’s Congressional Hearings",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:40:01Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html",
-   "sum": "U.S. stock futures rose Monday morning, building on last week’s recovery in technology stocks. Investors await Nvidia (NVDA) CEO Jensen Huang’s congressional hearings and Friday’s November jobs report, two crucial aspects expected to shape sentiment this week. Huang will face multiple congressional hearings on whether his alleged relationship with a woman U.S. intelligence officials suspect to be a Chinese spy posed a risk to the nation’s security. Futures on the Nasdaq-100 (NDX), the S&P 500 In"
+   "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
+   "src": "Stocktwits",
+   "time": "2026-12-01T22:54:47Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7",
+   "sum": "Nvidia CEO Jensen Huang told lawmakers he doesn’t believe he gave sensitive information to an alleged Chinese spy."
   },
   {
-   "t": "MU",
-   "title": "Broadcom Replaces Nvidia as Morgan Stanley’s Top Chip Pick, Sees 61.7% Upside",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:32:00Z",
-   "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html",
-   "sum": "Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA). Analyst Joseph Moore set a $505 price target on Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk from China and Chinese open-weight AI models. The bank also sees room for the stock to gain after it lagged Nvidia over the past week and has underperformed this year. The bank sees this gap as a chance for inv"
-  },
-  {
-   "t": "GOOGL",
-   "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-   "src": "Reuters",
-   "time": "2026-11-30T21:25:51Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html",
-   "sum": "By Noel Randewich and Avinash P Nov 30 (Reuters) - Wall Street closed higher on Monday, with sharp gains in Alphabet as it and other AI stocks extended their recovery from a recent selloff."
-  },
-  {
-   "t": "CRWD",
-   "title": "CrowdStrike’s (CRWD) $44 Billion Zscaler (ZS) Bet Might Pay Off",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:25:00Z",
-   "url": "https://finance.yahoo.com/technology/articles/crowdstrike-crwd-44-billion-zscaler-212500940.html",
-   "sum": "CrowdStrike (CRWD) could see major long-term upside from its $43.9 billion all-stock agreement, announced November 23, to acquire Zscaler (ZS), a landmark deal that reshapes both the company and the broader cybersecurity market. Best known for its Falcon platform, which secures endpoints including laptops, servers, and cloud workloads from cyberattacks, CrowdStrike now wants to extend that reach into network security. Investors were not convinced right away. CrowdStrike shares finished nearly 9%"
-  },
-  {
-   "t": "GOOGL",
-   "title": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:19:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html",
-   "sum": "Anthropic (ANT) stock is back above its initial public offering (IPO) price, but that doesn’t necessarily make it a Buy. The stock has had a wild first six sessions of trading. The Claude maker priced the largest IPO in history at $83 a share and opened at $111.50 on November 19. Shares then slipped below the offer price for two sessions before rebounding 11% to $91.88 in Friday’s shortened Black Friday session. Of course, none of these swings came from the artificial intelligence (AI) company’s"
-  },
-  {
-   "t": "STX",
-   "title": "5 Best Data Storage Stocks To Buy for 2027",
-   "src": "Insider Monkey",
-   "time": "2026-11-30T21:14:21Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-data-storage-stocks-211421582.html",
-   "sum": "Data is piling up faster than ever. AI models are trained on enormous data sets. And every chatbot answer, AI agent task, and generated video creates more data that has to be stored somewhere. That has turned storage into one of the market’s hottest trades. Memory makers sold out their capacity, hard drive makers locked […]"
-  },
-  {
-   "t": "CRWD",
-   "title": "3 Growth Stocks To Own In November 2026",
-   "src": "Simply Wall St.",
-   "time": "2026-11-30T21:10:19Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-growth-stocks-own-november-211019017.html",
-   "sum": "AI related stocks have driven a powerful rally that helped Wall Street recover from its toughest November since 2008, putting fast growing, financially solid companies firmly back on investors’ radars. When optimism returns this quickly, high quality growth stories can get re rated before most people react. This article highlights three financially healthy, high potential US stocks that analysts expect to grow earnings over the next few years. The three stocks highlighted here offer a..."
-  },
-  {
-   "t": "GOOGL",
-   "title": "5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance",
-   "src": "Insider Monkey",
-   "time": "2026-11-30T21:07:15Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-210715642.html",
-   "sum": "Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human judgment with models that sift huge data sets for small, repeatable patterns in prices. He staffed the firm with mathematicians, physicists, and computer scientists rather than MBAs. Simons died on May […]"
-  },
-  {
-   "t": "MU",
-   "title": "Two pairs trades to watch: memory vs. AI and two banks at the same P/E",
-   "src": "Investing.com",
-   "time": "2026-11-30T20:56:25Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/two-pairs-trades-watch-memory-205625233.html",
-   "sum": "Investing.com -- Both screens covered US-listed companies above $50B market cap, looking for same-industry names whose returns have split apart while their valuations haven’t. These are watchlist ideas, not recommendations. Screener values are snapshots as of Nov 30, 2026 and may lag live prices."
-  },
-  {
-   "t": "CRWD",
-   "title": "CrowdStrike (CRWD) Is Growing ARR and Free Cash Flow as AI Fuels Cybersecurity Demand",
-   "src": "Insider Monkey",
-   "time": "2026-11-30T20:42:16Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-growing-arr-free-204216594.html",
-   "sum": "TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the “TCW Concentrated Large Cap Growth Fund”. A copy of the letter can be downloaded here. The Fund returned 6.82%, outperforming the Russell 1000 Growth Index, which gained 0.92%, as the fund maintained its focus on high-quality growth companies with durable business […]"
-  },
-  {
-   "t": "STX",
-   "title": "5 Stocks That Will Make You Rich in 10 Years",
-   "src": "Insider Monkey",
-   "time": "2026-11-30T20:34:21Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-10-years-203421454.html",
-   "sum": "The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let the short-term market noise get the better of you. UBS’ Chief Investment Office is telling investors to stick to their long-term plan through the market noise, pointing out that if you get out of […]"
-  },
-  {
-   "t": "MU",
-   "title": "Why Micron Stock Moved on Monday",
-   "src": "Motley Fool",
-   "time": "2026-11-30T20:21:33Z",
-   "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/",
-   "sum": "Citi sees no slowdown in NAND demand -- which is good news for Micron."
-  },
-  {
-   "t": "CRWD",
-   "title": "Update: Wall Street Rises Intraday as Tech Stocks Advance",
-   "src": "MT Newswires",
-   "time": "2026-11-30T19:08:43Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-rises-intraday-tech-190843646.html",
-   "sum": "(Updates with latest market prices and developments.) US benchmark equity indexes were higher int"
-  },
-  {
-   "t": "STX",
-   "title": "Seagate Stock Plunged 49%, but Hard-Drive Demand Isn’t Ending Anytime Soon",
-   "src": "Barrons.com",
-   "time": "2026-11-30T18:56:00Z",
-   "url": "https://www.barrons.com/articles/seagate-stock-price-hard-drive-demand-518e468b?siteid=yhoof2&yptr=yahoo",
-   "sum": "Seagate stock was rising sharply following an upgrade to Outperform as Wall Street remembers hard drives are key for AI."
-  },
-  {
-   "t": "GOOG",
-   "title": "Is Jensen Huang's week in Washington a clearing event?",
+   "t": "AMD",
+   "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
    "src": "Yahoo Finance Video",
-   "time": "2026-11-30T18:55:17Z",
-   "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
-   "sum": "Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei."
+   "time": "2026-12-01T22:22:50Z",
+   "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
+   "sum": "While Jensen Huang apologizes to lawmakers on Capitol Hill, Nvidia is doing something it rarely does: playing nice. For the first time since 2009, Huang skipped the GTC stage, and the company used the spotlight to announce a partnership with Cerebras, a rival it has spent years trying to crush. Deirdre Bosa breaks down why a hyper-aggressive company suddenly on defense could be the real risk for investors, how Microsoft lost a decade after surviving its own Washington fight, and whether the Cerebras deal, with no financial terms, no benchmarks, and no purchase commitments, is real strategy or just optics."
+  },
+  {
+   "t": "AMD",
+   "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+   "src": "TIKR",
+   "time": "2026-12-01T22:18:00Z",
+   "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558",
+   "sum": "Key TakeawaysIntel stock rose 6% today as chip stocks, AMD among them, bounced back from a rough November. A report that Trump floated a government stake in Nvidia lifted Intel and GlobalFoundries, which Washington already partly owns."
+  },
+  {
+   "t": "AMD",
+   "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
+   "src": "Motley Fool",
+   "time": "2026-12-01T22:15:59Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/",
+   "sum": "Today, Dec. 1, 2026, traders piled into Marvell as options priced in a sizable post-report swing, and investors weighed its latest guidance."
+  },
+  {
+   "t": "BE",
+   "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
+   "src": "Motley Fool",
+   "time": "2026-12-01T22:01:02Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+   "sum": "Wall Street kicked off December with a broad market rebound as AI infrastructure stocks led the gains."
+  },
+  {
+   "t": "BE",
+   "title": "Stock Market Today: Dow Up, Nvidia Pops As Jensen Huang Says This; AI Play Offers Entry",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-01T21:57:09Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang/?src=A00220&yptr=yahoo",
+   "sum": "Stock Market Today: The Dow Jones index gains Tuesday. Nvidia rises as Jensen Huang speaks on Capitol Hill. Amazon makes an AI move."
   },
   {
    "t": "",
-   "title": "Costco Just Paid Another Special Dividend. Here’s What a $1,000 Investment 20 Years Ago Would Be Worth",
+   "title": "Is Jensen Huang Nvidia's biggest risk?",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-01T21:44:35Z",
+   "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
+   "sum": "Wall Street just lived through its worst November since 2008. The Market Hang crew digs into why Nvidia's Jensen Huang saga is really a governance problem every investor should check their own portfolio for, whether a Santa Claus rally can save December, whether Trump accounts are the fix for Social Security, and who actually got a deal on Black Friday."
+  },
+  {
+   "t": "",
+   "title": "It’s Official: The S&P 500 Just Had Its Worst November Since 2008",
    "src": "24/7 Wall St.",
-   "time": "2026-11-30T18:47:02Z",
-   "url": "https://247wallst.com/investing/2026/11/30/costco-just-paid-another-special-dividend-heres-what-a-1000-investment-20-years-ago-would-be-worth/",
-   "sum": "Costco's thin markups and membership fees have fueled two decades of outperformance, yet the stock now carries a valuation that leaves little room for error. Can the next 20 years deliver anything close to the last?"
+   "time": "2026-12-01T21:42:04Z",
+   "url": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/",
+   "sum": "A record-sized label hides a stranger story: buyers are quietly backing away, Monday's rally left most stocks behind, and one looming Fed date could decide whether the rebound holds. Which number should investors watch?"
   },
   {
-   "t": "STX",
-   "title": "Morgan Stanley Names 10 Stocks to Buy as Bull Market Enters Its Next Phase",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:34:48Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-10-stocks-183448848.html",
-   "sum": "Morgan Stanley Sees a Powerful Comeback Ahead for Chip Stocks"
+   "t": "VRT",
+   "title": "BTM power sector outlook: GE Vernova, Vertiv, Williams and Liberty Energy compared",
+   "src": "Investing.com",
+   "time": "2026-12-01T21:20:07Z",
+   "url": "https://finance.yahoo.com/energy/articles/btm-power-sector-outlook-ge-212007581.html",
+   "sum": "Investing.com -- Behind-the-meter power generation has become a serious business as data centers look to bypass utility interconnection queues that stretch 24 to 60 months — but valuations across the sector are getting stretched."
   },
   {
-   "t": "STX",
-   "title": "Seagate Technology Stocks Soar 10.36% as Storage Rally Accelerates",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:33:27Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-stocks-soar-10-183327360.html",
-   "sum": "The HAMR drive maker leads storage gains after a 21% monthly slide, backed by record $1.48 billion free cash flow."
+   "t": "",
+   "title": "Two 62-Year-Olds Will Retire With $800,000 Each. One Will Collect About $2,100 a Month and the Other More Than Twice That. Three Funds Explain the Gap",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-01T20:33:37Z",
+   "url": "https://247wallst.com/personal-finance/2026/12/01/two-62-year-olds-will-retire-with-800000-each-one-will-collect-about-2100-a-month-and-the-other-more-than-twice-that-three-funds-explain-the-gap/",
+   "sum": "Same age, same $800,000, wildly different first deposits. The bigger check comes with hidden costs that quietly eat at growth, taxes, and purchasing power, and the smaller one has a surprising way of fighting back over time."
+  },
+  {
+   "t": "",
+   "title": "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
+   "src": "Motley Fool",
+   "time": "2026-12-01T20:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/01/overlooked-etf-outperforming-market-2026-why-im-doubling-down/",
+   "sum": "The average stock in the S&P 500 is finally beating the giants. Here is what that does and does not tell you about owning an equal-weight fund."
+  },
+  {
+   "t": "DELL",
+   "title": "Dell Technologies (DELL) Supports Texas Weather Forecasting Infrastructure",
+   "src": "Simply Wall St.",
+   "time": "2026-12-01T20:07:09Z",
+   "url": "https://finance.yahoo.com/technology/articles/dell-technologies-dell-supports-texas-200709281.html",
+   "sum": "Dell Technologies (NYSE:DELL) is supplying servers, storage and networking to support Texas Tech University's Texas Prediction System for weather analysis. The technology will back the National Wind Institute's work on state-wide forecasting and disaster management under a Texas-funded initiative. This collaboration expands Dell Technologies' presence in public-sector infrastructure and real-world AI and data applications beyond its commercial customers. The Texas Prediction System..."
+  },
+  {
+   "t": "",
+   "title": "Morgan Stanley’s Mike Wilson Says the Stock Market Correction Is Over",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-01T20:02:17Z",
+   "url": "https://247wallst.com/investing/2026/12/01/morgan-stanleys-mike-wilson-says-the-stock-market-correction-is-over/",
+   "sum": "After the S&P 500's ugliest November in years, Morgan Stanley's top strategist spotted three capitulation signals and loaded a buy list with battered chip and power stocks. A looming Fed decision could still test his conviction."
+  },
+  {
+   "t": "",
+   "title": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
+   "src": "Benzinga",
+   "time": "2026-12-01T19:00:07Z",
+   "url": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-190007681.html",
+   "sum": "Tech analyst Dan Ives expects Nvidia Corp. CEO Jensen Huang‘s trip to Washington this week to help clear the cloud over tech stocks and answer questions about the company’s China ties. ‘Moment of Truth’ for Tech In a post on..."
+  },
+  {
+   "t": "",
+   "title": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now",
+   "src": "Motley Fool",
+   "time": "2026-12-01T18:47:02Z",
+   "url": "https://www.fool.com/investing/2026/12/01/nasdaq-correction-1-growth-etf-i-d-buy-with-usd1-000-right-now/",
+   "sum": "The Invesco QQQ Trust is about 15% off its high. History says that has usually been a good entry point, with one big exception."
+  },
+  {
+   "t": "VRT",
+   "title": "Can Vertiv Stock 2x From Here?",
+   "src": "Trefis",
+   "time": "2026-12-01T18:27:03Z",
+   "url": "https://www.trefis.com/stock/vrt/articles/630169/can-vertiv-stock-2x-from-here/2026-12-01",
+   "sum": "Vertiv makes the power and cooling equipment that keeps data centers running, and in October it said its orders in the quarter that ended in September more than doubled from a year earlier, not counting acquisitions. Yet the shares have lost about 24% since the day after that report, counting dividends. You may still think of Vertiv as an AI trade that has run its course. Whether the stock can double from here comes down to how much of that order surge turns into sales, and at what profit."
+  },
+  {
+   "t": "VRT",
+   "title": "What Moved Vertiv Stock?",
+   "src": "Trefis",
+   "time": "2026-12-01T18:12:09Z",
+   "url": "https://www.trefis.com/stock/vrt/articles/630200/what-moved-vertiv-stock/2026-12-01",
+   "sum": "Vertiv stock rose 5.1% on Monday, November 30. The S&P 500 gained 0.7% that day. The company itself put out no earnings report or SEC filing around the move. It rose on a day when stocks rallied and optimism about AI returned, and it went up much further than most companies in its industry. If you own it, that gap is the part worth understanding."
   },
   {
    "t": "",
    "title": "Exchange-Traded Funds, US Equities Rise After Midday",
    "src": "MT Newswires",
-   "time": "2026-11-30T18:27:17Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html",
+   "time": "2026-12-01T18:11:59Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html",
    "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
   },
   {
-   "t": "WDC",
-   "title": "Western Digital Stocks Surge 8.96% as Storage Names Extend Rebound",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:19:44Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-surge-8-181944185.html",
-   "sum": "The hard-drive maker joins a memory and storage rally sparked by KB Securities' view that AI demand is underestimated."
+   "t": "BE",
+   "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-01T17:06:11Z",
+   "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
+   "sum": "With Jensen Huang on Capitol Hill answering for his ties to alleged Chinese asset Alice Wong, Barron's markets reporter Jacob Sonenshine joins Yahoo Finance's Pras Subramanian and the 8:30 team to lay out the real risks to Nvidia shareholders, why a basket of chip stocks beats betting the farm on one name, whether a Santa rally is coming after a rough November, and what it's actually like to ride in a Tesla Cybercab with no steering wheel."
   },
   {
-   "t": "CRWD",
-   "title": "CrowdStrike Shares Jump After Unveiling Major AI Security Upgrades",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:17:37Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-shares-jump-unveiling-major-181737824.html",
-   "sum": "CrowdStrike Takes Aim at AI Threats With Major Falcon Platform Expansion"
+   "t": "AMD",
+   "title": "AMD stock climbs on Waymo self-driving deal",
+   "src": "Yahoo Finance",
+   "time": "2026-12-01T16:43:53Z",
+   "url": "https://finance.yahoo.com/technology/article/amd-stock-climbs-on-waymo-self-driving-deal-164401500.html",
+   "sum": "AMD will provide chips and other technologies to help power Waymo's self-driving cars."
+  },
+  {
+   "t": "MPWR",
+   "title": "Is Monolithic Power Stock Too Dependent On One Big Bet?",
+   "src": "Trefis",
+   "time": "2026-12-01T16:19:28Z",
+   "url": "https://www.trefis.com/stock/mpwr/articles/630102/is-monolithic-power-stock-too-dependent-on-one-big-bet/2026-12-01",
+   "sum": "If you own Monolithic Power Systems, the number to watch is how much the company is getting ready to sell. In October it said it can make enough to support $6 billion of sales a year, and it expects $8 billion of capacity by the second half of 2027, on its way to $10 billion. Over the past year it sold about $3.7 billion. So the business is being built for demand well above today's, and with the shares at a rich price, that is the bet you are making too."
+  },
+  {
+   "t": "BE",
+   "title": "Bloom Energy stock jumps on report that SpaceX plans fuel cells for Texas AI data center",
+   "src": "Yahoo Finance",
+   "time": "2026-12-01T15:47:26Z",
+   "url": "https://finance.yahoo.com/markets/stocks/article/bloom-energy-stock-jumps-on-report-that-spacex-plans-fuel-cells-for-texas-ai-data-center-154726987.html",
+   "sum": "Bloom Energy stock rose by double digits Tuesday morning on reports that SpaceX plans to use the company's fuel cells to power a massive AI data center in Texas."
+  },
+  {
+   "t": "",
+   "title": "Top Economist Warns a ‘Meaningful Correction’ Looms for AI Stocks, Says They Could Be Spending Far More Than They Can Earn by 2030",
+   "src": "Benzinga",
+   "time": "2026-12-01T15:30:05Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-economist-warns-meaningful-correction-153005562.html",
+   "sum": "Mark Zandi, Chief Economist at Moody’s Analytics, says the AI industry faces a widening gap between revenue and the cost of its massive infrastructure buildout, which could lead to a stock market correction. Zandi published his assessment on X on..."
   }
  ]
 }
