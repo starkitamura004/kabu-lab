@@ -378,23 +378,58 @@ def light(f, price, cap):
 
 
 INDICES = [("^GSPC", "S&P500"), ("^IXIC", "NASDAQ総合"), ("^DJI", "NYダウ"), ("^RUT", "ラッセル2000"),
-           ("^VIX", "VIX（恐怖指数）"), ("^TNX", "米10年金利"), ("^N225", "日経平均"), ("JPY=X", "ドル円")]
+           ("^SOX", "半導体指数（SOX）"), ("MEM", "メモリ株指数（MU・SKハイニックス・サムスン）"),
+           ("^VIX", "VIX（恐怖指数）"), ("^TNX", "米10年金利"), ("CL=F", "原油（WTI）"), ("GC=F", "金"),
+           ("^N225", "日経平均"), ("JPY=X", "ドル円")]
+MEMORY = ["MU", "000660.KS", "005930.KS"]  # DRAMの値段は無料データに無いので、メモリ大手3社の株価の平均で代わりにする
 
 
 def indices():
-    """主要指数の1年分の終値 → [{s, name, d, c}]（指数ごとに取引日が違うので日付も持つ）"""
+    """主要指数の1年分の終値と、直近1日（最後の取引時間）の5分足 → [{s, name, d, c, i}]"""
     out = []
+    syms = [s for s, _ in INDICES if s != "MEM"]
     try:
-        df = yf.download([s for s, _ in INDICES], period="1y", interval="1d", auto_adjust=True, group_by="ticker", progress=False)
-        for s, name in INDICES:
-            try:
-                c = df[s]["Close"].dropna()
-                if len(c) > 20:
-                    out.append({"s": s, "name": name, "d": [d.strftime("%Y-%m-%d") for d in c.index], "c": [r(v, 3) for v in c]})
-            except Exception:
-                print(f"指数なし {s}", file=sys.stderr)
+        df = yf.download(syms + MEMORY, period="1y", interval="1d", auto_adjust=True, group_by="ticker", progress=False)
     except Exception:
         traceback.print_exc()
+        return out
+    try:
+        intra = yf.download(syms + MEMORY, period="5d", interval="5m", auto_adjust=True, group_by="ticker", progress=False)
+    except Exception:
+        traceback.print_exc()
+        intra = None
+
+    def last_session(c):
+        """5分足のうち、最後の取引時間ぶん（最後の点から20時間以内）"""
+        c = c.dropna()
+        if not len(c):
+            return None
+        c = c[c.index > c.index[-1] - pd.Timedelta(hours=20)]
+        return {"m": [int(x.timestamp() // 60) for x in c.index], "c": [r(v, 3) for v in c]}
+
+    for s, name in INDICES:
+        try:
+            if s == "MEM":
+                parts = [df[m]["Close"].dropna() for m in MEMORY]
+                parts = [p / p.iloc[0] * 100 for p in parts if len(p) > 20]
+                c = pd.concat(parts, axis=1).sort_index().ffill().dropna().mean(axis=1)  # 1年前を100とした平均
+            else:
+                c = df[s]["Close"].dropna()
+            if len(c) <= 20:
+                continue
+            item = {"s": s, "name": name, "d": [d.strftime("%Y-%m-%d") for d in c.index], "c": [r(v, 3) for v in c]}
+            if intra is not None:
+                if s != "MEM":
+                    item["i"] = last_session(intra[s]["Close"])
+            if s == "MEM":  # 3社それぞれの前日比（取引所が違うので1日のチャートは出さない）
+                item["comp"] = []
+                for m in MEMORY:
+                    p = df[m]["Close"].dropna()
+                    if len(p) > 1:
+                        item["comp"].append({"t": m, "chg": r((p.iloc[-1] / p.iloc[-2] - 1) * 100, 2)})
+            out.append(item)
+        except Exception:
+            print(f"指数なし {s}", file=sys.stderr)
     return out
 
 

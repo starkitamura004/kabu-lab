@@ -91,7 +91,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 <section class="view" id="v-market">
   <h1 id="mTitle">市場の全体像</h1>
   <p class="lead" id="mLead"></p>
-  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0">主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="21">1か月</button><button data-n="63" class="on">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
+  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0">主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="1">1日</button><button data-n="21">1か月</button><button data-n="63" class="on">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0" id="hmTitle">ヒートマップ</h2>
     <div style="display:flex;gap:6px;flex-wrap:wrap"><div class="seg" id="hmIx"><button data-x="s" class="on">S&amp;P500</button><button data-x="n">NASDAQ100</button></div><div class="seg" id="hmMode"><button data-m="d" class="on">前日比</button><button data-m="m">1か月</button><button data-m="a">50日線比</button></div></div></div>
     <div id="hmBreadth"></div>
@@ -337,18 +337,25 @@ function renderMarket(){calcSecs();const adv=S.filter(o=>o.chg>0).length,best=[.
 
 /* ---------- 主要指数・ニュース ---------- */
 let IXS=[],NEWS=[],IXR=63,NJA=null;
-function demoIdx(){const names=[['^GSPC','S&P500',5900],['^IXIC','NASDAQ総合',19500],['^DJI','NYダウ',44000],['^RUT','ラッセル2000',2350],['^VIX','VIX（恐怖指数）',16],['^TNX','米10年金利',4.2],['^N225','日経平均',39000],['JPY=X','ドル円',152]];
-  const d=DATES.slice(-250).map(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`);
-  return names.map(([s,name,base])=>{const r=rng(s);let p=1;const c=d.map(()=>p*=Math.exp((r()-.48)*(s==='^VIX'?.06:.012)));const k=base/c[c.length-1];return{s,name,d,c:c.map(v=>+(v*k).toFixed(3))}})}
-const ixVal=(x,v)=>x.s==='^TNX'?v.toFixed(2)+'%':x.s==='JPY=X'?v.toFixed(2)+'円':v>=1000?Math.round(v).toLocaleString():v.toFixed(2);
-function renderIdx(){if(!IXS.length){$('#ixg').innerHTML='<p class="note">指数のデータがありません。</p>';return}
-  $('#ixg').innerHTML=IXS.map((x,i)=>{const c=x.c,L=c.length-1,k=Math.max(0,L-IXR),dc=x.s==='^TNX'?(c[L]-c[L-1]):(c[L]/c[L-1]-1)*100,pc=(c[L]/c[k]-1)*100;
-    const dTxt=x.s==='^TNX'?`${dc>=0?'+':''}${dc.toFixed(2)}pt`:pct(dc,2);
-    return`<div class="ixc"><span>${esc(x.name)}</span><b>${ixVal(x,c[L])}</b><span class="${cls(dc)}" style="font-weight:600">${dTxt}</span><div class="fig"><svg id="ixs${i}"></svg></div><span>${IXR>=250?'1年':IXR>=63?'3か月':'1か月'} <b class="${cls(pc)}" style="font-size:13px">${pct(pc)}</b></span></div>`}).join('');
-  IXS.forEach((x,i)=>mount($('#ixs'+i),(W,H)=>{const c=x.c.slice(-IXR-1),lo=Math.min(...c),hi=Math.max(...c),n=c.length,up=c[n-1]>=c[0];
-    const X=j=>j/(n-1)*W,Y=v=>3+(hi-v)/((hi-lo)||1)*(H-6),d=c.map((v,j)=>(j?'L':'M')+X(j).toFixed(1)+','+Y(v).toFixed(1)).join('');
-    return`<path d="${d}L${W},${H}L0,${H}Z" fill="var(--${up?'up':'dn'})" opacity=".12"/><path d="${d}" fill="none" stroke="var(--${up?'up':'dn'})" stroke-width="1.6"/>`}));
-  const last=IXS.map(x=>x.d[x.d.length-1]).sort().pop();$('#ixNote').textContent=`${LIVE?'':'サンプル。'}各市場の最終取引日の終値（最新 ${last}）。米10年金利の変化はポイント差。`}
+function demoIdx(){const names=[['^GSPC','S&P500',5900],['^IXIC','NASDAQ総合',19500],['^DJI','NYダウ',44000],['^RUT','ラッセル2000',2350],['^SOX','半導体指数（SOX）',5200],['MEM','メモリ株指数（MU・SKハイニックス・サムスン）',180],['^VIX','VIX（恐怖指数）',16],['^TNX','米10年金利',4.2],['CL=F','原油（WTI）',68],['GC=F','金',2650],['^N225','日経平均',39000],['JPY=X','ドル円',152]];
+  const d=DATES.slice(-250).map(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`),t0=Math.floor(new Date(2026,10,27,4,30)/60000);
+  return names.map(([s,name,base])=>{const r=rng(s);let p=1;const c=d.map(()=>p*=Math.exp((r()-.48)*(s==='^VIX'?.06:.012)));const k=base/c[c.length-1],cc=c.map(v=>+(v*k).toFixed(3));
+    let q=cc[cc.length-2];const ic=Array.from({length:78},(_,j)=>j===77?cc[cc.length-1]:(q*=Math.exp((r()-.5)*.003)));
+    const x={s,name,d,c:cc};if(s==='MEM')x.comp=[{t:'MU',chg:+((r()-.5)*6).toFixed(2)},{t:'000660.KS',chg:+((r()-.5)*6).toFixed(2)},{t:'005930.KS',chg:+((r()-.5)*4).toFixed(2)}];else x.i={m:ic.map((_,j)=>t0+j*5),c:ic.map(v=>+v.toFixed(3))};return x})}
+const MEMN={'MU':'MU','000660.KS':'SKハイニックス','005930.KS':'サムスン'};
+const ixVal=(x,v)=>x.s==='^TNX'?v.toFixed(2)+'%':x.s==='JPY=X'?v.toFixed(2)+'円':(x.s==='CL=F'||x.s==='GC=F')?'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):v>=1000?Math.round(v).toLocaleString():v.toFixed(2);
+const hhmm=m=>{const d=new Date(m*6e4);return`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`};
+function renderIdx(){if(!IXS.length){$('#ixg').innerHTML='<p class="note">指数のデータがありません。</p>';return}const day=IXR===1;
+  $('#ixg').innerHTML=IXS.map((x,i)=>{const c=x.c,L=c.length-1,dc=x.s==='^TNX'?(c[L]-c[L-1]):(c[L]/c[L-1]-1)*100,dTxt=x.s==='^TNX'?`${dc>=0?'+':''}${dc.toFixed(2)}pt`:pct(dc,2);
+    const hasI=day&&x.i&&Array.isArray(x.i.c)&&x.i.c.length>2;let sub,fig=true;
+    if(day){if(hasI)sub=`1日の動き（${hhmm(x.i.m[0]).split(' ')[1]}〜${hhmm(x.i.m[x.i.m.length-1]).split(' ')[1]}）`;else if(x.comp){fig=false;sub=x.comp.map(p=>`${MEMN[p.t]||esc(p.t)} <b class="${cls(p.chg)}" style="font-size:13px">${pct(p.chg)}</b>`).join('<br>')}else{fig=false;sub='1日のチャートなし'}}
+    else{const k=Math.max(0,L-IXR),pc=(c[L]/c[k]-1)*100;sub=`${IXR>=250?'1年':IXR>=63?'3か月':'1か月'} <b class="${cls(pc)}" style="font-size:13px">${pct(pc)}</b>`}
+    return`<div class="ixc"><span>${esc(x.name)}</span><b>${ixVal(x,c[L])}</b><span class="${cls(dc)}" style="font-weight:600">前日比 ${dTxt}</span>${fig?`<div class="fig"><svg id="ixs${i}"></svg></div>`:''}<span>${sub}</span></div>`}).join('');
+  IXS.forEach((x,i)=>{const el=$('#ixs'+i);if(!el)return;mount(el,(W,H)=>{const L=x.c.length-1,useI=day&&x.i&&x.i.c.length>2,c=useI?x.i.c:x.c.slice(-IXR-1),base=useI?x.c[L-1]:c[0];
+    const lo=Math.min(...c,base),hi=Math.max(...c,base),n=c.length,up=c[n-1]>=base,X=j=>j/(n-1)*W,Y=v=>3+(hi-v)/((hi-lo)||1)*(H-6),d=c.map((v,j)=>(j?'L':'M')+X(j).toFixed(1)+','+Y(v).toFixed(1)).join('');
+    return(useI?`<line x1="0" x2="${W}" y1="${Y(base)}" y2="${Y(base)}" stroke="var(--mute)" stroke-dasharray="3 3"/>`:'')+`<path d="${d}L${W},${H}L0,${H}Z" fill="var(--${up?'up':'dn'})" opacity=".12"/><path d="${d}" fill="none" stroke="var(--${up?'up':'dn'})" stroke-width="1.6"/>`})});
+  const last=IXS.map(x=>x.d[x.d.length-1]).sort().pop();
+  $('#ixNote').textContent=`${LIVE?'':'サンプル。'}各市場の最終取引日の終値（最新 ${last}）。${day?'1日のチャートは最後の取引時間の5分足で、点線は前日の終値。時刻はこの端末の時刻。':''}米10年金利の変化はポイント差。メモリ株指数は、DRAMの値段の代わりに大手3社の株価を1年前＝100にして平均したもの。`}
 function renderNewsJa(){const J=NJA,g=new Date(J.generated),ok=x=>typeof x.url==='string'&&x.url.startsWith('https://');
   const tm=d=>d&&!isNaN(d)?`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`:'';
   $('#newsH').textContent='主要ニュース（Claudeの要約）';
