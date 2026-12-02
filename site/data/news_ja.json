@@ -1,178 +1,179 @@
 {
- "generated": "2026-11-30T22:41:07+00:00",
- "basis": "2026-11-30T22:39:47+00:00",
+ "generated": "2026-12-02T22:41:45+00:00",
+ "basis": "2026-12-02T22:17:59+00:00",
  "digest": [
-  "30日の米国株は上昇。アルファベットなどAI関連株が売られた後の戻りを続けた。",
-  "今週はエヌビディアのフアンCEOの議会公聴会と、金曜の11月雇用統計に注目。",
-  "モルガン・スタンレーが半導体の首位推奨をブロードコムに変更。記憶装置株も大きく上昇。"
+  "2日の米国株はまちまち。エヌビディアが議員の批判で下げ、AI株に波及。",
+  "恐怖指数は急低下したが、雇用統計と12月9日のFRB会合が次の試金石。",
+  "インフレ警戒で利下げ余地は小さいとの見方。記憶装置株や電力網株に注目。"
  ],
  "items": [
   {
-   "t": "GOOGL",
-   "src": "Reuters",
-   "time": "2026-11-30T21:25:51Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html",
-   "title": "米国株は上昇して終了、アルファベットなどAI株が反発",
-   "lines": [
-    "30日の米国株は上昇して取引を終えた。",
-    "アルファベットが大きく上がり、ほかのAI関連株も最近の売りからの戻りを続けた。"
-   ]
-  },
-  {
    "t": "NVDA",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:40:01Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-build-last-214001540.html",
-   "title": "今週の焦点はフアンCEOの議会公聴会と11月雇用統計",
-   "lines": [
-    "先週のハイテク株の回復を受け、30日朝の株価指数先物は上昇。",
-    "投資家はエヌビディアのフアンCEOの議会公聴会と、金曜の11月雇用統計に注目。",
-    "公聴会では、中国のスパイと疑われる女性との関係が国の安全に危険だったかが問われる。"
-   ]
-  },
-  {
-   "t": "NVDA",
-   "src": "Yahoo Finance Video",
-   "time": "2026-11-30T18:55:17Z",
-   "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
-   "title": "フアン氏の議会証言、エヌビディアの重しになるか",
-   "lines": [
-    "Yahoo Financeの番組がフアン氏の議会証言を前に議論。",
-    "エヌビディアに6〜12か月の重しがかかれば、AMDやアマゾンの半導体、ファーウェイに機会が出るかを話し合った。"
-   ]
-  },
-  {
-   "t": "AVGO",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:32:00Z",
-   "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html",
-   "title": "モルガン・スタンレー、半導体の首位推奨をエヌビディアからブロードコムへ",
-   "lines": [
-    "ジョセフ・ムーア氏が目標株価505ドルを設定。11月27日終値から61.7%の上昇余地との見方。",
-    "ブロードコムは中国や中国のオープンウェイトAIモデルからのリスクが小さいと指摘。",
-    "今年は出遅れており、差を埋める余地があるとの見方。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:34:48Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-10-stocks-183448848.html",
-   "title": "モルガン・スタンレー、半導体株の力強い復活を予想",
-   "lines": [
-    "強気相場が次の段階に入るとして、買うべき10銘柄を挙げた。",
-    "半導体株が力強く巻き返すとの見方。"
-   ]
-  },
-  {
-   "t": "GOOGL",
-   "src": "Investor's Business Daily",
-   "time": "2026-11-30T21:52:38Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/?src=A00220&yptr=yahoo",
-   "title": "ダウ上昇、アンソロピックとアルファベットが急伸",
-   "lines": [
-    "30日はダウ平均が上昇し、アンソロピックとアルファベットが大きく上がった。",
-    "投資家のビル・アックマン氏が強気の見方を示した。"
-   ]
-  },
-  {
-   "t": "ANT",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:19:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html",
-   "title": "アンソロピック株、IPO価格を再び上回る",
-   "lines": [
-    "史上最大のIPOで公開価格は83ドル、11月19日の初値は111.50ドル。",
-    "2日間公開価格を下回った後、金曜は11%上げて91.88ドルに。",
-    "IPO価格を上回っても買いとは限らない、との筆者の見方。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Benzinga Prediction Markets",
-   "time": "2026-11-30T22:00:06Z",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63730572/tom-lee-2027-stock-market-forecast?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "title": "トム・リー氏、2027年末のS&P500目標を8,900に",
-   "lines": [
-    "ファンドストラットのリー氏は、最近の売りは終わりに近いとの見方。",
-    "2027年はS&P500が20%上がる可能性があり、目標8,900は金曜終値より約22%高い水準。"
-   ]
-  },
-  {
-   "t": "STX",
    "src": "Barrons.com",
-   "time": "2026-11-30T18:56:00Z",
-   "url": "https://www.barrons.com/articles/seagate-stock-price-hard-drive-demand-518e468b?siteid=yhoof2&yptr=yahoo",
-   "title": "シーゲイト急伸、格上げでHDD需要に再び注目",
+   "time": "2026-12-02T17:36:00Z",
+   "url": "https://www.barrons.com/articles/stock-movers-99e4865e?siteid=yhoof2&yptr=yahoo",
+   "title": "エヌビディア株が下落、議員がフアンCEOを批判",
    "lines": [
-    "シーゲイト株は「アウトパフォーム」への格上げを受けて大きく上昇。",
-    "AIにはハードディスクが欠かせないと市場が思い出した、との見方（バロンズ）。"
+    "議員がエヌビディアのジェンスン・フアンCEOを批判し、株価が下落。",
+    "同社への懸念がAI関連株全体にも波及した。"
    ]
   },
   {
-   "t": "STX",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:33:27Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-stocks-soar-10-183327360.html",
-   "title": "シーゲイト10.36%高、記憶装置株の上昇が加速",
+   "t": "",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-02T18:42:18Z",
+   "url": "https://247wallst.com/investing/2026/12/02/the-job-market-is-heating-up-again-and-the-fed-is-set-to-hike-next-week/",
+   "title": "雇用市場が再び過熱、来週の利上げ観測も",
    "lines": [
-    "11月に21%下げた後、記憶装置株の上昇を主導。",
-    "過去最高の14.8億ドルのフリーキャッシュフローが支えとの見方。"
+    "解雇は過去最低となり、企業の求人も続いている。",
+    "この強いデータがFRBの引き締めの理由になるとの見方。",
+    "ある金利水準がS&P500の戻りを左右すると記事は指摘。"
    ]
   },
   {
-   "t": "WDC",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:19:44Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-surge-8-181944185.html",
-   "title": "ウエスタンデジタル8.96%高、記憶装置株の戻り続く",
+   "t": "",
+   "src": "Trefis",
+   "time": "2026-12-02T16:50:21Z",
+   "url": "https://www.trefis.com/stock/spy/articles/629931/why-is-the-fed-worried-about-inflation/2026-12-02",
+   "title": "FRBはインフレを警戒、12月9日に会合",
    "lines": [
-    "メモリーと記憶装置株の上昇に加わった。",
-    "KB証券が「AI需要は過小評価されている」との見方を示したのがきっかけ。"
+    "今年のガソリン高が他の物価や予想物価に広がっている。",
+    "FRBに利下げの余地は小さく、お金は高いままとの見方。",
+    "借金で設備を作るAI企業などに逆風になると指摘。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-02T19:22:12Z",
+   "url": "https://247wallst.com/investing/2026/12/02/fear-is-draining-out-of-the-stock-market-at-a-pace-rarely-seen-in-36-years/",
+   "title": "株式市場の「恐怖」が36年でまれな速さで後退",
+   "lines": [
+    "恐怖指数は1週間足らずで急低下した。",
+    "ただし雇用統計とFRBの決定を控え、戻りが本物か試されるとの見方。"
+   ]
+  },
+  {
+   "t": "SNDK",
+   "src": "Motley Fool",
+   "time": "2026-12-02T18:02:02Z",
+   "url": "https://www.fool.com/investing/2026/12/02/why-sandisk-stock-is-down-today/",
+   "title": "サンディスク株が下落、AI株安につれる",
+   "lines": [
+    "サンディスク株は、AI関連株と一緒に朝から下げている。"
    ]
   },
   {
    "t": "MU",
-   "src": "Motley Fool",
-   "time": "2026-11-30T20:21:33Z",
-   "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/",
-   "title": "マイクロン株が動く、シティはNAND需要の減速なしとの見方",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-02T17:22:26Z",
+   "url": "https://247wallst.com/investing/2026/12/02/micron-stock-just-had-its-worst-november-since-2008-time-to-buy-the-dip/",
+   "title": "マイクロン、11月は2008年以来の悪い月に",
    "lines": [
-    "シティはNAND型メモリーの需要に減速は見られないとの見方。",
-    "マイクロンにとって良いニュースとされる。"
+    "過去最高の売上と利益率なのに、株は大きく売られた。",
+    "競合のシェア拡大や顧客のコスト負担が懸念と記事は指摘。",
+    "12月の決算が流れを決めるとの見方。"
    ]
   },
   {
-   "t": "CRWD",
-   "src": "GuruFocus.com",
-   "time": "2026-11-30T18:17:37Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-shares-jump-unveiling-major-181737824.html",
-   "title": "クラウドストライク、AIセキュリティ強化を発表し株価上昇",
+   "t": "F",
+   "src": "TIKR",
+   "time": "2026-12-02T20:05:25Z",
+   "url": "https://www.tikr.com/blog/ford-sinks-5-on-deadly-carbon-monoxide-recall-of-704000-suvs-weaker-november-sales?ref=yahoofinance&tlnk=yf-261202-x3pg2f5v",
+   "title": "フォード株5%安、SUV約70万台をリコール",
    "lines": [
-    "Falconプラットフォームを大きく広げ、AIを使った脅威への対策を強化すると発表。"
+    "一酸化炭素もれで704,152台のSUVをリコール。",
+    "2人の死亡に関係する可能性がある。11月の米国販売も弱かった。"
    ]
   },
   {
-   "t": "CRWD",
-   "src": "TipRanks",
-   "time": "2026-11-30T21:25:00Z",
-   "url": "https://finance.yahoo.com/technology/articles/crowdstrike-crwd-44-billion-zscaler-212500940.html",
-   "title": "クラウドストライクのゼットスケーラー買収、長期では実を結ぶか",
+   "t": "BRK.B",
+   "src": "Trefis",
+   "time": "2026-12-02T18:33:50Z",
+   "url": "https://www.trefis.com/stock/brk.b/articles/630417/can-berkshire-hathaway-protect-you-if-tech-crashes-again/2026-12-02",
+   "title": "バークシャーはハイテク急落の守りになるか",
    "lines": [
-    "11月23日に439億ドルの株式交換でゼットスケーラーを買収すると発表。",
-    "ネットワークセキュリティにも領域を広げるねらい。",
-    "発表直後は投資家が納得せず株価は約9%下落。長期では大きな上昇余地との筆者の見方。"
+    "記事は火曜のバフェット氏の死去を受けた疑問を取り上げた。",
+    "同社は約3,770億ドルの現金と短期投資を持つ。",
+    "2000〜02年や2022年のハイテク安では株価は持ちこたえた。"
    ]
   },
   {
    "t": "",
-   "src": "Yahoo Finance Video",
-   "time": "2026-11-30T22:06:21Z",
-   "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html",
-   "title": "GPUの借り賃は上昇、AIトークン費用は低下",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-02T18:02:13Z",
+   "url": "https://247wallst.com/investing/2026/12/02/congress-just-passed-a-major-permitting-overhaul-these-stocks-could-win/",
+   "title": "議会が大型の許認可改革法案を可決",
    "lines": [
-    "セオリー・ベンチャーズのトマシュ・トゥングズ氏は、GPUの借り賃が上がる一方でAIのトークン費用は下がっていると説明。",
-    "供給過剰の状態になりつつあるとの見方を示した。"
+    "下院が近年で最も広い連邦の許認可見直しを可決した。",
+    "採決前に送電網関連の株が上昇していた。",
+    "どの会社が本当に得をするか見極めるべきとの見方。"
+   ]
+  },
+  {
+   "t": "PWR",
+   "src": "Trefis",
+   "time": "2026-12-02T18:02:09Z",
+   "url": "https://www.trefis.com/stock/pwr/articles/630658/what-sent-quanta-services-stock-higher/2026-12-02",
+   "title": "クアンタ・サービシズ株が9%超上昇",
+   "lines": [
+    "12月1日に9%超上昇。決算発表などは無かった。",
+    "同業20社中19社も上昇し、業界全体の動きだった。"
+   ]
+  },
+  {
+   "t": "CAH",
+   "src": "Trefis",
+   "time": "2026-12-02T18:31:44Z",
+   "url": "https://www.trefis.com/stock/cah/articles/630699/what-is-driving-cardinal-health-stock/2026-12-02",
+   "title": "カーディナル・ヘルス株が5.5%下落",
+   "lines": [
+    "12月1日に5.5%下落。この1年で最大の1日の下げ。",
+    "決算やSEC提出書類は無く、同業も全社下落したが3%以内だった。"
+   ]
+  },
+  {
+   "t": "STX",
+   "src": "Trefis",
+   "time": "2026-12-02T18:21:12Z",
+   "url": "https://www.trefis.com/stock/stx/articles/630565/is-seagate-stock-at-risk-after-a-record-margin/2026-12-02",
+   "title": "シーゲイト、粗利益率が過去最高に",
+   "lines": [
+    "10月上旬までの四半期の粗利益率は約57%で、2011年以降で最高。",
+    "過去は利益率の高値の後に株価が下がることが多かったと指摘。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "TIKR",
+   "time": "2026-12-02T20:40:06Z",
+   "url": "https://www.tikr.com/blog/sk-hynix-staff-earned-about-170000-each-in-q3-bonuses-paid-with-treasury-shares-what-about-its-buyback?ref=yahoofinance&tlnk=yf-261202-x3c7xqc6",
+   "title": "SKハイニックス社員、7〜9月の賞与は1人約17万ドル",
+   "lines": [
+    "賞与の少なくとも半分を自社株で支払っている。",
+    "消却できた株が社員に回り、自社株買いの効果が薄れる面がある。"
+   ]
+  },
+  {
+   "t": "MRNA",
+   "src": "Trefis",
+   "time": "2026-12-02T16:11:43Z",
+   "url": "https://www.trefis.com/stock/mrna/articles/630548/could-you-have-seen-moderna-stock-s-run-coming/2026-12-02",
+   "title": "モデルナ株、1年で800%超の上昇",
+   "lines": [
+    "12月1日の終値は約239ドル。1年前は約26ドルだった。",
+    "同じ期間のS&P500は約9%の上昇だった。"
+   ]
+  },
+  {
+   "t": "ADI",
+   "src": "Trefis",
+   "time": "2026-12-02T17:06:06Z",
+   "url": "https://www.trefis.com/stock/adi/articles/630585/analog-devices-stock-has-one-thing-left-to-prove/2026-12-02",
+   "title": "アナログ・デバイセズ、利益率は2017年以降で最高",
+   "lines": [
+    "一部の市場で顧客が通常より多く買っていることが支えている。",
+    "その買いが落ち着いた時にどれだけ残るかは不明と指摘。"
    ]
   }
  ]
