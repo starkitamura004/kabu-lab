@@ -2,8 +2,12 @@ name: 毎朝データ更新
 
 on:
   schedule:
-    # 日本時間 火〜土の 6:30（米国市場の引け後）。GitHubの混雑で数十分遅れることがあります
+    # 米国市場の取引終了（ニューヨーク16:00）の後に1回だけ取得する。GitHubの予約実行は1時間以上遅れることがあり、
+    # 夏時間もあるので、3回予約しておき、下の check で「取引終了後」かつ「今日まだ取得していない」ときだけ実行する。
+    # 冬：ハワイ10:30／11:30／12:30（日本 翌5:30／6:30／7:30）、夏は取引終了が1時間早いので最初の回から実行される。
+    - cron: "30 20 * * 1-5"
     - cron: "30 21 * * 1-5"
+    - cron: "30 22 * * 1-5"
   workflow_dispatch: # Actions 画面の「Run workflow」で手動実行
   push:
     branches: [main]
@@ -19,7 +23,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.t.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: t
+        name: 取引終了後で、今日まだ取得していないか確認（夏時間対応）
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          ny=$(TZ=America/New_York date +%H%M); today=$(TZ=America/New_York date +%F)
+          last=$(python3 -c "import json;print(json.load(open('news/raw.json')).get('asof',''))" 2>/dev/null || echo "")
+          age=$(python3 -c "import json,datetime as d;g=d.datetime.fromisoformat(json.load(open('news/raw.json'))['generated']);print(int((d.datetime.now(d.timezone.utc)-g).total_seconds()//60))" 2>/dev/null || echo 99999)
+          echo "ニューヨーク $today $ny / 前回の取得 $last（${age}分前）"
+          if [ "$ny" -lt 1610 ]; then echo "まだ取引時間中なので見送り"; echo "go=false" >> "$GITHUB_OUTPUT"
+          elif [ "$last" = "$today" ] || [ "$age" -lt 180 ]; then echo "今日の分は取得済みなので見送り"; echo "go=false" >> "$GITHUB_OUTPUT"
+          else echo "go=true" >> "$GITHUB_OUTPUT"; fi
+
   build:
+    needs: check
+    if: needs.check.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
