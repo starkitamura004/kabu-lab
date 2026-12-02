@@ -36,11 +36,11 @@ jobs:
         run: |
           if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           ny=$(TZ=America/New_York date +%H%M); today=$(TZ=America/New_York date +%F)
-          last=$(python3 -c "import json;print(json.load(open('news/raw.json')).get('asof',''))" 2>/dev/null || echo "")
-          age=$(python3 -c "import json,datetime as d;g=d.datetime.fromisoformat(json.load(open('news/raw.json'))['generated']);print(int((d.datetime.now(d.timezone.utc)-g).total_seconds()//60))" 2>/dev/null || echo 99999)
-          echo "ニューヨーク $today $ny / 前回の取得 $last（${age}分前）"
+          # 前回の取得時刻をニューヨーク時間で（取引時間中の手動更新は「取得済み」に数えない）
+          last=$(python3 -c "import json,datetime as d,zoneinfo as z;g=d.datetime.fromisoformat(json.load(open('news/raw.json'))['generated']).astimezone(z.ZoneInfo('America/New_York'));print(g.strftime('%F %H%M'))" 2>/dev/null || echo "none 0000")
+          echo "ニューヨーク $today $ny / 前回の取得 $last"
           if [ "$ny" -lt 1610 ]; then echo "まだ取引時間中なので見送り"; echo "go=false" >> "$GITHUB_OUTPUT"
-          elif [ "$last" = "$today" ] || [ "$age" -lt 180 ]; then echo "今日の分は取得済みなので見送り"; echo "go=false" >> "$GITHUB_OUTPUT"
+          elif [ "${last% *}" = "$today" ] && [ "${last#* }" -ge 1600 ]; then echo "今日の取引終了後の分は取得済みなので見送り"; echo "go=false" >> "$GITHUB_OUTPUT"
           else echo "go=true" >> "$GITHUB_OUTPUT"; fi
 
   build:
