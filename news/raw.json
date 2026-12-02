@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-02T22:17:59+00:00",
+ "generated": "2026-12-02T22:43:36+00:00",
  "asof": "2026-12-02",
  "items": [
+  {
+   "t": "GM",
+   "title": "Why GM CEO Mary Barra says she’s not ready to retire just yet",
+   "src": "Detroit Free Press",
+   "time": "2026-12-02T22:19:07Z",
+   "url": "https://www.freep.com/story/money/cars/general-motors/2026/12/02/gm-ceo-mary-barra-says-not-ready-to-retire/93053832007/",
+   "sum": "Barra, who turns 65 on Dec. 24, has fended off retirement rumors since WSJ reported an executive talent scout has been hired to find her successor."
+  },
+  {
+   "t": "PWR",
+   "title": "Salesforce Slides 13% on Weak Revenue Outlook as AI Disruption Fears Grow | Closing Bell",
+   "src": "Bloomberg",
+   "time": "2026-12-02T21:30:41Z",
+   "url": "https://finance.yahoo.com/video/salesforce-slides-13-weak-revenue-213041491.html",
+   "sum": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec."
+  },
   {
    "t": "SNDK",
    "title": "SK Hynix Staff Earned About $170,000 Each in Q3 Bonuses Paid With Treasury Shares. What About Its Buyback?",
@@ -19,7 +35,7 @@
    "sum": "Key TakeawaysFord shares fell 5% today after it recalled 704,152 SUVs over a carbon monoxide leak that may be linked to two deaths, and its November U. S."
   },
   {
-   "t": "SNDK",
+   "t": "WDC",
    "title": "Micron Just Gained 16% in a Week. Will MU Stock Hit $500 or $1,000 First?",
    "src": "24/7 Wall St.",
    "time": "2026-12-02T19:57:09Z",
@@ -91,7 +107,7 @@
    "sum": "Shares of Cardinal Health fell 5.5% on Tuesday, December 1. The S&P 500 rose 0.8% the same day. The company put out no earnings report or SEC filing around the move, and every company on its peer list fell that day, but none by more than 3%. It was the stock's biggest one-day fall in a year, but a small dent in a strong run."
   },
   {
-   "t": "SNDK",
+   "t": "WDC",
    "title": "Is Seagate Stock At Risk After A Record Margin?",
    "src": "Trefis",
    "time": "2026-12-02T18:21:12Z",
@@ -177,22 +193,6 @@
    "time": "2026-12-02T17:06:06Z",
    "url": "https://www.trefis.com/stock/adi/articles/630585/analog-devices-stock-has-one-thing-left-to-prove/2026-12-02",
    "sum": "If you own Analog Devices, you're paying for the widest profit margin the chipmaker has earned since at least 2017. Part of it comes from markets where customers are buying well above their normal pace, and it isn't clear yet how much would last if that buying cooled."
-  },
-  {
-   "t": "",
-   "title": "Why Is The Fed Worried About Inflation?",
-   "src": "Trefis",
-   "time": "2026-12-02T16:50:21Z",
-   "url": "https://www.trefis.com/stock/spy/articles/629931/why-is-the-fed-worried-about-inflation/2026-12-02",
-   "sum": "The Fed meets on Dec 9, and it is worried about inflation. This year's jump in gas prices is spreading to other prices and to what people expect to pay. That leaves the Fed little room to cut rates. So money stays expensive. That hurts the stocks that need cheap money most, such as AI companies that borrow to build."
-  },
-  {
-   "t": "MRNA",
-   "title": "Could You Have Seen Moderna Stock's Run Coming?",
-   "src": "Trefis",
-   "time": "2026-12-02T16:11:43Z",
-   "url": "https://www.trefis.com/stock/mrna/articles/630548/could-you-have-seen-moderna-stock-s-run-coming/2026-12-02",
-   "sum": "Moderna stock closed at about $239 on Tuesday, December 1, up from about $26 on November 28, 2025. That is a gain of more than 800%, while the S&P 500 returned about 9% over the same dates. The biggest part of that run could not have been read in advance. A smaller part could, and it is still worth watching."
   }
  ]
 }
