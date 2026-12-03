@@ -1,7 +1,47 @@
 {
- "generated": "2026-12-03T22:15:51+00:00",
+ "generated": "2026-12-03T22:43:12+00:00",
  "asof": "2026-12-03",
  "items": [
+  {
+   "t": "",
+   "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+   "src": "Motley Fool",
+   "time": "2026-12-03T22:23:39Z",
+   "url": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/",
+   "sum": "While AI giants dragged the headline index lower, investors quietly piled into grocery chains, toothpaste makers, and old-fashioned utilities."
+  },
+  {
+   "t": "PANW",
+   "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+   "src": "AFP",
+   "time": "2026-12-03T22:20:47Z",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html",
+   "sum": "Bitcoin slumped more than 12 percent Thursday after US security agencies urged upgrades to encryption systems, while Wall Street stocks finished mixed after digesting a Senate grilling of Nvidia CEO Jensen Huang.Bitcoin prices tumbled to just over $52,000 -- its lowest level since February 2024 -- after a warning from the US National Security Agency (NSA) about threats posed by AI to widely used cryptographic systems."
+  },
+  {
+   "t": "CRWD",
+   "title": "Why bitcoin investors shouldn't panic over NSA warnings",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-03T22:20:00Z",
+   "url": "https://finance.yahoo.com/video/why-bitcoin-investors-shouldnt-panic-222000785.html",
+   "sum": "Algorand Chief Scientific Officer &amp; University of Michigan professor Chris Peikert joins Dierdre Bosa Live to discuss mounting concerns over encryption security as Big Tech executives sound the alarm.\n\nPeikert explains that while existing cryptographic systems aren't broken, cracks are beginning to emerge. When asked whether cryptocurrency holders should sell their digital assets, Peikert responded, \"I wouldn't.\""
+  },
+  {
+   "t": "PANW",
+   "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-03T22:12:39Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
+   "sum": "The stock market held support as senators grilled Nvidia CEO Jensen Huang. Cybersecurity stocks soared on an encryption warning."
+  },
+  {
+   "t": "PANW",
+   "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+   "src": "Motley Fool",
+   "time": "2026-12-03T22:05:55Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+   "sum": "Federal encryption warnings are fueling a cybersecurity stock rally as Nvidia's CEO testified in Congress and the Dow's winning streak comes to an end."
+  },
   {
    "t": "PANW",
    "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
@@ -19,36 +59,12 @@
    "sum": "Contracts cover only about half the flash memory maker's output this fiscal year."
   },
   {
-   "t": "PANW",
-   "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-03T21:56:26Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
-   "sum": "The stock market held support as senators grilled Nvidia CEO Jensen Huang. Cybersecurity stocks soared on an encryption warning."
-  },
-  {
-   "t": "PANW",
-   "title": "Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-03T21:42:24Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-   "sum": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing."
-  },
-  {
    "t": "AMD",
    "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
    "src": "TipRanks",
    "time": "2026-12-03T21:42:00Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
    "sum": "Broadcom (AVGO) stock looks underpriced ahead of Q4 2026 earnings, in my view, as its custom-chip and networking businesses enter a much larger growth phase. The chip and software supplier trades below 17.7x FY2027 earnings as its biggest customers expand their artificial intelligence (AI) plans. In the Q3 2026 earnings call, CEO Hock Tan said, “Demand for our custom AI accelerators and networking continues to be very strong.” I expect next week’s results to reinforce that message, with newer ac"
-  },
-  {
-   "t": "PANW",
-   "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-   "src": "Reuters",
-   "time": "2026-12-03T21:38:17Z",
-   "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-   "sum": "WASHINGTON, Dec 3 (Reuters) - A coalition of US tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive warning, \"Do not ignore this.\" OpenAI, Anthropic, Apple, Alphabet's Google, Oracle and Cloudflare said in near-identical messages on Wednesday that they were members of ‌the group urging organizations to adopt post-quantum cryptography, a standard meant to resist potential efforts to deco"
   },
   {
    "t": "AMD",
@@ -147,7 +163,7 @@
    "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV were mixed. Actively tr"
   },
   {
-   "t": "IBM",
+   "t": "SNDK",
    "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
    "src": "Barrons.com",
    "time": "2026-12-03T18:12:50Z",
@@ -177,22 +193,6 @@
    "time": "2026-12-03T17:51:30Z",
    "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
    "sum": "Anthropic plans to open an applied frontier AI lab in India in 2027, expanding its ​engagement with government agencies, ​research institutions, and non-profits in the country."
-  },
-  {
-   "t": "SNDK",
-   "title": "SanDisk’s 2027 Setup: Why a $15.5B Buyback Could Send This $90 Stock Past $200",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-03T17:45:19Z",
-   "url": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/",
-   "sum": "SanDisk stock has tripled this year, then shed a third of its value in a month, yet one number still looks oddly small to analysts. Find out why a company buying back a tenth of itself could be priced like a cyclical bust."
-  },
-  {
-   "t": "FTNT",
-   "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
-   "src": "Barrons.com",
-   "time": "2026-12-03T17:40:00Z",
-   "url": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo",
-   "sum": "Nvidia CEO Jensen Huang testifies before Congress cybersecurity stocks soar on an encryption technology warning."
   }
  ]
 }
