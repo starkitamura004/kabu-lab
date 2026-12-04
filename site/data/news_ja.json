@@ -1,174 +1,163 @@
 {
- "generated": "2026-12-03T22:41:38Z",
- "basis": "2026-12-03T22:15:51+00:00",
+ "generated": "2026-12-04T22:41:39Z",
+ "basis": "2026-12-04T21:20:54+00:00",
  "digest": [
-  "政府とIT大手の暗号警告でサイバー株が急伸、ビットコインは急落。",
-  "米国株はまちまち。フアン氏の上院公聴会でエヌビディアは下落。",
-  "半導体・メモリ株は反発し、サンディスクは11%上昇した。"
+  "11月の雇用統計は予想外の減少。ナスダックが大きく下げ、ダウも小幅安。",
+  "OpenAIの売上が目標に届かないとの報道で、AI・半導体株に売りが広がった。",
+  "オラクル、アーム、ブロードコム、インテルなどが大幅安。エヌビディアCEOは上院公聴会で追及。"
  ],
  "items": [
   {
-   "t": "PANW",
-   "src": "Reuters",
-   "time": "2026-12-03T21:38:17Z",
-   "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-   "title": "NSAと米大手IT、AIによる暗号解読の脅威に警鐘",
-   "lines": [
-    "OpenAI、Anthropic、Apple、Google、Oracle、Cloudflareなどが呼びかけ。",
-    "耐量子暗号（ポスト量子暗号）を「できるだけ早く」導入するよう求めた。",
-    "ある幹部は「無視しないで」と警告した。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Reuters",
-   "time": "2026-12-03T21:14:10Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-   "title": "米国株はまちまちで終了、サイバー株高・エヌビディア安",
-   "lines": [
-    "暗号への不安からサイバーセキュリティ株が上昇した。",
-    "米上院でCEOのジェンスン・フアン氏が追及され、エヌビディアは下落。"
-   ]
-  },
-  {
    "t": "",
    "src": "Investor's Business Daily",
-   "time": "2026-12-03T21:42:24Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-   "title": "ダウ下落・ナスダックは上げ維持、暗号不安は大手銀行にも",
+   "time": "2026-12-04T20:05:25Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo",
+   "title": "ナスダック大幅安、11月の雇用は予想外の減少",
    "lines": [
-    "新たな暗号への不安で先物が急落し、ビットコインも急落した。",
-    "一方でサイバーセキュリティ株は大きく上昇した。"
+    "ダウは小幅安、ナスダックは大きく下げた。OpenAIとエヌビディアに関する報道でAI株が売られた。",
+    "11月の雇用者数は予想に反して減少。S&P500は重要な節目を割り込み、フォーティネットは大きく上昇した。"
    ]
   },
   {
-   "t": "CSCO",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-03T17:57:42Z",
-   "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
-   "title": "ビットコイン急落、サイバー株は急伸",
-   "lines": [
-    "IT大手と米政府が耐量子暗号への移行を急ぐよう求めた。",
-    "背景にはAIの急速な進歩があるとされる。"
-   ]
-  },
-  {
-   "t": "FTNT",
-   "src": "Barrons.com",
-   "time": "2026-12-03T19:01:00Z",
-   "url": "https://www.barrons.com/articles/cloudflare-stock-price-crowdstrike-palo-alto-b10d8d6e?siteid=yhoof2&yptr=yahoo",
-   "title": "クラウドフレアなどサイバー株、自らの警告で恩恵の見方",
-   "lines": [
-    "NSAの暗号規格に関する警告を受け、クラウドフレア、クラウドストライク、パロアルトなどが急伸した。"
-   ]
-  },
-  {
-   "t": "NVDA",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-03T20:11:23Z",
-   "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-   "title": "エヌビディアCEO、上院公聴会で厳しい追及",
-   "lines": [
-    "フアン氏は超党派の上院委員会で3時間にわたり質問を受けた。",
-    "株価は150ドルと、1か月前の200ドルから下落した。"
-   ]
-  },
-  {
-   "t": "PANW",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-03T21:56:26Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
-   "title": "株式市場は底堅く、クラウドストライク等に買いシグナル",
-   "lines": [
-    "フアン氏が上院で追及される中でも市場は支持線を保った。",
-    "IBDはクラウドストライク、パロアルト、Anthropicに買いシグナルが出たと指摘。"
-   ]
-  },
-  {
-   "t": "NXPI",
-   "src": "TIKR",
-   "time": "2026-12-03T18:15:04Z",
-   "url": "https://www.tikr.com/blog/ase-technology-soars-5-amkor-up-5-as-chip-stocks-rebound?ref=yahoofinance&tlnk=yf-261203-gv8cvq98",
-   "title": "半導体株が反発、ASEとアムコーが5%高",
-   "lines": [
-    "ASE、アムコー、NXP、モノリシック・パワーなどが上昇した。",
-    "ゴールドマン・サックスの新たな半導体の判断と、メモリ不足が長引くとの予想が支え。"
-   ]
-  },
-  {
-   "t": "NXPI",
-   "src": "MarketBeat",
-   "time": "2026-12-03T21:12:27Z",
-   "url": "https://www.marketbeat.com/instant-alerts/event-nxp-semiconductors-sees-backlog-grow-targets-2-billion-in-software-defined-vehicle-revenue-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "title": "NXP、受注残が増加し車載ソフト関連で20億ドル目指す",
-   "lines": [
-    "自動車・産業向けの需要が強く、受注残が増え納期も長くなっていると経営陣が説明。",
-    "前年同期比約18%増の四半期見通しを示していた。"
-   ]
-  },
-  {
-   "t": "SNDK",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-03T20:11:29Z",
-   "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
-   "title": "メモリ株高、サンディスク11%上昇",
-   "lines": [
-    "マイクロンとSKハイニックスはともに5%上昇。",
-    "ジム・クレイマー氏は質の面でSKハイニックスよりマイクロンを選ぶと述べた。"
-   ]
-  },
-  {
-   "t": "SNDK",
+   "t": "AMD",
    "src": "Motley Fool",
-   "time": "2026-12-03T21:57:02Z",
-   "url": "https://www.fool.com/investing/2026/12/03/sandisk-s-ceo-says-investors-are-reading-too-much-into-falling-flash-memory-spot-prices-here-s-my-take-on-the-stock/",
-   "title": "サンディスクCEO「フラッシュ価格下落は気にしすぎ」",
+   "time": "2026-12-04T18:35:02Z",
+   "url": "https://www.fool.com/investing/2026/12/04/why-advanced-micro-devices-stock-is-down-today/",
+   "title": "AMD株が下落、OpenAIの売上が目標に届かずとの報道",
    "lines": [
-    "CEOは投資家がフラッシュメモリのスポット価格下落を重く見すぎていると発言。",
-    "今年度の生産量のうち契約でカバーされているのは約半分にとどまる。"
+    "ウォール・ストリート・ジャーナルが報じた。",
+    "AMDの大口のAI半導体パートナーであるOpenAIの売上が、目標を大きく下回っているという。"
    ]
   },
   {
-   "t": "SNDK",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-03T17:45:19Z",
-   "url": "https://247wallst.com/investing/2026/12/03/sandisks-2027-setup-why-a-15-5b-buyback-could-send-this-90-stock-past-200/",
-   "title": "サンディスク、155億ドルの自社株買いに注目する見方",
+   "t": "ORCL",
+   "src": "GuruFocus.com",
+   "time": "2026-12-04T19:23:02Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-slide-7-98-192302860.html",
+   "title": "オラクル株7.98%安、6640億ドルの受注残に不安",
    "lines": [
-    "株価は今年3倍になった後、1か月で3分の1下落した。",
-    "筆者は時価の1割を買い戻す規模なのに景気循環の底のような評価だと指摘。"
+    "オラクルの受注残はAIクラウド契約に頼る部分が大きい。",
+    "OpenAIの販売が伸び悩むとの報道で、資金調達や顧客の質への不安が再び強まった。"
+   ]
+  },
+  {
+   "t": "ARM",
+   "src": "GuruFocus.com",
+   "time": "2026-12-04T18:34:52Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-tumble-9-183452347.html",
+   "title": "アーム株9.85%急落、OpenAI報道でAI半導体設計に打撃",
+   "lines": [
+    "前四半期のデータセンター向けロイヤルティは倍増していた。",
+    "しかしOpenAIの販売停滞の報道で、半導体銘柄の中でも特に大きく下げた。"
    ]
   },
   {
    "t": "AVGO",
-   "src": "TipRanks",
-   "time": "2026-12-03T21:42:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
-   "title": "ブロードコム、決算前でAI成長が割安との見方",
+   "src": "GuruFocus.com",
+   "time": "2026-12-04T18:24:42Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-drop-6-31-182442095.html",
+   "title": "ブロードコム株6.31%安、決算5日前にOpenAIへの疑念",
    "lines": [
-    "筆者は2027年度予想利益の17.7倍未満で取引され割安だとの見方。",
-    "来週の第4四半期決算を控え、カスタムAIチップとネットワークの需要が強いとされる。"
+    "ブロードコムはOpenAI向けに10ギガワット規模の独自アクセラレーターを手がけ、この計画が注目されている。",
+    "高い成長期待が越えにくいハードルになっており、決算で株価が大きく動くとの見方もある。"
    ]
   },
   {
-   "t": "ANT",
-   "src": "Stocktwits",
-   "time": "2026-12-03T17:51:30Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
-   "title": "ANT株が9%超上昇し最高値、IPO価格から47%高",
+   "t": "INTC",
+   "src": "GuruFocus.com",
+   "time": "2026-12-04T19:01:22Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-slide-6-39-190122397.html",
+   "title": "インテル株6.39%安、半導体売りと割高感",
    "lines": [
-    "Anthropicは2027年にインドで先端AIの研究拠点を開く計画。"
+    "業績には立て直しの成果が出ている。",
+    "ただ株価はGuruFocusの価値推計を大きく上回り、AI不安が業界全体を押し下げた。"
    ]
   },
   {
-   "t": "IBM",
+   "t": "INTC",
    "src": "Simply Wall St.",
-   "time": "2026-12-03T18:10:47Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-proving-major-bank-181047888.html",
-   "title": "IBMの量子計算機、カナダの大手銀BMOが実用で成果",
+   "time": "2026-12-04T19:14:36Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-handed-nearly-10-191436040.html",
+   "title": "インテル、株式の約10%を米政府に無償で譲渡と報道",
    "lines": [
-    "BMOはIBMの量子ハードを実際の機械学習の予測問題に使った。",
-    "大手銀行が実験ではなく実務のAIに量子を使った早い例とされる。"
+    "これで米政府はインテルの筆頭株主になった。",
+    "株主訴訟は、トランプ政権下の政治的な圧力の結果だと主張。取締役会の独立性や株主の権利に疑問が出ている。"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "src": "Yahoo Finance",
+   "time": "2026-12-04T18:21:42Z",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-rockstar-swagger-evaporated-during-brutal-senate-hearing-182142881.html",
+   "title": "エヌビディアのフアンCEO、上院公聴会で厳しい追及",
+   "lines": [
+    "木曜日の上院公聴会で、フアンCEOは議員から厳しい追及を受けた。",
+    "Laffer TenglerのTengler氏は買い注文を取り下げたと述べた。",
+    "専門家の間では、フアン氏の存在はエヌビディアの「残り続ける脅威」との見方も出た。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "GuruFocus.com",
+   "time": "2026-12-04T18:52:31Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-stock-gets-hammered-185231907.html",
+   "title": "クレド株が急落、AI半導体の売りが深まる",
+   "lines": [
+    "記録的な上昇の後、AI関連の取引に売りが広がり、大きく反落した。"
+   ]
+  },
+  {
+   "t": "ORCL",
+   "src": "Motley Fool",
+   "time": "2026-12-04T20:40:02Z",
+   "url": "https://www.fool.com/investing/2026/12/04/oracle-is-down-43-this-year-debt-is-the-number-to-watch-on-dec-14/",
+   "title": "オラクル、12月14日決算は負債に注目",
+   "lines": [
+    "オラクル株は今年43%下落。12月14日に第2四半期決算を発表する。",
+    "筆者は貸借対照表の負債が最も大事な数字との見方を示した。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "Insider Monkey",
+   "time": "2026-12-04T21:07:43Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-cloud-computing-210743922.html",
+   "title": "12月1日はS&P500とナスダックが3日続伸",
+   "lines": [
+    "ロイターによると、S&P500は0.81%高の7,404.20、ナスダックは1.31%高の24,800.05で終えた。",
+    "11月の急落は、循環的な資金のやり取りへの不安や大手半導体企業の経営陣の危機などが原因とした。"
+   ]
+  },
+  {
+   "t": "AMD",
+   "src": "Motley Fool",
+   "time": "2026-12-04T18:25:02Z",
+   "url": "https://www.fool.com/investing/2026/12/04/is-amd-stock-a-buy-right-now/",
+   "title": "AMD株、最高値から約30%下落　割安か割高か",
+   "lines": [
+    "筆者は、最近の下落は強まる事業の基礎や好調な見通しと合っていないとの見方。",
+    "一方、別の記事は同業と比べてAMDは割高だと指摘。"
+   ]
+  },
+  {
+   "t": "CAT",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-04T18:47:10Z",
+   "url": "https://247wallst.com/investing/2026/12/04/caterpillar-turned-1000-into-7725-in-10-years-now-its-cashing-in-on-the-ai-boom/",
+   "title": "キャタピラー、AIデータセンター向けタービンを供給",
+   "lines": [
+    "10年で1,000ドルが7,725ドルになったが、株価はこの1年ほぼ横ばい。",
+    "筆者は次の下落が最後とは限らないとの見方。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "Barrons.com",
+   "time": "2026-12-04T20:08:00Z",
+   "url": "https://www.barrons.com/articles/ai-debt-stock-market-64ddae36?siteid=yhoof2&yptr=yahoo",
+   "title": "バロンズ「SFのような相場、衝撃に備えよ」",
+   "lines": [
+    "投資家の見る未来は「スタートレック」と「マッドマックス」の間を日ごとに行き来しているとの見方。"
    ]
   }
  ]
