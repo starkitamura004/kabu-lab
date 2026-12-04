@@ -1,14 +1,94 @@
 {
- "generated": "2026-12-04T21:20:54+00:00",
+ "generated": "2026-12-04T22:43:34+00:00",
  "asof": "2026-12-04",
  "items": [
   {
+   "t": "NVDA",
+   "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+   "src": "Yahoo Finance",
+   "time": "2026-12-04T22:23:14Z",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+   "sum": "Nvidia is delaying filing its quarterly results, citing Huang's affairs."
+  },
+  {
+   "t": "",
+   "title": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-04T22:19:12Z",
+   "url": "https://247wallst.com/investing/2026/12/04/jim-cramer-says-investors-should-take-tons-of-risk-until-their-late-20s/",
+   "sum": "Jim Cramer wants twentysomethings to gamble bigger than feels comfortable, yet he also warns retirees that playing it safe can leave them broke. His age-by-age playbook explains why both pieces of advice hold together, and where the real danger sits."
+  },
+  {
    "t": "ORCL",
-   "title": "5 Most Popular Cloud Computing Stocks Among Hedge Funds Heading into 2027",
-   "src": "Insider Monkey",
-   "time": "2026-12-04T21:07:43Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-cloud-computing-210743922.html",
-   "sum": "Reuters reported on December 1, 2026 that the S&P 500 closed up 0.81% at 7,404.20 and the Nasdaq gained 1.31% to 24,800.05, as AI-linked shares extended their recovery into a third consecutive session. The agency tied November’s steep drop to worries over circular financing, a leadership crisis at a leading chipmaker and Democratic gains in […]"
+   "title": "OpenAI Is Missing Its Growth Target. That Could Be Terrible News for Oracle Stock.",
+   "src": "Motley Fool",
+   "time": "2026-12-04T22:19:02Z",
+   "url": "https://www.fool.com/investing/2026/12/04/openai-is-missing-its-growth-target-that-could-be-terrible-news-for-oracle-stock/",
+   "sum": "Oracle has borrowed heavily to build data centers for a customer whose growth suddenly looks a lot less certain."
+  },
+  {
+   "t": "AMD",
+   "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+   "src": "Motley Fool",
+   "time": "2026-12-04T22:17:46Z",
+   "url": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/",
+   "sum": "One customer accounts for roughly 45% of this company's contracted backlog."
+  },
+  {
+   "t": "ORCL",
+   "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion",
+   "src": "Motley Fool",
+   "time": "2026-12-04T22:17:19Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/",
+   "sum": "Investors are pricing in more than one worry as Oracle's credit spreads hit a record ahead of its December 14 results, today, Dec. 4, 2026."
+  },
+  {
+   "t": "ORCL",
+   "title": "OpenAI's miss exposes the AI trade's concentration problem",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-04T22:11:48Z",
+   "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+   "sum": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, OpenAI."
+  },
+  {
+   "t": "ORCL",
+   "title": "Oracle Stock Just Closed Below $100 for the First Time Since 2023. Here's the 1 Number to Watch During Earnings on Dec. 14",
+   "src": "Motley Fool",
+   "time": "2026-12-04T22:06:35Z",
+   "url": "https://www.fool.com/investing/2026/12/04/oracle-stock-just-closed-below-usd100-for-the-first-time-since-2023-here-s-the-1-number-to-watch-during-earnings-on-dec-14/",
+   "sum": "A report that OpenAI's sales stalled hit Oracle harder than many AI stocks. Its next earnings report will show whether the company's giant backlog is holding up."
+  },
+  {
+   "t": "INTC",
+   "title": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
+   "src": "TIKR",
+   "time": "2026-12-04T21:59:18Z",
+   "url": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm",
+   "sum": "Key TakeawaysPresident Trump praised TSMC’s $265 billion U. S."
+  },
+  {
+   "t": "ARM",
+   "title": "Why Arm Holdings Stock Was Falling Today",
+   "src": "Motley Fool",
+   "time": "2026-12-04T21:31:07Z",
+   "url": "https://www.fool.com/investing/2026/12/04/why-arm-holdings-stock-was-falling-today/",
+   "sum": "A short-seller report said SoftBank was inflating Arm's revenue. Here's what it means for investors."
+  },
+  {
+   "t": "FTNT",
+   "title": "This Is the Year's Top Stock -- and It's Not Even Close",
+   "src": "Motley Fool",
+   "time": "2026-12-04T21:17:17Z",
+   "url": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/",
+   "sum": "Just 15 S&P 500 stocks have doubled this year. One is up 734%."
+  },
+  {
+   "t": "",
+   "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
+   "src": "TipRanks",
+   "time": "2026-12-04T21:16:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html",
+   "sum": "Microsoft’s (MSFT) strong cloud momentum appears adequately priced heading into 2027. Shares of the software and cloud services giant have recovered from their early-2026 lows, which were driven by fears of artificial intelligence (AI) disruption. Microsoft’s strong cloud growth and Azure performance have now persuaded investors that the company will navigate the AI transition well, even if legacy Windows sales continue to come under pressure. However, Microsoft has still underperformed the Nasd"
   },
   {
    "t": "AMD",
@@ -25,14 +105,6 @@
    "time": "2026-12-04T20:52:32Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html",
    "sum": "Investing.com -- January could bring a fresh set of catalysts for stocks, from quarterly earnings reports and product launches to regulatory decisions and investor events."
-  },
-  {
-   "t": "ORCL",
-   "title": "Oracle Is Down 43% This Year. Debt Is the Number to Watch on Dec. 14.",
-   "src": "Motley Fool",
-   "time": "2026-12-04T20:40:02Z",
-   "url": "https://www.fool.com/investing/2026/12/04/oracle-is-down-43-this-year-debt-is-the-number-to-watch-on-dec-14/",
-   "sum": "Oracle reports fiscal second-quarter results Dec. 14. Here is the balance sheet line that matters most, and why it may not move yet."
   },
   {
    "t": "",
@@ -59,14 +131,6 @@
    "sum": "Investors always live in the future. It’s a hard job in the easiest of times. Now that vision seems to flip between “Star Trek” and “Mad Max” on a daily basis."
   },
   {
-   "t": "ORCL",
-   "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-04T20:05:25Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo",
-   "sum": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Jobs unexpectedly fell in November."
-  },
-  {
    "t": "",
    "title": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
    "src": "24/7 Wall St.",
@@ -81,14 +145,6 @@
    "time": "2026-12-04T19:56:00Z",
    "url": "https://finance.yahoo.com/markets/options/articles/autocallable-etfs-15-yields-whats-195600723.html",
    "sum": "Autocallable ETFs gain traction as investors chase high yields. What you need to know."
-  },
-  {
-   "t": "ORCL",
-   "title": "Oracle Stocks Slide 7.98% as OpenAI Revenue Stall Tests a $664 Billion Backlog",
-   "src": "GuruFocus.com",
-   "time": "2026-12-04T19:23:02Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-slide-7-98-192302860.html",
-   "sum": "Oracle's contract backlog leans on AI cloud deals, and a report of stalled OpenAI sales revived funding and customer-quality fears."
   },
   {
    "t": "",
@@ -137,62 +193,6 @@
    "time": "2026-12-04T18:47:10Z",
    "url": "https://247wallst.com/investing/2026/12/04/caterpillar-turned-1000-into-7725-in-10-years-now-its-cashing-in-on-the-ai-boom/",
    "sum": "A century-old maker of bulldozers now supplies the turbines powering AI data centers, yet its stock has gone nowhere for a year. One timing quirk explains why a spectacular decade hides a brutal stretch, and why the next drop may not be the last."
-  },
-  {
-   "t": "NVDA",
-   "title": "Why Jensen Huang will always be a 'lingering threat' to Nvidia",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-04T18:42:42Z",
-   "url": "https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html",
-   "sum": "Kevin Kelly and his panel of experts weigh in on what Jensen Huang's presence means for Nvidia (NVDA) going forward, especially in light of this week's congressional testimonies.Today's panel includes Plancorp Wealth Management chief investment officer Peter Lazaroff, Laffer Tengler Investments CEO and CIO Nancy Tengler, Annandale Capital founder and chairman George Seay, and Yahoo Finance anchor Julie Hyman."
-  },
-  {
-   "t": "AMD",
-   "title": "Why Advanced Micro Devices Stock Is Down Today",
-   "src": "Motley Fool",
-   "time": "2026-12-04T18:35:02Z",
-   "url": "https://www.fool.com/investing/2026/12/04/why-advanced-micro-devices-stock-is-down-today/",
-   "sum": "AMD stock is sinking after The Wall Street Journal reported that OpenAI, one of its biggest AI chip partners, is running well behind its revenue target."
-  },
-  {
-   "t": "ARM",
-   "title": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers",
-   "src": "GuruFocus.com",
-   "time": "2026-12-04T18:34:52Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-tumble-9-183452347.html",
-   "sum": "Arm's data center royalties doubled last quarter, but a report of stalled OpenAI sales triggered one of the sharpest drops among chip names."
-  },
-  {
-   "t": "AMD",
-   "title": "Is AMD Stock a Buy Right Now?",
-   "src": "Motley Fool",
-   "time": "2026-12-04T18:25:02Z",
-   "url": "https://www.fool.com/investing/2026/12/04/is-amd-stock-a-buy-right-now/",
-   "sum": "AMD's recent stock correction does not align with its strengthening business fundamentals and impressive guidance."
-  },
-  {
-   "t": "AMD",
-   "title": "3 Chip Stocks to Consider if Nvidia Has You Worried",
-   "src": "Motley Fool",
-   "time": "2026-12-04T18:24:58Z",
-   "url": "https://www.fool.com/investing/2026/12/04/3-chip-stocks-to-consider-if-nvidia-has-you-worried/",
-   "sum": "Leadership questions are prompting some investors to look for other ways to own the AI build-out. Here is what each alternative offers and what switching does not fix."
-  },
-  {
-   "t": "AVGO",
-   "title": "Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread",
-   "src": "GuruFocus.com",
-   "time": "2026-12-04T18:24:42Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-drop-6-31-182442095.html",
-   "sum": "Broadcom builds OpenAI's 10-gigawatt custom accelerator racks, a program now under scrutiny after a report that OpenAI's sales are stalling."
-  },
-  {
-   "t": "NVDA",
-   "title": "Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing",
-   "src": "Yahoo Finance",
-   "time": "2026-12-04T18:21:42Z",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-rockstar-swagger-evaporated-during-brutal-senate-hearing-182142881.html",
-   "sum": "Nvidia's Jensen Huang lost his trademark swagger under scrutiny from lawmakers Thursday."
   }
  ]
 }
