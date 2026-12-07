@@ -1,7 +1,87 @@
 {
- "generated": "2026-12-07T21:29:56+00:00",
+ "generated": "2026-12-07T22:43:04+00:00",
  "asof": "2026-12-07",
  "items": [
+  {
+   "t": "SNDK",
+   "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-07T22:26:34Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
+   "sum": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers."
+  },
+  {
+   "t": "MU",
+   "title": "Here's Why Micron Stock Fell Today",
+   "src": "Motley Fool",
+   "time": "2026-12-07T22:21:38Z",
+   "url": "https://www.fool.com/investing/2026/12/07/here-is-why-micron-stock-fell-today/",
+   "sum": "Memory prices may be nearing a peak."
+  },
+  {
+   "t": "MU",
+   "title": "Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink",
+   "src": "MT Newswires",
+   "time": "2026-12-07T22:11:25Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html",
+   "sum": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)"
+  },
+  {
+   "t": "BE",
+   "title": "Here's the Milestone That Would Change My Mind About Bloom Energy Stock",
+   "src": "Motley Fool",
+   "time": "2026-12-07T22:11:01Z",
+   "url": "https://www.fool.com/investing/2026/12/07/here-s-the-milestone-that-would-change-my-mind-about-bloom-energy-stock/",
+   "sum": "The fuel cell maker's profits have surged this year. Its cash hasn't kept up."
+  },
+  {
+   "t": "SNDK",
+   "title": "Sandisk (SNDK) Stock Looks Below Fair Value As Shares Jumped 264%",
+   "src": "Simply Wall St.",
+   "time": "2026-12-07T22:08:02Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-looks-below-220802758.html",
+   "sum": "Sandisk has been one of the standout memory chip stories of 2026, with the share price climbing sharply as investors bet on AI infrastructure and high performance storage. That kind of move naturally raises the question of whether today’s valuation is supported by the company’s earnings power. Over the past year the stock has delivered a 263.5% return, which puts real pressure on the earnings profile to justify such a rapid re-rating. Recent news around AI related demand, including Sandisk’s..."
+  },
+  {
+   "t": "GEV",
+   "title": "Is GE Vernova (GEV) Priced At A Premium To Its Cash Flow?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-07T22:06:37Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-gev-priced-premium-220637467.html",
+   "sum": "GE Vernova has delivered a 26.6% share price gain over the past year, which puts fresh attention on a simple question for investors who care about fundamentals. Are buyers today paying a price that its underlying cash flows can reasonably support? A 26.6% move in twelve months puts meaningful expectations into the stock, so the key issue is whether the cash generation behind GE Vernova has kept pace with that repricing. Recent headlines highlight both growth projects, such as small modular..."
+  },
+  {
+   "t": "TSLA",
+   "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
+   "src": "Yahoo Finance",
+   "time": "2026-12-07T21:38:53Z",
+   "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html",
+   "sum": "Tesla's stock suffered its biggest one-day wipeout as SpaceX merger talks fell apart."
+  },
+  {
+   "t": "",
+   "title": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here’s What a $200,000 Position Collected in November",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-07T21:33:31Z",
+   "url": "https://247wallst.com/investing/etf/2026/12/07/a-monthly-paycheck-is-good-qdte-pays-weekly-heres-what-a-200000-position-collected-in-november/",
+   "sum": "One Nasdaq-100 fund sends a check every week, but a single month can bring four paydays or five, and the share price may be sliding underneath them. What does that rhythm mean for retirees who budget around bills?"
+  },
+  {
+   "t": "CRWD",
+   "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-07T21:30:02Z",
+   "url": "https://www.fool.com/investing/2026/12/07/crowdstrike-vs-palantir-which-stock-is-the-better-buy-for-2027/",
+   "sum": "CrowdStrike has surged, and Palantir has stalled, but valuation points to a different winner for 2027."
+  },
+  {
+   "t": "CRWD",
+   "title": "Cybersecurity vs quantum computing: which sector offers better value",
+   "src": "Investing.com",
+   "time": "2026-12-07T21:24:56Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-vs-quantum-computing-sector-212456309.html",
+   "sum": "Investing.com -- Cybersecurity offers better value. Neither sector is cheap, though. Cyber has real earnings and cash flow behind its multiples. Quantum is priced on promise. Fair-value models flag most names here as overvalued, so this is \"less stretched\", not \"bargain\"."
+  },
   {
    "t": "BE",
    "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
@@ -11,12 +91,20 @@
    "sum": "AI power plays Bloom, Quanta and Vertiv made key technical moves while scoring big weekly gains."
   },
   {
-   "t": "SNDK",
-   "title": "Stock Market Today: Dow Falls, Value Shines; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-07T20:44:32Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
-   "sum": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Anthropic CEO Dario Amodei gave a warning."
+   "t": "",
+   "title": "MAIA: Mo Sparks Explains Direxion's Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ",
+   "src": "Bloomberg",
+   "time": "2026-12-07T21:17:11Z",
+   "url": "https://finance.yahoo.com/video/maia-mo-sparks-explains-direxions-211711703.html",
+   "sum": "Mo Sparks, chief product officer at Direxion, joins Scarlet Fu and Eric Balchunas on \"Bloomberg ETF IQ.\" They discuss the Direxion Trillions ETF (ticker: TRLL)."
+  },
+  {
+   "t": "CRWD",
+   "title": "CrowdStrike Holdings (CRWD), What Is Drawing Fresh Attention Now?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-07T21:10:06Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-drawing-fresh-211006185.html",
+   "sum": "CrowdStrike Holdings (CRWD) just deepened its relationship with Amazon Web Services through a multibillion-dollar collaboration focused on AI security, tying together cloud spending, Falcon platform investment, and joint go-to-market efforts. The CrowdStrike Holdings share price has been on a strong run, with a 7 day share price return of 13.63% and a 30 day share price return of 23.24%. The 1 year total shareholder return sits at 107.54% and the 5 year total shareholder return is 438.17%,..."
   },
   {
    "t": "MU",
@@ -43,22 +131,6 @@
    "sum": "The S&P 500 rallied 5.6% during the week ended November 27, following a sharp selloff that had pushed the index into a correction. That reversal renewed the debate over whether lower share prices had created opportunities or simply reflected weaker expectations. Our coverage of hedge fund positioning and analyst expectations examines the competing signals after […]"
   },
   {
-   "t": "MU",
-   "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
-   "src": "Insider Monkey",
-   "time": "2026-12-07T20:13:22Z",
-   "url": "https://finance.yahoo.com/technology/articles/5-most-popular-semiconductor-stocks-201322921.html",
-   "sum": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support demand for processors, storage and faster connections between servers. That upbeat forecast follows a sharp selloff […]"
-  },
-  {
-   "t": "SNDK",
-   "title": "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027",
-   "src": "Motley Fool",
-   "time": "2026-12-07T20:07:02Z",
-   "url": "https://www.fool.com/investing/2026/12/07/the-best-3-ai-chip-stocks-to-buy-with-usd1-000-heading-into-2027/",
-   "sum": "The riskiest of the three is still up around 245% this year, even after losing almost two-thirds of its value since June."
-  },
-  {
    "t": "VRT",
    "title": "What Triggered The Move In Vertiv Stock?",
    "src": "Trefis",
@@ -81,22 +153,6 @@
    "time": "2026-12-07T19:30:09Z",
    "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html",
    "sum": "Quick Read President Donald Trump says Federal Reserve Chair Kevin Warsh called to praise the strength of the U.S. economy, but Trump worries that strong economic data could give the Fed another reason to raise interest rates. With November’s jobs..."
-  },
-  {
-   "t": "MU",
-   "title": "Why Micron Stock Just Dropped",
-   "src": "Motley Fool",
-   "time": "2026-12-07T19:29:22Z",
-   "url": "https://www.fool.com/investing/2026/12/07/why-micron-stock-just-dropped/",
-   "sum": "Wall Street just sounded the alarm on computer memory stocks."
-  },
-  {
-   "t": "SNDK",
-   "title": "It’s Another Ugly Day for Chip and Cloud Computing Stocks",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-07T19:17:57Z",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/it-s-another-ugly-day-for-chip-and-cloud-computing-stocks-krjnfU3g0nMwI9q7FrIz?siteid=yhoof2&yptr=yahoo",
-   "sum": "The “picks-and-shovels” of the AI trade have taken a beating recently, and semiconductors, server manufacturers, and other stocks tied to the AI buildout are leading indexes lower again on Monday."
   },
   {
    "t": "CRWD",
@@ -137,62 +193,6 @@
    "time": "2026-12-07T18:44:42Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-spots-winners-ai-184442406.html",
    "sum": "Growing security concerns could create a multiyear investment boom."
-  },
-  {
-   "t": "TSLA",
-   "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-07T18:37:45Z",
-   "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html",
-   "sum": "The Market Hang Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on stock trading extending to 23 hours a day and whether it's a precursor to AI agent trading. Plus, the panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies, Tesla (TSLA) and SpaceX (SPCX). \n\nToday's Market Hang features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini."
-  },
-  {
-   "t": "",
-   "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-   "src": "Trefis",
-   "time": "2026-12-07T18:28:07Z",
-   "url": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07",
-   "sum": "If you had put $1 million into the SPDR Dow Jones Industrial Average ETF (DIA) five years ago and reinvested every dividend, you would have had about $1.6 million at Friday's close. That's a solid result, but the same money in an S&P 500 fund would have grown about $120,000 more. What you got in return was a gentler ride, because the Dow fund fell less in the bad stretches, including the slide since early October. So whether it's a good buy comes down to which you value more, the bigger gain or"
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-07T18:17:14Z",
-   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181714291.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
-  },
-  {
-   "t": "TSLA",
-   "title": "Is the SpaceX, Tesla merger dead forever?",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-07T18:12:01Z",
-   "url": "https://finance.yahoo.com/video/is-the-spacex-tesla-merger-dead-forever-181201722.html",
-   "sum": "Tesla (TSLA) and SpaceX (SPCX) end merger talks according to securities filings released Monday morning. The Market Hang panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies.\n\n Today's Market Hang is hosted by Founders ETFs Portfolio Manager Michael Monaghan and features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini."
-  },
-  {
-   "t": "CRWD",
-   "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
-   "src": "Barrons.com",
-   "time": "2026-12-07T18:01:00Z",
-   "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo",
-   "sum": "Merger talks between Tesla and SpaceX are called off."
-  },
-  {
-   "t": "CRWD",
-   "title": "CRWD Stock Gets Price Target Hikes As Wall Street Turns Bullish On Shift To Post-Quantum Encryption, Zscaler Integration",
-   "src": "Stocktwits",
-   "time": "2026-12-07T17:25:34Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/crwd-stock-gets-price-target-hikes-as-wall-street-turns-bullish-on-shift-to-post-quantum-encryption-zscaler-integration/cN5W8UHR9MM",
-   "sum": "Mizuho, Wedbush and Piper Sandler raised their share price target on CrowdStrike."
-  },
-  {
-   "t": "GEV",
-   "title": "GE Vernova Stock Rises 20.1% YTD: Right Time to Buy the Stock?",
-   "src": "Zacks",
-   "time": "2026-12-07T17:20:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stock-rises-20-172000494.html",
-   "sum": "GEV's growth prospects gain momentum from stronger turbine pricing, a $9B acquisition plan and expanding grid opportunities despite challenges in its wind business."
   }
  ]
 }
