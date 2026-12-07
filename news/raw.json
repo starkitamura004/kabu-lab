@@ -1,7 +1,31 @@
 {
- "generated": "2026-12-07T20:36:54+00:00",
+ "generated": "2026-12-07T21:29:56+00:00",
  "asof": "2026-12-07",
  "items": [
+  {
+   "t": "BE",
+   "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-07T21:18:46Z",
+   "url": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
+   "sum": "AI power plays Bloom, Quanta and Vertiv made key technical moves while scoring big weekly gains."
+  },
+  {
+   "t": "SNDK",
+   "title": "Stock Market Today: Dow Falls, Value Shines; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-07T20:44:32Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
+   "sum": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Anthropic CEO Dario Amodei gave a warning."
+  },
+  {
+   "t": "MU",
+   "title": "This AI dip is a buying opportunity: 5 stocks to own",
+   "src": " TheStreet",
+   "time": "2026-12-07T20:25:45Z",
+   "url": "https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own",
+   "sum": "The recent pullback in AI stocks is a healthy reset and a buying opportunity for long-term investors heading into 2027. Annandale Capital founder George Seay breaks down his strategy for buying dips and why he is buying Nvidia (NVDA), Micron (MU), Alphabet (GOOGL), and Netflix (NFLX) for a 2-to-3-year hold."
+  },
   {
    "t": "SNDK",
    "title": "SanDisk (SNDK) Gains From Data Center Demand as Consumer Sales Weaken",
@@ -27,14 +51,6 @@
    "sum": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support demand for processors, storage and faster connections between servers. That upbeat forecast follows a sharp selloff […]"
   },
   {
-   "t": "DELL",
-   "title": "Hewlett Packard Enterprise Unveils AI Expansion, Led by $1.2 Billion Vultr Order",
-   "src": "MarketBeat",
-   "time": "2026-12-07T20:12:17Z",
-   "url": "https://www.marketbeat.com/instant-alerts/event-hewlett-packard-enterprise-unveils-ai-expansion-led-by-12-billion-vultr-order-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "sum": "Hewlett Packard Enterprise (NYSE:HPE) unveiled an expanded lineup of artificial intelligence infrastructure, networking and security products at its HPE Discover event in Barcelona, highlighting a $1.2 billion order from cloud infrastructure provider Vultr for AMD Helios systems. HPE said Vultr is"
-  },
-  {
    "t": "SNDK",
    "title": "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027",
    "src": "Motley Fool",
@@ -51,20 +67,28 @@
    "sum": "Vertiv stock fell 6.8% on Friday, December 4. The broad market had a milder day, with the S&P 500 down 1.5%. The company itself put out no earnings report or SEC filing around the move. Instead, Friday was a bad day for AI stocks. U.S. stocks fell sharply after OpenAI, the maker of ChatGPT, warned about its revenue growth and Nvidia's chief executive gave Senate testimony that failed to settle doubts about the AI boom. If you hold Vertiv, the question is whether a day like this says anything abo"
   },
   {
+   "t": "GEV",
+   "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom.",
+   "src": "Barrons.com",
+   "time": "2026-12-07T19:48:00Z",
+   "url": "https://www.barrons.com/articles/ge-vernova-stock-downgrade-rating-ai-f074032e?siteid=yhoof2&yptr=yahoo",
+   "sum": "Analysts question where the power equipment maker is in its business cycle."
+  },
+  {
+   "t": "",
+   "title": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?",
+   "src": "Benzinga",
+   "time": "2026-12-07T19:30:09Z",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html",
+   "sum": "Quick Read President Donald Trump says Federal Reserve Chair Kevin Warsh called to praise the strength of the U.S. economy, but Trump worries that strong economic data could give the Fed another reason to raise interest rates. With November’s jobs..."
+  },
+  {
    "t": "MU",
    "title": "Why Micron Stock Just Dropped",
    "src": "Motley Fool",
    "time": "2026-12-07T19:29:22Z",
    "url": "https://www.fool.com/investing/2026/12/07/why-micron-stock-just-dropped/",
    "sum": "Wall Street just sounded the alarm on computer memory stocks."
-  },
-  {
-   "t": "MU",
-   "title": "Wall Street Analyst Makes Stunning U-Turn on Micron Stock",
-   "src": "GuruFocus.com",
-   "time": "2026-12-07T19:20:15Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-makes-stunning-192015734.html",
-   "sum": "The memory chip giant's biggest advantage could soon disappear."
   },
   {
    "t": "SNDK",
@@ -81,22 +105,6 @@
    "time": "2026-12-07T19:16:15Z",
    "url": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades?ref=yahoofinance&tlnk=yf-261207-mgpjp543",
    "sum": "Key TakeawaysZscaler fell 7% today alongside CrowdStrike, which agreed on Nov. 23 to buy it for 1."
-  },
-  {
-   "t": "SNDK",
-   "title": "Why Sandisk Stock Just Dropped",
-   "src": "Motley Fool",
-   "time": "2026-12-07T19:14:16Z",
-   "url": "https://www.fool.com/investing/2026/12/07/why-sandisk-stock-just-dropped/",
-   "sum": "Wall Street just sounded the alarm on computer memory stocks."
-  },
-  {
-   "t": "GEV",
-   "title": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-07T19:12:55Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
-   "sum": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Value stocks ran farther ahead of growth plays."
   },
   {
    "t": "TSLA",
@@ -131,12 +139,12 @@
    "sum": "Growing security concerns could create a multiyear investment boom."
   },
   {
-   "t": "DELL",
-   "title": "Cerebras Sinks 6%, Nvidia Down 6% as AI Chip Selloff Deepens Ahead of Fed",
-   "src": "TIKR",
-   "time": "2026-12-07T18:39:24Z",
-   "url": "https://www.tikr.com/blog/cerebras-sinks-6-nvidia-down-6-as-ai-chip-selloff-deepens-ahead-of-fed?ref=yahoofinance&tlnk=yf-261207-pq3xfj92",
-   "sum": "Key TakeawaysCerebras fell 6% today as an AI chip selloff led by Nvidia and Dell deepened ahead of this week’s Fed meeting. Nvidia’s late quarterly filing is a governance problem that doesn’t touch its Dec."
+   "t": "TSLA",
+   "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-07T18:37:45Z",
+   "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html",
+   "sum": "The Market Hang Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on stock trading extending to 23 hours a day and whether it's a precursor to AI agent trading. Plus, the panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies, Tesla (TSLA) and SpaceX (SPCX). \n\nToday's Market Hang features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini."
   },
   {
    "t": "",
@@ -161,14 +169,6 @@
    "time": "2026-12-07T18:12:01Z",
    "url": "https://finance.yahoo.com/video/is-the-spacex-tesla-merger-dead-forever-181201722.html",
    "sum": "Tesla (TSLA) and SpaceX (SPCX) end merger talks according to securities filings released Monday morning. The Market Hang panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies.\n\n Today's Market Hang is hosted by Founders ETFs Portfolio Manager Michael Monaghan and features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini."
-  },
-  {
-   "t": "GEV",
-   "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom.",
-   "src": "Barrons.com",
-   "time": "2026-12-07T18:02:00Z",
-   "url": "https://www.barrons.com/articles/ge-vernova-stock-downgrade-rating-ai-f074032e?siteid=yhoof2&yptr=yahoo",
-   "sum": "Analysts question where the power equipment maker is in its business cycle."
   },
   {
    "t": "CRWD",
