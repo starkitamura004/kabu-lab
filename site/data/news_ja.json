@@ -1,143 +1,172 @@
 {
- "generated": "2026-12-07T22:41:11Z",
- "basis": "2026-12-07T21:29:56+00:00",
+ "generated": "2026-12-08T22:41:17+00:00",
+ "basis": "2026-12-08T21:19:42+00:00",
  "digest": [
-  "ダウが下落し、バリュー株は堅調。テスラとスペースXの合併協議が打ち切りに。",
-  "半導体やクラウドなどAI関連株がまた売られ、マイクロンやGEベルノバも下落。",
-  "クラウドストライクは8%安。トランプ氏は好調な景気が利上げを招くと懸念。"
+  "テック株高が指数を押し上げる一方、S&P500の上昇銘柄は半数未満。",
+  "FRBの金利決定を前に、テスラは下落が続きナスダックも伸び悩み。",
+  "IBMは量子耐性暗号への期待で6%高、AppLovinは強気評価と空売り報告で乱高下。"
  ],
  "items": [
   {
    "t": "",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-07T20:44:32Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
-   "title": "ダウが下落、バリュー株は堅調。アンソロピックのCEOが警告",
+   "src": "Barrons.com",
+   "time": "2026-12-08T19:44:01Z",
+   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo",
+   "title": "テック株の上昇が相場全体を押し上げ",
    "lines": [
-    "月曜はダウが下落し、バリュー株が強さを見せた。",
-    "テスラとスペースXの合併協議の打ち切りが下げのきっかけに。",
-    "アンソロピックのダリオ・アモデイCEOが警告を発した。"
+    "S&P500で上昇している銘柄は半数に届かない。",
+    "それでも指数はテック株の上昇でしっかり上げている。"
    ]
   },
   {
    "t": "",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-07T19:17:57Z",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/it-s-another-ugly-day-for-chip-and-cloud-computing-stocks-krjnfU3g0nMwI9q7FrIz?siteid=yhoof2&yptr=yahoo",
-   "title": "半導体・クラウド株がまた大きく下落",
+   "src": "Zacks",
+   "time": "2026-12-08T18:28:00Z",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
+   "title": "水曜はFRBの政策とエヌビディア10-Qが重なる日",
    "lines": [
-    "半導体やサーバーなど、AIの設備づくりに関わる銘柄が最近大きく売られている。",
-    "月曜もこれらが株価指数の下げを主導した。"
+    "Zacksは見出しで「FRBの利上げ」「AI生産性ブーム」「エヌビディアの10-Q」を挙げる。",
+    "金融政策と個別株の材料が重なり、2027年の相場の流れを決めうるとの見方。"
    ]
   },
   {
    "t": "TSLA",
-   "src": "Yahoo Finance",
-   "time": "2026-12-07T19:10:42Z",
-   "url": "https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html",
-   "title": "テスラとスペースXの合併協議が打ち切り",
-   "lines": [
-    "テスラはスペースXとの合併協議を終えたと発表した。",
-    "評価額などの条件で合意できなかったことが理由。",
-    "将来の合併の可能性が残るかは専門家の間でも議論に。"
-   ]
-  },
-  {
-   "t": "GEV",
-   "src": "GuruFocus.com",
-   "time": "2026-12-07T19:05:30Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stocks-fall-6-190530002.html",
-   "title": "GEベルノバ6.96%安、JPモルガンが格下げ",
-   "lines": [
-    "JPモルガンが投資判断を「中立」に下げ、目標株価を950ドルに引き下げた。",
-    "AI投資の大手が支出のピークを示しているとの見方。",
-    "バロンズも、アナリストが事業サイクルの位置を疑問視と報じた。"
-   ]
-  },
-  {
-   "t": "MU",
    "src": "Motley Fool",
-   "time": "2026-12-07T19:29:22Z",
-   "url": "https://www.fool.com/investing/2026/12/07/why-micron-stock-just-dropped/",
-   "title": "マイクロン株が下落、メモリー株に警戒の声",
+   "time": "2026-12-08T17:30:12Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
+   "title": "テスラが10%急落の流れ続く、FRB決定前でナスダック伸び悩み",
    "lines": [
-    "ウォール街がメモリー関連株に警鐘を鳴らし、マイクロン株が下落した。"
+    "テスラは火曜も大きな売りが続いた。",
+    "注目のFRBの金利決定を前に、市場は勢いを取り戻せずにいる。"
    ]
   },
   {
-   "t": "CRWD",
+   "t": "IBM",
    "src": "TIKR",
-   "time": "2026-12-07T19:16:15Z",
-   "url": "https://www.tikr.com/blog/zscaler-sinks-7-as-crowdstrike-slides-8-and-the-cybersecurity-rally-fades?ref=yahoofinance&tlnk=yf-261207-mgpjp543",
-   "title": "クラウドストライク8%安、ゼットスケーラーも7%安",
+   "time": "2026-12-08T19:50:42Z",
+   "url": "https://www.tikr.com/blog/ibm-soars-6-on-encryption-overhaul-the-first-call-enterprises-will-make-is-to-ibm-per-analyst?ref=yahoofinance&tlnk=yf-261208-79prmc69",
+   "title": "IBMが6%高、量子時代の暗号対策で「最初に頼られる会社」との声",
    "lines": [
-    "サイバーセキュリティ株の上昇が一服した。",
-    "クラウドストライクは11月23日にゼットスケーラーの買収で合意している。"
+    "米政府が進める量子耐性暗号の流れで、IBMが有利な立場にあるとアナリストが評価。",
+    "一方でバンク・オブ・アメリカは利益成長の鈍化を予想。株価はいつもより割高な水準との指摘。"
    ]
   },
   {
-   "t": "CRWD",
-   "src": "Stocktwits",
-   "time": "2026-12-07T17:25:34Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/crwd-stock-gets-price-target-hikes-as-wall-street-turns-bullish-on-shift-to-post-quantum-encryption-zscaler-integration/cN5W8UHR9MM",
-   "title": "クラウドストライク、複数社が目標株価を引き上げ",
+   "t": "APP",
+   "src": "TIKR",
+   "time": "2026-12-08T20:08:26Z",
+   "url": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity?ref=yahoofinance&tlnk=yf-261208-c7fpwp95",
+   "title": "AppLovinが10%高、Stifelが目標株価550ドルでトップピックに",
    "lines": [
-    "みずほ、ウェドブッシュ、パイパー・サンドラーが目標株価を引き上げた。",
-    "量子コンピューター時代の暗号への移行や、ゼットスケーラー統合を評価。"
+    "Stifelが買い評価・目標株価550ドルで調査を開始し、メタと並ぶ注目株に選んだ。",
+    "CEOのアダム・フォロギ氏は、広告モデルの刷新が毎回成長につながってきたと説明。次の刷新は2027年の優先課題。"
+   ]
+  },
+  {
+   "t": "APP",
+   "src": "Investing.com",
+   "time": "2026-12-08T19:07:39Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-shares-volatile-culper-research-190739927.html",
+   "title": "AppLovinに空売り報告、株価は一時5%下落",
+   "lines": [
+    "空売り投資家のCulper Researchが売りポジションを公表し、Eコマース成長の質に疑問を示した。",
+    "Culperは、実体のない店や詐欺的なストアが最近の顧客増を生んだと主張。株価は当日高値から一時5%下げた。"
+   ]
+  },
+  {
+   "t": "AZO",
+   "src": "Investing.com",
+   "time": "2026-12-08T20:00:25Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-earnings-analysis-questions-answered-200025959.html",
+   "title": "オートゾーン、決算は予想超えでも株価は5%安",
+   "lines": [
+    "2027年度第1四半期は予想を上回ったが、株価は3,068.26ドル（-5.21%）に下落（12月8日14:21時点）。",
+    "投資家はコストや利益率、今後の見通しに注目しているとの見方。"
+   ]
+  },
+  {
+   "t": "AZO",
+   "src": "MarketBeat",
+   "time": "2026-12-08T18:13:11Z",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-autozone-q1-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "title": "オートゾーン、売上7.2%増の50億ドル　業務用と海外が好調",
+   "lines": [
+    "業務用の自動車部品と海外の売上が伸び、DIY客の来店減を補った。",
+    "売上の伸びは前の四半期の5.6%から7.2%に加速。"
+   ]
+  },
+  {
+   "t": "AZO",
+   "src": "GuruFocus.com",
+   "time": "2026-12-08T17:20:22Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-inc-azo-q1-2027-172022284.html",
+   "title": "オートゾーン決算説明会、LIFO費用や11月の弱い出だしが重荷",
+   "lines": [
+    "売上は幅広く伸び、海外や業務用の既存店売上も強かった。",
+    "一方でLIFO関連の費用、販管費の重さ、11月の弱いスタートが足を引っ張った。"
+   ]
+  },
+  {
+   "t": "CMCSA",
+   "src": "Barrons.com",
+   "time": "2026-12-08T20:39:00Z",
+   "url": "https://www.barrons.com/articles/cable-vs-fiber-charter-comcast-att-tmobile-ubs-conference-dd170ef8?siteid=yhoof2&yptr=yahoo",
+   "title": "ケーブル対光回線：チャーターとコムキャストに再び注目",
+   "lines": [
+    "チャーター・コミュニケーションズがS&P500の上昇率トップ。",
+    "AT&Tは光回線の重要指標で期待外れの更新を出して下落。"
+   ]
+  },
+  {
+   "t": "CMCSA",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-08T18:17:32Z",
+   "url": "https://247wallst.com/investing/2026/12/08/comcast-pays-a-higher-dividend-yield-but-t-mobile-just-raised-its-payout-15/",
+   "title": "配当はコムキャストが高利回り、T-モバイルは15%増配",
+   "lines": [
+    "T-モバイルが配当を15%引き上げた。コムキャストは利回りが高い。",
+    "据え置きの配当、会社分割、競争の激化が選択を難しくしているとの見方。"
+   ]
+  },
+  {
+   "t": "DDOG",
+   "src": "Motley Fool",
+   "time": "2026-12-08T20:19:59Z",
+   "url": "https://www.fool.com/investing/2026/12/08/why-datadog-stock-rallied-on-tuesday/",
+   "title": "データドッグ株が上昇、同業の決算が追い風",
+   "lines": [
+    "同業他社の決算ニュースを受けて、監視・セキュリティ基盤のデータドッグが上昇した。"
+   ]
+  },
+  {
+   "t": "FTNT",
+   "src": "Motley Fool",
+   "time": "2026-12-08T18:34:55Z",
+   "url": "https://www.fool.com/investing/2026/12/08/why-fortinet-stock-rallied-on-tuesday/",
+   "title": "フォーティネット株が上昇、ウォール街は慎重ながら楽観",
+   "lines": [
+    "サイバーセキュリティ大手のフォーティネットに、ウォール街は慎重ながらも楽観的との見方。"
    ]
   },
   {
    "t": "",
-   "src": "Benzinga",
-   "time": "2026-12-07T19:30:09Z",
-   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html",
-   "title": "トランプ氏、好調な景気で利上げを懸念",
+   "src": "Motley Fool",
+   "time": "2026-12-08T20:05:01Z",
+   "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/",
+   "title": "米株が23時間取引の時代へ",
    "lines": [
-    "トランプ大統領は、ウォーシュFRB議長が米経済の強さをほめたと述べた。",
-    "一方で強い経済データが利上げの理由になることを心配している。"
-   ]
-  },
-  {
-   "t": "VRT",
-   "src": "Trefis",
-   "time": "2026-12-07T19:52:29Z",
-   "url": "https://www.trefis.com/stock/vrt/articles/631850/what-triggered-the-move-in-vertiv-stock/2026-12-07",
-   "title": "バーティブ株、12月4日に6.8%下落した理由",
-   "lines": [
-    "S&P500が1.5%安のなか、バーティブは6.8%下落。会社側の発表は無かった。",
-    "OpenAIの売上成長への警告などで、AI株全体が売られた日だった。"
-   ]
-  },
-  {
-   "t": "BE",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-07T21:18:46Z",
-   "url": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
-   "title": "ブルーム、クアンタ、バーティブはAIの電力関連",
-   "lines": [
-    "AIの電力関連銘柄であるこの3社は、週間で大きく上昇していた。"
-   ]
-  },
-  {
-   "t": "GEV",
-   "src": "Zacks",
-   "time": "2026-12-07T17:20:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-stock-rises-20-172000494.html",
-   "title": "GEベルノバは年初来20.1%高、成長材料は",
-   "lines": [
-    "タービン価格の上昇、90億ドルの買収計画、送電網の機会が追い風との見方（Zacks）。",
-    "一方で風力事業には課題がある。"
+    "ナスダックとNYSEアーカで、週5日・1日23時間の取引が始まった。"
    ]
   },
   {
    "t": "",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-07T18:37:45Z",
-   "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html",
-   "title": "株の取引が1日23時間に広がる動き",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-08T20:17:12Z",
+   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/is-the-market-overestimating-bitcoins-quantum-risk-claude-ai-answers-anthony-pompliano/",
+   "title": "ビットコインの量子リスクは過大評価か",
    "lines": [
-    "株式取引を1日23時間に広げる動きについて、専門家が議論した。",
-    "AIエージェントによる取引の前ぶれになるかも話題に。"
+    "ビットコインは高値から60%超下落。AIによる暗号解読の噂が市場を揺らしている。",
+    "アンソニー・ポンプリアーノ氏は、パニックは実態より行き過ぎだと指摘。"
    ]
   }
  ]
