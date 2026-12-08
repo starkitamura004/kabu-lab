@@ -33,3 +33,24 @@ S&P500・NASDAQ100（約520銘柄）＋追加した銘柄のヒートマップ�
 - データは yfinance（Yahoo Finance の非公式な取得方法）経由です。取得に失敗する日や、数字が欠ける銘柄があります。
 - 部門別の売上は無料データでは取れないため、実データでは表示されません。
 - 機械的な集計で、投資助言ではありません。
+
+## マクロ環境のカード（Global Macro Terminal との連携）
+
+市場タブの一番上と銘柄分析に出る「マクロ環境」は `site/data/macro.json` を表示しています。
+Global Macro Terminal（Claudeのアーティファクト）でデータを更新したときに、そのチャットのClaudeがこのファイルを書き換えて push します。
+
+```json
+{
+ "asof": "判定した日 YYYY-MM-DD",
+ "url": "Global Macro Terminal のURL",
+ "lv": "red（守り）| amber（注意）| calm（平穏）",
+ "stance": "今週の方針（短く）",
+ "stanceWhy": "方針の理由",
+ "fear": "恐怖指標のまとめ",
+ "mid": "中期の底の判定",
+ "long": "長期の底の判定",
+ "event": "次の山場（イベント）",
+ "act": "行動の目安"
+}
+```
+3日より古いと、画面に「○日前の判定」と出ます。

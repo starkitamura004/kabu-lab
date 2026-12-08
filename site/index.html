@@ -79,6 +79,11 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom);z-index:5}
 nav.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:58px;font-size:12px;color:var(--mute);text-decoration:none;font-weight:600;gap:3px}
 nav.tabs a.on{color:var(--acc)}nav.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+.macro{display:block;text-decoration:none;color:var(--ink);border-left:5px solid var(--dn)}.macro.amber{border-left-color:var(--s3)}.macro.calm{border-left-color:var(--up)}
+.macro .mh{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline;font-size:12px;color:var(--mute);font-weight:600}
+.macro .ms{font:600 19px "Space Grotesk",Inter,"Hiragino Sans",sans-serif;margin:4px 0 2px}.macro .ms span{font-size:12px;color:#fff;background:var(--dn);border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px}.macro.amber .ms span{background:var(--s3)}.macro.calm .ms span{background:var(--up)}
+.macro ul{list-style:none;margin:4px 0 0;padding:0;font-size:14px}.macro li{padding:2px 0}.macro .act{font-weight:600;margin-top:6px;font-size:15px}.macro .old{color:var(--dn);font-size:12.5px;margin-top:6px}.macro .go{color:var(--acc);font-size:13px;font-weight:600;margin-top:6px}
+.mline{display:flex;gap:8px;align-items:center;font-size:13.5px;margin:-4px 0 10px;padding:8px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.mline b{flex:none;font-size:12px;color:#fff;background:var(--dn);border-radius:6px;padding:2px 8px}.mline.amber b{background:var(--s3)}.mline.calm b{background:var(--up)}
 ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 .view.on{animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(6px)}}
 @media(prefers-reduced-motion:reduce){.view.on{animation:none}}
@@ -91,6 +96,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 <section class="view" id="v-market">
   <h1 id="mTitle">市場の全体像</h1>
   <p class="lead" id="mLead"></p>
+  <a class="card macro" id="macroCard" target="_blank" rel="noopener" hidden></a>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0">主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="1">1日</button><button data-n="21">1か月</button><button data-n="63" class="on">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0" id="hmTitle">ヒートマップ</h2>
     <div style="display:flex;gap:6px;flex-wrap:wrap"><div class="seg" id="hmIx"><button data-x="s" class="on">S&amp;P500</button><button data-x="n">NASDAQ100</button></div><div class="seg" id="hmMode"><button data-m="d" class="on">前日比</button><button data-m="m">1か月</button><button data-m="a">50日線比</button></div></div></div>
@@ -119,6 +125,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 
 <section class="view" id="v-stock">
   <form class="pick" id="find" autocomplete="off"><input id="q" type="search" list="tks" placeholder="ティッカーか会社名（例：NVDA、Apple）" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="銘柄を検索"><datalist id="tks"></datalist><button class="btn" type="submit">表示</button></form>
+  <a class="mline" id="macroLine" target="_blank" rel="noopener" hidden></a>
   <div class="card" id="sHead"></div>
   <div class="seg" id="sub"><button data-s="chart" class="on">チャート</button><button data-s="judge">判定</button><button data-s="fund">業績</button><button data-s="val">割安度</button><button data-s="ai">AI</button></div>
   <div class="sub" id="s-chart"><div class="card">
@@ -396,6 +403,14 @@ function fundCard(o){const f=fundScore(o);
     <li>キャッシュ：直近12か月のフリーCFが黒字か、売上に対する割合、前年より増えたか</li><li>アナリスト：目標株価の平均までの上昇余地と、評価の平均</li></ul></details>
    ${f.partial?'<p class="note">データの無い項目は除いて、100点満点に換算しています。</p>':''}<p class="note">機械的な集計で、売買の推奨ではありません。</p></div>`}
 
+/* ---------- マクロ環境（Global Macro Terminal の要点） ---------- */
+function renderMacro(m){const card=$('#macroCard'),line=$('#macroLine');const S_=k=>typeof m[k]==='string'?m[k]:'';
+  if(!m||!/^\d{4}-\d{2}-\d{2}$/.test(S_('asof'))||!S_('stance')){card.hidden=line.hidden=true;return}
+  const url=/^https:\/\//.test(S_('url'))?m.url:'https://claude.ai/artifact/LqjoUFHw8NE2wV4AHUGVax',lv=['amber','calm'].includes(m.lv)?m.lv:'red';
+  const age=Math.floor((Date.now()-Date.parse(m.asof+'T12:00:00Z'))/864e5),md_=m.asof.slice(5).replace('-','/');
+  for(const el of [card,line]){el.href=url;el.classList.remove('amber','calm');if(lv!=='red')el.classList.add(lv);el.hidden=false}
+  card.innerHTML=`<div class="mh"><span>マクロ環境（Global Macro Terminal）</span><span>${md_}時点</span></div><p class="ms"><span>今週の方針</span>${esc(m.stance)}</p><ul>${['stanceWhy','fear','mid','long','event'].filter(S_).map(k=>`<li>${esc(m[k])}</li>`).join('')}</ul>${S_('act')?`<p class="act">→ ${esc(m.act)}</p>`:''}${age>3?`<p class="old">${age}日前の判定。最新はGlobal Macro Terminalで「データを更新して」と頼んでね</p>`:''}<p class="go">マクロの詳細を開く ↗</p>`;
+  line.innerHTML=`<b>${esc(m.stance)}</b><span>${md_}時点のマクロ環境。${esc(S_('act'))}${age>3?`（${age}日前）`:''}</span>`}
 /* ---------- 朝レポ ---------- */
 const RULES=[['+2','上昇トレンド（終値と50日線が200日線より上）'],['+3','押し目候補（上昇中に20日線を割り50日線付近）'],['+3','トレンドライン上抜け（高値を結んだ線を5日以内に終値で突破）'],['+2','MACDゴールデンクロス（3日以内）'],['+1','200日線タッチ（±3%）'],['+1','RSIが40〜65'],['−1','RSI 70超／決算7日以内／IVが実績の1.5倍超'],['−2','下降トレンド']];
 const RANK=()=>[...S].sort((a,b)=>b.score-a.score||b.chg-a.chg);
@@ -677,6 +692,7 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
       F:{fwd:lf.fwd,psrNow:lf.psr,revTTM:lf.rev,g:lf.g,perT:lf.pe}}});
   if(S.length<20)throw new Error('few');S.forEach(o=>analyze(o));IXS=(j.indices||[]).filter(x=>Array.isArray(x.c)&&x.c.length>21&&x.c.every(v=>typeof v==='number'));NEWS=Array.isArray(j.news)?j.news:[];LIVE=true}
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
+  try{const r=await fetch('data/macro.json',{cache:'no-cache'});renderMacro(r.ok?await r.json():null)}catch(e){renderMacro(null)}
   try{const r=await fetch('data/news_ja.json',{cache:'no-cache'});if(r.ok)NJA=await r.json()}catch(e){NJA=null}
   try{const r=await fetch('data/market.json',{cache:'no-cache'});if(r.ok)buildLive(await r.json())}catch(e){LIVE=false}
   if(!LIVE){buildDemo();IXS=demoIdx();NEWS=[]}
