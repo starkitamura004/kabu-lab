@@ -1,198 +1,198 @@
 {
- "generated": "2026-12-08T11:21:53+00:00",
- "asof": "2026-12-07",
+ "generated": "2026-12-08T21:19:42+00:00",
+ "asof": "2026-12-08",
  "items": [
   {
-   "t": "MU",
-   "title": "One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
-   "src": "Yahoo Finance",
-   "time": "2026-12-08T11:03:29Z",
-   "url": "https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html",
-   "sum": "Micron is losing Wall Street support."
+   "t": "CMCSA",
+   "title": "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street",
+   "src": "Barrons.com",
+   "time": "2026-12-08T20:39:00Z",
+   "url": "https://www.barrons.com/articles/cable-vs-fiber-charter-comcast-att-tmobile-ubs-conference-dd170ef8?siteid=yhoof2&yptr=yahoo",
+   "sum": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500."
   },
   {
-   "t": "CRWD",
-   "title": "Quantum computing defense may be kicking off a multi-year spending boom",
-   "src": "Yahoo Finance",
-   "time": "2026-12-08T11:00:00Z",
-   "url": "https://finance.yahoo.com/technology/article/quantum-computing-defense-may-be-kicking-off-a-multi-year-spending-boom-110000781.html",
-   "sum": "Cybersecurity companies have a bolstered bull case to sell to investors."
-  },
-  {
-   "t": "TSLA",
-   "title": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk",
+   "t": "APP",
+   "title": "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
    "src": "TIKR",
-   "time": "2026-12-08T10:35:16Z",
-   "url": "https://www.tikr.com/blog/anthropic-will-pay-spacex-as-much-as-3-1-billion-a-month-that-makes-it-spacexs-biggest-ai-risk?ref=yahoofinance&tlnk=yf-261208-cvffw96r",
-   "sum": "Key TakeawaysAnthropic expects to pay SpaceX about $3. 1 billion a month for compute from December, according to its S-1."
+   "time": "2026-12-08T20:33:37Z",
+   "url": "https://www.tikr.com/blog/stifels-550-target-says-applovins-selloff-went-too-far-a-short-seller-disagrees?ref=yahoofinance&tlnk=yf-261208-942jvjp9",
+   "sum": "Key TakeawaysStifel initiated coverage of AppLovin with a Buy rating and a $550 price target on Tuesday, naming it a top internet pick alongside Meta Platforms. Hours later, short seller Culper Research said shell and scam storefronts drove AppLovin’s recent surge in e-commerce customers."
   },
   {
-   "t": "TSLA",
-   "title": "Stocks to Watch: Nvidia, SpaceX, Toll Brothers",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-08T10:35:01Z",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/stocks-to-watch-nvidia-spacex-toll-brothers-Uiz6iFvXkGxuY8QCZwAy?siteid=yhoof2&yptr=yahoo",
-   "sum": "↗️ Nvidia (NVDA): Market watchers are poring over the transcript of General Counsel Tim Teter's testimony before Congress while awaiting a delayed quarterly filing."
-  },
-  {
-   "t": "CRWD",
-   "title": "Buckle Up: Wall Street's Blockbuster Stock Split of 2027 Is Right Around the Corner!",
+   "t": "DDOG",
+   "title": "Why Datadog Stock Rallied on Tuesday",
    "src": "Motley Fool",
-   "time": "2026-12-08T10:26:01Z",
-   "url": "https://www.fool.com/investing/2026/12/08/buckle-up-wall-street-blockbuster-stock-split-of-2027-is-right-around-the-corner/",
-   "sum": "A brand-name business that’s skyrocketed more than 1,500% since its debut is set for its first-ever stock split."
+   "time": "2026-12-08T20:19:59Z",
+   "url": "https://www.fool.com/investing/2026/12/08/why-datadog-stock-rallied-on-tuesday/",
+   "sum": "News about a peer's results sent the platform monitoring and security stock higher."
   },
   {
-   "t": "MU",
-   "title": "The Stock Market Is Doing Something Witnessed Only 2 Times in 155 Years -- and History Is Very Clear About What May Happen in 2027.",
+   "t": "IBM",
+   "title": "Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-08T20:17:12Z",
+   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/is-the-market-overestimating-bitcoins-quantum-risk-claude-ai-answers-anthony-pompliano/",
+   "sum": "Bitcoin has shed more than 60% from its peak while rumors of an AI cryptography breakthrough rattle traders. Anthony Pompliano says the panic outruns reality, so we asked Claude to test his case against the qubit math, exposed coins, and ETF flows."
+  },
+  {
+   "t": "AZO",
+   "title": "AutoZone's Impressive Earnings Growth Comes With a Catch",
+   "src": "GuruFocus.com",
+   "time": "2026-12-08T20:09:59Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/autozones-impressive-earnings-growth-comes-200959748.html",
+   "sum": "Strong financial results conceal an important detail for investors."
+  },
+  {
+   "t": "APP",
+   "title": "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: “A New Period of Prosperity”",
+   "src": "TIKR",
+   "time": "2026-12-08T20:08:26Z",
+   "url": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity?ref=yahoofinance&tlnk=yf-261208-c7fpwp95",
+   "sum": "Key TakeawaysAppLovin shares jumped 10% after Stifel initiated coverage at Buy with a $550 target, naming it a top pick alongside Meta Platforms. CEO Adam Foroughi says each ad-model overhaul has set off a growth spurt, and the next is a 2027 priority."
+  },
+  {
+   "t": "",
+   "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
    "src": "Motley Fool",
-   "time": "2026-12-08T10:22:02Z",
-   "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-is-doing-something-witnessed-only-2-times-in-155-years-and-history-is-very-clear-about-what-may-happen-in-2027/",
-   "sum": "AI stocks have determined the market’s direction over the past few years."
+   "time": "2026-12-08T20:05:01Z",
+   "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/",
+   "sum": "It's here: 23-hour trading, five days per week, has arrived for Nasdaq and NYSE Arca."
   },
   {
-   "t": "TSLA",
-   "title": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
-   "src": "Yahoo Finance",
-   "time": "2026-12-08T10:07:41Z",
-   "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html",
-   "sum": "Tesla shares are still under pressure following a failed SpaceX merger."
+   "t": "AZO",
+   "title": "AutoZone earnings analysis: questions answered and next catalysts",
+   "src": "Investing.com",
+   "time": "2026-12-08T20:00:25Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-earnings-analysis-questions-answered-200025959.html",
+   "sum": "Investing.com -- AutoZone Inc (AZO) beat on fiscal Q1 2027 and the stock still fell. Shares were at $3,068.26 (-5.21%) as of Dec 8, 2:21 PM EST. They had opened near $3,352 and the 52-week range is $2,730.65–$3,887.03. The beat didn’t help because investors are focused on costs, margins and what the company will say going forward."
   },
   {
-   "t": "TSLA",
-   "title": "Stocks bounce as tech selloff eases ahead of key central bank decisions",
-   "src": "Reuters",
-   "time": "2026-12-08T09:38:51Z",
-   "url": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html",
-   "sum": "By Niket Nishant and Rocky Swift Dec 8 (Reuters) - Stocks in Europe and the US rebounded on Tuesday as a selloff in tech shares paused while investors prepared for a packed slate of central bank"
+   "t": "IBM",
+   "title": "A 65-Year-Old Who Bought 1,000 IBM Shares at $102 Five Years Ago Just Watched It Rise 6% in a Day. Here’s How Much His Gain Has Grown",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-08T19:56:33Z",
+   "url": "https://247wallst.com/investing/2026/12/08/a-65-year-old-who-bought-1000-ibm-shares-at-102-five-years-ago-just-watched-it-rise-6-in-a-day-heres-how-much-his-gain-has-grown/",
+   "sum": "A quiet retiree's patience with Big Blue is paying off just as quantum-era encryption fears hit boardrooms. But a rally this big brings a hidden risk that could matter more than the profit itself."
   },
   {
-   "t": "MU",
-   "title": "Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring",
-   "src": "Stocktwits",
-   "time": "2026-12-08T09:18:49Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/micron-should-buy-back-entire-company-investor-says-traders-eye-fresh-repurchases-with-chips-act-restrictions-expiring/cN50k2SR9u6",
-   "sum": "Micron’s revenue rose 380% year-over-year to $54.2 billion last quarter, while free cash flow doubled quarter-over-quarter to $32.9 billion."
+   "t": "IBM",
+   "title": "IBM Soars 6% on Encryption Overhaul: “The First Call Enterprises Will Make Is to IBM” per Analyst",
+   "src": "TIKR",
+   "time": "2026-12-08T19:50:42Z",
+   "url": "https://www.tikr.com/blog/ibm-soars-6-on-encryption-overhaul-the-first-call-enterprises-will-make-is-to-ibm-per-analyst?ref=yahoofinance&tlnk=yf-261208-79prmc69",
+   "sum": "Key TakeawaysIBM shares jumped 6% as analysts put it in the sweet spot of Washington’s push for quantum-safe encryption. IBM looks like the natural first call, but Bank of America sees its earnings growth slowing, and the stock trades above its usual multiple."
   },
   {
-   "t": "MU",
-   "title": "Top 3 Growth Stocks With Revenue Growth Up To 59%",
-   "src": "Simply Wall St.",
-   "time": "2026-12-08T09:10:28Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-revenue-091028151.html",
-   "sum": "Government bond yields have climbed across major economies in 2026, which has pushed up borrowing costs and forced many highly indebted businesses to rethink expansion plans. That kind of pressure can make financially healthier, faster growing companies look more attractive. This article breaks down three stocks from a curated pool of firms where analysts expect strong earnings growth and balance sheets that can better handle a world of higher interest rates. The three stocks highlighted here..."
-  },
-  {
-   "t": "MU",
-   "title": "Micron Stock Is on Track to More Than Double for a 2nd Straight Year. History Says What Happened the Only Other Time.",
+   "t": "",
+   "title": "The 3 Best Tech ETFs for New Investors",
    "src": "Motley Fool",
-   "time": "2026-12-08T09:01:01Z",
-   "url": "https://www.fool.com/investing/2026/12/08/micron-stock-is-on-track-to-more-than-double-for-a-2nd-straight-year-history-says-what-happened-the-only-other-time/",
-   "sum": "In the year after the memory maker's only other back-to-back doubles, its shares climbed another 80%. That gain hides a brutal ride."
+   "time": "2026-12-08T19:44:02Z",
+   "url": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/",
+   "sum": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner."
   },
   {
-   "t": "CRWD",
-   "title": "The Zacks Analyst Blog Highlights CrowdStrike, Similarweb, Cellebrite, monday.com and MongoDB",
+   "t": "IBM",
+   "title": "A Tech Stock Rally Is Boosting the Market",
+   "src": "Barrons.com",
+   "time": "2026-12-08T19:44:01Z",
+   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo",
+   "sum": "Fewer than half of the stocks in the S&P 500 are rising, but the index is now riding a solid gain."
+  },
+  {
+   "t": "",
+   "title": "Norfolk Southern Has Paid Dividends Since 1982. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-08T19:17:32Z",
+   "url": "https://247wallst.com/investing/2026/12/08/norfolk-southern-has-paid-dividends-since-1982-heres-what-1000-invested-10-years-ago-is-worth-today/",
+   "sum": "A toxic derailment, a stock slump, and a blockbuster merger bid all landed on Norfolk Southern in the past decade. Somehow the railroad still outran the S&P 500, but one number should give income investors pause."
+  },
+  {
+   "t": "APP",
+   "title": "AppLovin shares volatile after Culper Research short report",
+   "src": "Investing.com",
+   "time": "2026-12-08T19:07:39Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-shares-volatile-culper-research-190739927.html",
+   "sum": "Investing.com -- Shares of AppLovin Corp briefly fell as much as 5% from day's highs Tuesday, after short-seller Culper Research disclosed a short position in the company and published a report questioning the quality of its e-commerce growth."
+  },
+  {
+   "t": "FTNT",
+   "title": "Why Fortinet Stock Rallied on Tuesday",
+   "src": "Motley Fool",
+   "time": "2026-12-08T18:34:55Z",
+   "url": "https://www.fool.com/investing/2026/12/08/why-fortinet-stock-rallied-on-tuesday/",
+   "sum": "Wall Street is cautiously optimistic about the cybersecurity specialist."
+  },
+  {
+   "t": "",
+   "title": "Fed Hike, AI Productivity Boom, and Nvidia 10-Q",
    "src": "Zacks",
-   "time": "2026-12-08T07:13:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-crowdstrike-071300880.html",
-   "sum": "CrowdStrike, Similarweb, Cellebrite, monday.com and MongoDB stand out as 2027 AI stock picks, backed by monetization potential and positive free cash flow."
+   "time": "2026-12-08T18:28:00Z",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
+   "sum": "Wednesday brings a rare collision of macro policy and single-stock catalysts that could set the market's tone in 2027."
+  },
+  {
+   "t": "CMCSA",
+   "title": "Comcast Pays a Higher Dividend Yield, but T-Mobile Just Raised Its Payout 15%",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-08T18:17:32Z",
+   "url": "https://247wallst.com/investing/2026/12/08/comcast-pays-a-higher-dividend-yield-but-t-mobile-just-raised-its-payout-15/",
+   "sum": "One telecom giant sends bigger checks today, while its rival keeps increasing them. For retirees and younger investors weighing yield against growth, a frozen payout, a corporate breakup, and rising competition complicate the choice."
   },
   {
    "t": "",
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "src": "Benzinga Prediction Markets",
-   "time": "2026-12-08T06:01:26Z",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "sum": "U.S. stock futures are trending higher early Tuesday, led by a rebound in semiconductor stocks during overnight 23/5 trading, as Wall Street awaits the start of the Federal Reserve’s two-day policy meeting and digests fresh diplomatic signals from Iran. Polymarket..."
-  },
-  {
-   "t": "SNDK",
-   "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
-   "src": "Motley Fool",
-   "time": "2026-12-08T05:43:02Z",
-   "url": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/",
-   "sum": "Higher prices drove most of the flash memory maker's growth, and Monday's drop was about where they go next."
-  },
-  {
-   "t": "GEV",
-   "title": "GE Vernova Stock: Is GEV Outperforming the Industrial Sector?",
-   "src": "Barchart",
-   "time": "2026-12-08T04:57:57Z",
-   "url": "https://www.barchart.com/story/news/9179221/ge-vernova-stock-is-gev-outperforming-the-industrial-sector",
-   "sum": "Although GE Vernova has outpaced the industrial sector over the past year, Wall Street analysts maintain a cautiously optimistic outlook on the stock’s prospects."
-  },
-  {
-   "t": "SNDK",
-   "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-08T04:16:20Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
-   "sum": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers."
-  },
-  {
-   "t": "CRWD",
-   "title": "Rubrik (RBRK) Shares Lose Momentum as Investors React",
-   "src": "Insider Monkey",
-   "time": "2026-12-08T03:46:05Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-shares-lose-momentum-034605399.html",
-   "sum": "Rubrik Inc. (NYSE:RBRK) is one of the 10 Stocks Investors Are Rushing to Dump. Shares in Rubrik dropped by 10 percent on Monday to close at $110.47 apiece as investors took profits from last week’s double-digit gains. The stock fell alongside its counterparts, namely Palo Alto, Fortinet, Zscaler, and CrowdStrike, among others, all losing to […]"
-  },
-  {
-   "t": "SNDK",
-   "title": "SanDisk (SNDK) Lost its Steam. Here’s What to Expect in The Next Few Months",
-   "src": "Insider Monkey",
-   "time": "2026-12-08T03:32:15Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html",
-   "sum": "SanDisk Corp. (NASDAQ:SNDK) is one of the 10 Stocks Investors Are Rushing to Dump. SanDisk saw its share price drop by 11.35 percent on Monday to close at $90.83 apiece, as investors turned pessimistic about the industry amid views that memory and storage prices are expected to decline soon. This followed a market note from […]"
-  },
-  {
-   "t": "BE",
-   "title": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
-   "src": "Simply Wall St.",
-   "time": "2026-12-08T02:08:42Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html",
-   "sum": "Bloom Energy is at the center of a proposed plan to supply 4.3 GW of fuel cells for a US$24b SpaceX AI data center in Texas, supported by reported quarterly revenue growth of 122% year over year and rising demand from power constrained data centers. The interest around Bloom Energy reflects how its solid oxide fuel cell systems are increasingly viewed as an on-site power option for AI infrastructure, even as analysts highlight cash flow pressures and a sharp forecast cut for capital spending..."
-  },
-  {
-   "t": "SNDK",
-   "title": "Western Digital (WDC) Faces A Valuation Test On Bernstein's Memory Price Warning",
-   "src": "Simply Wall St.",
-   "time": "2026-12-08T02:08:34Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-faces-valuation-020834878.html",
-   "sum": "Bernstein warning on memory prices puts Western Digital in focus Bernstein’s recent call that memory prices may peak within six to twelve months has put Western Digital (WDC) under closer scrutiny, with attention centering on earnings risk in its Sandisk segment. Western Digital’s share price has been volatile around this call, with the stock falling 5.3% on the day and 7.1% over the past week, yet still showing a 13.3% 1‑month share price return and strong momentum over the year, reflected..."
+   "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-08T18:17:17Z",
+   "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-bought-coca-cola-in-1988-and-never-sold-heres-what-10000-invested-over-25-years-ago-is-worth-today/",
+   "sum": "Buffett has held 400 million Coke shares without trimming a single one, yet the stock's best stretch came with a catch that long-term holders rarely mention. A new CEO, a hot 2026 rally, and a rich valuation raise one question about buying now."
   },
   {
    "t": "",
-   "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
-   "src": "Stocktwits",
-   "time": "2026-12-08T00:17:14Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc",
-   "sum": "Tesla called off merger talks with SpaceX."
+   "title": "Exchange-Traded Funds Mixed as US Equities Rise After Midday",
+   "src": "MT Newswires",
+   "time": "2026-12-08T18:16:58Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-181658646.html",
+   "sum": "Broad Market Indicators Broad-market exchange-traded fund IWM fell while IVV rose. Actively tr"
   },
   {
-   "t": "SNDK",
-   "title": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
-   "src": "TIKR",
-   "time": "2026-12-07T23:42:32Z",
-   "url": "https://www.tikr.com/blog/micron-is-up-138-in-2026-but-46-off-its-june-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261207-84hvjqp9",
-   "sum": "Key TakeawaysMicron is up 138% in 2026 after three straight record quarters, but it’s 46% below the high it hit the day after its June report. Investors fear memory prices will peak by 2028."
+   "t": "AZO",
+   "title": "AutoZone Q1 Earnings Call Highlights",
+   "src": "MarketBeat",
+   "time": "2026-12-08T18:13:11Z",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-autozone-q1-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "sum": "AutoZone (NYSE:AZO) reported higher fiscal first-quarter sales and earnings as growth in its commercial auto-parts business and stronger international sales helped offset a decline in do-it-yourself customer traffic. Revenue rose 7.2% to $5 billion, accelerating from 5.6% growth in the prior quarte"
   },
   {
-   "t": "GEV",
-   "title": "Why GE Vernova Stock Got Mashed on Monday",
+   "t": "APP",
+   "title": "AppLovin vs. Pinterest: Here's the Stock I'd Rather Own",
    "src": "Motley Fool",
-   "time": "2026-12-07T23:27:08Z",
-   "url": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/",
-   "sum": "Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop."
+   "time": "2026-12-08T18:10:31Z",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/08/applovin-vs-pinterest-here-s-the-stock-i-d-rather-own/",
+   "sum": "AppLovin turned about $7.6 billion of revenue into about $5.0 billion of GAAP net income, while Pinterest carries very little debt."
   },
   {
-   "t": "CRWD",
-   "title": "CrowdStrike Stock (CRWD) Looks Too Expensive After Climbing More Than 500%",
-   "src": "TipRanks",
-   "time": "2026-12-07T23:07:01Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stock-crwd-looks-too-230701422.html",
-   "sum": "CrowdStrike (CRWD) stock looks too expensive after climbing more than 500% since the late-2022 release of OpenAI’s ChatGPT sparked the artificial intelligence (AI) boom. The market expects that run to continue as AI advances. In November 2026, the company reported Q3 FY27 results and announced a $43.9 billion all-stock deal to acquire Zscaler (ZS). The company still has growth opportunity, but I believe there are better options in the market right now. I’m Bearish on CRWD stock because of its va"
+   "t": "",
+   "title": "Is $2 Million Enough To Retire At 60? Timing Decides",
+   "src": "Trefis",
+   "time": "2026-12-08T17:51:22Z",
+   "url": "https://www.trefis.com/stock/spy/articles/631965/is-2-million-enough-to-retire-at-60-timing-decides/2026-12-08",
+   "sum": "If you are in your 50s with about $2 million saved, you may hope to stop working at 60. The question is whether $80,000 a year, or 4% of your savings, can keep coming out. Since 2000, the answer has turned on what the market did in the first few years."
+  },
+  {
+   "t": "CMCSA",
+   "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
+   "src": "Motley Fool",
+   "time": "2026-12-08T17:30:12Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
+   "sum": "Tesla extended its steep sell-off Tuesday as Wall Street struggled to regain momentum ahead of the Federal Reserve's closely watched interest rate decision."
+  },
+  {
+   "t": "AZO",
+   "title": "AutoZone Inc (AZO) Q1 2027 Earnings Call Highlights: Sales Accelerate 7.2% and EPS Jumps 20. ...",
+   "src": "GuruFocus.com",
+   "time": "2026-12-08T17:20:22Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-inc-azo-q1-2027-172022284.html",
+   "sum": "AI-generated: AutoZone Inc (AZO) posted broad-based top-line gains, strong international and commercial comps, and robust ROIC, even as LIFO charges, SG&A deleverage, and a soft start to November tempered the"
   }
  ]
 }
