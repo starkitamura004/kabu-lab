@@ -1,172 +1,164 @@
 {
- "generated": "2026-12-08T22:41:17+00:00",
- "basis": "2026-12-08T21:19:42+00:00",
+ "generated": "2026-12-09T22:41:18Z",
+ "basis": "2026-12-09T21:37:19+00:00",
  "digest": [
-  "テック株高が指数を押し上げる一方、S&P500の上昇銘柄は半数未満。",
-  "FRBの金利決定を前に、テスラは下落が続きナスダックも伸び悩み。",
-  "IBMは量子耐性暗号への期待で6%高、AppLovinは強気評価と空売り報告で乱高下。"
+  "米国株は昼すぎから下落。小型株IWMは上昇、IVVは下落とまちまち。",
+  "アドビは2027年売上見通しが予想に届かず時間外で下落。シノプシスは過去最高で上昇。",
+  "メモリ・HDD株は格下げや目標株価引き下げで揺れる中、マイクロンは自社株買い制限終了で上昇。"
  ],
  "items": [
   {
-   "t": "",
-   "src": "Barrons.com",
-   "time": "2026-12-08T19:44:01Z",
-   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120826/card/a-tech-stock-rally-is-boosting-the-market-Tlz7gBrzsZOhA2mLrEaf?siteid=yhoof2&yptr=yahoo",
-   "title": "テック株の上昇が相場全体を押し上げ",
+   "t": "ADBE",
+   "src": "Yahoo Finance",
+   "time": "2026-12-09T21:12:36Z",
+   "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+   "title": "アドビ株が時間外で下落、2027年の売上見通しが予想に届かず",
    "lines": [
-    "S&P500で上昇している銘柄は半数に届かない。",
-    "それでも指数はテック株の上昇でしっかり上げている。"
+    "アドビの2027年売上見通しがウォール街の予想を下回り、時間外取引で株価が下がった。",
+    "決算前の通常取引でも4.37%下落。予想は売上68.4億ドルで会社見通しの上限付近だった。",
+    "前の四半期の残存履行義務（RPO）の伸びは8%にとどまった。"
    ]
   },
   {
-   "t": "",
-   "src": "Zacks",
-   "time": "2026-12-08T18:28:00Z",
-   "url": "https://finance.yahoo.com/economy/policy/articles/fed-hike-ai-productivity-boom-182800143.html",
-   "title": "水曜はFRBの政策とエヌビディア10-Qが重なる日",
-   "lines": [
-    "Zacksは見出しで「FRBの利上げ」「AI生産性ブーム」「エヌビディアの10-Q」を挙げる。",
-    "金融政策と個別株の材料が重なり、2027年の相場の流れを決めうるとの見方。"
-   ]
-  },
-  {
-   "t": "TSLA",
-   "src": "Motley Fool",
-   "time": "2026-12-08T17:30:12Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
-   "title": "テスラが10%急落の流れ続く、FRB決定前でナスダック伸び悩み",
-   "lines": [
-    "テスラは火曜も大きな売りが続いた。",
-    "注目のFRBの金利決定を前に、市場は勢いを取り戻せずにいる。"
-   ]
-  },
-  {
-   "t": "IBM",
-   "src": "TIKR",
-   "time": "2026-12-08T19:50:42Z",
-   "url": "https://www.tikr.com/blog/ibm-soars-6-on-encryption-overhaul-the-first-call-enterprises-will-make-is-to-ibm-per-analyst?ref=yahoofinance&tlnk=yf-261208-79prmc69",
-   "title": "IBMが6%高、量子時代の暗号対策で「最初に頼られる会社」との声",
-   "lines": [
-    "米政府が進める量子耐性暗号の流れで、IBMが有利な立場にあるとアナリストが評価。",
-    "一方でバンク・オブ・アメリカは利益成長の鈍化を予想。株価はいつもより割高な水準との指摘。"
-   ]
-  },
-  {
-   "t": "APP",
-   "src": "TIKR",
-   "time": "2026-12-08T20:08:26Z",
-   "url": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity?ref=yahoofinance&tlnk=yf-261208-c7fpwp95",
-   "title": "AppLovinが10%高、Stifelが目標株価550ドルでトップピックに",
-   "lines": [
-    "Stifelが買い評価・目標株価550ドルで調査を開始し、メタと並ぶ注目株に選んだ。",
-    "CEOのアダム・フォロギ氏は、広告モデルの刷新が毎回成長につながってきたと説明。次の刷新は2027年の優先課題。"
-   ]
-  },
-  {
-   "t": "APP",
-   "src": "Investing.com",
-   "time": "2026-12-08T19:07:39Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-shares-volatile-culper-research-190739927.html",
-   "title": "AppLovinに空売り報告、株価は一時5%下落",
-   "lines": [
-    "空売り投資家のCulper Researchが売りポジションを公表し、Eコマース成長の質に疑問を示した。",
-    "Culperは、実体のない店や詐欺的なストアが最近の顧客増を生んだと主張。株価は当日高値から一時5%下げた。"
-   ]
-  },
-  {
-   "t": "AZO",
-   "src": "Investing.com",
-   "time": "2026-12-08T20:00:25Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-earnings-analysis-questions-answered-200025959.html",
-   "title": "オートゾーン、決算は予想超えでも株価は5%安",
-   "lines": [
-    "2027年度第1四半期は予想を上回ったが、株価は3,068.26ドル（-5.21%）に下落（12月8日14:21時点）。",
-    "投資家はコストや利益率、今後の見通しに注目しているとの見方。"
-   ]
-  },
-  {
-   "t": "AZO",
-   "src": "MarketBeat",
-   "time": "2026-12-08T18:13:11Z",
-   "url": "https://www.marketbeat.com/instant-alerts/transcript-autozone-q1-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "title": "オートゾーン、売上7.2%増の50億ドル　業務用と海外が好調",
-   "lines": [
-    "業務用の自動車部品と海外の売上が伸び、DIY客の来店減を補った。",
-    "売上の伸びは前の四半期の5.6%から7.2%に加速。"
-   ]
-  },
-  {
-   "t": "AZO",
+   "t": "SNPS",
    "src": "GuruFocus.com",
-   "time": "2026-12-08T17:20:22Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-inc-azo-q1-2027-172022284.html",
-   "title": "オートゾーン決算説明会、LIFO費用や11月の弱い出だしが重荷",
+   "time": "2026-12-09T18:12:06Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-stocks-jump-5-4-181206950.html",
+   "title": "シノプシス株5.4%高、四半期売上26.1億ドルで過去最高",
    "lines": [
-    "売上は幅広く伸び、海外や業務用の既存店売上も強かった。",
-    "一方でLIFO関連の費用、販管費の重さ、11月の弱いスタートが足を引っ張った。"
+    "四半期売上は過去最高の26.1億ドル、受注残も過去最高の140億ドル。",
+    "2027年度は売上約111.5億ドル、調整後EPS約19.08ドル、FCF31億ドルの見通し。",
+    "Simply Wall Stは利益率11.4%が前年の18.1%より低い点を指摘。"
    ]
   },
   {
-   "t": "CMCSA",
-   "src": "Barrons.com",
-   "time": "2026-12-08T20:39:00Z",
-   "url": "https://www.barrons.com/articles/cable-vs-fiber-charter-comcast-att-tmobile-ubs-conference-dd170ef8?siteid=yhoof2&yptr=yahoo",
-   "title": "ケーブル対光回線：チャーターとコムキャストに再び注目",
+   "t": "MU",
+   "src": "GuruFocus.com",
+   "time": "2026-12-09T19:21:28Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-soars-major-buyback-192128005.html",
+   "title": "マイクロン株が上昇、自社株買いの制限が終了",
    "lines": [
-    "チャーター・コミュニケーションズがS&P500の上昇率トップ。",
-    "AT&Tは光回線の重要指標で期待外れの更新を出して下落。"
+    "CHIPS法による2年間の自社株買い制限が終わり、決算を前に株価が上がった。"
    ]
   },
   {
-   "t": "CMCSA",
+   "t": "MU",
+   "src": "GuruFocus.com",
+   "time": "2026-12-09T19:28:57Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-alert-veteran-bank-192857572.html",
+   "title": "RBC、マイクロンの目標株価を500ドル（33%）引き下げ",
+   "lines": [
+    "RBCはマイクロンの目標株価を33%下げたが、なお上昇余地はあるとの見方。"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "src": "MarketBeat",
+   "time": "2026-12-09T19:12:27Z",
+   "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "title": "マーベルとルメンタム、AI需要は2028年まで続くと強気",
+   "lines": [
+    "両社の経営陣は技術カンファレンスで、AIインフラ需要に2028年まで自信を示した。",
+    "統合案で見込む110億ドルのシナジーについても妥当だと説明した。",
+    "GuruFocusは、この大型買収でEPSが2031年までに35ドルを超える可能性に触れた。"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "src": "Simply Wall St.",
+   "time": "2026-12-09T20:11:28Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-betting-ai-201128690.html",
+   "title": "マーベル、AIデータセンター向けの新しいケーブル製品を発表",
+   "lines": [
+    "AIデータセンター向けのアクティブ電気ケーブル（AEC）製品群を発表。",
+    "一般提供は2027年1〜3月期の予定。ラック内の銅配線の届く距離を伸ばす狙い。"
+   ]
+  },
+  {
+   "t": "HOOD",
+   "src": "TipRanks",
+   "time": "2026-12-09T20:35:53Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html",
+   "title": "ARK、AMDやロケットラボを買い、エヌビディアを売却",
+   "lines": [
+    "ARKは12月8日にAMD、ロケットラボ、テスラ、ロビンフッドを購入した。",
+    "一方でエヌビディア、メタ、ショッピファイを売却した。AMDは25,860株を買い増し。"
+   ]
+  },
+  {
+   "t": "WDC",
+   "src": "TIKR",
+   "time": "2026-12-09T17:36:12Z",
+   "url": "https://www.tikr.com/blog/seagate-sinks-13-western-digital-down-11-in-a-week-is-there-much-much-less-risk-in-hard-drives?ref=yahoofinance&tlnk=yf-261209-mj3rm279",
+   "title": "シーゲイト13%安、WDC11%安 この1週間でHDD株が下落",
+   "lines": [
+    "OpenAIの収益報道とバーンスタインの格下げがAIハード株を直撃し、HDD株も下げた。",
+    "記事は、どちらもHDD需要の話ではなく、価格は2027年まで顧客と決めてあると指摘。"
+   ]
+  },
+  {
+   "t": "WDC",
+   "src": "TIKR",
+   "time": "2026-12-09T18:51:22Z",
+   "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2",
+   "title": "JPモルガン、サンディスクに214%の上昇余地との見方",
+   "lines": [
+    "JPモルガンのハーラン・サー氏は投資判断オーバーウェイト、目標株価281ドル。",
+    "株価は6月の高値から69%下落。上昇余地の多くは評価倍率の上昇次第との見方。"
+   ]
+  },
+  {
+   "t": "MU",
+   "src": "TIKR",
+   "time": "2026-12-09T19:50:48Z",
+   "url": "https://www.tikr.com/blog/sandisk-stock-bernstein-worst-case-forward-earnings?ref=yahoofinance&tlnk=yf-261209-2vjg6wp7",
+   "title": "バーンスタイン「サンディスクはほぼ最悪のシナリオを織り込み済み」",
+   "lines": [
+    "バーンスタインのマーク・ニューマン氏はCNBCで、サンディスクは予想利益の約2.5倍で取引と発言。",
+    "メモリにとって最悪に近いケースだとの見方を示した。"
+   ]
+  },
+  {
+   "t": "MRVL",
    "src": "24/7 Wall St.",
-   "time": "2026-12-08T18:17:32Z",
-   "url": "https://247wallst.com/investing/2026/12/08/comcast-pays-a-higher-dividend-yield-but-t-mobile-just-raised-its-payout-15/",
-   "title": "配当はコムキャストが高利回り、T-モバイルは15%増配",
+   "time": "2026-12-09T18:52:22Z",
+   "url": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/",
+   "title": "ブロードコム決算、「上振れと大きな上方修正」が必要との声",
    "lines": [
-    "T-モバイルが配当を15%引き上げた。コムキャストは利回りが高い。",
-    "据え置きの配当、会社分割、競争の激化が選択を難しくしているとの見方。"
+    "G Squaredのビクトリア・グリーン氏は、単なる予想超えでは足りないと指摘。",
+    "資金調達、グーグルのチップ、エヌビディアの3つの論点が今後を左右するとの見方。"
    ]
   },
   {
-   "t": "DDOG",
-   "src": "Motley Fool",
-   "time": "2026-12-08T20:19:59Z",
-   "url": "https://www.fool.com/investing/2026/12/08/why-datadog-stock-rallied-on-tuesday/",
-   "title": "データドッグ株が上昇、同業の決算が追い風",
+   "t": "MRVL",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-09T18:33:47Z",
+   "url": "https://247wallst.com/investing/2026/12/09/this-stock-has-a-realistic-path-to-100-upside-heres-the-case/",
+   "title": "クレド、売上倍増の過去最高決算でも株価は52週安値付近",
    "lines": [
-    "同業他社の決算ニュースを受けて、監視・セキュリティ基盤のデータドッグが上昇した。"
-   ]
-  },
-  {
-   "t": "FTNT",
-   "src": "Motley Fool",
-   "time": "2026-12-08T18:34:55Z",
-   "url": "https://www.fool.com/investing/2026/12/08/why-fortinet-stock-rallied-on-tuesday/",
-   "title": "フォーティネット株が上昇、ウォール街は慎重ながら楽観",
-   "lines": [
-    "サイバーセキュリティ大手のフォーティネットに、ウォール街は慎重ながらも楽観的との見方。"
+    "クレドは売上が倍増し過去最高の四半期だったが、株価は52週安値近くまで下落。",
+    "利益予想は上がっているが、1社の顧客への依存が論点との見方。"
    ]
   },
   {
    "t": "",
-   "src": "Motley Fool",
-   "time": "2026-12-08T20:05:01Z",
-   "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/",
-   "title": "米株が23時間取引の時代へ",
+   "src": "MT Newswires",
+   "time": "2026-12-09T18:09:18Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
+   "title": "米国株は昼すぎから下落、ETFはまちまち",
    "lines": [
-    "ナスダックとNYSEアーカで、週5日・1日23時間の取引が始まった。"
+    "米国株は昼すぎに下げた。小型株のIWMは上昇、S&P500連動のIVVは下落した。"
    ]
   },
   {
-   "t": "",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-08T20:17:12Z",
-   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/08/is-the-market-overestimating-bitcoins-quantum-risk-claude-ai-answers-anthony-pompliano/",
-   "title": "ビットコインの量子リスクは過大評価か",
+   "t": "HOOD",
+   "src": "TIKR",
+   "time": "2026-12-09T19:29:23Z",
+   "url": "https://www.tikr.com/blog/sofi-nu-holdings-or-robinhood-only-one-fintech-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-wrfq6834",
+   "title": "SoFi・Nu・ロビンフッド、2027年の利益成長予想を比較",
    "lines": [
-    "ビットコインは高値から60%超下落。AIによる暗号解読の噂が市場を揺らしている。",
-    "アンソニー・ポンプリアーノ氏は、パニックは実態より行き過ぎだと指摘。"
+    "3社とも予想PERは1年平均を大きく下回っている。",
+    "アナリスト予想の2027年利益成長はSoFi 48%、ロビンフッド38%、Nu 22%。"
    ]
   }
  ]
