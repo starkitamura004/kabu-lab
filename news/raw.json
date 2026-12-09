@@ -1,14 +1,94 @@
 {
- "generated": "2026-12-09T21:37:19+00:00",
+ "generated": "2026-12-09T22:43:18+00:00",
  "asof": "2026-12-09",
  "items": [
   {
+   "t": "MU",
+   "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-09T22:37:56Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
+   "sum": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings."
+  },
+  {
    "t": "ADBE",
-   "title": "Adobe: Fiscal Q4 Earnings Snapshot",
-   "src": "Associated Press",
-   "time": "2026-12-09T21:13:18Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-fiscal-q4-earnings-snapshot-211318411.html",
-   "sum": "(ADBE) on Wednesday reported fiscal fourth-quarter earnings of $1.The San Jose, California-based company said it had profit of $4."
+   "title": "Adobe Stock Has The Bull Case Changed After Soft 2027 Guidance",
+   "src": "Simply Wall St.",
+   "time": "2026-12-09T22:10:46Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-stock-bull-case-changed-221046873.html",
+   "sum": "Adobe reported fiscal Q4 and full year 2026 results that exceeded Wall Street expectations, highlighted record operating cash flow and rapid AI first revenue reaching more than US$450 million, while issuing fiscal 2027 revenue guidance that was softer than analyst forecasts. The first earnings release under new CEO Anil Chakravarthy paired record AI driven momentum with a slower annual recurring revenue outlook and rising AI infrastructure costs, which pointed to a tougher balance between..."
+  },
+  {
+   "t": "MU",
+   "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
+   "src": "Motley Fool",
+   "time": "2026-12-09T22:09:41Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/",
+   "sum": "Shares surged as a two-year buyback limit lapsed, with Micron's larger repurchase plan now active, today, Dec. 9, 2026."
+  },
+  {
+   "t": "MU",
+   "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
+   "src": "Motley Fool",
+   "time": "2026-12-09T22:01:02Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/",
+   "sum": "Wall Street delivered a mixed response to the Federal Reserve's latest rate hike as Micron surged and policymakers signaled further tightening ahead in 2027."
+  },
+  {
+   "t": "ADBE",
+   "title": "Adobe forecast disappoints despite strong Q4 results",
+   "src": "Proactive",
+   "time": "2026-12-09T21:45:00Z",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103275/adobe-forecast-disappoints-despite-strong-q4-results-1103275.html",
+   "sum": "Adobe Inc (NASDAQ:ADBE) shares fell nearly 5% in after-hours trading on Wednesday despite the software group reporting fourth-quarter results ahead of Wall Street expectations, as its full-year revenue outlook fell short of analyst estimates. For the quarter ended November 2026, Adobe reported..."
+  },
+  {
+   "t": "ADBE",
+   "title": "Adobe shares fall after Q4 beat as FY27 outlook disappoints",
+   "src": "Investing.com",
+   "time": "2026-12-09T21:43:30Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html",
+   "sum": "Investing.com -- Adobe shares fell more than 6.5% in after-hours trading Wednesday, adding to a 5.66% loss during the regular session, after the company released its fourth-quarter results for fiscal year 2026."
+  },
+  {
+   "t": "ADBE",
+   "title": "Adobe’s Outlook Left Wall Street Wanting More as AI Threat Grows",
+   "src": "Barrons.com",
+   "time": "2026-12-09T21:42:00Z",
+   "url": "https://www.barrons.com/articles/adobe-earnings-stock-price-7c4d98ac?siteid=yhoof2&yptr=yahoo",
+   "sum": "The creative software company beat fiscal fourth-quarter earnings and revenue estimates but had a disappointing outlook."
+  },
+  {
+   "t": "",
+   "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-09T21:40:46Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/?src=A00220&yptr=yahoo",
+   "sum": "The Dow Jones index falls Wednesday after the Fed raises its key interest rate."
+  },
+  {
+   "t": "MU",
+   "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
+   "src": "Barrons.com",
+   "time": "2026-12-09T21:39:00Z",
+   "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?siteid=yhoof2&yptr=yahoo",
+   "sum": "Nvidia rises ahead of the company’s deadline to file its 10-Q."
+  },
+  {
+   "t": "WDC",
+   "title": "Sandisk Sees Data Center at “Probably 60% of the Market” Within Two Years. Phones Matter Less and Less",
+   "src": "TIKR",
+   "time": "2026-12-09T21:20:23Z",
+   "url": "https://www.tikr.com/blog/sandisk-sees-data-center-at-probably-60-of-the-market-within-two-years-phones-matter-less-and-less?ref=yahoofinance&tlnk=yf-261209-3xpxf65m",
+   "sum": "Key TakeawaysSandisk CEO David Goeckeler said data centers are now half of the NAND market and will probably be 60% within a year or two. Data centers brought in 43."
+  },
+  {
+   "t": "",
+   "title": "Was JEPI's Calm 2022 Worth About $242,000?",
+   "src": "Trefis",
+   "time": "2026-12-09T21:15:13Z",
+   "url": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09",
+   "sum": "Say you put $1 million into the JPMorgan Equity Premium Income ETF, known as JEPI, five years ago and reinvested every monthly payout. You would have about $1.4 million today. That's a solid result, and JEPI gave you a much gentler ride through the 2022 slump than the stock market did. But the same money in the SPDR S&P 500 ETF (SPY), a plain S&P 500 fund, would be worth about $1.65 million. So whether JEPI is a good long-term holding comes down to whether that calm was worth what it cost you."
   },
   {
    "t": "ADBE",
@@ -43,28 +123,12 @@
    "sum": "Cathie Wood’s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK’s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood’s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def"
   },
   {
-   "t": "MU",
-   "title": "3 AI Stocks With Revenue Growth Over 20%",
-   "src": "Simply Wall St.",
-   "time": "2026-12-09T20:14:19Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-201419788.html",
-   "sum": "Interest rates in the US just moved higher again as the Federal Reserve lifted its benchmark range to 4% to 4.25%, which puts more pressure on businesses with shaky finances. Companies that already have healthier balance sheets and analyst forecasts for faster earnings growth start to look more attractive. This article highlights three such high growth candidates from our screener so you can see where the market’s optimism is focused. The three stocks highlighted here offer a compelling..."
-  },
-  {
    "t": "MRVL",
    "title": "What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line?",
    "src": "Simply Wall St.",
    "time": "2026-12-09T20:11:28Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-betting-ai-201128690.html",
    "sum": "Marvell Technology (NasdaqGS:MRVL) introduced a new active electrical cable product line aimed at AI data centers, with general availability targeted for Q1 2027. The AEC platform is built around Marvell's existing DSP and firmware capabilities to extend the reach of copper interconnects inside racks. The launch focuses on high-rack-density, high-bandwidth links for AI workloads and involves collaboration with established cable manufacturers. Marvell's new AEC product line for AI data center..."
-  },
-  {
-   "t": "MU",
-   "title": "Opinion: Sandisk Is “Already Baking in Pretty Close to the Worst Case,” per Mark Newman. It’s at 2.9x Earnings",
-   "src": "TIKR",
-   "time": "2026-12-09T19:50:48Z",
-   "url": "https://www.tikr.com/blog/sandisk-stock-bernstein-worst-case-forward-earnings?ref=yahoofinance&tlnk=yf-261209-2vjg6wp7",
-   "sum": "Key TakeawaysBernstein’s Mark Newman said on CNBC’s Power Lunch that Sandisk (SNDK:NASDAQ) trades around 2. 5x his firm’s forward earnings, which he called close to the worst case for memory."
   },
   {
    "t": "HOOD",
@@ -75,28 +139,12 @@
    "sum": "Key TakeawaysSoFi, Nu Holdings and Robinhood all trade well below their one-year average forward multiples. Analysts expect SoFi’s earnings to grow 48% in 2027, against 38% for Robinhood and 22% for Nu."
   },
   {
-   "t": "MU",
-   "title": "MU Stock Alert: Veteran Bank Just Slashed Micron's Price Target by $500",
-   "src": "GuruFocus.com",
-   "time": "2026-12-09T19:28:57Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-alert-veteran-bank-192857572.html",
-   "sum": "RBC Slashes Micron Price Target by 33%. Why the Bank Still Sees Upside"
-  },
-  {
    "t": "",
    "title": "Michael Platt’s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here’s Why Options Make That Number Misleading.",
    "src": "24/7 Wall St.",
    "time": "2026-12-09T19:27:16Z",
    "url": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/",
    "sum": "A hedge fund giant's latest 13F looks like a $2.8 billion bet on American stocks, but the filing hides what Michael Platt actually paid and which way he's leaning. The way one line item gets counted changes everything."
-  },
-  {
-   "t": "MU",
-   "title": "Micron Stock Soars as Major Buyback Restriction Expires Ahead of Earnings",
-   "src": "GuruFocus.com",
-   "time": "2026-12-09T19:21:28Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-soars-major-buyback-192128005.html",
-   "sum": "Micron Shares Jump as Two-Year CHIPS Act Buyback Restriction Comes to an End"
   },
   {
    "t": "MRVL",
@@ -145,54 +193,6 @@
    "time": "2026-12-09T18:21:00Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-q4-earnings-call-highlights-182100695.html",
    "sum": "SNPS holds its fiscal 2027 outlook after hitting a record $14 billion backlog, with AI-driven license demand and customized chip technology fueling growth."
-  },
-  {
-   "t": "HOOD",
-   "title": "You Don’t Need to Own Bitcoin to Get Burned by the AI Panic",
-   "src": "Barrons.com",
-   "time": "2026-12-09T18:17:00Z",
-   "url": "https://www.barrons.com/articles/bitcoin-crypto-price-coinbase-stocks-ed9c5a45?siteid=yhoof2&yptr=yahoo",
-   "sum": "Not even a pure stock investor can easily dodge the impact of crypto’s sharp moves, in either direction."
-  },
-  {
-   "t": "SNPS",
-   "title": "Why Synopsys Investors May Look To ETFs After Its Strong Q4",
-   "src": "Simply Wall St.",
-   "time": "2026-12-09T18:13:31Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-synopsys-investors-may-look-181331251.html",
-   "sum": "You can own Synopsys directly or hold it through a fund that spreads your money across several businesses. Owning only Synopsys leaves you carrying company specific issues on your own. Simply Wall St flags the risk of large one off items affecting results and points out that profit margins of 11.4% are lower than 18.1% last year. An exchange traded fund can blunt how much any single problem or success at Synopsys moves your total portfolio, and it also limits how much its wins help you. The..."
-  },
-  {
-   "t": "SNPS",
-   "title": "Synopsys Stocks Jump 5.4% After Record $2.61 Billion Quarter and $14 Billion Backlog",
-   "src": "GuruFocus.com",
-   "time": "2026-12-09T18:12:06Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-stocks-jump-5-4-181206950.html",
-   "sum": "Fiscal 2027 guidance calls for about $11.15 billion of revenue and non-GAAP EPS near $19.08, with $3.1 billion of free cash flow."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-09T18:09:18Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded fund IWM rose while IVV fell. Actively tr"
-  },
-  {
-   "t": "WDC",
-   "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There “Much, Much Less Risk” in Hard Drives?",
-   "src": "TIKR",
-   "time": "2026-12-09T17:36:12Z",
-   "url": "https://www.tikr.com/blog/seagate-sinks-13-western-digital-down-11-in-a-week-is-there-much-much-less-risk-in-hard-drives?ref=yahoofinance&tlnk=yf-261209-mj3rm279",
-   "sum": "Key TakeawaysThe hard-drive maker fell 13% in the past week with Western Digital after an OpenAI revenue report and a Bernstein downgrade hit AI hardware. None of that news was about hard-drive demand, and the company’s prices are set with customers through calendar 2027."
-  },
-  {
-   "t": "ADBE",
-   "title": "Adobe Stocks Fall 4.37% Ahead of Fiscal Q4 Report and New CEO's First Outlook",
-   "src": "GuruFocus.com",
-   "time": "2026-12-09T17:29:31Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-stocks-fall-4-37-172931066.html",
-   "sum": "Consensus sits near the top of guidance at $6.84 billion of revenue, while remaining performance obligations grew just 8% last quarter."
   }
  ]
 }
