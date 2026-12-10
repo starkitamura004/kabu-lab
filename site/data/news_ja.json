@@ -1,164 +1,174 @@
 {
- "generated": "2026-12-09T22:41:18Z",
- "basis": "2026-12-09T21:37:19+00:00",
+ "generated": "2026-12-10T22:41:07Z",
+ "basis": "2026-12-10T21:46:57+00:00",
  "digest": [
-  "米国株は昼すぎから下落。小型株IWMは上昇、IVVは下落とまちまち。",
-  "アドビは2027年売上見通しが予想に届かず時間外で下落。シノプシスは過去最高で上昇。",
-  "メモリ・HDD株は格下げや目標株価引き下げで揺れる中、マイクロンは自社株買い制限終了で上昇。"
+  "CPIとAI不安で米株急落。ダウは1,500ドル安、追加利上げも意識。",
+  "Nscaleのデータセンター停止でAI・半導体・機械株に売りが波及。",
+  "エヌビディアは1か月で30%安。生保株や政府閉鎖リスクにも注意。"
  ],
  "items": [
   {
-   "t": "ADBE",
-   "src": "Yahoo Finance",
-   "time": "2026-12-09T21:12:36Z",
-   "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
-   "title": "アドビ株が時間外で下落、2027年の売上見通しが予想に届かず",
+   "t": "CAT",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-10T20:49:03Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo",
+   "title": "ダウが1,500ドル急落、CPIとAI不安が重荷",
    "lines": [
-    "アドビの2027年売上見通しがウォール街の予想を下回り、時間外取引で株価が下がった。",
-    "決算前の通常取引でも4.37%下落。予想は売上68.4億ドルで会社見通しの上限付近だった。",
-    "前の四半期の残存履行義務（RPO）の伸びは8%にとどまった。"
+    "CPI（消費者物価）の発表を受けてダウ平均が大きく売られた。",
+    "ブロードコムとエヌビディアが主な動きの銘柄。キャタピラーや銀行株も下落。"
    ]
   },
   {
-   "t": "SNPS",
-   "src": "GuruFocus.com",
-   "time": "2026-12-09T18:12:06Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-stocks-jump-5-4-181206950.html",
-   "title": "シノプシス株5.4%高、四半期売上26.1億ドルで過去最高",
+   "t": "CAT",
+   "src": "Reuters",
+   "time": "2026-12-10T21:00:34Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+   "title": "米株が大幅安、AI株の売りが加速し追加利上げも意識",
    "lines": [
-    "四半期売上は過去最高の26.1億ドル、受注残も過去最高の140億ドル。",
-    "2027年度は売上約111.5億ドル、調整後EPS約19.08ドル、FCF31億ドルの見通し。",
-    "Simply Wall Stは利益率11.4%が前年の18.1%より低い点を指摘。"
+    "主要3指数はそろって大きく下げて引けた。",
+    "AI関連株の売りが、資金調達への不安の再燃で勢いを増した。"
    ]
   },
   {
-   "t": "MU",
-   "src": "GuruFocus.com",
-   "time": "2026-12-09T19:21:28Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-soars-major-buyback-192128005.html",
-   "title": "マイクロン株が上昇、自社株買いの制限が終了",
-   "lines": [
-    "CHIPS法による2年間の自社株買い制限が終わり、決算を前に株価が上がった。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "GuruFocus.com",
-   "time": "2026-12-09T19:28:57Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-alert-veteran-bank-192857572.html",
-   "title": "RBC、マイクロンの目標株価を500ドル（33%）引き下げ",
-   "lines": [
-    "RBCはマイクロンの目標株価を33%下げたが、なお上昇余地はあるとの見方。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "MarketBeat",
-   "time": "2026-12-09T19:12:27Z",
-   "url": "https://www.marketbeat.com/instant-alerts/event-marvell-technology-sees-ai-growth-through-2028-defends-11-billion-lumentum-deal-synergies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "title": "マーベルとルメンタム、AI需要は2028年まで続くと強気",
-   "lines": [
-    "両社の経営陣は技術カンファレンスで、AIインフラ需要に2028年まで自信を示した。",
-    "統合案で見込む110億ドルのシナジーについても妥当だと説明した。",
-    "GuruFocusは、この大型買収でEPSが2031年までに35ドルを超える可能性に触れた。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "Simply Wall St.",
-   "time": "2026-12-09T20:11:28Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-betting-ai-201128690.html",
-   "title": "マーベル、AIデータセンター向けの新しいケーブル製品を発表",
-   "lines": [
-    "AIデータセンター向けのアクティブ電気ケーブル（AEC）製品群を発表。",
-    "一般提供は2027年1〜3月期の予定。ラック内の銅配線の届く距離を伸ばす狙い。"
-   ]
-  },
-  {
-   "t": "HOOD",
-   "src": "TipRanks",
-   "time": "2026-12-09T20:35:53Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html",
-   "title": "ARK、AMDやロケットラボを買い、エヌビディアを売却",
-   "lines": [
-    "ARKは12月8日にAMD、ロケットラボ、テスラ、ロビンフッドを購入した。",
-    "一方でエヌビディア、メタ、ショッピファイを売却した。AMDは25,860株を買い増し。"
-   ]
-  },
-  {
-   "t": "WDC",
-   "src": "TIKR",
-   "time": "2026-12-09T17:36:12Z",
-   "url": "https://www.tikr.com/blog/seagate-sinks-13-western-digital-down-11-in-a-week-is-there-much-much-less-risk-in-hard-drives?ref=yahoofinance&tlnk=yf-261209-mj3rm279",
-   "title": "シーゲイト13%安、WDC11%安 この1週間でHDD株が下落",
-   "lines": [
-    "OpenAIの収益報道とバーンスタインの格下げがAIハード株を直撃し、HDD株も下げた。",
-    "記事は、どちらもHDD需要の話ではなく、価格は2027年まで顧客と決めてあると指摘。"
-   ]
-  },
-  {
-   "t": "WDC",
-   "src": "TIKR",
-   "time": "2026-12-09T18:51:22Z",
-   "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2",
-   "title": "JPモルガン、サンディスクに214%の上昇余地との見方",
-   "lines": [
-    "JPモルガンのハーラン・サー氏は投資判断オーバーウェイト、目標株価281ドル。",
-    "株価は6月の高値から69%下落。上昇余地の多くは評価倍率の上昇次第との見方。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "TIKR",
-   "time": "2026-12-09T19:50:48Z",
-   "url": "https://www.tikr.com/blog/sandisk-stock-bernstein-worst-case-forward-earnings?ref=yahoofinance&tlnk=yf-261209-2vjg6wp7",
-   "title": "バーンスタイン「サンディスクはほぼ最悪のシナリオを織り込み済み」",
-   "lines": [
-    "バーンスタインのマーク・ニューマン氏はCNBCで、サンディスクは予想利益の約2.5倍で取引と発言。",
-    "メモリにとって最悪に近いケースだとの見方を示した。"
-   ]
-  },
-  {
-   "t": "MRVL",
+   "t": "NVDA",
    "src": "24/7 Wall St.",
-   "time": "2026-12-09T18:52:22Z",
-   "url": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/",
-   "title": "ブロードコム決算、「上振れと大きな上方修正」が必要との声",
+   "time": "2026-12-10T19:06:48Z",
+   "url": "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/",
+   "title": "エヌビディア5%安、1か月で30%下落",
    "lines": [
-    "G Squaredのビクトリア・グリーン氏は、単なる予想超えでは足りないと指摘。",
-    "資金調達、グーグルのチップ、エヌビディアの3つの論点が今後を左右するとの見方。"
+    "ブルームバーグは、Nscaleの資金繰り悪化が市場心理を冷やしていると報じた。",
+    "ウェストバージニアのデータセンター停止と、まとまらなかった信用補完が顧客リスクに注目を集めた。"
    ]
   },
   {
-   "t": "MRVL",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-09T18:33:47Z",
-   "url": "https://247wallst.com/investing/2026/12/09/this-stock-has-a-realistic-path-to-100-upside-heres-the-case/",
-   "title": "クレド、売上倍増の過去最高決算でも株価は52週安値付近",
+   "t": "CAT",
+   "src": "Barrons.com",
+   "time": "2026-12-10T18:53:00Z",
+   "url": "https://www.barrons.com/articles/ai-nscale-neocloud-industrials-manufacturing-stocks-e4649cc3?siteid=yhoof2&yptr=yahoo",
+   "title": "Nscaleのデータセンター停止、AIの痛みが広がる",
    "lines": [
-    "クレドは売上が倍増し過去最高の四半期だったが、株価は52週安値近くまで下落。",
-    "利益予想は上がっているが、1社の顧客への依存が論点との見方。"
+    "Nscaleがデータセンター計画を保留にした。",
+    "建設・機械・エネルギー、さらに航空宇宙の企業まで巻き込まれた。"
+   ]
+  },
+  {
+   "t": "CAT",
+   "src": "MT Newswires",
+   "time": "2026-12-10T19:49:40Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-shares-fall-nscale-ramps-194940888.html",
+   "title": "キャタピラー7%超安、Nscaleが工事を縮小",
+   "lines": [
+    "Nscaleが水曜、Monarchデータセンターの作業縮小を始めたと発表。",
+    "これを受けキャタピラー株は木曜に7%超下げた。"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "src": "GuruFocus.com",
+   "time": "2026-12-10T19:10:17Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-4-191017636.html",
+   "title": "アプライド4.35%安、エヌビディアの開示で輸出規制不安",
+   "lines": [
+    "エヌビディアの遅れた報告書が、台湾顧客への出荷をめぐる重大な罰金の可能性を開示。",
+    "対中の装置輸出を制限する米国の規制案も売りを深めた。"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "src": "TIKR",
+   "time": "2026-12-10T20:21:45Z",
+   "url": "https://www.tikr.com/blog/applied-materials-sinks-7-lam-research-down-6-as-fed-hike-deepens-chip-selloff?ref=yahoofinance&tlnk=yf-261210-rjfmpgp5",
+   "title": "アプライド7%安・ラム6%安、利上げで半導体装置株が下落",
+   "lines": [
+    "アプライド・マテリアルズ、ラムリサーチ、KLAがFRBの利上げ後に下落。",
+    "売上は伸び続ける一方、株価の評価（バリュエーション）が押し下げられている。"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-10T19:05:05Z",
+   "url": "https://247wallst.com/investing/2026/12/10/applied-materials-tumbles-8-as-a-broad-tech-selloff-deepens-leaving-the-chip-equipment-maker-down-19-in-a-month/",
+   "title": "アプライド8%安、1か月で19%下落",
+   "lines": [
+    "過去最高の売上と強いAI見通しでも、金利・インフレ・データセンター停止が重なり下落。"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "src": "GuruFocus.com",
+   "time": "2026-12-10T20:49:13Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-fall-4-204913111.html",
+   "title": "シティがラムリサーチの目標株価を335ドルに下げ",
+   "lines": [
+    "シティは「買い」を維持しつつ目標株価を100ドル引き下げた。",
+    "データセンター需要は堅調だが、半導体サイクルは「中盤から終盤」との見方。"
+   ]
+  },
+  {
+   "t": "VRT",
+   "src": "TIKR",
+   "time": "2026-12-10T20:40:39Z",
+   "url": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9",
+   "title": "AIサーバー株が下落、デル6%安・スーパーマイクロ4%安",
+   "lines": [
+    "HPEやバーティブも、FRBの利上げとデータセンター停止で下げた。",
+    "アナリストはスーパーマイクロの今期の調整後EPSが約80%伸びると予想。"
+   ]
+  },
+  {
+   "t": "SNDK",
+   "src": "TIKR",
+   "time": "2026-12-10T20:34:24Z",
+   "url": "https://www.tikr.com/blog/western-digital-falls-5-sandisk-down-7-as-ai-financing-fears-and-hawkish-fed-hit-storage?ref=yahoofinance&tlnk=yf-261210-mmh463v3",
+   "title": "ウエスタンデジタル5%安・サンディスク7%安、ストレージ株に売り",
+   "lines": [
+    "タカ派のFRBとAI資金調達への不安で、シーゲイトも含め下落。",
+    "2日前、WDは大口顧客が2031年までの長期供給契約を望んでいると説明していた。"
+   ]
+  },
+  {
+   "t": "MET",
+   "src": "TIKR",
+   "time": "2026-12-10T21:20:35Z",
+   "url": "https://www.tikr.com/blog/metlife-sinks-8-brighthouse-down-12-as-life-insurers-sell-off-together?ref=yahoofinance&tlnk=yf-261210-p4pf35cg",
+   "title": "メットライフ8%安、生命保険株がそろって売られる",
+   "lines": [
+    "ブライトハウス（12%安）やプルデンシャルが下落を主導。メットライフ固有の材料はなし。",
+    "FRBの0.25%利上げの翌日で、アポロやブラックストーンも下げた。"
    ]
   },
   {
    "t": "",
-   "src": "MT Newswires",
-   "time": "2026-12-09T18:09:18Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html",
-   "title": "米国株は昼すぎから下落、ETFはまちまち",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-10T19:43:47Z",
+   "url": "https://247wallst.com/investing/2026/12/10/a-government-shutdown-could-start-friday-night-heres-what-it-means-for-your-stocks/",
+   "title": "金曜夜にも米政府閉鎖の可能性",
    "lines": [
-    "米国株は昼すぎに下げた。小型株のIWMは上昇、S&P500連動のIVVは下落した。"
+    "議会は2つの歳出案を抱えたまま、金曜深夜の期限を迎える。",
+    "イラン戦費や対外援助の問題も絡む。ウォール街は今のところ静観。"
    ]
   },
   {
-   "t": "HOOD",
-   "src": "TIKR",
-   "time": "2026-12-09T19:29:23Z",
-   "url": "https://www.tikr.com/blog/sofi-nu-holdings-or-robinhood-only-one-fintech-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-wrfq6834",
-   "title": "SoFi・Nu・ロビンフッド、2027年の利益成長予想を比較",
+   "t": "INTC",
+   "src": "GuruFocus.com",
+   "time": "2026-12-10T19:05:36Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-3-190536509.html",
+   "title": "インテル4.3%安、GF Valueを62%上回る水準",
    "lines": [
-    "3社とも予想PERは1年平均を大きく下回っている。",
-    "アナリスト予想の2027年利益成長はSoFi 48%、ロビンフッド38%、Nu 22%。"
+    "純利益率はマイナスだが、大手米半導体の中で公正価値からの割増しが最も大きい。",
+    "別記事ではPC需要の弱さも重荷と報じられた。"
+   ]
+  },
+  {
+   "t": "VRT",
+   "src": "GuruFocus.com",
+   "time": "2026-12-10T18:27:52Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-fall-3-07-182752404.html",
+   "title": "バーティブ3.07%安、GuruFocusは割安評価",
+   "lines": [
+    "データセンター冷却のバーティブは、価値スコア10点満点で公正価値より18%低い。",
+    "一方で顧客側の資金調達は厳しくなっている。"
    ]
   }
  ]
