@@ -1,7 +1,63 @@
 {
- "generated": "2026-12-10T21:46:57+00:00",
+ "generated": "2026-12-10T22:42:28+00:00",
  "asof": "2026-12-10",
  "items": [
+  {
+   "t": "SNDK",
+   "title": "Stock Market Today, Dec. 10: Why Micron Stock Fell 4% Today Despite a Massive $35 Billion Buyback",
+   "src": "Motley Fool",
+   "time": "2026-12-10T22:11:23Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-why-micron-stock-fell-4-today-despite-a-massive-usd35-billion-buyback/",
+   "sum": "Micron shares retreated as Wall Street reassessed semiconductor valuations, putting the AI memory chipmaker's massive buyback authorization and upcoming earnings report in focus."
+  },
+  {
+   "t": "",
+   "title": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-10T22:07:02Z",
+   "url": "https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/",
+   "sum": "The Fed hiked, stocks tumbled, and traders blamed the man at the helm. Jim Cramer says the sellers misread what Warsh is there to do, and the real cost of cheap money may land on your portfolio."
+  },
+  {
+   "t": "CAT",
+   "title": "Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-10T21:45:41Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo",
+   "sum": "The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
+  },
+  {
+   "t": "CAT",
+   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+   "src": "Reuters",
+   "time": "2026-12-10T21:45:41Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+   "sum": "By Sinéad Carew and Purvi Agarwal Dec 10 (Reuters) - Wall Street's main indexes sank about 3% on Thursday as a selloff in AI-aligned stocks gathered momentum over renewed financing concerns, while the"
+  },
+  {
+   "t": "VRT",
+   "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+   "src": "TIKR",
+   "time": "2026-12-10T21:42:59Z",
+   "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc",
+   "sum": "Key TakeawaysVertiv shares fell 8% after Nvidia’s delayed filing warned that its neocloud partners have struggled to raise money and finish data centers. Nebius and CoreWeave, both Nvidia-backed neoclouds, fell too."
+  },
+  {
+   "t": "VRT",
+   "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+   "src": "TIKR",
+   "time": "2026-12-10T21:42:17Z",
+   "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46",
+   "sum": "Key TakeawaysBloom Energy fell 7% today after Nvidia warned that neoclouds have faced delays raising capital and trouble securing land and power. Scarce power drives Bloom’s sales, but that demand turns into revenue on schedule only when customers can fund their campuses."
+  },
+  {
+   "t": "",
+   "title": "Two Years From Retirement, He Rolls $500,000 of His 401(k) Into Farmland to Ride Out the Next Stock Slump. The Fund Locks Up Every Dollar for 10 Years",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-10T21:40:28Z",
+   "url": "https://247wallst.com/personal-finance/2026/12/10/two-years-from-retirement-he-rolls-500000-of-his-401k-into-farmland-to-ride-out-the-next-stock-slump-the-fund-locks-up-every-dollar-for-10-years/",
+   "sum": "Farmland's crash-proof record looks irresistible, but the IRS runs its own calendar, and it does not care whether you can sell a single acre. Before locking up $500,000, check what happens when the first withdrawal comes due."
+  },
   {
    "t": "MET",
    "title": "MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together",
@@ -9,14 +65,6 @@
    "time": "2026-12-10T21:20:35Z",
    "url": "https://www.tikr.com/blog/metlife-sinks-8-brighthouse-down-12-as-life-insurers-sell-off-together?ref=yahoofinance&tlnk=yf-261210-p4pf35cg",
    "sum": "Key TakeawaysMetLife fell 8% today as life insurers sold off, led by Brighthouse Financial and Prudential Financial, with no MetLife news behind it. Apollo Global Management and Blackstone fell too, the day after the Fed’s quarter-point rate hike."
-  },
-  {
-   "t": "CAT",
-   "title": "Wall St tumbles as AI fears jolt tech, more rate hikes seen",
-   "src": "Reuters",
-   "time": "2026-12-10T21:00:34Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
-   "sum": "By Sinéad Carew and Purvi Agarwal Dec 10 (Reuters) - Wall Street's main indexes closed sharply lower on Thursday as a selloff in AI-aligned stocks gathered momentum over renewed financing concerns,"
   },
   {
    "t": "URI",
@@ -33,14 +81,6 @@
    "time": "2026-12-10T20:49:13Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-fall-4-204913111.html",
    "sum": "Citi kept its Buy rating while trimming the target by $100, calling the chip cycle mid-to-late innings even as data centre demand holds up."
-  },
-  {
-   "t": "CAT",
-   "title": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-10T20:49:03Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo",
-   "sum": "The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers."
   },
   {
    "t": "VRT",
@@ -153,46 +193,6 @@
    "time": "2026-12-10T19:05:05Z",
    "url": "https://247wallst.com/investing/2026/12/10/applied-materials-tumbles-8-as-a-broad-tech-selloff-deepens-leaving-the-chip-equipment-maker-down-19-in-a-month/",
    "sum": "Record revenue and a blowout AI outlook could not protect Applied Materials when rates, inflation, and a stalled data center project hit at once. Why do toolmakers fall harder than the chipmakers they supply, and what comes next?"
-  },
-  {
-   "t": "CAT",
-   "title": "Nscale’s Data-Center Pause Spreads the AI Pain",
-   "src": "Barrons.com",
-   "time": "2026-12-10T18:53:00Z",
-   "url": "https://www.barrons.com/articles/ai-nscale-neocloud-industrials-manufacturing-stocks-e4649cc3?siteid=yhoof2&yptr=yahoo",
-   "sum": "Nscale put a data-center project on hold, and companies in construction, machinery, energy, and even aerospace were caught in the fallout. Everything is an AI stock these days."
-  },
-  {
-   "t": "",
-   "title": "Lump Sum Vs. Dollar Cost Averaging: What History Says",
-   "src": "Trefis",
-   "time": "2026-12-10T18:51:09Z",
-   "url": "https://www.trefis.com/stock/spy/articles/633804/lump-sum-vs-dollar-cost-averaging-what-history-says/2026-12-10",
-   "sum": "This is for anyone holding cash from a home sale, a bonus or an inheritance and wondering whether to invest it now. An S&P 500 fund, which holds 500 of the largest US companies, is about 7% below the record it set in October. The worry is that you invest it all and it falls the next month. History shows money put into this fund and left for years ended up worth more than it cost, even from a record. But a fall soon after still hurts, and a set schedule over a few months shrinks that hit at the c"
-  },
-  {
-   "t": "VRT",
-   "title": "Vertiv Stocks Fall 3.07% Even as GuruFocus Gives It a Perfect Valuation Rank",
-   "src": "GuruFocus.com",
-   "time": "2026-12-10T18:27:52Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-fall-3-07-182752404.html",
-   "sum": "The data-centre cooling supplier scores 10 out of 10 on value and sits 18% below fair value, while the financing behind its customers tightens."
-  },
-  {
-   "t": "",
-   "title": "ADP Has Raised Its Dividend for 52 Straight Years. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-10T18:17:45Z",
-   "url": "https://247wallst.com/investing/2026/12/10/adp-has-raised-its-dividend-for-52-straight-years-heres-what-1000-invested-10-years-ago-is-worth-today/",
-   "sum": "ADP collects payroll cash before it pays out, and that float quietly funds a dividend streak few companies can match. A decade of patient holding put it ahead of the S&P 500, but one risk could squeeze the engine."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-10T18:16:35Z",
-   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181635010.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
   }
  ]
 }
