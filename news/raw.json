@@ -1,78 +1,102 @@
 {
- "generated": "2026-12-09T22:43:18+00:00",
+ "generated": "2026-12-10T04:37:27+00:00",
  "asof": "2026-12-09",
  "items": [
   {
+   "t": "ADBE",
+   "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+   "src": "Stocktwits",
+   "time": "2026-12-10T04:24:57Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj",
+   "sum": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market."
+  },
+  {
    "t": "MU",
-   "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "title": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+   "src": "Investing.com",
+   "time": "2026-12-10T04:21:27Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-tech-shares-042127472.html",
+   "sum": "Investing.com-- Asian shares rose on Thursday, led by technology stocks, as investors looked past the Federal Reserve’s latest interest rate increase and assessed its hawkish policy outlook."
+  },
+  {
+   "t": "MU",
+   "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
    "src": "Investor's Business Daily",
-   "time": "2026-12-09T22:37:56Z",
+   "time": "2026-12-10T04:08:54Z",
    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
    "sum": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings."
   },
   {
+   "t": "MRVL",
+   "title": "Investors are bailing on Marvell, but its CEO isn't",
+   "src": "TheStreet",
+   "time": "2026-12-10T02:03:00Z",
+   "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt",
+   "sum": "Marvell’s CEO says the market is misreading its biggest deal ever."
+  },
+  {
    "t": "ADBE",
-   "title": "Adobe Stock Has The Bull Case Changed After Soft 2027 Guidance",
-   "src": "Simply Wall St.",
-   "time": "2026-12-09T22:10:46Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-stock-bull-case-changed-221046873.html",
-   "sum": "Adobe reported fiscal Q4 and full year 2026 results that exceeded Wall Street expectations, highlighted record operating cash flow and rapid AI first revenue reaching more than US$450 million, while issuing fiscal 2027 revenue guidance that was softer than analyst forecasts. The first earnings release under new CEO Anil Chakravarthy paired record AI driven momentum with a slower annual recurring revenue outlook and rising AI infrastructure costs, which pointed to a tougher balance between..."
+   "title": "Adobe Sinks 6% as Software Slides Before Q4 Earnings: Morgan Stanley Sees “Limited Catalysts”",
+   "src": "TIKR",
+   "time": "2026-12-10T01:16:14Z",
+   "url": "https://www.tikr.com/blog/adobe-sinks-6-as-software-slides-before-q4-earnings-morgan-stanley-sees-limited-catalysts?ref=yahoofinance&tlnk=yf-261209-r2fqrf6j",
+   "sum": "Key TakeawaysAdobe fell 6% today ahead of tonight’s fiscal fourth-quarter report, along with Salesforce, Workday and ServiceNow. New CEO Anil Chakravarthy’s first fiscal 2027 outlook is the real test, after Adobe’s backlog grew just 8% last quarter."
+  },
+  {
+   "t": "ADBE",
+   "title": "Adobe Q4 Earnings Call Highlights",
+   "src": "MarketBeat",
+   "time": "2026-12-10T01:13:06Z",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-adobe-q4-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "sum": "Adobe (NASDAQ:ADBE) reported fiscal fourth-quarter revenue and earnings above its targets, but annual recurring revenue growth fell short as the company struggled to convert individual users and saw smaller enterprise expansions. The software company expects its creativity subscription revenue to b"
   },
   {
    "t": "MU",
-   "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
+   "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
    "src": "Motley Fool",
-   "time": "2026-12-09T22:09:41Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/",
-   "sum": "Shares surged as a two-year buyback limit lapsed, with Micron's larger repurchase plan now active, today, Dec. 9, 2026."
+   "time": "2026-12-10T01:02:02Z",
+   "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/",
+   "sum": "These AI-related stocks trade at deep discounts."
+  },
+  {
+   "t": "ADBE",
+   "title": "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-10T00:51:19Z",
+   "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1?siteid=yhoof2&yptr=yahoo",
+   "sum": "↗️ Nvidia (NVDA): Answering the accounting world's most highly anticipated will-they, won't-they, the chip company filed its already-delayed 10-Q today."
   },
   {
    "t": "MU",
-   "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
+   "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move",
+   "src": "Insider Monkey",
+   "time": "2026-12-10T00:33:31Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-soars-ahead-003331084.html",
+   "sum": "Micron Technology Inc. (NASDAQ:MU) is one of the 10 Stocks Shining in a Lackluster Market. Micron Technology snapped a three-day losing streak on Wednesday, jumping 11.13 percent to end at $739.08 apiece, as investors began positioning portfolios ahead of an expected hundred-billion-dollar buyback program. This followed the expiration of a two-year government ban on Micron […]"
+  },
+  {
+   "t": "WDC",
+   "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
+   "src": "TIKR",
+   "time": "2026-12-10T00:06:08Z",
+   "url": "https://www.tikr.com/blog/opinion-sandisk-is-65-below-its-high-8x-fiscal-2028-earnings-would-take-it-back-to-292?ref=yahoofinance&tlnk=yf-261209-x3wcmfr7",
+   "sum": "Key TakeawaysSandisk trades 68% below its June high, even after Goldman Sachs ranked it first among memory stocks this week, ahead of Micron. At 8."
+  },
+  {
+   "t": "WDC",
+   "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
+   "src": "TIKR",
+   "time": "2026-12-09T23:45:59Z",
+   "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q",
+   "sum": "Key TakeawaysBernstein downgraded Micron on Dec. 7, saying memory prices are close to a peak, and Micron, Sandisk and Western Digital all fell."
+  },
+  {
+   "t": "WDC",
+   "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
    "src": "Motley Fool",
-   "time": "2026-12-09T22:01:02Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/",
-   "sum": "Wall Street delivered a mixed response to the Federal Reserve's latest rate hike as Micron surged and policymakers signaled further tightening ahead in 2027."
-  },
-  {
-   "t": "ADBE",
-   "title": "Adobe forecast disappoints despite strong Q4 results",
-   "src": "Proactive",
-   "time": "2026-12-09T21:45:00Z",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103275/adobe-forecast-disappoints-despite-strong-q4-results-1103275.html",
-   "sum": "Adobe Inc (NASDAQ:ADBE) shares fell nearly 5% in after-hours trading on Wednesday despite the software group reporting fourth-quarter results ahead of Wall Street expectations, as its full-year revenue outlook fell short of analyst estimates. For the quarter ended November 2026, Adobe reported..."
-  },
-  {
-   "t": "ADBE",
-   "title": "Adobe shares fall after Q4 beat as FY27 outlook disappoints",
-   "src": "Investing.com",
-   "time": "2026-12-09T21:43:30Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html",
-   "sum": "Investing.com -- Adobe shares fell more than 6.5% in after-hours trading Wednesday, adding to a 5.66% loss during the regular session, after the company released its fourth-quarter results for fiscal year 2026."
-  },
-  {
-   "t": "ADBE",
-   "title": "Adobe’s Outlook Left Wall Street Wanting More as AI Threat Grows",
-   "src": "Barrons.com",
-   "time": "2026-12-09T21:42:00Z",
-   "url": "https://www.barrons.com/articles/adobe-earnings-stock-price-7c4d98ac?siteid=yhoof2&yptr=yahoo",
-   "sum": "The creative software company beat fiscal fourth-quarter earnings and revenue estimates but had a disappointing outlook."
-  },
-  {
-   "t": "",
-   "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-09T21:40:46Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/?src=A00220&yptr=yahoo",
-   "sum": "The Dow Jones index falls Wednesday after the Fed raises its key interest rate."
-  },
-  {
-   "t": "MU",
-   "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-   "src": "Barrons.com",
-   "time": "2026-12-09T21:39:00Z",
-   "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?siteid=yhoof2&yptr=yahoo",
-   "sum": "Nvidia rises ahead of the company’s deadline to file its 10-Q."
+   "time": "2026-12-09T22:43:01Z",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/09/arm-vs-western-digital-which-stock-is-a-better-buy-for-2027/",
+   "sum": "Arm and Western Digital take very different routes to the AI boom, and the valuation gap between them is hard to ignore."
   },
   {
    "t": "WDC",
@@ -169,30 +193,6 @@
    "time": "2026-12-09T18:52:22Z",
    "url": "https://247wallst.com/investing/2026/12/09/g-squareds-victoria-greene-says-broadcom-needs-a-beat-and-a-raise-and-a-solid-raise-ahead-of-earnings-heres-what-it-means-for-a-65-year-old-with-200000-in-broadcom/",
    "sum": "Broadcom's bulls own it across multiple portfolios, yet one wealth chief says a plain earnings beat won't cut it. Three nagging questions about financing, Google chips, and NVIDIA could decide what a $200,000 stake does next."
-  },
-  {
-   "t": "WDC",
-   "title": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
-   "src": "TIKR",
-   "time": "2026-12-09T18:51:22Z",
-   "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2",
-   "sum": "Key TakeawaysJPMorgan’s Harlan Sur rates Sandisk Overweight with a $281 target, 214% above today’s price, after a 69% fall from its June high. Analysts expect fiscal 2028 earnings 16% above the next twelve months’ earnings, so most of the upside depends on a higher multiple."
-  },
-  {
-   "t": "MRVL",
-   "title": "This Stock Has a Realistic Path to 100% Upside. Here’s the Case",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-09T18:33:47Z",
-   "url": "https://247wallst.com/investing/2026/12/09/this-stock-has-a-realistic-path-to-100-upside-heres-the-case/",
-   "sum": "Credo just posted a record quarter that doubled revenue, yet the stock tumbled toward its 52-week low. Why are earnings estimates climbing while the share price sinks, and what could a single customer do to the story?"
-  },
-  {
-   "t": "SNPS",
-   "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
-   "src": "Zacks",
-   "time": "2026-12-09T18:21:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-q4-earnings-call-highlights-182100695.html",
-   "sum": "SNPS holds its fiscal 2027 outlook after hitting a record $14 billion backlog, with AI-driven license demand and customized chip technology fueling growth."
   }
  ]
 }
