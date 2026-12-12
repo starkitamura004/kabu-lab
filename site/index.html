@@ -74,6 +74,11 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .dg{background:var(--bg);border-radius:12px;padding:10px 12px;margin-bottom:8px}.dg b{font-size:14px}.dg ul{list-style:none;margin:6px 0 0;padding:0}.dg li{display:flex;gap:8px;font-size:15px;line-height:1.5;padding:3px 0}.dg li i{font-style:normal;flex:none;font-weight:700}
 .nsum{display:flex;gap:10px;font-size:13px;font-weight:600;margin:0 0 6px;flex-wrap:wrap}
 .chip.both{background:var(--acc);color:#fff}.rk li.both{background:color-mix(in srgb,var(--acc) 7%,transparent);border-radius:12px}
+.qp{margin:4px 0 10px}.qtabs{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.qtabs::-webkit-scrollbar{display:none}
+.qtabs button{flex:none;font:600 13.5px Inter,sans-serif;min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.qtabs button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.qchips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.qchips::-webkit-scrollbar{display:none}.qchips .tkc{flex:none;min-height:34px;align-items:center;font-size:14px}.qchips .tkc.cur{background:var(--acc);color:#fff}.qchips .tkc.cur small{color:#fff}.qchips .none{font-size:13.5px;color:var(--mute);padding:6px 2px}
+.snav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px;font-size:13px;color:var(--mute)}.snav button{font:700 14px Inter,sans-serif;min-height:38px;min-width:64px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.snav button:disabled{opacity:.35}
+.fav{font-size:22px;line-height:1;border:0;background:none;cursor:pointer;color:var(--s3);padding:4px 6px;min-height:40px}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -173,7 +178,9 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 
 <section class="view" id="v-stock">
   <form class="pick" id="find" autocomplete="off"><input id="q" type="search" list="tks" placeholder="ティッカーか会社名（例：NVDA、Apple）" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="銘柄を検索"><datalist id="tks"></datalist><button class="btn" type="submit">表示</button></form>
+  <div class="qp"><div class="qtabs" id="qtabs"><button data-l="both">★両方</button><button data-l="top">Top10</button><button data-l="gc">ゴールデンクロス</button><button data-l="fav">お気に入り</button><button data-l="hist">最近見た</button><button data-l="win">値上がり</button><button data-l="lose">値下がり</button><button data-l="cap">時価総額順</button></div><div class="qchips" id="qchips"></div></div>
   <a class="mline" id="macroLine" target="_blank" rel="noopener" hidden></a>
+  <div class="snav" id="snav" hidden></div>
   <div class="card" id="sHead"></div>
   <div class="seg" id="sub"><button data-s="chart" class="on">チャート</button><button data-s="judge">判定</button><button data-s="fund">業績</button><button data-s="val">割安度</button><button data-s="ai">AI</button></div>
   <div class="sub" id="s-chart"><div class="card">
@@ -344,6 +351,19 @@ function fund(o){const P=SEC[o.sector],r=rng(o.t+'f'),segs=P.segs;
     an:{n:12+((r()*48)|0),mean,med:mean*(.97+r()*.05),lo:o.last*(.65+r()*.3),hi:mean*(1.25+r()*.7),rt:1.6+r()*1.8}}}
 
 const byT=t=>S.find(o=>o.t===t);
+let BOTH=new Set(),LISTS={},QL=null;
+const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return Array.isArray(v)?v.filter(x=>typeof x==='string'):d}catch(e){return d}},lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const QLAB={both:'★両方',top:'Top10',gc:'ゴールデンクロス',fav:'お気に入り',hist:'最近見た',win:'値上がり',lose:'値下がり',cap:'時価総額順'};
+function buildLists(){LISTS.fav=lsGet('kabu-fav',[]);LISTS.hist=lsGet('kabu-hist',[]);
+  LISTS.win=[...S].sort((a,b)=>b.chg-a.chg).slice(0,15).map(o=>o.t);LISTS.lose=[...S].sort((a,b)=>a.chg-b.chg).slice(0,15).map(o=>o.t);LISTS.cap=[...S].sort((a,b)=>b.cap-a.cap).slice(0,30).map(o=>o.t)}
+function renderQuick(){if(!QL)QL=BOTH.size?'both':'top';buildLists();const L=LISTS[QL]||[];
+  document.querySelectorAll('#qtabs button').forEach(b=>{b.classList.toggle('on',b.dataset.l===QL);if(b.dataset.l==='both')b.hidden=!BOTH.size});
+  const sub=t=>{const o=byT(t);if(!o)return'';return QL==='win'||QL==='lose'?pct(o.chg,1):QL==='top'?(o.score>0?'+':'')+o.score:QL==='gc'?(o.gc?o.gc+'日前':'今日'):''};
+  $('#qchips').innerHTML=L.length?L.map(t=>`<a class="tkc${t===CUR?' cur':''}" href="#stock" data-t="${esc(t)}" data-q="1">${BOTH.has(t)&&QL!=='both'?'★':''}${esc(t)}${sub(t)?`<small>${sub(t)}</small>`:''}</a>`).join(''):`<span class="none">${QL==='fav'?'まだありません。銘柄名の横の☆をタップすると追加できるよ':QL==='hist'?'まだありません':'該当なし'}</span>`;
+  const c=$('#qchips .cur');if(c)c.scrollIntoView({inline:'center',block:'nearest'});
+  const i=L.indexOf(CUR),nav=$('#snav');if(i<0){nav.hidden=true;return}nav.hidden=false;
+  nav.innerHTML=`<button data-step="-1" ${i===0?'disabled':''}>‹ 前</button><span>${QLAB[QL]}の ${i+1} / ${L.length}</span><button data-step="1" ${i===L.length-1?'disabled':''}>次 ›</button>`}
+
 let CUR='NVDA',RANGE=126,AITO='chatgpt',SUB='chart',HM='d';const TG={ma:true,sr:true,tl:true,rs:true};
 try{const s=localStorage.getItem('kabu-t');if(s&&byT(s))CUR=s}catch(e){}
 
@@ -478,7 +498,7 @@ function renderMorning(){const rank=RANK();
   $('#rTitle').textContent=`今朝の1位は${rank[0].t}、材料${rank[0].hits.filter(h=>h[0]>0).length}つが重なる`;
   const pull=S.filter(o=>o.pull),tl=S.filter(o=>o.tl&&o.tl.brk),gc=S.filter(o=>o.gc>=0),touch=S.filter(o=>o.touch),both=pull.filter(o=>o.gc>=0),fl=S.filter(o=>o.flag);
   const ivr=S.filter(o=>o.iv!=null&&o.hv>0).sort((a,b)=>b.iv-a.iv),near=S.filter(o=>o.earn>=0&&o.earn<=4).sort((a,b)=>a.earn-b.earn||b.cap-a.cap);const list=a=>a.length?a.map(o=>tk(o.t)).join('・'):'なし';
-  const top10=rank.slice(0,10),gcL=[...gc].sort((a,b)=>a.gc-b.gc||b.cap-a.cap).slice(0,15),gcSet=new Set(gcL.map(o=>o.t)),BOTH=new Set(top10.filter(o=>gcSet.has(o.t)).map(o=>o.t));
+  const top10=rank.slice(0,10),gcL=[...gc].sort((a,b)=>a.gc-b.gc||b.cap-a.cap).slice(0,15),gcSet=new Set(gcL.map(o=>o.t)),BOTH0=new Set(top10.filter(o=>gcSet.has(o.t)).map(o=>o.t));BOTH=BOTH0;LISTS.top=top10.map(o=>o.t);LISTS.gc=gcL.map(o=>o.t);LISTS.both=top10.filter(o=>BOTH0.has(o.t)).map(o=>o.t);
   const upT=Math.round(S.filter(o=>o.up).length/S.length*100),nU=S.filter(o=>o.chg>0).length,nD=S.filter(o=>o.chg<0).length,avg=S.reduce((a,o)=>a+o.chg*o.cap,0)/S.reduce((a,o)=>a+o.cap,0);
   const mood=upT>=60?['強い','up']:upT>=40?['普通','']:['弱い','dn'];
   const chips=(a,f)=>a.length?`<div class="chips">${a.map(o=>`<a class="tkc" href="#stock" data-t="${esc(o.t)}">${esc(o.t)}${f?`<small>${f(o)}</small>`:''}</a>`).join('')}</div>`:'<span class="none">なし</span>';
@@ -502,7 +522,7 @@ function renderMorning(){const rank=RANK();
 /* ---------- 銘柄：ヘッダー ---------- */
 function renderSel(){$('#tks').innerHTML=[...S].sort((a,b)=>b.cap-a.cap).map(o=>`<option value="${esc(o.t)}">${esc(o.name)}</option>`).join('')}
 function renderHead(o){const L=ND-1;
-  $('#sHead').innerHTML=`<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline"><div><b style="font:600 24px 'Space Grotesk',sans-serif">${esc(o.t)}</b> <span class="note">${esc(o.name)}・${esc(o.sector)}</span></div><span class="note">${md(o.d[L])} 終値・前日比</span></div>
+  $('#sHead').innerHTML=`<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline"><div><b style="font:600 24px 'Space Grotesk',sans-serif">${esc(o.t)}</b><button class="fav" id="favBtn" aria-pressed="${lsGet('kabu-fav',[]).includes(o.t)}" aria-label="お気に入り">${lsGet('kabu-fav',[]).includes(o.t)?'★':'☆'}</button>${BOTH.has(o.t)?'<span class="chip both" style="margin:0 6px 0 0;vertical-align:4px">★両方</span>':''}<span class="note">${esc(o.name)}・${esc(o.sector)}</span></div><span class="note">${md(o.d[L])} 終値・前日比</span></div>
   <div style="display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-top:6px"><span class="big">${px(o.last)}</span><b class="${cls(o.chg)}" style="font-size:17px">${(o.chg>=0?'+':'')+(o.last-o.c[L-1]).toFixed(2)}（${pct(o.chg,2)}）</b></div>
   <div class="kpi"><div><span>RSI(14)</span><b>${o.r.toFixed(1)}</b></div><div><span>200日線比</span><b class="${cls(o.vs200)}">${pct(o.vs200)}</b></div><div><span>52週高値比</span><b class="${cls(o.offHi)}">${pct(o.offHi)}</b></div>
   <div><span>時価総額</span><b>${oku(o.cap)}</b></div><div><span>PER（実績）</span><b>${xf(o.F.perT)}</b></div><div><span>${o.F.fwdLab}</span><b>${xf(o.F.fwd)}</b></div></div>`}
@@ -730,13 +750,17 @@ async function renderStock(){const seq=++RSEQ,t=CUR;$('#q').value=t;
   if(!CO||CO.t!==t){$('#sHead').innerHTML=`<p class="lead">${esc(t)} を読み込み中…</p>`;let o=null;try{o=await getDetail(t)}catch(e){o=null}
     if(seq!==RSEQ)return;if(!o){$('#sHead').innerHTML=notFound(t);for(const k of SUBS)$('#s-'+k).hidden=true;$('#sub').hidden=true;return}CO=o}
   const o=CO;try{localStorage.setItem('kabu-t',t)}catch(e){}
+  {const h=lsGet('kabu-hist',[]).filter(x=>x!==t);h.unshift(t);lsSet('kabu-hist',h.slice(0,15))}renderQuick();
   renderHead(o);if(aiCtl){aiCtl.abort();aiCtl=null}if($('#aiOut').dataset.t!==t)$('#aiOut').textContent='';
   if(SUB==='chart')renderChart(o);if(SUB==='judge')renderJudge(o);if(SUB==='fund')renderFund(o);if(SUB==='val')renderVal(o);if(SUB==='ai')renderAI(o)}
 const VIEWS=['market','morning','stock','setup'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'market';
   for(const x of VIEWS)$('#v-'+x).classList.toggle('on',x===v);document.querySelectorAll('nav.tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
   if(v==='stock')renderStock();window.scrollTo(0,0)}
-document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a){e.preventDefault();CUR=a.dataset.t;if(location.hash==='#stock'){renderStock();window.scrollTo(0,0)}else location.hash='#stock';return}
+$('#qtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;QL=b.dataset.l;renderQuick()});
+$('#snav').addEventListener('click',e=>{const b=e.target.closest('button[data-step]');if(!b||b.disabled)return;const L=LISTS[QL]||[],i=L.indexOf(CUR)+ +b.dataset.step;if(L[i]){CUR=L[i];renderStock();window.scrollTo(0,0)}});
+$('#sHead').addEventListener('click',e=>{if(!e.target.closest('#favBtn'))return;const f=lsGet('kabu-fav',[]),t=CO&&CO.t;if(!t)return;const i=f.indexOf(t);if(i>=0)f.splice(i,1);else f.unshift(t);lsSet('kabu-fav',f.slice(0,50));const on=i<0,btn=$('#favBtn');btn.textContent=on?'★':'☆';btn.setAttribute('aria-pressed',on);renderQuick()});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a){e.preventDefault();CUR=a.dataset.t;{const q=a.closest('#top')?'top':a.closest('#gc')?'gc':a.closest('#win')?'win':a.closest('#lose')?'lose':null;if(q)QL=q;else if(!a.dataset.q&&BOTH.has(CUR)&&a.closest('#pts'))QL='both'}if(location.hash==='#stock'){renderStock();window.scrollTo(0,0)}else location.hash='#stock';return}
   const b=e.target.closest('[data-copy]');if(b){const q=JSON.parse($('#aiList').dataset.q)[+b.dataset.copy];navigator.clipboard.writeText(q).then(()=>{b.textContent='コピー済み'},()=>{b.textContent='失敗'});setTimeout(()=>b.textContent='コピー',1600)}});
 $('#find').addEventListener('submit',e=>{e.preventDefault();const s=$('#q').value.trim();if(!s)return;const u=s.split(/\s+/)[0].toUpperCase();let m=byT(u);
   if(!m){const l=s.toLowerCase();m=[...S].sort((a,b)=>b.cap-a.cap).find(o=>o.name.toLowerCase().includes(l))}CUR=m?m.t:u;$('#q').blur();if(location.hash!=='#stock')location.hash='#stock';else renderStock()});
