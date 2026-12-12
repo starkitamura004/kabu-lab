@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:01:17+00:00",
+ "generated": "2026-12-12T09:13:20+00:00",
  "asof": "2026-12-11",
  "items": [
   {
@@ -17,6 +17,14 @@
    "time": "2026-12-12T03:34:15Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html",
    "sum": "Investing.com -- Earnings will compete with Washington and cybersecurity fears for investors’ attention next week, as Wall Street searches for reasons to trust the AI trade again. The most consequential names combine scheduled catalysts with questions that reach beyond a single company. Here are seven, ranked by their importance to the coming week."
+  },
+  {
+   "t": "AVGO",
+   "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
+   "src": "TIKR",
+   "time": "2026-12-12T03:04:50Z",
+   "url": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+   "sum": "Key TakeawaysAt Barclays’ tech conference on Dec. 10, Broadcom’s Charlie Kawwas said proprietary networking “equals lock-in, which equals super expensive."
   },
   {
    "t": "AVGO",
@@ -185,14 +193,6 @@
    "time": "2026-12-11T21:35:39Z",
    "url": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x",
    "sum": "Key TakeawaysShopify stock jumped 10% today on a JPMorgan top pick for 2027, as Meta’s Muse agent topped the free iPhone app charts across the EU. At about 66x forward earnings, Shopify needs Muse’s downloads to turn into orders."
-  },
-  {
-   "t": "DAL",
-   "title": "Stocks to Watch Recap: Nvidia, GameStop, RH, Stellantis",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-11T21:35:16Z",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo",
-   "sum": "↗️ Nvidia (NVDA): Investors continue to parse reports from Jensen Huang's closed-door appearance before the House Intelligence Committee yesterday."
   }
  ]
 }
