@@ -110,7 +110,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
   <h1 id="mTitle">市場の全体像</h1>
   <p class="lead" id="mLead"></p>
   <a class="card macro" id="macroCard" target="_blank" rel="noopener" hidden></a>
-  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0">主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="1">1日</button><button data-n="21">1か月</button><button data-n="63" class="on">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
+  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0">主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="1" class="on">1日</button><button data-n="21">1か月</button><button data-n="63">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0" id="hmTitle">ヒートマップ</h2>
     <div style="display:flex;gap:6px;flex-wrap:wrap"><div class="seg" id="hmIx"><button data-x="s" class="on">S&amp;P500</button><button data-x="n">NASDAQ100</button></div><div class="seg" id="hmMode"><button data-m="d" class="on">前日比</button><button data-m="m">1か月</button><button data-m="a">50日線比</button></div></div></div>
     <div id="hmBreadth"></div>
@@ -371,7 +371,7 @@ function renderMarket(){calcSecs();const adv=S.filter(o=>o.chg>0).length,best=[.
   $('#cal').innerHTML=days.map(k=>{const d=new Date(TODAY);d.setDate(d.getDate()+k);const m=S.filter(o=>o.earn===k).sort((a,b)=>b.cap-a.cap);return`<div><b>${md(d)}（${'日月火水木金土'[d.getDay()]}）</b>${m.slice(0,7).map(o=>tk(o.t)).join('')}${m.length>7?`<span class="note">ほか${m.length-7}</span>`:m.length?'':'<span class="note">—</span>'}</div>`}).join('')}
 
 /* ---------- 主要指数・ニュース ---------- */
-let IXS=[],NEWS=[],IXR=63,NJA=null;
+let IXS=[],NEWS=[],IXR=1,NJA=null;
 function demoIdx(){const names=[['^GSPC','S&P500',5900],['^IXIC','NASDAQ総合',19500],['^DJI','NYダウ',44000],['^RUT','ラッセル2000',2350],['^SOX','半導体指数（SOX）',5200],['MEM','メモリ株指数（MU・SKハイニックス・サムスン）',180],['^VIX','VIX（恐怖指数）',16],['^TNX','米10年金利',4.2],['CL=F','原油（WTI）',68],['GC=F','金',2650],['^N225','日経平均',39000],['JPY=X','ドル円',152]];
   const d=DATES.slice(-250).map(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`),t0=Math.floor(new Date(2026,10,27,4,30)/60000);
   return names.map(([s,name,base])=>{const r=rng(s);let p=1;const c=d.map(()=>p*=Math.exp((r()-.48)*(s==='^VIX'?.06:.012)));const k=base/c[c.length-1],cc=c.map(v=>+(v*k).toFixed(3));
@@ -734,7 +734,13 @@ async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PRO
   const D=DATES[ND-1];$('#asof').textContent=LIVE?`${D.getFullYear()}/${md(D)}（${'日月火水木金土'[D.getDay()]}）終値・毎朝自動更新`:'サンプルデータ（架空の値動き）';
   document.querySelectorAll('.src').forEach(e=>e.textContent=LIVE?'※ データ：Yahoo Finance（yfinance経由で毎朝自動取得）。数字は誤りを含むことがあります。機械的な集計で、投資助言ではありません。':'※ 値動き・業績・目標株価はすべて架空のサンプルデータです。投資助言ではありません。');
   $('#status').textContent=LIVE?`実データで動いています（${D.getFullYear()}/${md(D)}終値、${S.length}銘柄）。`:'いまはサンプルデータで表示しています（data/market.json が見つからないため）。';
-  renderIdx();renderNews();renderMarket();renderMorning();renderSel();window.addEventListener('hashchange',route);route()}
+  renderIdx();renderNews();renderMarket();renderMorning();renderSel();
+  /* 開いたときは毎回「市場」から（毎日5分のファーストビュー） */
+  if(location.hash&&location.hash!=='#market')history.replaceState(null,'',location.pathname+location.search);
+  window.addEventListener('hashchange',route);route();
+  let hid=0;const back=()=>{if(hid&&Date.now()-hid>30*60e3&&location.hash!==''&&location.hash!=='#market')location.hash='#market';hid=0};
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else back()});
+  window.addEventListener('pageshow',e=>{if(e.persisted)back()})}
 start();
 }
 </script>
