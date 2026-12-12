@@ -73,6 +73,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .nw ul{margin:0;padding-left:1.15em;font-size:14.5px;line-height:1.6}.nw .ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin-top:6px;font-size:12.5px;color:var(--mute)}.nw .ft a{color:var(--acc);font-weight:700;text-decoration:none;font-size:13.5px}
 .dg{background:var(--bg);border-radius:12px;padding:10px 12px;margin-bottom:8px}.dg b{font-size:14px}.dg ul{list-style:none;margin:6px 0 0;padding:0}.dg li{display:flex;gap:8px;font-size:15px;line-height:1.5;padding:3px 0}.dg li i{font-style:normal;flex:none;font-weight:700}
 .nsum{display:flex;gap:10px;font-size:13px;font-weight:600;margin:0 0 6px;flex-wrap:wrap}
+.chip.both{background:var(--acc);color:#fff}.rk li.both{background:color-mix(in srgb,var(--acc) 7%,transparent);border-radius:12px}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -158,7 +159,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
       <li>気になる銘柄をタップして、「チャート」で支持線や200日線の位置、「判定」「業績」で中身を確認する。</li>
       <li>買うなら、損切りの位置（直近安値の下など）を先に決めておく。</li></ol></details>
     <details class="howto"><summary>スコアの加点・減点ルール</summary><ul class="note" id="rules"></ul></details>
-    <p class="legend"><span><span class="chip" style="margin:0;font-size:11px;padding:1px 6px">緑</span> 加点の材料</span><span><span class="chip neg" style="margin:0;font-size:11px;padding:1px 6px">赤</span> 減点の材料</span><span>タップで銘柄分析へ</span></p>
+    <p class="legend"><span><span class="chip" style="margin:0;font-size:11px;padding:1px 6px">緑</span> 加点の材料</span><span><span class="chip neg" style="margin:0;font-size:11px;padding:1px 6px">赤</span> 減点の材料</span><span><span class="chip both" style="margin:0;font-size:11px;padding:1px 6px">★両方</span> ゴールデンクロスにも登場</span><span>タップで銘柄分析へ</span></p>
     <ol class="rk" id="top"></ol></div>
   <div class="card"><h2>MACDゴールデンクロス</h2><p class="note" style="margin:0 0 6px">MACDがシグナル線を上抜けた銘柄（3日以内）。新しい順。<b class="up">加速型</b>＝ゼロより上で再加速、<b class="dn">反転型</b>＝ゼロより下からの切り返し。グラフは直近30日のMACDヒストグラム（▼がクロスした日）。</p><details class="howto"><summary>使い方</summary>
       <p>株価の勢いが、下向きから上向きに変わった銘柄のリスト。</p>
@@ -477,11 +478,13 @@ function renderMorning(){const rank=RANK();
   $('#rTitle').textContent=`今朝の1位は${rank[0].t}、材料${rank[0].hits.filter(h=>h[0]>0).length}つが重なる`;
   const pull=S.filter(o=>o.pull),tl=S.filter(o=>o.tl&&o.tl.brk),gc=S.filter(o=>o.gc>=0),touch=S.filter(o=>o.touch),both=pull.filter(o=>o.gc>=0),fl=S.filter(o=>o.flag);
   const ivr=S.filter(o=>o.iv!=null&&o.hv>0).sort((a,b)=>b.iv-a.iv),near=S.filter(o=>o.earn>=0&&o.earn<=4).sort((a,b)=>a.earn-b.earn||b.cap-a.cap);const list=a=>a.length?a.map(o=>tk(o.t)).join('・'):'なし';
+  const top10=rank.slice(0,10),gcL=[...gc].sort((a,b)=>a.gc-b.gc||b.cap-a.cap).slice(0,15),gcSet=new Set(gcL.map(o=>o.t)),BOTH=new Set(top10.filter(o=>gcSet.has(o.t)).map(o=>o.t));
   const upT=Math.round(S.filter(o=>o.up).length/S.length*100),nU=S.filter(o=>o.chg>0).length,nD=S.filter(o=>o.chg<0).length,avg=S.reduce((a,o)=>a+o.chg*o.cap,0)/S.reduce((a,o)=>a+o.cap,0);
   const mood=upT>=60?['強い','up']:upT>=40?['普通','']:['弱い','dn'];
   const chips=(a,f)=>a.length?`<div class="chips">${a.map(o=>`<a class="tkc" href="#stock" data-t="${esc(o.t)}">${esc(o.t)}${f?`<small>${f(o)}</small>`:''}</a>`).join('')}</div>`:'<span class="none">なし</span>';
-  const row=(l,h)=>`<div class="prow"><span>${l}</span>${h}</div>`;
+  const row=(l,h)=>`<div class="prow"><span>${l}</span><div>${h}</div></div>`;
   $('#pts').innerHTML=`<div class="pk"><div><span>地合い</span><b class="${mood[1]}">${mood[0]}</b><small>上昇トレンド${upT}%</small></div><div><span>上昇／下落</span><b><span class="up" style="display:inline;font:inherit;color:var(--up)">${nU}</span>／<span style="display:inline;font:inherit;color:var(--dn)">${nD}</span></b><small>${S.length}銘柄中</small></div><div><span>指数の動き</span><b class="${cls(avg)}">${pct(avg,2)}</b><small>時価総額加重の前日比</small></div></div>`+
+    row('★両方',BOTH.size?chips(top10.filter(o=>BOTH.has(o.t)))+'<p class="note" style="margin:4px 0 0">Top10とMACDゴールデンクロスの両方に出ている銘柄</p>':'<span class="none">今日は両方に出ている銘柄なし</span>')+
     row('注目の重なり',both.length?chips(both)+'<p class="note" style="margin:4px 0 0">押し目候補＋MACDゴールデンクロス</p>':'<span class="none">押し目とGCの重なりはなし</span>')+
     row('TL上抜け',chips(tl.slice(0,10)))+
     row('今週決算',chips(near.slice(0,10),o=>md(o.ed)))+
@@ -490,10 +493,10 @@ function renderMorning(){const rank=RANK();
   $('#rules').innerHTML=RULES.map(r=>`<li>${r[0]}：${r[1]}</li>`).join('');
   const nmc=o=>`<div class="nm"><b>${esc(o.t)}</b><span>${esc(o.name)}</span></div>`,prc=o=>`<div class="pr">${px(o.last)}<small class="${cls(o.chg)}">${pct(o.chg,2)}</small></div>`;
   const SHORT={'RSIが過熱でも売られ過ぎでもない':'RSI適温','MACDゴールデンクロス':'MACD GC','トレンドライン上抜け':'TL上抜け','RSI過熱（70超）':'RSI過熱','IVが実績の1.5倍超':'IV割高'};
-  $('#top').innerHTML=rank.slice(0,10).map((o,i)=>`<li><a class="row" href="#stock" data-t="${esc(o.t)}"><span class="no">${i+1}</span>${nmc(o)}<div style="display:flex;align-items:center">${prc(o)}<span class="sc${o.score<0?' neg':''}">${o.score>0?'+':''}${o.score}</span></div><div class="why">${[...o.hits].sort((a,b)=>b[0]-a[0]).map(h=>`<span class="chip${h[0]<0?' neg':''}">${esc(SHORT[h[1]]||h[1])} ${h[0]>0?'+':'−'}${Math.abs(h[0])}</span>`).join('')||'<span class="chip g">材料なし</span>'}</div></a></li>`).join('');
+  $('#top').innerHTML=rank.slice(0,10).map((o,i)=>`<li${BOTH.has(o.t)?' class="both"':''}><a class="row" href="#stock" data-t="${esc(o.t)}"><span class="no">${i+1}</span>${nmc(o)}<div style="display:flex;align-items:center">${prc(o)}<span class="sc${o.score<0?' neg':''}">${o.score>0?'+':''}${o.score}</span></div><div class="why">${BOTH.has(o.t)?'<span class="chip both">★両方</span>':''}${[...o.hits].sort((a,b)=>b[0]-a[0]).map(h=>`<span class="chip${h[0]<0?' neg':''}">${esc(SHORT[h[1]]||h[1])} ${h[0]>0?'+':'−'}${Math.abs(h[0])}</span>`).join('')||'<span class="chip g">材料なし</span>'}</div></a></li>`).join('');
   const spark=o=>{const L=o.macd.length,n=30,hs=[];for(let i=L-n;i<L;i++)hs.push(o.macd[i]-o.sig[i]);const m=Math.max(...hs.map(Math.abs))||1,w=220/n;
     return`<svg viewBox="0 0 220 26" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="220" y1="13" y2="13" class="gl"/>${hs.map((h,i)=>`<rect x="${(i*w+.6).toFixed(1)}" y="${(13-Math.max(h,0)/m*12).toFixed(1)}" width="${(w-1.2).toFixed(1)}" height="${Math.max(.8,Math.abs(h)/m*12).toFixed(1)}" fill="var(--${h>=0?'up':'dn'})" opacity="${i>=n-4?1:.45}"/>`).join('')}<path d="M${((n-1-o.gc)*w+w/2).toFixed(1)} 0l-3.5-0.1 3.5 5 3.5-5z" fill="var(--acc)"/></svg>`};
-  $('#gc').innerHTML=gc.sort((a,b)=>a.gc-b.gc||b.cap-a.cap).slice(0,15).map(o=>{const acc=o.macd[o.macd.length-1]>0;return`<li><a class="row" href="#stock" data-t="${esc(o.t)}"><span class="no" style="font-size:11px">${o.gc?o.gc+'日':'今日'}</span>${nmc(o)}${prc(o)}<div class="why"><span class="chip${acc?'':' neg'}">${acc?'加速型':'反転型'}</span><span class="chip g">高値から${pct(o.offHi)}</span>${o.up?'<span class="chip n">上昇トレンド</span>':''}</div><div class="spark">${spark(o)}</div></a></li>`}).join('')||'<li style="padding:10px 0">該当なし</li>';
+  $('#gc').innerHTML=gc.sort((a,b)=>a.gc-b.gc||b.cap-a.cap).slice(0,15).map(o=>{const acc=o.macd[o.macd.length-1]>0;return`<li${BOTH.has(o.t)?' class="both"':''}><a class="row" href="#stock" data-t="${esc(o.t)}"><span class="no" style="font-size:11px">${o.gc?o.gc+'日':'今日'}</span>${nmc(o)}${prc(o)}<div class="why">${BOTH.has(o.t)?'<span class="chip both">★両方</span>':''}<span class="chip${acc?'':' neg'}">${acc?'加速型':'反転型'}</span><span class="chip g">高値から${pct(o.offHi)}</span>${o.up?'<span class="chip n">上昇トレンド</span>':''}</div><div class="spark">${spark(o)}</div></a></li>`}).join('')||'<li style="padding:10px 0">該当なし</li>';
   $('#iv').innerHTML=ivr.slice(0,10).map(o=>{const k=o.iv/o.hv;return`<tr><td>${tk(o.t)}</td><td class="r">${o.iv.toFixed(0)}%</td><td class="r">${o.hv.toFixed(0)}%</td><td class="r ${k>1.4?'dn':''}">${k.toFixed(2)}倍</td><td>${o.ed&&o.earn>=0&&o.earn<=10?`決算接近（${md(o.ed)}）`:k>1.4?'イベント警戒の可能性':'—'}</td></tr>`}).join('')}
 
 /* ---------- 銘柄：ヘッダー ---------- */
