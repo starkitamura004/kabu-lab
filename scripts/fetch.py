@@ -244,7 +244,8 @@ def fundamentals(t):
     f["sec"] = sector_ja(info.get("sector"), info.get("industry")) if info.get("sector") else None
     f["ind"] = info.get("industry")
     f["sum"] = (info.get("longBusinessSummary") or "")[:900]
-    f["cap"] = info.get("marketCap")
+    f["etf"] = info.get("quoteType") == "ETF"
+    f["cap"] = info.get("marketCap") or (info.get("totalAssets") if f["etf"] else None)
     f["shares"] = info.get("sharesOutstanding")
     f["pe"] = {"t": r(info.get("trailingPE")), "f": r(info.get("forwardPE"))}
     f["an"] = {"n": info.get("numberOfAnalystOpinions"),
@@ -524,7 +525,8 @@ def main():
         cap = f.get("cap") or 0
         u = uni[t]
         name = u["name"] if u["name"] != t else (f.get("name") or t)
-        sector = u["sector"] or f.get("sec") or "資本財"
+        etf = bool(f.get("etf"))
+        sector = "ETF" if etf else (u["sector"] or f.get("sec") or "資本財")
         (OUT / "t" / f"{t}.json").write_text(json.dumps(
             {"t": t, "ipo": p["ipo"], **{k: p[k] for k in "ohlcv"}, "f": {k: v for k, v in f.items() if k != "elog"}},
             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -532,11 +534,11 @@ def main():
             continue  # 1年分そろわない銘柄は、市場一覧から外す（銘柄ページは見られる）
         market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap,
                        "c": p["c"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:], "iv": iv, "ed": f.get("ed"),
-                       "lf": light(f, price, cap)})
+                       "lf": light(f, price, cap), **({"etf": 1} if etf else {})})
 
-    if len(market) < 50:
+    if len([m for m in market if not m.get("etf")]) < 50:
         sys.exit(f"取得できた銘柄が {len(market)} 件しかないので中止します")
-    big = [m for m in market if (m["cap"] or 0) > 50e9 and len(m["c"]) > 1]
+    big = [m for m in market if not m.get("etf") and (m["cap"] or 0) > 50e9 and len(m["c"]) > 1]
     movers = [m["t"] for m in sorted(big, key=lambda m: -abs(m["c"][-1] / m["c"][-2] - 1))[:8]]
     data = {"asof": dates[-1].strftime("%Y-%m-%d"), "indices": indices(), "news": news(movers),
             "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
