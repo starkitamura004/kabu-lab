@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-12T03:53:30+00:00",
+ "generated": "2026-12-12T08:53:58+00:00",
  "asof": "2026-12-11",
  "items": [
+  {
+   "t": "MU",
+   "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
+   "src": "Motley Fool",
+   "time": "2026-12-12T06:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/",
+   "sum": "The memory-cycle fear is real, but Micron's contracts, slow new supply, and cash pile make a repeat of 2023 less likely."
+  },
   {
    "t": "MU",
    "title": "Investing.com’s stocks to watch in the week ahead: December 14–18, 2026",
@@ -67,12 +75,28 @@
    "sum": "Key TakeawaysAlphabet stock is 34% below its May 13 closing high of $399. 04, and 21x the $18."
   },
   {
+   "t": "META",
+   "title": "Is Google's Pain Meta's Gain?",
+   "src": "Motley Fool",
+   "time": "2026-12-11T23:50:02Z",
+   "url": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/",
+   "sum": "Google's search ad business could be in serious trouble."
+  },
+  {
    "t": "DAL",
    "title": "Delta Stock And Other Airlines to Watch as Oil Prices Ease",
    "src": "Simply Wall St.",
    "time": "2026-12-11T23:11:05Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/delta-stock-other-airlines-watch-231105687.html",
    "sum": "Oil prices have slid sharply, with Brent near $82 and WTI around $76, as fears around the US Iran conflict ease and tankers move more freely through the Strait of Hormuz. Cheaper fuel can reshape the economics of moving people, from airlines to buses, while softer gasoline prices can influence inflation and consumer budgets. This piece walks through three stocks exposed to this news so you can judge whether they deserve a closer look now. The three stocks below are just a sample from this..."
+  },
+  {
+   "t": "AVGO",
+   "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+   "src": "Motley Fool",
+   "time": "2026-12-11T22:50:02Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/",
+   "sum": "Broadcom's revenue surge to $35.4 billion and a lifted dividend are drawing investors, today, Dec. 11, 2026."
   },
   {
    "t": "MU",
@@ -91,12 +115,12 @@
    "sum": "American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses."
   },
   {
-   "t": "MU",
-   "title": "Lutnick Testifies, G-20 Summit: What to Watch Next Week",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-11T22:33:27Z",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/lutnick-testifies-g20-summit-what-to-watch-next-week-URr3GSrAu7fZMYgI3EZ9?siteid=yhoof2&yptr=yahoo",
-   "sum": "World leaders will gather in south Florida next week for the Group of 20 Leaders’ Summit, where trade, energy, and AI regulation top the agenda."
+   "t": "AVGO",
+   "title": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
+   "src": "Benzinga",
+   "time": "2026-12-11T22:30:05Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-sounds-alarm-data-223005913.html",
+   "sum": "Quick Read Jim Cramer warned that data center stocks are caught between surging AI demand and mounting challenges around power availability, construction costs and financing. Broadcom and CoreWeave continue to see strong customer demand, but developers such as IREN face..."
   },
   {
    "t": "DELL",
@@ -131,12 +155,28 @@
    "sum": "On Dec. 11, 2026, Shopify's rally came as trading volume ran well above its usual pace and investors weighed the next earnings report."
   },
   {
+   "t": "META",
+   "title": "Anthropic is winning as cracks emerge in the AI boom",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-11T22:13:10Z",
+   "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
+   "sum": "Anthropic (ANT) is emerging as the apparent winner of the AI race, with Dario Amodei named TIME's Person of the Year, a record-setting IPO and Washington increasingly aligned with the company's positions on AI and chip exports. Meanwhile, OpenAI (OPAI.PVT) is facing delays and fundraising challenges, as mounting debt and infrastructure pressures raise questions about the financial foundations of the AI boom. As Anthropic (ANT) gains influence, concerns are growing about how much power is concentrated in a handful of AI companies. Former Justice Department antitrust chief Jonathan Kanter joins Deirdre Bosa to discuss whether the industry's rapid consolidation could create the next big competi"
+  },
+  {
    "t": "SHOP",
    "title": "HIMS Stock Drops 13% This Week On Price Target Cuts: JPMorgan Says It Favors Internet Companies With ‘Strong Fundamental Execution’",
    "src": "Stocktwits",
    "time": "2026-12-11T22:11:05Z",
    "url": "https://stocktwits.com/news-articles/markets/equity/hims-stock-drops-13-this-week-on-price-target-cuts-jp-morgan-says-it-favors-internet-companies-with-strong-fundamental-execution/cN5883gR9zb",
    "sum": "JPMorgan cut its target to $16 from $24 and kept a 'Neutral' rating."
+  },
+  {
+   "t": "META",
+   "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
+   "src": "Barrons.com",
+   "time": "2026-12-11T21:38:00Z",
+   "url": "https://www.barrons.com/articles/berkshire-hathaway-ai-alphabet-stock-greg-abel-c0381b36?siteid=yhoof2&yptr=yahoo",
+   "sum": "Financing the AI buildout is getting more expensive. Alphabet could be a natural partner for Berkshire Hathaway, but Greg Abel may have reason to wait."
   },
   {
    "t": "SHOP",
@@ -153,46 +193,6 @@
    "time": "2026-12-11T21:35:16Z",
    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo",
    "sum": "↗️ Nvidia (NVDA): Investors continue to parse reports from Jensen Huang's closed-door appearance before the House Intelligence Committee yesterday."
-  },
-  {
-   "t": "DELL",
-   "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-11T21:30:42Z",
-   "url": "https://www.investors.com/news/technology/nvidia-stock-ai-chipmaker-blocks-china-access/?src=A00220&yptr=yahoo",
-   "sum": "Nvidia's plans to keep its AI processors away from China will mean added costs for the chipmaker. But Nvidia stock rose Friday."
-  },
-  {
-   "t": "DAL",
-   "title": "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today",
-   "src": "Kiplinger",
-   "time": "2026-12-11T21:14:28Z",
-   "url": "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today",
-   "sum": "The main equity indexes were up and down Friday, as risk-on momentum ebbed in the final hour on questions about price stability and the AI trade."
-  },
-  {
-   "t": "DELL",
-   "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-   "src": "Yahoo Finance",
-   "time": "2026-12-11T20:39:25Z",
-   "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
-   "sum": "Gadgets prices are higher this holiday shopping season thanks to AI."
-  },
-  {
-   "t": "DELL",
-   "title": "What to Know as Nvidia Sends Dell Stock Plunging by Changing Its AI Server Model",
-   "src": "Barchart",
-   "time": "2026-12-11T20:29:40Z",
-   "url": "https://www.barchart.com/story/news/9249254/what-to-know-as-nvidia-sends-dell-stock-plunging-by-changing-its-ai-server-model",
-   "sum": "Dell shares tumble as Nvidia outlines a new framework for regional cloud providers. Here’s what the AI darling’s update really means for DELL stock."
-  },
-  {
-   "t": "SHOP",
-   "title": "Meta Soars 5% on JPMorgan’s Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
-   "src": "TIKR",
-   "time": "2026-12-11T19:46:24Z",
-   "url": "https://www.tikr.com/blog/meta-soars-5-on-jpmorgans-top-2027-pick-analyst-expects-2027-to-mark-peak-burn?ref=yahoofinance&tlnk=yf-261211-qq7fmrh2",
-   "sum": "Key TakeawaysMeta stock rose 5% after JPMorgan named it a top internet pick for 2027, with Amazon and Alphabet. JPMorgan expects hyperscalers’ free cash flow to bottom in 2027, as Meta’s estimates already show."
   }
  ]
 }
