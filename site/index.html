@@ -79,11 +79,6 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .qchips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.qchips::-webkit-scrollbar{display:none}.qchips .tkc{flex:none;min-height:34px;align-items:center;font-size:14px}.qchips .tkc.cur{background:var(--acc);color:#fff}.qchips .tkc.cur small{color:#fff}.qchips .none{font-size:13.5px;color:var(--mute);padding:6px 2px}
 .snav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px;font-size:13px;color:var(--mute)}.snav button{font:700 14px Inter,sans-serif;min-height:38px;min-width:64px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.snav button:disabled{opacity:.35}
 .fav{font-size:22px;line-height:1;border:0;background:none;cursor:pointer;color:var(--s3);padding:4px 6px;min-height:40px}
-.fv{list-style:none;margin:0;padding:0}.fv li{border-bottom:1px solid var(--line)}.fv li:last-child{border:0}
-.fv a{display:grid;grid-template-columns:minmax(0,1fr) 70px auto;gap:10px;align-items:center;padding:8px 2px;color:inherit;text-decoration:none}
-.fv .nm b{font-size:15.5px}.fv .nm span{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fv svg{width:70px;height:26px}
-.fv .pr{text-align:right;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.25}.fv .pr small{display:block;font-size:13px;font-weight:700}
-.fvsum{display:flex;gap:12px;font-size:13px;font-weight:600;margin:-2px 0 4px}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -139,7 +134,6 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
   <p class="lead" id="mLead"></p>
   <a class="card macro" id="macroCard" target="_blank" rel="noopener" hidden></a>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0"><span class="stp">2</span>主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="1" class="on">1日</button><button data-n="21">1か月</button><button data-n="63">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
-  <div class="card" id="favCard"><h2>★ お気に入り</h2><div class="fvsum" id="fvSum"></div><ul class="fv" id="fvList"></ul></div>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0"><span class="stp">3</span><span id="hmTitle">ヒートマップ</span></h2>
     <div style="display:flex;gap:6px;flex-wrap:wrap"><div class="seg" id="hmIx"><button data-x="s" class="on">S&amp;P500</button><button data-x="n">NASDAQ100</button></div><div class="seg" id="hmMode"><button data-m="d" class="on">前日比</button><button data-m="m">1か月</button><button data-m="a">50日線比</button></div></div></div>
     <div id="hmBreadth"></div>
@@ -362,13 +356,6 @@ const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return Array
 const QLAB={both:'★両方',top:'Top10',gc:'ゴールデンクロス',fav:'お気に入り',hist:'最近見た',win:'値上がり',lose:'値下がり',cap:'時価総額順'};
 function buildLists(){LISTS.fav=lsGet('kabu-fav',[]);LISTS.hist=lsGet('kabu-hist',[]);
   LISTS.win=[...S].sort((a,b)=>b.chg-a.chg).slice(0,15).map(o=>o.t);LISTS.lose=[...S].sort((a,b)=>a.chg-b.chg).slice(0,15).map(o=>o.t);LISTS.cap=[...S].sort((a,b)=>b.cap-a.cap).slice(0,30).map(o=>o.t)}
-function renderFav(){const f=lsGet('kabu-fav',[]).map(byT).filter(Boolean),el=$('#fvList');
-  if(!f.length){$('#fvSum').innerHTML='';el.innerHTML='<li class="note" style="padding:6px 0">まだありません。銘柄分析で銘柄名の横の☆をタップすると、ここに値動きが並ぶよ。</li>';return}
-  const up=f.filter(o=>o.chg>0).length,dn=f.filter(o=>o.chg<0).length,av=f.reduce((a,o)=>a+o.chg,0)/f.length;
-  $('#fvSum').innerHTML=`<span class="up">上昇 ${up}</span><span class="dn">下落 ${dn}</span><span>平均 <b class="${cls(av)}">${pct(av,2)}</b></span>`;
-  const sp=o=>{const c=o.c.slice(-22).filter(v=>v!=null&&isFinite(v));if(c.length<2)return'';const mn=Math.min(...c),mx=Math.max(...c),r=mx-mn||1;
-    return`<svg viewBox="0 0 70 26" preserveAspectRatio="none" aria-hidden="true"><path d="${c.map((v,i)=>(i?'L':'M')+(i/(c.length-1)*70).toFixed(1)+' '+(24-(v-mn)/r*22).toFixed(1)).join('')}" fill="none" stroke="var(--${c[c.length-1]>=c[0]?'up':'dn'})" stroke-width="1.6"/></svg>`};
-  el.innerHTML=f.map(o=>`<li><a href="#stock" data-t="${esc(o.t)}" data-fav="1"><div class="nm"><b>${BOTH.has(o.t)?'<i style="color:var(--acc);font-style:normal">★</i>':''}${esc(o.t)}</b><span>${esc(o.name)}</span></div>${sp(o)}<div class="pr">${px(o.last)}<small class="${cls(Math.round(o.chg*100)/100)}">${pct(Math.round(o.chg*100)/100||0,2)}</small></div></a></li>`).join('')+'<li class="note" style="padding:6px 0;border:0">線は直近1か月の終値の動き。</li>'}
 function renderQuick(){if(!QL)QL=BOTH.size?'both':'top';buildLists();const L=LISTS[QL]||[];
   document.querySelectorAll('#qtabs button').forEach(b=>{b.classList.toggle('on',b.dataset.l===QL);if(b.dataset.l==='both')b.hidden=!BOTH.size});
   const sub=t=>{const o=byT(t);if(!o)return'';return QL==='win'||QL==='lose'?pct(o.chg,1):QL==='top'?(o.score>0?'+':'')+o.score:QL==='gc'?(o.gc?o.gc+'日前':'今日'):''};
@@ -772,8 +759,8 @@ function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.sl
   if(v==='stock')renderStock();window.scrollTo(0,0)}
 $('#qtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;QL=b.dataset.l;renderQuick()});
 $('#snav').addEventListener('click',e=>{const b=e.target.closest('button[data-step]');if(!b||b.disabled)return;const L=LISTS[QL]||[],i=L.indexOf(CUR)+ +b.dataset.step;if(L[i]){CUR=L[i];renderStock();window.scrollTo(0,0)}});
-$('#sHead').addEventListener('click',e=>{if(!e.target.closest('#favBtn'))return;const f=lsGet('kabu-fav',[]),t=CO&&CO.t;if(!t)return;const i=f.indexOf(t);if(i>=0)f.splice(i,1);else f.unshift(t);lsSet('kabu-fav',f.slice(0,50));const on=i<0,btn=$('#favBtn');btn.textContent=on?'★':'☆';btn.setAttribute('aria-pressed',on);renderQuick();renderFav()});
-document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a){e.preventDefault();CUR=a.dataset.t;{const q=a.dataset.fav?'fav':a.closest('#top')?'top':a.closest('#gc')?'gc':a.closest('#win')?'win':a.closest('#lose')?'lose':null;if(q)QL=q;else if(!a.dataset.q&&BOTH.has(CUR)&&a.closest('#pts'))QL='both'}if(location.hash==='#stock'){renderStock();window.scrollTo(0,0)}else location.hash='#stock';return}
+$('#sHead').addEventListener('click',e=>{if(!e.target.closest('#favBtn'))return;const f=lsGet('kabu-fav',[]),t=CO&&CO.t;if(!t)return;const i=f.indexOf(t);if(i>=0)f.splice(i,1);else f.unshift(t);lsSet('kabu-fav',f.slice(0,50));const on=i<0,btn=$('#favBtn');btn.textContent=on?'★':'☆';btn.setAttribute('aria-pressed',on);renderQuick()});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a){e.preventDefault();CUR=a.dataset.t;{const q=a.closest('#top')?'top':a.closest('#gc')?'gc':a.closest('#win')?'win':a.closest('#lose')?'lose':null;if(q)QL=q;else if(!a.dataset.q&&BOTH.has(CUR)&&a.closest('#pts'))QL='both'}if(location.hash==='#stock'){renderStock();window.scrollTo(0,0)}else location.hash='#stock';return}
   const b=e.target.closest('[data-copy]');if(b){const q=JSON.parse($('#aiList').dataset.q)[+b.dataset.copy];navigator.clipboard.writeText(q).then(()=>{b.textContent='コピー済み'},()=>{b.textContent='失敗'});setTimeout(()=>b.textContent='コピー',1600)}});
 $('#find').addEventListener('submit',e=>{e.preventDefault();const s=$('#q').value.trim();if(!s)return;const u=s.split(/\s+/)[0].toUpperCase();let m=byT(u);
   if(!m){const l=s.toLowerCase();m=[...S].sort((a,b)=>b.cap-a.cap).find(o=>o.name.toLowerCase().includes(l))}CUR=m?m.t:u;$('#q').blur();if(location.hash!=='#stock')location.hash='#stock';else renderStock()});
@@ -811,7 +798,7 @@ async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PRO
   const D=DATES[ND-1];$('#asof').textContent=LIVE?`${D.getFullYear()}/${md(D)}（${'日月火水木金土'[D.getDay()]}）終値・毎朝自動更新`:'サンプルデータ（架空の値動き）';
   document.querySelectorAll('.src').forEach(e=>e.textContent=LIVE?'※ データ：Yahoo Finance（yfinance経由で毎朝自動取得）。数字は誤りを含むことがあります。機械的な集計で、投資助言ではありません。':'※ 値動き・業績・目標株価はすべて架空のサンプルデータです。投資助言ではありません。');
   $('#status').textContent=LIVE?`実データで動いています（${D.getFullYear()}/${md(D)}終値、${S.length}銘柄）。`:'いまはサンプルデータで表示しています（data/market.json が見つからないため）。';
-  renderIdx();renderNews();renderMktNews();renderMarket();renderMorning();renderFav();renderSel();
+  renderIdx();renderNews();renderMktNews();renderMarket();renderMorning();renderSel();
   /* 開いたときは毎回「市場」から（毎日5分のファーストビュー） */
   if(location.hash&&location.hash!=='#market')history.replaceState(null,'',location.pathname+location.search);
   window.addEventListener('hashchange',route);route();
