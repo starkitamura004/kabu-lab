@@ -59,6 +59,9 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .ai p{margin:0;font-size:14px}.ai p b{display:block;font-size:15px}
 #aiOut{white-space:pre-wrap;font-size:15px;margin-top:10px;background:var(--bg);border-radius:12px;padding:12px}#aiOut:empty{display:none}
 .howto{margin:0 0 6px}.howto summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer;color:var(--acc)}.howto ol,.howto ul{margin:0 0 6px;padding-left:1.3em;font-size:14px;line-height:1.6}.howto li{margin-bottom:4px}.howto p{font-size:13.5px;margin:4px 0}
+.stp{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#fff;font:700 12.5px Inter,sans-serif;margin-right:8px;vertical-align:2px}
+.mnews{list-style:none;margin:0;padding:0}.mnews li{display:block;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}.mnews li:last-child{border:0}.mnews a{color:inherit;text-decoration:none;font-weight:600}
+.nextbtn{display:flex;justify-content:center;align-items:center;gap:6px;min-height:48px;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;margin:14px 0 6px}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -110,15 +113,17 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
   <h1 id="mTitle">市場の全体像</h1>
   <p class="lead" id="mLead"></p>
   <a class="card macro" id="macroCard" target="_blank" rel="noopener" hidden></a>
-  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0">主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="1" class="on">1日</button><button data-n="21">1か月</button><button data-n="63">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
-  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0" id="hmTitle">ヒートマップ</h2>
+  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0"><span class="stp">2</span>主要指数の推移</h2><div class="seg" id="ixRng"><button data-n="1" class="on">1日</button><button data-n="21">1か月</button><button data-n="63">3か月</button><button data-n="250">1年</button></div></div><div class="ixg" id="ixg"></div><p class="note" id="ixNote"></p></div>
+  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><h2 style="margin:0"><span class="stp">3</span><span id="hmTitle">ヒートマップ</span></h2>
     <div style="display:flex;gap:6px;flex-wrap:wrap"><div class="seg" id="hmIx"><button data-x="s" class="on">S&amp;P500</button><button data-x="n">NASDAQ100</button></div><div class="seg" id="hmMode"><button data-m="d" class="on">前日比</button><button data-m="m">1か月</button><button data-m="a">50日線比</button></div></div></div>
     <div id="hmBreadth"></div>
     <div class="fig" id="hmWrap" style="min-height:0;aspect-ratio:1/1.25"><svg id="hm" role="img" aria-label="銘柄ヒートマップ"></svg></div>
     <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><p class="note" id="hmNote">面積＝時価総額、色＝前日比。タップで銘柄分析へ。</p><button class="tg" id="hmBig" aria-pressed="false">大きく表示</button></div></div>
   <div class="card two"><div><h2>値上がり Top5</h2><ul class="mv" id="win"></ul></div><div><h2>値下がり Top5</h2><ul class="mv" id="lose"></ul></div></div>
   <div class="card"><h2>セクター別の前日比</h2><div id="sec"></div></div>
-  <div class="card"><h2>今週の決算カレンダー</h2><div class="cal" id="cal"></div></div>
+  <div class="card" id="mNewsCard"><h2><span class="stp">4</span>今日のニュース</h2><ul class="mnews" id="mNews"></ul><p class="note"><a href="#morning" style="color:var(--acc);font-weight:600">朝レポで全部のニュースを見る →</a></p></div>
+  <div class="card"><h2><span class="stp">5</span>今週の決算カレンダー</h2><div class="cal" id="cal"></div></div>
+  <a class="nextbtn" href="#morning">次は朝レポで候補をチェック →</a>
   <p class="note src"></p>
 </section>
 
@@ -398,6 +403,12 @@ function renderNewsJa(){const J=NJA,g=new Date(J.generated),ok=x=>typeof x.url==
     (J.items||[]).filter(ok).slice(0,15).map(x=>`<li><span class="tag" style="background:var(--${x.t?'b1':'mute'})">${x.t?esc(x.t):'市場'}</span><span><a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:inherit;font-weight:600;text-decoration:none">${esc(x.title||'')}</a>
       ${Array.isArray(x.lines)?`<ul style="margin:3px 0 0;padding-left:1.1em;font-size:14px">${x.lines.slice(0,3).map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}<span class="note" style="display:block;margin:2px 0 0">${esc(x.src||'')}${x.time?'・'+tm(new Date(x.time)):''}</span></span></li>`).join('');
   $('#newsNote').textContent=`Claudeが見出しと記事の要約文を読んで日本語にまとめたもの（${tm(g)}作成）。記事の本文までは読んでいないので、詳しくは元記事で確認してね。`}
+function renderMktNews(){const el=$('#mNews'),ok=x=>typeof x.url==='string'&&x.url.startsWith('https://');let h='';
+  if(NJA&&NJA.generated&&(Date.now()-new Date(NJA.generated))<40*36e5&&Array.isArray(NJA.items)){
+    if(Array.isArray(NJA.digest)&&NJA.digest.length)h+=NJA.digest.slice(0,3).map(l=>`<li>${esc(l)}</li>`).join('');
+    else h+=NJA.items.filter(ok).slice(0,3).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||'')}</a></li>`).join('')}
+  else h+=NEWS.filter(ok).slice(0,3).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.ja||x.title)}</a></li>`).join('');
+  el.innerHTML=h||`<li class="note">${LIVE?'ニュースを取得できませんでした。':'サンプル表示ではニュースはありません。'}</li>`}
 function renderNews(){if(NJA&&NJA.generated&&(Date.now()-new Date(NJA.generated))<40*36e5&&Array.isArray(NJA.items)&&NJA.items.length){renderNewsJa();return}
   $('#newsH').textContent='主要ニュース';const el=$('#news'),N=NEWS.filter(x=>typeof x.url==='string'&&x.url.startsWith('https://'));
   if(!N.length){el.innerHTML='';$('#newsNote').textContent=LIVE?'ニュースを取得できませんでした。':'サンプル表示ではニュースはありません（GitHub版で表示されます）。';return}
@@ -437,7 +448,7 @@ function renderMacro(m){const card=$('#macroCard'),line=$('#macroLine');const S_
   const url=/^https:\/\//.test(S_('url'))?m.url:'https://claude.ai/artifact/LqjoUFHw8NE2wV4AHUGVax',lv=['amber','calm'].includes(m.lv)?m.lv:'red';
   const age=Math.floor((Date.now()-Date.parse(m.asof+'T12:00:00Z'))/864e5),md_=m.asof.slice(5).replace('-','/');
   for(const el of [card,line]){el.href=url;el.classList.remove('amber','calm');if(lv!=='red')el.classList.add(lv);el.hidden=false}
-  card.innerHTML=`<div class="mh"><span>マクロ環境（Global Macro Terminal）</span><span>${md_}時点</span></div><p class="ms"><span>今週の方針</span>${esc(m.stance)}</p><ul>${['stanceWhy','fear','mid','long','event'].filter(S_).map(k=>`<li>${esc(m[k])}</li>`).join('')}</ul>${S_('act')?`<p class="act">→ ${esc(m.act)}</p>`:''}${age>3?`<p class="old">${age}日前の判定。最新はGlobal Macro Terminalで「データを更新して」と頼んでね</p>`:''}<p class="go">マクロの詳細を開く ↗</p>`;
+  card.innerHTML=`<div class="mh"><span><span class="stp">1</span>マクロ環境（Global Macro Terminal）</span><span>${md_}時点</span></div><p class="ms"><span>今週の方針</span>${esc(m.stance)}</p><ul>${['stanceWhy','fear','mid','long','event'].filter(S_).map(k=>`<li>${esc(m[k])}</li>`).join('')}</ul>${S_('act')?`<p class="act">→ ${esc(m.act)}</p>`:''}${age>3?`<p class="old">${age}日前の判定。最新はGlobal Macro Terminalで「データを更新して」と頼んでね</p>`:''}<p class="go">マクロの詳細を開く ↗</p>`;
   line.innerHTML=`<b>${esc(m.stance)}</b><span>${md_}時点のマクロ環境。${esc(S_('act'))}${age>3?`（${age}日前）`:''}</span>`}
 /* ---------- 朝レポ ---------- */
 const RULES=[['+2','上昇トレンド（終値と50日線が200日線より上）'],['+3','押し目候補（上昇中に20日線を割り50日線付近）'],['+3','トレンドライン上抜け（高値を結んだ線を5日以内に終値で突破）'],['+2','MACDゴールデンクロス（3日以内）'],['+1','200日線タッチ（±3%）'],['+1','RSIが40〜65'],['−1','RSI 70超／決算7日以内／IVが実績の1.5倍超'],['−2','下降トレンド']];
@@ -734,7 +745,7 @@ async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PRO
   const D=DATES[ND-1];$('#asof').textContent=LIVE?`${D.getFullYear()}/${md(D)}（${'日月火水木金土'[D.getDay()]}）終値・毎朝自動更新`:'サンプルデータ（架空の値動き）';
   document.querySelectorAll('.src').forEach(e=>e.textContent=LIVE?'※ データ：Yahoo Finance（yfinance経由で毎朝自動取得）。数字は誤りを含むことがあります。機械的な集計で、投資助言ではありません。':'※ 値動き・業績・目標株価はすべて架空のサンプルデータです。投資助言ではありません。');
   $('#status').textContent=LIVE?`実データで動いています（${D.getFullYear()}/${md(D)}終値、${S.length}銘柄）。`:'いまはサンプルデータで表示しています（data/market.json が見つからないため）。';
-  renderIdx();renderNews();renderMarket();renderMorning();renderSel();
+  renderIdx();renderNews();renderMktNews();renderMarket();renderMorning();renderSel();
   /* 開いたときは毎回「市場」から（毎日5分のファーストビュー） */
   if(location.hash&&location.hash!=='#market')history.replaceState(null,'',location.pathname+location.search);
   window.addEventListener('hashchange',route);route();
