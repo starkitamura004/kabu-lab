@@ -58,6 +58,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .ai{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.ai:last-child{border:0}
 .ai p{margin:0;font-size:14px}.ai p b{display:block;font-size:15px}
 #aiOut{white-space:pre-wrap;font-size:15px;margin-top:10px;background:var(--bg);border-radius:12px;padding:12px}#aiOut:empty{display:none}
+.howto{margin:0 0 6px}.howto summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer;color:var(--acc)}.howto ol,.howto ul{margin:0 0 6px;padding-left:1.3em;font-size:14px;line-height:1.6}.howto li{margin-bottom:4px}.howto p{font-size:13.5px;margin:4px 0}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -128,10 +129,24 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
   <div class="card"><h2 id="newsH">主要ニュース</h2><ul class="pts" id="news"></ul><p class="note" id="newsNote"></p></div>
   <div class="card"><h2>注目スクリーニング Top10</h2>
     <p class="note" style="margin:0 0 6px">決めたルールで加点・減点した「材料が多く揃っている順」です。買うべき順位ではありません。</p>
-    <details><summary style="min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer">スコアの加点・減点ルール</summary><ul class="note" id="rules"></ul></details>
+    <details class="howto"><summary>使い方</summary>
+      <p>買いの材料が多く重なっている順に並べた<b>「今日詳しく見る候補」</b>のリスト。買いサインではないよ。</p>
+      <ul><li>スコアよりタグの中身を見る。押し目候補とTL上抜けのように、違う種類の材料が重なると信頼度が上がる。</li>
+      <li>赤いタグは要注意。特に「決算7日以内」は、決算の結果で株価が大きく動くことがある。</li>
+      <li>下のMACDゴールデンクロスにも出ている銘柄は優先して見る。</li></ul>
+      <p><b>おすすめの流れ</b></p>
+      <ol><li>市場タブのマクロカードで今週の方針を確認する（守り優先・選別して参加なら小さめのサイズで）。</li>
+      <li>気になる銘柄をタップして、「チャート」で支持線や200日線の位置、「判定」「業績」で中身を確認する。</li>
+      <li>買うなら、損切りの位置（直近安値の下など）を先に決めておく。</li></ol></details>
+    <details class="howto"><summary>スコアの加点・減点ルール</summary><ul class="note" id="rules"></ul></details>
     <p class="legend"><span><span class="chip" style="margin:0;font-size:11px;padding:1px 6px">緑</span> 加点の材料</span><span><span class="chip neg" style="margin:0;font-size:11px;padding:1px 6px">赤</span> 減点の材料</span><span>タップで銘柄分析へ</span></p>
     <ol class="rk" id="top"></ol></div>
-  <div class="card"><h2>MACDゴールデンクロス</h2><p class="note" style="margin:0 0 6px">MACDがシグナル線を上抜けた銘柄（3日以内）。新しい順。<b class="up">加速型</b>＝ゼロより上で再加速、<b class="dn">反転型</b>＝ゼロより下からの切り返し。グラフは直近30日のMACDヒストグラム（▼がクロスした日）。</p><ol class="rk" id="gc"></ol></div>
+  <div class="card"><h2>MACDゴールデンクロス</h2><p class="note" style="margin:0 0 6px">MACDがシグナル線を上抜けた銘柄（3日以内）。新しい順。<b class="up">加速型</b>＝ゼロより上で再加速、<b class="dn">反転型</b>＝ゼロより下からの切り返し。グラフは直近30日のMACDヒストグラム（▼がクロスした日）。</p><details class="howto"><summary>使い方</summary>
+      <p>株価の勢いが、下向きから上向きに変わった銘柄のリスト。</p>
+      <ul><li><b class="up">加速型</b>：上昇トレンド中の一休みが終わったサイン。比較的素直に上がりやすい。</li>
+      <li><b class="dn">反転型</b>：下落からの切り返しのサイン。だましも多いから、「上昇トレンド」のタグがあるかも一緒に見る。</li>
+      <li>グラフの棒が▼の日から伸びていれば勢いが続いている。すぐ縮んでいたら失速気味。</li></ul>
+      <p>MACDは過去の値動きから計算するから、サインは少し遅れて出る。横ばいの相場ではクロスが何度も出て、だましが増えやすいよ。</p></details><ol class="rk" id="gc"></ol></div>
   <div class="card"><h2>オプションのIVが高い銘柄</h2><p class="note" style="margin:0 0 6px">IV＝市場が織り込む今後の変動率。HV20＝直近20日の実際の変動率。</p><div class="scroll"><table><thead><tr><th>銘柄</th><th class="r">IV</th><th class="r">HV20</th><th class="r">IV÷HV</th><th>背景</th></tr></thead><tbody id="iv"></tbody></table></div></div>
   <p class="note src"></p>
 </section>
