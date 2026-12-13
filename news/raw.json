@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-12T22:20:29+00:00",
+ "generated": "2026-12-13T00:28:11+00:00",
  "asof": "2026-12-11",
  "items": [
+  {
+   "t": "DELL",
+   "title": "3 US AI Infrastructure Stocks Built for Higher Rates",
+   "src": "Simply Wall St.",
+   "time": "2026-12-12T23:13:06Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-231306934.html",
+   "sum": "Higher interest rates, stubborn inflation and a rush of AI-related tech spending are pulling markets in different directions, yet they are also quietly reshaping where capital flows. Investors who ignore how AI infrastructure links to this rate backdrop risk missing where money is actually being committed. This article explains that connection and outlines 3 stocks from our U.S. AI Infrastructure Enablers screener that appear positively exposed to the latest Fed-driven shift. The three stocks..."
+  },
+  {
+   "t": "DELL",
+   "title": "Michael Dell Bought Out His Own Shareholders in 2013. Carl Icahn Warned They Were Being ‘Forced to Sell’ Too Cheap. His Dell Shares Are Worth About $80 Billion Today",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-12T22:23:00Z",
+   "url": "https://247wallst.com/investing/2026/12/12/michael-dell-bought-out-his-own-shareholders-in-2013-carl-icahn-warned-they-were-being-forced-to-sell-too-cheap-his-dell-shares-are-worth-about-80-billion-today/",
+   "sum": "Michael Dell took Dell private in 2013 at $13.75 a share over Carl Icahn's objection. His Dell shares are worth about $80 billion after Friday's 9% drop. The investors he bought out got $13,880 per 1,000 shares."
+  },
   {
    "t": "MU",
    "title": "Micron Just Unleashed Up to $35 Billion in Share Buybacks. Is the Stock a Buy Before Its Dec. 17 Report?",
@@ -177,22 +193,6 @@
    "time": "2026-12-12T13:33:33Z",
    "url": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/",
    "sum": "Meta jumped while the broader market slid, and a new AI app is drawing millions of signups. Yet one cash number from last quarter turned negative, and it may matter more than the rally."
-  },
-  {
-   "t": "META",
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "src": "MarketWatch",
-   "time": "2026-12-12T13:17:00Z",
-   "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e",
-   "sum": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase."
-  },
-  {
-   "t": "AVGO",
-   "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
-   "src": "TIKR",
-   "time": "2026-12-12T12:38:36Z",
-   "url": "https://www.tikr.com/blog/broadcom-ai-chips-beat-q4-earnings-arista?ref=yahoofinance&tlnk=yf-261212-43j57j56",
-   "sum": "Key TakeawaysBroadcom (AVGO:NASDAQ)‘s fiscal Q4 revenue rose 97% to $35. 4 billion, and its AI chip revenue rose 245% to $22."
   }
  ]
 }
