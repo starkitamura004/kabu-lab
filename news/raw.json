@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-13T03:41:22+00:00",
+ "generated": "2026-12-13T08:25:55+00:00",
  "asof": "2026-12-11",
  "items": [
+  {
+   "t": "AVGO",
+   "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+   "src": "TIKR",
+   "time": "2026-12-13T07:52:02Z",
+   "url": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m",
+   "sum": "Key TakeawaysBroadcom (AVGO) reported fourth-quarter revenue of $35. 4 billion, up 97%, while AI semiconductor revenue surged 245%."
+  },
+  {
+   "t": "AVGO",
+   "title": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
+   "src": "Benzinga",
+   "time": "2026-12-13T02:30:05Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html",
+   "sum": "Quick Read Broadcom beat fourth-quarter revenue and earnings estimates, issued stronger-than-expected first-quarter guidance and raised its fiscal 2027 AI revenue forecast by $10 billion to $125 billion. AI semiconductor revenue surged 245% year over year to $22.3 billion, while CEO..."
+  },
   {
    "t": "AVGO",
    "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
@@ -131,14 +147,6 @@
    "sum": "Key TakeawaysNvidia (NVDA:NASDAQ)‘s late quarterly report, filed Dec. 9, warned it could face material fines over possible US export-control violations."
   },
   {
-   "t": "AVGO",
-   "title": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
-   "src": "Motley Fool",
-   "time": "2026-12-12T17:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/12/broadcom-s-ai-sales-just-surged-245-yet-the-stock-is-still-down-over-30-here-s-the-exact-price-i-d-pay-to-buy-it-for-2027/",
-   "sum": "Broadcom just raised its fiscal 2027 AI chip outlook to $125 billion, yet shares remain more than 30% below their 52-week high. Here is what a long-term cash-flow model says the stock could be worth -- and the exact entry price I'd wait for."
-  },
-  {
    "t": "META",
    "title": "The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
    "src": "Fortune",
@@ -185,14 +193,6 @@
    "time": "2026-12-12T15:10:50Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html",
    "sum": "Shopify recently reported strong Black Friday weekend performance with merchandise sales 24% higher year over year, along with continued expansion in merchant volume and broader use of its payments and services stack. Meta’s new Muse AI shopping agent in Europe, which now routes checkouts through Shop Pay, highlights how Shopify’s infrastructure can plug into third party platforms and extend its reach beyond traditional storefronts. This article examines how Shopify’s long-term commerce..."
-  },
-  {
-   "t": "",
-   "title": "This Christmas Season Is Looking a Lot Like 2018. Prepare for Santa to Deliver a Nasty Bear Market in Stocks.",
-   "src": "Barchart",
-   "time": "2026-12-12T15:00:02Z",
-   "url": "https://www.barchart.com/story/news/9256850/this-christmas-season-is-looking-a-lot-like-2018-prepare-for-santa-to-deliver-a-nasty-bear-market-in-stocks",
-   "sum": "This is not a garden-variety bearish setup. It is way more dangerous."
   }
  ]
 }
