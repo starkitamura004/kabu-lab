@@ -92,6 +92,9 @@ nav.tabs{grid-template-columns:repeat(5,1fr)!important}
 .pos .warn{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.pos .memo{font-size:13.5px;color:var(--mute);margin:6px 0 0}.pos .row2{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
 .sellf{display:none;gap:8px;align-items:end;margin-top:8px;flex-wrap:wrap}.sellf.on{display:flex}.sellf label{font-size:12px;color:var(--mute);font-weight:600}.sellf input{font:16px Inter,sans-serif;padding:7px 8px;border:1px solid var(--line);border-radius:8px;width:8.5em;background:var(--card);color:var(--ink)}
 .palert{display:flex;gap:8px;align-items:center;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--dn) 10%,transparent);color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:600;margin:0 0 10px}.palert b{color:var(--dn)}
+.psec{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 2px;padding-bottom:6px;border-bottom:2px solid var(--ink)}.psec b{font-size:15px}.psec span{font-size:13px;color:var(--mute)}
+.alc{display:flex;height:14px;border-radius:99px;overflow:hidden;margin:8px 0 6px}.alc i{display:block;height:100%}.alk{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}.alk span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:var(--c);vertical-align:-1px}
+.alt{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.alt td{padding:6px 0;border-top:1px solid var(--line)}.alt td.r{text-align:right;font-variant-numeric:tabular-nums}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -221,14 +224,17 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 
 <section class="view" id="v-hold">
   <div class="card"><h2>保有株</h2><div class="psum" id="psum"></div><ul class="pos" id="posList"></ul></div>
+  <div class="card" id="allocCard" hidden><h2>ポートフォリオ</h2><div id="alloc"></div></div>
   <div class="card" id="pfCard"><details id="pfBox"><summary style="min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer;color:var(--acc)" id="pfSum">＋ 保有株を追加</summary>
     <form class="pf" id="pf" autocomplete="off"><input type="hidden" id="pfId">
+      <label>区分</label><div class="seg" id="pfK"><button type="button" data-k="trade" class="on">売買（損切りあり）</button><button type="button" data-k="core">長期コア</button></div><input type="hidden" id="pfKind" value="trade">
       <label for="pfT">ティッカー</label><input id="pfT" list="tks" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="例：NVDA" required>
       <div class="g2"><div><label for="pfPx">買値（ドル）</label><input id="pfPx" type="number" inputmode="decimal" step="any" min="0" required></div><div><label for="pfQ">株数</label><input id="pfQ" type="number" inputmode="decimal" step="any" min="0" required></div></div>
-      <div class="g2"><div><label for="pfD">買った日</label><input id="pfD" type="date"></div><div><label for="pfStop">損切りライン（ドル）</label><input id="pfStop" type="number" inputmode="decimal" step="any" min="0"></div></div>
-      <p class="hint" id="pfHint">損切りは「直近の支持線の少し下」か「買値の−8%」が目安。空欄なら買値の−8%にするよ。</p>
-      <label for="pfTg">目標株価（任意）</label><input id="pfTg" type="number" inputmode="decimal" step="any" min="0">
-      <label for="pfM">買った理由（任意）</label><textarea id="pfM" rows="2" placeholder="例：★両方・加速型。マクロは選別して参加"></textarea>
+      <label for="pfD">買った日</label><input id="pfD" type="date">
+      <div id="pfTradeOnly"><div class="g2"><div><label for="pfStop">損切りライン（ドル）</label><input id="pfStop" type="number" inputmode="decimal" step="any" min="0"></div><div><label for="pfTg">目標株価（任意）</label><input id="pfTg" type="number" inputmode="decimal" step="any" min="0"></div></div>
+      <p class="hint" id="pfHint">損切りは「直近の支持線の少し下」か「買値の−8%」が目安。空欄なら買値の−8%にするよ。</p></div>
+      <p class="hint" id="pfCoreHint" hidden>長期コアは損切りも警告もなし。評価額と損益だけを見るよ。積立で買い増したら、平均の買値と合計の株数に書き換えてね。</p>
+      <label for="pfM" id="pfMl">買った理由（任意）</label><textarea id="pfM" rows="2" placeholder="例：★両方・加速型。マクロは選別して参加"></textarea>
       <div class="acts"><button class="btn" type="submit" id="pfOk">追加する</button><button class="btn2" type="button" id="pfCancel">やめる</button><button class="btn2 dng" type="button" id="pfDel" hidden>この保有を削除</button></div>
     </form></details></div>
   <div class="card"><h2>売却した記録</h2><div id="closed"></div></div>
@@ -297,7 +303,7 @@ const rsi=(a,n=14)=>{const o=a.map(()=>null);if(a.length<=n)return o;let g=0,l=0
   for(let i=n+1;i<a.length;i++){const d=a[i]-a[i-1];g=(g*(n-1)+Math.max(d,0))/n;l=(l*(n-1)+Math.max(-d,0))/n;o[i]=100-100/(1+g/(l||1e-9))}return o};
 const sum=a=>a.reduce((x,y)=>x+y,0),avg=a=>sum(a)/a.length,clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const md=d=>`${d.getMonth()+1}/${d.getDate()}`;
-const pct=(v,d=1)=>v==null||!isFinite(v)?'—':(v>0?'+':'')+v.toFixed(d)+'%';
+const pct=(v,d=1)=>{if(v==null||!isFinite(v))return'—';const x=+v.toFixed(d);return(x>0?'+':'')+(x===0?0:x).toFixed(d)+'%'};
 const cls=v=>v>0?'up':v<0?'dn':'';
 const px=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
 const f2=x=>x>=1000?x.toFixed(0):x>=100?x.toFixed(1):x.toFixed(2);
@@ -798,6 +804,7 @@ const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMont
 const usd=v=>(v<0?'−':'')+'$'+Math.abs(v).toLocaleString('en-US',{maximumFractionDigits:0});
 const sgn=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1)+'%';
 function pEval(p){const o=byT(p.t),last=o?o.last:null,stop=p.stop||p.px*.92,w=[];
+  if(p.kind==='core'){if(last==null)return{o,last,stop,w:[['データなし','g']],pl:null};return{o,last,stop,w:[],pl:(last/p.px-1)*100,core:true}}
   if(last==null)return{o,last,stop,w:[['データなし','g']],pl:null};
   const pl=(last/p.px-1)*100,toStop=(last/stop-1)*100;
   if(last<=stop)w.push(['損切りライン割れ','neg']);else if(toStop<=4)w.push([`損切りまであと${toStop.toFixed(1)}%`,'neg']);
@@ -813,29 +820,46 @@ function renderHold(){const P=pLoad();let val=0,cost=0,day=0;
   rows.sort((a,b)=>(b[1].w.some(x=>x[1]==='neg')-a[1].w.some(x=>x[1]==='neg'))||((a[1].pl??0)-(b[1].pl??0)));
   const tp=cost?(val/cost-1)*100:0;
   $('#psum').innerHTML=P.open.length?`<div><span>評価額</span><b>${usd(val)}</b><small>${P.open.length}銘柄</small></div><div><span>含み損益</span><b class="${cls(val-cost)}">${usd(val-cost).replace(/^\$/,'+$')}</b><small class="${cls(tp)}">${sgn(tp)}</small></div><div><span>今日の損益</span><b class="${cls(day)}">${usd(day).replace(/^\$/,'+$')}</b><small>前日比</small></div>`:'';
-  $('#posList').innerHTML=rows.length?rows.map(([p,r])=>{const o=r.o,L=r.last;
-    let bar='';if(L!=null){const lo=Math.min(r.stop,L,p.px)*0.98,hi=Math.max(p.target||0,L,p.px*1.1)*1.02,X=v=>((v-lo)/(hi-lo)*100).toFixed(1);
+  const item=([p,r])=>{const o=r.o,L=r.last;
+    let bar='';if(L!=null&&!r.core){const lo=Math.min(r.stop,L,p.px)*0.98,hi=Math.max(p.target||0,L,p.px*1.1)*1.02,X=v=>((v-lo)/(hi-lo)*100).toFixed(1);
       bar=`<div class="bar"><i style="left:${X(r.stop)}%;background:var(--dn)"></i><i style="left:${X(p.px)}%;background:var(--mute)"></i>${p.target?`<i style="left:${X(p.target)}%;background:var(--up)"></i>`:''}<i style="left:calc(${X(L)}% - 4px);width:10px;height:10px;top:-1px;border-radius:50%;background:var(--acc)"></i></div><div class="bl"><span class="dn">損切り ${px(r.stop)}</span><span>● 今 ${px(L)}</span>${p.target?`<span class="up">目標 ${px(p.target)}</span>`:'<span></span>'}</div>`}
     return`<li data-id="${esc(p.id)}"><div class="h"><a href="#stock" data-t="${esc(p.t)}" data-q="1"><b>${esc(p.t)}</b><span class="nm">${esc(o?o.name:'')}</span></a><div class="pl">${r.pl!=null?`<b class="${cls(r.pl)}">${sgn(r.pl)}</b><small class="${cls(r.pl)}">${usd((L-p.px)*p.qty).replace(/^\$/,'+$')}</small>`:'—'}</div></div>
-      <div class="meta"><div><span>買値</span>${px(p.px)}</div><div><span>株数</span>${p.qty}</div><div><span>今日</span>${o?`<b class="${cls(o.chg)}">${pct(o.chg,2)}</b>`:'—'}</div></div>${bar}
+      <div class="meta"><div><span>買値</span>${px(p.px)}</div><div><span>株数</span>${p.qty}</div><div><span>今日</span>${o?`<b class="${cls(Math.round(o.chg*100)/100)}">${pct(o.chg,2)}</b>`:'—'}</div></div>${bar}
       ${r.w.length?`<div class="warn">${r.w.map(([t,k])=>`<span class="chip ${k==='neg'?'neg':k==='both'?'both':k==='g'?'g':k==='pos'?'':'n'}" style="margin:0">${esc(t)}</span>`).join('')}</div>`:''}
       ${p.memo?`<p class="memo">メモ：${esc(p.memo)}</p>`:''}${p.date?`<p class="memo" style="margin-top:2px">${esc(p.date)} に購入</p>`:''}
-      <div class="row2"><button class="btn2 sm" data-act="sell">売却を記録</button><button class="btn2 sm" data-act="edit">編集</button></div>
-      <form class="sellf" data-sell="${esc(p.id)}"><div><label>売値（ドル）<br><input type="number" inputmode="decimal" step="any" min="0" name="px" value="${L!=null?L.toFixed(2):''}" required></label></div><div><label>株数<br><input type="number" inputmode="decimal" step="any" min="0" name="qty" value="${p.qty}" required></label></div><div><label>売った日<br><input type="date" name="d" value="${today()}"></label></div><button class="btn" type="submit">記録する</button></form></li>`}).join(''):'<li class="note">まだありません。下の「＋ 保有株を追加」か、銘柄分析の「保有に追加」から入れてね。</li>';
+      <div class="row2">${r.core&&o?`<span class="note" style="align-self:center;margin-right:auto">構成比 ${(r.last*p.qty/Math.max(1,val)*100).toFixed(1)}%</span>`:''}<button class="btn2 sm" data-act="sell">売却を記録</button><button class="btn2 sm" data-act="edit">編集</button></div>
+      <form class="sellf" data-sell="${esc(p.id)}"><div><label>売値（ドル）<br><input type="number" inputmode="decimal" step="any" min="0" name="px" value="${L!=null?L.toFixed(2):''}" required></label></div><div><label>株数<br><input type="number" inputmode="decimal" step="any" min="0" name="qty" value="${p.qty}" required></label></div><div><label>売った日<br><input type="date" name="d" value="${today()}"></label></div><button class="btn" type="submit">記録する</button></form></li>`};
+  const sec=(lab,rs)=>{if(!rs.length)return'';let v=0,c=0;rs.forEach(([p,r])=>{v+=(r.last??p.px)*p.qty;c+=p.px*p.qty});const q=c?(v/c-1)*100:0;
+    return`<li class="psec" style="padding:0"><b>${lab}（${rs.length}）</b><span>${usd(v)}・<b class="${cls(q)}" style="font-size:13px">${sgn(q)}</b></span></li>`+rs.map(item).join('')};
+  const TR=rows.filter(x=>x[0].kind!=='core'),CR=rows.filter(x=>x[0].kind==='core');
+  $('#posList').innerHTML=rows.length?sec('売買',TR)+sec('長期コア',CR):'<li class="note">まだありません。下の「＋ 保有株を追加」か、銘柄分析の「保有に追加」から入れてね。</li>';
+  renderAlloc(rows,val);
   const C=P.closed;if(!C.length){$('#closed').innerHTML='<p class="note" style="margin:0">売却を記録すると、ここに損益と勝率が残るよ。</p>'}
   else{const pls=C.map(c=>(c.sellPx/c.px-1)*100),win=pls.filter(v=>v>0).length,sum=C.reduce((a,c)=>a+(c.sellPx-c.px)*c.qty,0),aw=pls.filter(v=>v>0),al=pls.filter(v=>v<=0),avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
     $('#closed').innerHTML=`<div class="psum" style="margin-bottom:8px"><div><span>勝率</span><b>${Math.round(win/C.length*100)}%</b><small>${win}勝${C.length-win}敗</small></div><div><span>確定損益</span><b class="${cls(sum)}">${usd(sum).replace(/^\$/,'+$')}</b></div><div><span>平均 勝ち／負け</span><b style="font-size:15px"><span class="up" style="display:inline;font:inherit;color:var(--up)">${aw.length?sgn(avg(aw)):'—'}</span>／<span style="display:inline;font:inherit;color:var(--dn)">${al.length?sgn(avg(al)):'—'}</span></b></div></div>
       <ul class="pos">${C.slice().reverse().slice(0,30).map((c,i)=>{const v=(c.sellPx/c.px-1)*100;return`<li><div class="h"><div><b>${esc(c.t)}</b><span class="nm">${esc(c.date||'')} → ${esc(c.sellDate||'')}</span></div><div class="pl"><b class="${cls(v)}">${sgn(v)}</b><small class="${cls(v)}">${usd((c.sellPx-c.px)*c.qty).replace(/^\$/,'+$')}</small></div></div><div class="meta"><div><span>買値</span>${px(c.px)}</div><div><span>売値</span>${px(c.sellPx)}</div><div><span>株数</span>${c.qty}</div></div>${c.memo?`<p class="memo">買った理由：${esc(c.memo)}</p>`:''}<div class="row2"><button class="btn2 sm dng" data-undo="${C.length-1-i}">この記録を削除</button></div></li>`}).join('')}</ul>`}
   renderPAlert()}
-function pfReset(){$('#pf').reset();$('#pfId').value='';$('#pfD').value=today();$('#pfOk').textContent='追加する';$('#pfSum').textContent='＋ 保有株を追加';$('#pfDel').hidden=true}
-function pfOpen(p){pfReset();if(p){$('#pfId').value=p.id||'';$('#pfT').value=p.t||'';$('#pfPx').value=p.px||'';$('#pfQ').value=p.qty||'';$('#pfD').value=p.date||today();$('#pfStop').value=p.stop||'';$('#pfTg').value=p.target||'';$('#pfM').value=p.memo||'';if(p.id){$('#pfOk').textContent='保存する';$('#pfSum').textContent='保有株を編集';$('#pfDel').hidden=false}}
+function renderAlloc(rows,val){const card=$('#allocCard');if(!rows.length||!val){card.hidden=true;return}card.hidden=false;
+  const by=f=>{const m=new Map();rows.forEach(([p,r])=>{const k=f(p,r),v=(r.last??p.px)*p.qty;m.set(k,(m.get(k)||0)+v)});return[...m].sort((a,b)=>b[1]-a[1])};
+  const kinds=by(p=>p.kind==='core'?'長期コア':'売買'),secs=by((p,r)=>r.o?(r.o.etf?'ETF':r.o.sector):'その他'),tops=by(p=>p.t);
+  const COL={'長期コア':'var(--b1)','売買':'var(--acc)'},PAL=['var(--b1)','var(--acc)','var(--up)','var(--s3)','var(--dn)','var(--mute)'];
+  const bar=(arr,colf)=>`<div class="alc">${arr.map(([k,v],i)=>`<i style="width:${(v/val*100).toFixed(2)}%;background:${colf(k,i)}"></i>`).join('')}</div><div class="alk">${arr.map(([k,v],i)=>`<span style="--c:${colf(k,i)}">${esc(k)} ${(v/val*100).toFixed(0)}%</span>`).join('')}</div>`;
+  const big=tops[0],warn=[];if(big&&big[1]/val>.25&&rows.length>1)warn.push(`${big[0]}が全体の${(big[1]/val*100).toFixed(0)}%。1銘柄に偏りすぎていないか確認してね`);
+  const sTop=secs.find(([k])=>k!=='ETF');if(sTop&&sTop[1]/val>.4)warn.push(`${sTop[0]}が${(sTop[1]/val*100).toFixed(0)}%。業種の偏りに注意`);
+  $('#alloc').innerHTML=`<p class="note" style="margin:0">区分</p>${bar(kinds,k=>COL[k])}<p class="note" style="margin:10px 0 0">業種</p>${bar(secs.slice(0,6),(k,i)=>PAL[i%PAL.length])}
+    <table class="alt">${tops.slice(0,8).map(([k,v])=>`<tr><td><b>${esc(k)}</b></td><td class="r">${usd(v)}</td><td class="r" style="width:4em">${(v/val*100).toFixed(1)}%</td></tr>`).join('')}</table>
+    ${warn.map(w=>`<p class="note" style="color:var(--dn);margin:6px 0 0">⚠ ${esc(w)}</p>`).join('')}`}
+function pfKind(k){$('#pfKind').value=k;document.querySelectorAll('#pfK button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));$('#pfTradeOnly').hidden=k==='core';$('#pfCoreHint').hidden=k!=='core';$('#pfMl').textContent=k==='core'?'メモ（任意）':'買った理由（任意）'}
+function pfReset(){$('#pf').reset();pfKind('trade');$('#pfId').value='';$('#pfD').value=today();$('#pfOk').textContent='追加する';$('#pfSum').textContent='＋ 保有株を追加';$('#pfDel').hidden=true}
+function pfOpen(p){pfReset();if(p){$('#pfId').value=p.id||'';$('#pfT').value=p.t||'';$('#pfPx').value=p.px||'';$('#pfQ').value=p.qty||'';$('#pfD').value=p.date||today();$('#pfStop').value=p.stop||'';$('#pfTg').value=p.target||'';$('#pfM').value=p.memo||'';pfKind(p.kind==='core'?'core':'trade');if(p.id){$('#pfOk').textContent='保存する';$('#pfSum').textContent='保有株を編集';$('#pfDel').hidden=false}}
   $('#pfBox').open=true;$('#pfCard').scrollIntoView({block:'start'})}
 $('#pf').addEventListener('submit',e=>{e.preventDefault();const P=pLoad(),t=$('#pfT').value.trim().toUpperCase(),pxv=+$('#pfPx').value,q=+$('#pfQ').value;
   if(!/^[A-Z0-9.\-]{1,12}$/.test(t)||!(pxv>0)||!(q>0)){alert('ティッカー・買値・株数を確認してね');return}
   const st=+$('#pfStop').value,tg=+$('#pfTg').value,id=$('#pfId').value||('p'+Date.now().toString(36));
-  const rec={id,t,px:pxv,qty:q,date:$('#pfD').value||'',stop:st>0?st:+(pxv*.92).toFixed(2),target:tg>0?tg:null,memo:$('#pfM').value.trim().slice(0,300)};
+  const core=$('#pfKind').value==='core';const rec={id,t,px:pxv,qty:q,date:$('#pfD').value||'',kind:core?'core':'trade',stop:core?null:(st>0?st:+(pxv*.92).toFixed(2)),target:core?null:(tg>0?tg:null),memo:$('#pfM').value.trim().slice(0,300)};
   const i=P.open.findIndex(x=>x.id===id);if(i>=0)P.open[i]=rec;else P.open.push(rec);
   if(pSave(P)){pfReset();$('#pfBox').open=false;renderHold();window.scrollTo(0,0)}});
+$('#pfK').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)pfKind(b.dataset.k)});
 $('#pfCancel').addEventListener('click',()=>{pfReset();$('#pfBox').open=false});
 $('#pfDel').addEventListener('click',()=>{const id=$('#pfId').value;if(!id||!confirm('この保有を削除する？（売却の記録には残りません）'))return;const P=pLoad();P.open=P.open.filter(x=>x.id!==id);if(pSave(P)){pfReset();$('#pfBox').open=false;renderHold()}});
 $('#posList').addEventListener('click',e=>{const b=e.target.closest('button[data-act]');if(!b)return;const li=b.closest('li'),P=pLoad(),p=P.open.find(x=>x.id===li.dataset.id);if(!p)return;
@@ -853,7 +877,7 @@ $('#bkIn').addEventListener('click',()=>$('#bkFile').click());
 $('#bkFile').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());
   if(!j||j.app!=='kabu-lab'||!j.pos||!Array.isArray(j.pos.open)||!Array.isArray(j.pos.closed))throw 0;
   const ok=r=>r&&typeof r.t==='string'&&/^[A-Z0-9.\-]{1,12}$/.test(r.t)&&+r.px>0&&+r.qty>0;
-  const clean={open:j.pos.open.filter(ok).map(r=>({id:String(r.id||('p'+Math.random().toString(36).slice(2))).slice(0,20),t:r.t,px:+r.px,qty:+r.qty,date:String(r.date||'').slice(0,10),stop:+r.stop>0?+r.stop:+(r.px*.92).toFixed(2),target:+r.target>0?+r.target:null,memo:String(r.memo||'').slice(0,300)})),
+  const clean={open:j.pos.open.filter(ok).map(r=>({id:String(r.id||('p'+Math.random().toString(36).slice(2))).slice(0,20),t:r.t,px:+r.px,qty:+r.qty,date:String(r.date||'').slice(0,10),stop:r.kind==='core'?null:(+r.stop>0?+r.stop:+(r.px*.92).toFixed(2)),target:+r.target>0?+r.target:null,kind:r.kind==='core'?'core':'trade',memo:String(r.memo||'').slice(0,300)})),
     closed:j.pos.closed.filter(r=>ok(r)&&+r.sellPx>0).map(r=>({t:r.t,px:+r.px,qty:+r.qty,date:String(r.date||'').slice(0,10),sellPx:+r.sellPx,sellDate:String(r.sellDate||'').slice(0,10),memo:String(r.memo||'').slice(0,300)}))};
   if(!confirm(`保有${clean.open.length}件・売却記録${clean.closed.length}件で、今のデータを置き換える？`))return;
   pSave(clean);if(Array.isArray(j.fav))lsSet('kabu-fav',j.fav.filter(x=>typeof x==='string'&&/^[A-Z0-9.\-]{1,12}$/.test(x)).slice(0,50));renderHold();alertMsg('読み込んだよ。')}catch(err){alertMsg('このファイルは読み込めませんでした（マイ株ラボのバックアップか確認してね）')}});
