@@ -35,6 +35,8 @@ OUT = ROOT / "site" / "data"
 INDEX = "SPY"  # RSライン（市場との比較）に使う指数ETF
 MKT_DAYS = 260  # market.json に入れる日数（200日線・52週高値の計算に足りる長さ）
 IV_TOP = 200  # オプションIVを取る銘柄数（時価総額の大きい順）＋追加銘柄
+NEWS_TOP = 150  # 銘柄ごとのニュースを取る銘柄数（時価総額の大きい順）＋追加銘柄・ETF
+NEWS_BUDGET = 300  # 銘柄ごとのニュース取得にかける最大秒数
 UA = {"User-Agent": "Mozilla/5.0 (kabu-lab; personal research)"}
 
 # 日本語の短い表示名（無い銘柄は英語の社名）
@@ -449,6 +451,24 @@ def _news_item(n, t):
     return {"t": t, "title": str(title)[:200], "src": str(src or "")[:40], "time": tm, "url": url, "sum": summary}
 
 
+def stock_news(tickers):
+    """銘柄ごとの最新ニュース（各5本まで）。保有株のカードに出す。時間がかかりすぎたら途中でやめる。"""
+    out, start = {}, time.time()
+    for t in tickers:
+        if time.time() - start > NEWS_BUDGET:
+            print(f"銘柄ニュースは時間切れで {len(out)} 銘柄まで", flush=True)
+            break
+        try:
+            xs = [_news_item(n, t) for n in (yf.Ticker(ysym(t)).news or [])[:8]]
+            xs = [x for x in xs if x]
+            xs.sort(key=lambda x: x["time"] or "", reverse=True)
+            out[t] = [{k: x[k] for k in ("title", "src", "time", "url")} for x in xs[:5]]
+        except Exception:
+            pass
+        time.sleep(0.15)
+    return out
+
+
 def translate(texts):
     """DEEPL_KEY（GitHubのSecrets）があれば日本語に訳す。無ければ None のリスト。"""
     key = os.environ.get("DEEPL_KEY")
@@ -517,6 +537,10 @@ def main():
 
     n = len(dates)
     (OUT / "t").mkdir(parents=True, exist_ok=True)
+    ntk = sorted(px, key=lambda t: -caps[t])[:NEWS_TOP]
+    ntk += [t for t in px if t not in ntk and ("w" in uni[t]["ix"] or (fund[t]["f"] or {}).get("etf"))]
+    snews = stock_news(ntk)
+    print(f"銘柄ニュース {len(snews)} 銘柄", flush=True)
     market = []
     for t in sorted(px):
         p, f = px[t], fund[t]["f"]
@@ -528,7 +552,8 @@ def main():
         etf = bool(f.get("etf"))
         sector = "ETF" if etf else (u["sector"] or f.get("sec") or "資本財")
         (OUT / "t" / f"{t}.json").write_text(json.dumps(
-            {"t": t, "ipo": p["ipo"], **{k: p[k] for k in "ohlcv"}, "f": {k: v for k, v in f.items() if k != "elog"}},
+            {"t": t, "ipo": p["ipo"], **{k: p[k] for k in "ohlcv"}, "f": {k: v for k, v in f.items() if k != "elog"},
+             **({"news": snews[t]} if snews.get(t) else {})},
             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         if p["ipo"] > n - MKT_DAYS:
             continue  # 1年分そろわない銘柄は、市場一覧から外す（銘柄ページは見られる）
