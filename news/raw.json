@@ -1,7 +1,31 @@
 {
- "generated": "2026-12-13T00:34:54+00:00",
+ "generated": "2026-12-13T00:54:42+00:00",
  "asof": "2026-12-11",
  "items": [
+  {
+   "t": "META",
+   "title": "Anthropic raises a red flag weeks before training its next model",
+   "src": "TheStreet",
+   "time": "2026-12-13T00:37:00Z",
+   "url": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg",
+   "sum": "CEO Dario Amodei says the bosses of Nvidia and Meta misread the technology. Anthropic’s newest risk disclosure suggests why he’s sounding the alarm now."
+  },
+  {
+   "t": "SHOP",
+   "title": "Is Self-Improving AI an Investment Risk or Opportunity?",
+   "src": "Motley Fool",
+   "time": "2026-12-13T00:28:02Z",
+   "url": "https://www.fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity/",
+   "sum": "Leopold Aschenbrenner rose to investing stardom in 2026 on the back of some concentrated investments in many top AI stocks. This investor has some opinions on where things are going next."
+  },
+  {
+   "t": "MU",
+   "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
+   "src": "Motley Fool",
+   "time": "2026-12-13T00:28:02Z",
+   "url": "https://www.fool.com/investing/2026/12/12/will-micron-be-the-next-memory-stock-to-split-its-shares/",
+   "sum": "The memory chipmaker hasn't split its shares since 2000, but a close peer split 8-for-1 last month."
+  },
   {
    "t": "DELL",
    "title": "3 US AI Infrastructure Stocks Built for Higher Rates",
@@ -169,30 +193,6 @@
    "time": "2026-12-12T14:22:40Z",
    "url": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/",
    "sum": "CoreWeave's shares are back near their IPO price, and the index exit may be the smallest of its problems. Behind the AI boom sit two customers, a mountain of debt, and a credit market betting on something grim."
-  },
-  {
-   "t": "SHOP",
-   "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T14:03:38Z",
-   "url": "https://247wallst.com/investing/2026/12/12/cathie-wood-sold-shopify-and-bought-this-beaten-down-nuclear-stock/",
-   "sum": "While Shopify surged to its best day in months, ARK quietly trimmed it and kept buying a nuclear newcomer hovering near record lows. Four straight days of purchases raise one question: what does Cathie Wood see that the market doesn't?"
-  },
-  {
-   "t": "MU",
-   "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-   "src": "Motley Fool",
-   "time": "2026-12-12T13:55:02Z",
-   "url": "https://www.fool.com/investing/2026/12/12/should-you-buy-ishares-semiconductor-etf-after-38-crash-answer-surprise-you/",
-   "sum": "Many of the semiconductor stocks driving the artificial intelligence boom are crashing."
-  },
-  {
-   "t": "META",
-   "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T13:33:33Z",
-   "url": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/",
-   "sum": "Meta jumped while the broader market slid, and a new AI app is drawing millions of signups. Yet one cash number from last quarter turned negative, and it may matter more than the rally."
   }
  ]
 }
