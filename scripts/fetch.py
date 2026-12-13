@@ -14,6 +14,7 @@ GitHub Actions から毎朝実行される。手元で試すときは:
     python scripts/fetch.py
 """
 import datetime as dt
+import hashlib
 import io
 import json
 import math
@@ -462,7 +463,7 @@ def stock_news(tickers):
             xs = [_news_item(n, t) for n in (yf.Ticker(ysym(t)).news or [])[:8]]
             xs = [x for x in xs if x]
             xs.sort(key=lambda x: x["time"] or "", reverse=True)
-            out[t] = [{k: x[k] for k in ("title", "src", "time", "url")} for x in xs[:5]]
+            out[t] = [{"id": hashlib.sha1(x["url"].encode()).hexdigest()[:10], **{k: x[k] for k in ("title", "src", "time", "url")}} for x in xs[:5]]
         except Exception:
             pass
         time.sleep(0.15)
@@ -541,6 +542,20 @@ def main():
     ntk += [t for t in px if t not in ntk and ("w" in uni[t]["ix"] or (fund[t]["f"] or {}).get("etf"))]
     snews = stock_news(ntk)
     print(f"銘柄ニュース {len(snews)} 銘柄", flush=True)
+    # Claude が毎日読んで見出しを日本語にするための元データ（直近4日分・重複なし。リポジトリに保存する）
+    cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=4)).isoformat()
+    seen_ids, sraw = set(), []
+    for t, xs in snews.items():
+        for x in xs:
+            if x["id"] in seen_ids or not x.get("time") or str(x["time"]) < cut:
+                continue
+            seen_ids.add(x["id"])
+            sraw.append({"id": x["id"], "t": t, "title": x["title"], "src": x["src"], "time": x["time"]})
+    (ROOT / "news").mkdir(exist_ok=True)
+    (ROOT / "news" / "stock_raw.json").write_text(json.dumps(
+        {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "items": sraw},
+        ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"銘柄ニュース（直近4日）{len(sraw)} 本", flush=True)
     market = []
     for t in sorted(px):
         p, f = px[t], fund[t]["f"]

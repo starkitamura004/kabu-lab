@@ -840,10 +840,11 @@ async function loadStories(){if(storyBusy)return;const ts=[...new Set(pLoad().op
   renderPAlert();if(!$('#v-hold').hidden&&document.querySelector('#v-hold.on'))renderHold()}
 const storyBox=st=>st&&st.lv?`<div class="stbox l${st.lv}"><b>⚠ ${st.name}</b><ul>${st.sig.map(x=>`<li>${esc(x[0])}</li>`).join('')}</ul><small>買った理由（メモ）と照らして、前提が変わっていないか確認してね。自動の判定なので、一時的な要因のこともあるよ。</small></div>`:'';
 /* 保有株に関係するニュース（判定には使わず、表示だけ） */
+let STJ={};
 function newsFor(t){const out=[],fresh=d=>d&&!isNaN(d)&&(Date.now()-d)<3.5*864e5,tm=d=>`${d.getMonth()+1}/${d.getDate()}`;
   if(NJA&&Array.isArray(NJA.items)&&fresh(new Date(NJA.generated)))for(const x of NJA.items){if(typeof x.url!=='string'||!x.url.startsWith('https://'))continue;
     const ts=String(x.t||'').toUpperCase().split(/[^A-Z0-9.\-]+/);if(ts.includes(t))out.push({ja:true,s:SENT[x.s]?x.s:'',title:String(x.title||''),url:x.url,src:String(x.src||''),when:x.time?tm(new Date(x.time)):''})}
-  const d=DET[t];if(d&&Array.isArray(d.news))for(const n of d.news){const w=new Date(n.time);if(!fresh(w)||out.some(o=>o.url===n.url))continue;out.push({ja:false,s:'',title:n.title,url:n.url,src:String(n.src||''),when:tm(w)})}
+  const d=DET[t];if(d&&Array.isArray(d.news))for(const n of d.news){const w=new Date(n.time);if(!fresh(w)||out.some(o=>o.url===n.url))continue;const J=n.id&&Array.isArray(STJ[n.id])?STJ[n.id]:null;out.push({ja:!!(J&&typeof J[0]==='string'),s:J&&SENT[J[1]]?J[1]:'',title:J&&typeof J[0]==='string'?J[0]:n.title,url:n.url,src:String(n.src||''),when:tm(w)})}
   return out.slice(0,3)}
 const newsBox=t=>{const ns=newsFor(t);if(!ns.length)return'';return`<div class="hnews"><b>📰 ニュース</b>${ns.map(n=>{const S_=SENT[n.s]||null;return`<a href="${esc(n.url)}" target="_blank" rel="noopener">${S_&&n.s!=='neu'?`<span class="sb ${S_[1]}">${S_[0]}</span>`:''}<span class="tt"${n.ja?'':' lang="en"'}>${esc(n.title)}</span><small>${esc(n.src)}${n.when?'・'+n.when:''} ↗</small></a>`}).join('')}</div>`};
 function dipOf(o){if(!o||o.offHi==null)return null;const dd=o.offHi,r=o.r;
@@ -973,6 +974,7 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
   try{const r=await fetch('data/macro.json',{cache:'no-cache'});renderMacro(r.ok?await r.json():null)}catch(e){renderMacro(null)}
   try{const r=await fetch('data/news_ja.json',{cache:'no-cache'});if(r.ok)NJA=await r.json()}catch(e){NJA=null}
+  try{const r=await fetch('data/news_stock_ja.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&j.items&&typeof j.items==='object')STJ=j.items}}catch(e){STJ={}}
   try{const r=await fetch('data/market.json',{cache:'no-cache'});if(r.ok)buildLive(await r.json())}catch(e){LIVE=false}
   if(!LIVE){buildDemo();IXS=demoIdx();NEWS=[]}
   {const a=[...S].sort((x,y)=>x.r6m-y.r6m);a.forEach((o,i)=>o.rsr=Math.max(1,Math.round(i/(a.length-1)*99)))}
