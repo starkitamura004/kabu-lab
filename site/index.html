@@ -106,6 +106,9 @@ nav.tabs{grid-template-columns:repeat(5,1fr)!important}
 .pos>li.pc{padding:0}.pcr{display:grid;grid-template-columns:minmax(0,1fr) auto 76px;gap:10px;align-items:center;padding:11px 2px;cursor:pointer}
 .pct{color:inherit;text-decoration:none;min-width:0}.pct b{font-size:16px}.pct span{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pcv{text-align:right;font-variant-numeric:tabular-nums;font-size:14.5px;font-weight:600}.pcv small{display:block;font-size:12px;color:var(--mute);font-weight:500}.pc .pl b{font-size:15px}.pcm{padding:0 2px 12px}
+.dip{font-style:normal;font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:6px;margin-left:6px;vertical-align:2px;color:#fff;background:var(--b1)}.dip.l1{background:color-mix(in srgb,var(--b1) 18%,transparent);color:var(--b1)}.dip.l3{background:#1d4ed8}.dip.l0{background:color-mix(in srgb,var(--ink) 10%,transparent);color:var(--mute)}.dipbox.l0{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.dipbox{font-size:14px;line-height:1.55;padding:9px 11px;border-radius:10px;background:color-mix(in srgb,var(--b1) 10%,transparent);margin:0 0 8px}.dipbox small{display:block;font-size:12.5px;color:var(--mute);margin-top:3px}
+.palert{flex-wrap:wrap}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -814,8 +817,13 @@ function alertMsg(t){$('#bkMsg').textContent=t}
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const usd=v=>(v<0?'−':'')+'$'+Math.abs(v).toLocaleString('en-US',{maximumFractionDigits:0});
 const sgn=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1)+'%';
+function dipOf(o){if(!o||o.offHi==null)return null;const dd=o.offHi,r=o.r;
+  if(o.down&&dd<=-10)return{lv:0,name:'下落トレンド中',why:`高値から${pct(dd)}・50日線と株価が200日線の下（${pct(o.vs200)}）`,tip:'押し目ではなく下落が続いている状態。慌てて買い増さず、200日線を取り戻すのを待つのが無難',warn:''};
+  const lv=dd<=-20?3:(dd<=-10||r<=35)?2:(dd<=-5&&(o.vs50<0||r<45))?1:0;if(!lv)return null;
+  return{lv,name:['','小さな押し目','押し目','大きな押し目'][lv],why:`高値から${pct(dd)}・RSI ${r.toFixed(0)}・50日線${pct(o.vs50)}・200日線${pct(o.vs200)}`,
+    tip:lv===3?'大きく下げてる。一度に買わず、2〜3回に分けて買うのがおすすめ':lv===2?'買い増しの候補。1回分を入れるか、半分ずつ分けて':'少しだけ下がった状態。積立どおりでOK、余力があれば少し上乗せ',warn:o.vs200<0?'200日線の下。下げが続くこともあるので、分けて買ってね':''}}
 function pEval(p){const o=byT(p.t),last=o?o.last:null,stop=p.stop||p.px*.92,w=[];
-  if(p.kind==='core'){if(last==null)return{o,last,stop,w:[['データなし','g']],pl:null};return{o,last,stop,w:[],pl:(last/p.px-1)*100,core:true}}
+  if(p.kind==='core'){if(last==null)return{o,last,stop,w:[['データなし','g']],pl:null};return{o,last,stop,w:[],pl:(last/p.px-1)*100,core:true,dip:dipOf(o)}}
   if(last==null)return{o,last,stop,w:[['データなし','g']],pl:null};
   const pl=(last/p.px-1)*100,toStop=(last/stop-1)*100;
   if(last<=stop)w.push(['損切りライン割れ','neg']);else if(toStop<=4)w.push(['損切りが近い','neg']);
@@ -824,8 +832,8 @@ function pEval(p){const o=byT(p.t),last=o?o.last:null,stop=p.stop||p.px*.92,w=[]
   if(p.target&&last>=p.target)w.push(['目標株価に到達','pos']);
   if(BOTH.has(p.t))w.push(['★両方','both']);
   return{o,last,stop,w,pl,toStop}}
-function renderPAlert(){const P=pLoad(),el=$('#palert');let n=0,e=0;for(const p of P.open){const r=pEval(p);if(r.w.some(x=>x[1]==='neg'))n++;if(r.w.some(x=>x[0].startsWith('決算まで')))e++}
-  if(!n&&!e){el.hidden=true;return}el.hidden=false;el.innerHTML=`<span>保有株：</span>${n?`<b>損切り注意 ${n}件</b>`:''}${e?`<span>決算が近い ${e}件</span>`:''}<span style="margin-left:auto;color:var(--acc)">確認 →</span>`}
+function renderPAlert(){const P=pLoad(),el=$('#palert');let n=0,e=0,dp=0;for(const p of P.open){const r=pEval(p);if(r.dip&&r.dip.lv)dp++;if(r.w.some(x=>x[1]==='neg'))n++;if(r.w.some(x=>x[0].startsWith('決算まで')))e++}
+  if(!n&&!e&&!dp){el.hidden=true;return}el.hidden=false;el.innerHTML=`<span>保有株：</span>${n?`<b>損切り注意 ${n}件</b>`:''}${e?`<span>決算が近い ${e}件</span>`:''}${dp?`<span style="color:var(--b1)">長期コアの押し目 ${dp}件</span>`:''}<span style="margin-left:auto;color:var(--acc)">確認 →</span>`}
 function renderHold(){const P=pLoad();let val=0,cost=0,day=0;
   const rows=P.open.map(p=>{const r=pEval(p);if(r.last!=null){val+=r.last*p.qty;cost+=p.px*p.qty;day+=r.last*p.qty*(r.o.chg/100)/(1+r.o.chg/100)}else{val+=p.px*p.qty;cost+=p.px*p.qty}return[p,r]});
   rows.sort((a,b)=>(b[1].w.some(x=>x[1]==='neg')-a[1].w.some(x=>x[1]==='neg'))||((a[1].pl??0)-(b[1].pl??0)));
@@ -839,14 +847,14 @@ function renderHold(){const P=pLoad();let val=0,cost=0,day=0;
     const plH=r.pl!=null?`<b class="${cls(r.pl)}">${sgn(r.pl)}</b><small class="${cls(r.pl)}">${usd((L-p.px)*p.qty).replace(/^\$/,'+$')}</small>`:'<b>—</b>';
     const acts=`<div class="pacts"><button class="btn2 sm" data-act="sell">売却を記録</button><button class="btn2 sm" data-act="edit">編集</button></div><form class="sellf" data-sell="${esc(p.id)}"><div><label>売値（ドル）<br><input type="number" inputmode="decimal" step="any" min="0" name="px" value="${L!=null?L.toFixed(2):''}" required></label></div><div><label>株数<br><input type="number" inputmode="decimal" step="any" min="0" name="qty" value="${p.qty}" required></label></div><div><label>売った日<br><input type="date" name="d" value="${today()}"></label></div><button class="btn" type="submit">記録する</button></form>`;
     const dt=p.date?`${+p.date.slice(5,7)}/${+p.date.slice(8,10)}購入`:'';
-    if(r.core)return`<li class="pc" data-id="${esc(p.id)}"><div class="pcr" data-act="more"><a href="#stock" data-t="${esc(p.t)}" data-q="1" class="pct"><b>${esc(p.t)}</b><span>${esc(o?o.name:'')}</span></a><div class="pcv">${usd((L??p.px)*p.qty)}<small>${o?(r.last*p.qty/Math.max(1,val)*100).toFixed(1)+'%':''}</small></div><div class="pl">${plH}</div></div><div class="pcm" hidden><p class="memo" style="margin:0 0 6px">${p.qty}株・平均買値 ${px(p.px)}${o?`・今日 <b class="${cls(Math.round(o.chg*100)/100)}">${pct(o.chg,2)}</b>`:''}${p.memo?`<br>メモ：${esc(p.memo)}`:''}</p>${acts}</div></li>`;
+    if(r.core)return`<li class="pc" data-id="${esc(p.id)}"><div class="pcr" data-act="more"><a href="#stock" data-t="${esc(p.t)}" data-q="1" class="pct"><b>${esc(p.t)}</b>${r.dip?`<em class="dip l${r.dip.lv}">${r.dip.name}</em>`:''}<span>${esc(o?o.name:'')}</span></a><div class="pcv">${usd((L??p.px)*p.qty)}<small>${o?(r.last*p.qty/Math.max(1,val)*100).toFixed(1)+'%':''}</small></div><div class="pl">${plH}</div></div><div class="pcm" hidden>${r.dip?`<div class="dipbox l${r.dip.lv}"><b>${r.dip.name}</b>：${esc(r.dip.tip)}<small>${esc(r.dip.why)}</small>${r.dip.warn?`<small style="color:var(--dn)">⚠ ${esc(r.dip.warn)}</small>`:''}</div>`:''}<p class="memo" style="margin:0 0 6px">${p.qty}株・平均買値 ${px(p.px)}${o?`・今日 <b class="${cls(Math.round(o.chg*100)/100)}">${pct(o.chg,2)}</b>`:''}${p.memo?`<br>メモ：${esc(p.memo)}`:''}</p>${acts}</div></li>`;
     const bad=r.w.some(x=>x[1]==='neg');
     return`<li class="pt${bad?' bad':''}" data-id="${esc(p.id)}"><div class="h"><a href="#stock" data-t="${esc(p.t)}" data-q="1"><b>${esc(p.t)}</b><span class="nm">${esc(o?o.name:'')}</span></a><div class="pl">${plH}</div></div>
       <p class="pline">${p.qty}株 × ${px(p.px)} → 今 <b>${L!=null?px(L):'—'}</b>${o?`<span class="${cls(Math.round(o.chg*100)/100)}">（今日 ${pct(o.chg,2)}）</span>`:''}</p>${bar}
       ${r.w.filter(x=>x[0]!=='損切りが近い').length?`<div class="warn">${r.w.filter(x=>x[0]!=='損切りが近い').map(([t,k])=>`<span class="chip ${k==='neg'?'neg':k==='both'?'both':k==='g'?'g':k==='pos'?'':'n'}" style="margin:0">${esc(t)}</span>`).join('')}</div>`:''}
       ${p.memo?`<p class="memo">💬 ${esc(p.memo)}</p>`:''}<div class="pfoot"><span>${dt}</span>${acts}</div></li>`};
   const sec=(lab,rs)=>{if(!rs.length)return'';let v=0,c=0;rs.forEach(([p,r])=>{v+=(r.last??p.px)*p.qty;c+=p.px*p.qty});const q=c?(v/c-1)*100:0;
-    return`<li class="psec" style="padding:0;border-bottom:2px solid var(--ink)"><b>${lab}（${rs.length}）</b><span>${usd(v)}・<b class="${cls(q)}" style="font-size:13px">${sgn(q)}</b></span></li>`+rs.map(item).join('')};
+    const nd=rs.filter(x=>x[1].dip&&x[1].dip.lv).length;return`<li class="psec" style="padding:0;border-bottom:2px solid var(--ink)"><b>${lab}（${rs.length}）${lab==='長期コア'&&nd?`<em class="dip l2" style="vertical-align:2px">押し目 ${nd}</em>`:''}</b><span>${usd(v)}・<b class="${cls(q)}" style="font-size:13px">${sgn(q)}</b></span></li>`+(lab==='長期コア'?`<li class="dipnote" style="padding:0;border:0"><details class="howto"><summary>押し目の目安</summary><ul><li><b>小さな押し目</b>：高値から5%以上下がって、50日線の下かRSIが45未満</li><li><b>押し目</b>：高値から10%以上下がったか、RSIが35以下</li><li><b>大きな押し目</b>：高値から20%以上下がった</li><li><b>下落トレンド中</b>（灰色）：株価も50日線も200日線の下。押し目ではないので、買い増しは様子見</li></ul><p>高値は直近1年の最高値。押し目は「安く買い増せるタイミングの目安」で、底を当てるものではないよ。200日線の下にあるときは下げが続くこともあるから、何回かに分けて買ってね。</p></details></li>`:'')+rs.map(item).join('')};
   const TR=rows.filter(x=>x[0].kind!=='core'),CR=rows.filter(x=>x[0].kind==='core');
   $('#posList').innerHTML=rows.length?sec('売買',TR)+sec('長期コア',CR):'<li class="note">まだありません。下の「＋ 保有株を追加」か、銘柄分析の「保有に追加」から入れてね。</li>';
   renderAlloc(rows,val);
