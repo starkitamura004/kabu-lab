@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-13T01:09:22+00:00",
+ "generated": "2026-12-13T03:12:26+00:00",
  "asof": "2026-12-11",
  "items": [
+  {
+   "t": "AVGO",
+   "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-13T01:10:11Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
+   "sum": "Broadcom (NasdaqGS:AVGO) is working on an undisclosed AI chip partnership that industry sources link to SpaceX's xAI project. The semiconductor supplier is reported to be engaged with xAI on potential custom accelerators tailored to the lab's model training needs. Management has been supporting early-stage AI customers such as Anthropic while indicating an expectation of future stand-alone financial footing for these partners. The emerging Broadcom and xAI chip collaboration matters..."
+  },
   {
    "t": "META",
    "title": "Anthropic raises a red flag weeks before training its next model",
@@ -185,14 +193,6 @@
    "time": "2026-12-12T15:00:02Z",
    "url": "https://www.barchart.com/story/news/9256850/this-christmas-season-is-looking-a-lot-like-2018-prepare-for-santa-to-deliver-a-nasty-bear-market-in-stocks",
    "sum": "This is not a garden-variety bearish setup. It is way more dangerous."
-  },
-  {
-   "t": "",
-   "title": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T14:22:40Z",
-   "url": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/",
-   "sum": "CoreWeave's shares are back near their IPO price, and the index exit may be the smallest of its problems. Behind the AI boom sit two customers, a mountain of debt, and a credit market betting on something grim."
   }
  ]
 }
