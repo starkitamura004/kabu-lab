@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:39:37+00:00",
+ "generated": "2026-12-13T08:46:51+00:00",
  "items": [
   {
    "id": "8923b27f00",
@@ -65,6 +65,13 @@
    "time": "2026-12-12T21:35:46Z"
   },
   {
+   "id": "dd9cd65572",
+   "t": "NVDA",
+   "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+   "src": "Stocktwits",
+   "time": "2026-12-13T08:30:50Z"
+  },
+  {
    "id": "7f1bf622fe",
    "t": "NVDA",
    "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
@@ -91,13 +98,6 @@
    "title": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
    "src": "The Wall Street Journal",
    "time": "2026-12-13T03:00:00Z"
-  },
-  {
-   "id": "b59fdd42eb",
-   "t": "NVDA",
-   "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
-   "src": "TheStreet",
-   "time": "2026-12-13T02:03:00Z"
   },
   {
    "id": "e43f1ed8da",
@@ -210,13 +210,6 @@
    "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
    "src": "TIKR",
    "time": "2026-12-12T19:44:18Z"
-  },
-  {
-   "id": "aa50b314cc",
-   "t": "AVGO",
-   "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
-   "src": "Benzinga",
-   "time": "2026-12-12T19:30:06Z"
   },
   {
    "id": "5001995248",
@@ -476,13 +469,6 @@
    "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
    "src": "Motley Fool",
    "time": "2026-12-12T14:26:01Z"
-  },
-  {
-   "id": "84d6ebfab0",
-   "t": "AMD",
-   "title": "Why AMD Could Be a Top AI Stock for 2027",
-   "src": "Motley Fool",
-   "time": "2026-12-12T12:52:02Z"
   },
   {
    "id": "7e347be1c8",

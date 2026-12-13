@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-13T08:40:06+00:00",
+ "generated": "2026-12-13T08:47:30+00:00",
  "asof": "2026-12-11",
  "items": [
+  {
+   "t": "AVGO",
+   "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+   "src": "Stocktwits",
+   "time": "2026-12-13T08:30:50Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM",
+   "sum": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips."
+  },
   {
    "t": "AVGO",
    "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
@@ -137,14 +145,6 @@
    "time": "2026-12-12T17:47:00Z",
    "url": "https://www.thestreet.com/technology/micron-fires-back-samsung-car-memory-crown",
    "sum": "Micron’s counterpunch arrives with heavyweight backers attached, and the market it targets carries far more memory than most investors realize."
-  },
-  {
-   "t": "AVGO",
-   "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
-   "src": "TIKR",
-   "time": "2026-12-12T17:36:22Z",
-   "url": "https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9",
-   "sum": "Key TakeawaysNvidia (NVDA:NASDAQ)‘s late quarterly report, filed Dec. 9, warned it could face material fines over possible US export-control violations."
   },
   {
    "t": "META",
