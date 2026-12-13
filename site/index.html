@@ -95,6 +95,11 @@ nav.tabs{grid-template-columns:repeat(5,1fr)!important}
 .psec{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 2px;padding-bottom:6px;border-bottom:2px solid var(--ink)}.psec b{font-size:15px}.psec span{font-size:13px;color:var(--mute)}
 .alc{display:flex;height:14px;border-radius:99px;overflow:hidden;margin:8px 0 6px}.alc i{display:block;height:100%}.alk{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}.alk span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:var(--c);vertical-align:-1px}
 .alt{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.alt td{padding:6px 0;border-top:1px solid var(--line)}.alt td.r{text-align:right;font-variant-numeric:tabular-nums}
+.gz{margin:10px 0 4px}.gzt{display:flex;justify-content:space-between;font-size:13.5px;font-weight:600;margin-bottom:6px}.gzt b{font-size:15px}
+.gzb{position:relative;height:10px;border-radius:99px;background:color-mix(in srgb,var(--ink) 9%,transparent)}.gzb .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;opacity:.75}
+.gzb .buy{position:absolute;top:-4px;width:2px;height:18px;background:var(--ink);margin-left:-1px}.gzb .now{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--acc);transform:translate(-50%,-50%);box-sizing:border-box}
+.gzl{position:relative;display:flex;justify-content:space-between;font-size:11.5px;color:var(--mute);margin-top:5px;min-height:15px}.gzl .b{position:absolute;transform:translateX(-50%);top:0;font-weight:700;color:var(--ink)}
+.pie{display:flex;gap:14px;align-items:center;margin-top:6px}.pie svg{width:132px;height:132px;flex:none}.pie ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;font-size:13.5px}.pie li{display:flex;align-items:center;gap:6px;padding:3px 0}.pie li i{width:10px;height:10px;border-radius:3px;flex:none}.pie li b{margin-right:auto}.pie li span{font-variant-numeric:tabular-nums;color:var(--mute)}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -807,7 +812,7 @@ function pEval(p){const o=byT(p.t),last=o?o.last:null,stop=p.stop||p.px*.92,w=[]
   if(p.kind==='core'){if(last==null)return{o,last,stop,w:[['データなし','g']],pl:null};return{o,last,stop,w:[],pl:(last/p.px-1)*100,core:true}}
   if(last==null)return{o,last,stop,w:[['データなし','g']],pl:null};
   const pl=(last/p.px-1)*100,toStop=(last/stop-1)*100;
-  if(last<=stop)w.push(['損切りライン割れ','neg']);else if(toStop<=4)w.push([`損切りまであと${toStop.toFixed(1)}%`,'neg']);
+  if(last<=stop)w.push(['損切りライン割れ','neg']);else if(toStop<=4)w.push(['損切りが近い','neg']);
   if(o.ed){const dd=Math.ceil((o.ed-new Date())/864e5);if(dd>=0&&dd<=14)w.push([`決算まで${dd}日（${md(o.ed)}）`,'mix'])}
   if(o.vs200<0)w.push(['200日線の下','mix']);
   if(p.target&&last>=p.target)w.push(['目標株価に到達','pos']);
@@ -821,8 +826,10 @@ function renderHold(){const P=pLoad();let val=0,cost=0,day=0;
   const tp=cost?(val/cost-1)*100:0;
   $('#psum').innerHTML=P.open.length?`<div><span>評価額</span><b>${usd(val)}</b><small>${P.open.length}銘柄</small></div><div><span>含み損益</span><b class="${cls(val-cost)}">${usd(val-cost).replace(/^\$/,'+$')}</b><small class="${cls(tp)}">${sgn(tp)}</small></div><div><span>今日の損益</span><b class="${cls(day)}">${usd(day).replace(/^\$/,'+$')}</b><small>前日比</small></div>`:'';
   const item=([p,r])=>{const o=r.o,L=r.last;
-    let bar='';if(L!=null&&!r.core){const lo=Math.min(r.stop,L,p.px)*0.98,hi=Math.max(p.target||0,L,p.px*1.1)*1.02,X=v=>((v-lo)/(hi-lo)*100).toFixed(1);
-      bar=`<div class="bar"><i style="left:${X(r.stop)}%;background:var(--dn)"></i><i style="left:${X(p.px)}%;background:var(--mute)"></i>${p.target?`<i style="left:${X(p.target)}%;background:var(--up)"></i>`:''}<i style="left:calc(${X(L)}% - 4px);width:10px;height:10px;top:-1px;border-radius:50%;background:var(--acc)"></i></div><div class="bl"><span class="dn">損切り ${px(r.stop)}</span><span>● 今 ${px(L)}</span>${p.target?`<span class="up">目標 ${px(p.target)}</span>`:'<span></span>'}</div>`}
+    let bar='';if(L!=null&&!r.core){const tg=p.target||null,hi=tg||Math.max(p.px*1.2,L*1.05),lo=r.stop,span=hi-lo,X=v=>Math.max(0,Math.min(100,(v-lo)/span*100)).toFixed(1),ds=(L/r.stop-1)*100,dt=tg?(tg/L-1)*100:null;
+      bar=`<div class="gz"><div class="gzt"><span class="dn">損切りまで <b>${ds>0?'−'+ds.toFixed(1):'割れ'}${ds>0?'%':''}</b></span><span class="${tg?'up':''}" style="${tg?'':'color:var(--mute)'}">${tg?`目標まで <b>+${Math.max(0,dt).toFixed(1)}%</b>`:'目標は未設定'}</span></div>
+      <div class="gzb"><i class="fill" style="width:${X(L)}%;background:var(--${L>=p.px?'up':'dn'})"></i><i class="buy" style="left:${X(p.px)}%"></i><i class="now" style="left:${X(L)}%"></i></div>
+      <div class="gzl"><span>損切り ${px(r.stop)}</span>${X(p.px)>22&&X(p.px)<78?`<span class="b" style="left:${X(p.px)}%">買値</span>`:''}<span>${tg?'目標 '+px(tg):''}</span></div></div>`}
     return`<li data-id="${esc(p.id)}"><div class="h"><a href="#stock" data-t="${esc(p.t)}" data-q="1"><b>${esc(p.t)}</b><span class="nm">${esc(o?o.name:'')}</span></a><div class="pl">${r.pl!=null?`<b class="${cls(r.pl)}">${sgn(r.pl)}</b><small class="${cls(r.pl)}">${usd((L-p.px)*p.qty).replace(/^\$/,'+$')}</small>`:'—'}</div></div>
       <div class="meta"><div><span>買値</span>${px(p.px)}</div><div><span>株数</span>${p.qty}</div><div><span>今日</span>${o?`<b class="${cls(Math.round(o.chg*100)/100)}">${pct(o.chg,2)}</b>`:'—'}</div></div>${bar}
       ${r.w.length?`<div class="warn">${r.w.map(([t,k])=>`<span class="chip ${k==='neg'?'neg':k==='both'?'both':k==='g'?'g':k==='pos'?'':'n'}" style="margin:0">${esc(t)}</span>`).join('')}</div>`:''}
@@ -846,8 +853,13 @@ function renderAlloc(rows,val){const card=$('#allocCard');if(!rows.length||!val)
   const bar=(arr,colf)=>`<div class="alc">${arr.map(([k,v],i)=>`<i style="width:${(v/val*100).toFixed(2)}%;background:${colf(k,i)}"></i>`).join('')}</div><div class="alk">${arr.map(([k,v],i)=>`<span style="--c:${colf(k,i)}">${esc(k)} ${(v/val*100).toFixed(0)}%</span>`).join('')}</div>`;
   const big=tops[0],warn=[];if(big&&big[1]/val>.25&&rows.length>1)warn.push(`${big[0]}が全体の${(big[1]/val*100).toFixed(0)}%。1銘柄に偏りすぎていないか確認してね`);
   const sTop=secs.find(([k])=>k!=='ETF');if(sTop&&sTop[1]/val>.4)warn.push(`${sTop[0]}が${(sTop[1]/val*100).toFixed(0)}%。業種の偏りに注意`);
+  const PC=['#2f6fde','#ff3d7f','#14a05a','#f2a516','#8b5cf6','#06b6d4','#e5484d','#7c8a99'];
+  const pie=(arr,tot)=>{let a=arr.slice(0,7);const rest=arr.slice(7).reduce((x,y)=>x+y[1],0);if(rest>0)a=[...a,['その他',rest]];let ang=-Math.PI/2;const R=60,r0=36,C=66;
+    const arcs=a.map(([k,v],i)=>{const f=v/tot,a0=ang,a1=ang+f*2*Math.PI;ang=a1;if(f>=.9999)return`<circle cx="${C}" cy="${C}" r="${(R+r0)/2}" fill="none" stroke="${PC[i%8]}" stroke-width="${R-r0}"/>`;const L=f>.5?1:0,pt=(rr,t)=>`${(C+rr*Math.cos(t)).toFixed(2)} ${(C+rr*Math.sin(t)).toFixed(2)}`;
+      return`<path d="M${pt(R,a0)}A${R} ${R} 0 ${L} 1 ${pt(R,a1)}L${pt(r0,a1)}A${r0} ${r0} 0 ${L} 0 ${pt(r0,a0)}Z" fill="${PC[i%8]}" stroke="var(--card)" stroke-width="1.5"/>`}).join('');
+    return`<div class="pie"><svg viewBox="0 0 132 132" role="img" aria-label="銘柄の構成比">${arcs}<text x="66" y="62" text-anchor="middle" font-size="11" fill="var(--mute)">${arr.length}銘柄</text><text x="66" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">${usd(tot)}</text></svg><ul>${a.map(([k,v],i)=>`<li><i style="background:${PC[i%8]}"></i><b>${esc(k)}</b><span>${(v/tot*100).toFixed(1)}%</span></li>`).join('')}</ul></div>`};
   $('#alloc').innerHTML=`<p class="note" style="margin:0">区分</p>${bar(kinds,k=>COL[k])}<p class="note" style="margin:10px 0 0">業種</p>${bar(secs.slice(0,6),(k,i)=>PAL[i%PAL.length])}
-    <table class="alt">${tops.slice(0,8).map(([k,v])=>`<tr><td><b>${esc(k)}</b></td><td class="r">${usd(v)}</td><td class="r" style="width:4em">${(v/val*100).toFixed(1)}%</td></tr>`).join('')}</table>
+    <p class="note" style="margin:12px 0 0">銘柄</p>${pie(tops,val)}
     ${warn.map(w=>`<p class="note" style="color:var(--dn);margin:6px 0 0">⚠ ${esc(w)}</p>`).join('')}`}
 function pfKind(k){$('#pfKind').value=k;document.querySelectorAll('#pfK button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));$('#pfTradeOnly').hidden=k==='core';$('#pfCoreHint').hidden=k!=='core';$('#pfMl').textContent=k==='core'?'メモ（任意）':'買った理由（任意）'}
 function pfReset(){$('#pf').reset();pfKind('trade');$('#pfId').value='';$('#pfD').value=today();$('#pfOk').textContent='追加する';$('#pfSum').textContent='＋ 保有株を追加';$('#pfDel').hidden=true}
