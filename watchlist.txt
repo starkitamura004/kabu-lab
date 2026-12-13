@@ -5,3 +5,4 @@ SPY
 QQQ
 VOO
 VTI
+KWHIY
