@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:59:54+00:00",
+ "generated": "2026-12-13T20:08:02+00:00",
  "items": [
   {
    "id": "6bcc2f4586",
@@ -324,6 +324,13 @@
    "time": "2026-12-12T22:50:02Z"
   },
   {
+   "id": "9bf29610dd",
+   "t": "WMT",
+   "title": "Home Depot vs. Walmart: Which Stock Is the Better Buy in December?",
+   "src": "Motley Fool",
+   "time": "2026-12-13T19:50:02Z"
+  },
+  {
    "id": "37a216d778",
    "t": "WMT",
    "title": "Lowe's and Walmart just fixed one of the worst parts of appliance shopping for consumers",
@@ -350,13 +357,6 @@
    "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
    "src": "Moneywise",
    "time": "2026-12-12T16:00:00Z"
-  },
-  {
-   "id": "dae0406c57",
-   "t": "WMT",
-   "title": "Walmart is winning the fight for your grocery money",
-   "src": "TheStreet",
-   "time": "2026-12-12T14:03:00Z"
   },
   {
    "id": "8e4a281b4f",
@@ -595,34 +595,6 @@
    "title": "What Is Mastercard (MA) Doing To Prepare Payments For The Quantum Era?",
    "src": "Simply Wall St.",
    "time": "2026-12-12T15:13:51Z"
-  },
-  {
-   "id": "7614e6a9d9",
-   "t": "ABBV",
-   "title": "Viking Therapeutics Has Rebounded 41% in Recent Weeks. Here's My Honest Take on Whether the Stock Is Still a Buy.",
-   "src": "Motley Fool",
-   "time": "2026-12-13T18:20:02Z"
-  },
-  {
-   "id": "71936ab687",
-   "t": "ABBV",
-   "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-13T13:32:04Z"
-  },
-  {
-   "id": "7e5bf1c151",
-   "t": "ABBV",
-   "title": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-11T20:21:00Z"
-  },
-  {
-   "id": "a51dc42c72",
-   "t": "ABBV",
-   "title": "International Biotechnology Trust’s Apogee agrees to AbbVie buyout",
-   "src": "Proactive",
-   "time": "2026-12-11T14:30:00Z"
   },
   {
    "id": "c05033b9b8",
@@ -884,6 +856,13 @@
    "time": "2026-12-12T13:03:32Z"
   },
   {
+   "id": "71936ab687",
+   "t": "GE",
+   "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-13T13:32:04Z"
+  },
+  {
    "id": "16287fb379",
    "t": "GE",
    "title": "US Data Centers Will Need “About 108 Gigawatts of Power” by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines",
@@ -938,13 +917,6 @@
    "title": "Lowe's shares plan to solve customer pain point",
    "src": "TheStreet",
    "time": "2026-12-12T17:17:00Z"
-  },
-  {
-   "id": "2805b70460",
-   "t": "HD",
-   "title": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T14:37:29Z"
   },
   {
    "id": "327c37c45a",
@@ -1624,6 +1596,41 @@
    "title": "Gilead Sciences: 3 Key Takeaways for Long-Term Investors",
    "src": "Motley Fool",
    "time": "2026-12-10T01:20:02Z"
+  },
+  {
+   "id": "433c72188c",
+   "t": "AXP",
+   "title": "Berkshire Hathaway Has 13% of Its Portfolio in American Express. Is the Stock a Buy in December?",
+   "src": "Motley Fool",
+   "time": "2026-12-12T13:05:01Z"
+  },
+  {
+   "id": "c643eb22d5",
+   "t": "AXP",
+   "title": "American Express (AXP) Says 401(k) Cybersecurity Incident Disrupted Employee Account Access",
+   "src": "Simply Wall St.",
+   "time": "2026-12-12T03:14:17Z"
+  },
+  {
+   "id": "afeb0c969c",
+   "t": "AXP",
+   "title": "Mastercard Is Up 23% in a Year. Bank of America Sees Another 21%",
+   "src": "TIKR",
+   "time": "2026-12-11T23:23:14Z"
+  },
+  {
+   "id": "1386ecdfb0",
+   "t": "AXP",
+   "title": "Investors Are Locked Out of Their 401(k)s: What to Know About the Principal Financial Outage",
+   "src": "Barrons.com",
+   "time": "2026-12-11T23:02:00Z"
+  },
+  {
+   "id": "c1dd84639c",
+   "t": "AXP",
+   "title": "Principal Financial's shares fall 8% as outage disrupts 401(k) access at major companies",
+   "src": "Reuters",
+   "time": "2026-12-11T20:44:08Z"
   },
   {
    "id": "0dc3f49e49",
@@ -3152,13 +3159,6 @@
    "time": "2026-12-10T12:13:50Z"
   },
   {
-   "id": "f020b5e5c7",
-   "t": "MAR",
-   "title": "Marriott Vacations Stock Has Doubled This Year With a New Way to Sell Timeshares",
-   "src": "Barrons.com",
-   "time": "2026-12-09T20:03:00Z"
-  },
-  {
    "id": "afdac3c3db",
    "t": "COF",
    "title": "Capital One (COF) Stock May Be 46% Undervalued On Capital Returns",
@@ -3857,6 +3857,48 @@
    "title": "Diversify Beyond the AI-Heavy Market in 2027 With Gold and Silver ETFs",
    "src": "Zacks",
    "time": "2026-12-11T14:42:00Z"
+  },
+  {
+   "id": "9b511434f2",
+   "t": "SCHD",
+   "title": "Should You Forget SCHD and Buy This Dividend Growth ETF Instead?",
+   "src": "Motley Fool",
+   "time": "2026-12-12T23:50:01Z"
+  },
+  {
+   "id": "7f15fe8fe9",
+   "t": "SCHD",
+   "title": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027.",
+   "src": "Motley Fool",
+   "time": "2026-12-12T20:20:02Z"
+  },
+  {
+   "id": "6fc9f624dd",
+   "t": "SCHD",
+   "title": "SCHD Just Extended Its Dividend Streak to 15 Years -- Barely. Here's How Much Income $10,000 Could Pay in 2027 (and What I'm Watching).",
+   "src": "Motley Fool",
+   "time": "2026-12-12T13:55:02Z"
+  },
+  {
+   "id": "2982b70af3",
+   "t": "SCHD",
+   "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-11T23:01:40Z"
+  },
+  {
+   "id": "bc2ebbbd08",
+   "t": "SCHD",
+   "title": "Got $2,000 to Invest Right Now? Here's the Exact ETF Portfolio I'd Build With It",
+   "src": "Motley Fool",
+   "time": "2026-12-11T22:35:01Z"
+  },
+  {
+   "id": "6bffa15b9a",
+   "t": "SCHY",
+   "title": "International Dividend ETFs Often Yield More Than U.S. Ones. What $250,000 Split Between Them Pays a Month, and the Currency Catch",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-10T14:42:52Z"
   }
  ]
 }
