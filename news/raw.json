@@ -1,38 +1,142 @@
 {
- "generated": "2026-12-13T20:08:36+00:00",
+ "generated": "2026-12-14T03:32:22+00:00",
  "asof": "2026-12-11",
  "items": [
   {
-   "t": "META",
-   "title": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
-   "src": "Moneywise",
-   "time": "2026-12-13T18:00:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html",
-   "sum": "Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerberg, don't truly understand the advanced behaviors of AI."
-  },
-  {
-   "t": "META",
-   "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
-   "src": "TIKR",
-   "time": "2026-12-13T17:52:45Z",
-   "url": "https://www.tikr.com/blog/opinion-alphabet-will-do-a-much-better-job-to-monetize-per-michael-nathanson-meta-holders-take-note?ref=yahoofinance&tlnk=yf-261213-x2j9gqqr",
-   "sum": "Key TakeawaysAlphabet (GOOG) could have an advantage over OpenAI in monetizing AI search, according to MoffettNathanson co-founder Michael Nathanson. Meta Platforms (META) grew third-quarter revenue by 26%, but shrinking operating margins highlight the financial pressure of its AI investments."
-  },
-  {
-   "t": "META",
-   "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
-   "src": "TIKR",
-   "time": "2026-12-13T17:20:49Z",
-   "url": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x",
-   "sum": "Key TakeawaysBlackRock’s Rick Rieder said on Bloomberg Surveillance that 92% of the stock market’s earnings growth comes through 20 companies. Nvidia’s adjusted net income rose $33."
+   "t": "SHOP",
+   "title": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-14T03:25:10Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+   "sum": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom."
   },
   {
    "t": "MU",
-   "title": "Sandisk’s CEO Reports “1,700% Year-Over-Year Growth” in Data Center. Memory Peak? Not Here",
+   "title": "Micron Stock Is Down 28% Since June. Should You Buy the Dip?",
+   "src": "Motley Fool",
+   "time": "2026-12-14T03:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/13/micron-stock-is-down-28-since-june-should-you-buy-the-dip/",
+   "sum": "Micron could continue benefiting from memory demand for years to come."
+  },
+  {
+   "t": "MU",
+   "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T03:10:32Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html",
+   "sum": "AI heavyweights have been on a rollercoaster lately, with Asian markets echoing Wall Street’s sharp swings and Nvidia under intense scrutiny after its steep drop since October. That kind of stress test can create mispriced opportunities, especially as earnings from Oracle, Micron and Nvidia coincide with big central bank decisions and a slump in oil. This piece walks through three stocks exposed to those headlines that deserve a closer look right now. The three stocks highlighted below are..."
+  },
+  {
+   "t": "SHOP",
+   "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+   "src": "Insider Monkey",
+   "time": "2026-12-14T03:02:21Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html",
+   "sum": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks With Effortless Double-Digit Gains. Shopify climbed by 13.8 percent week-on-week after it was named one of JPMorgan’s top picks for 2027, supported by Meta’s ongoing global rollout of its AI agent Muse. JPMorgan on Friday named Shopify Inc. (NASDAQ:SHOP) as one of its three top internet […]"
+  },
+  {
+   "t": "MU",
+   "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+   "src": "Yahoo Finance",
+   "time": "2026-12-14T02:57:39Z",
+   "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html",
+   "sum": "Investors are looking to Oracle and Micron earnings this week for another litmus test of the AI trade."
+  },
+  {
+   "t": "AVGO",
+   "title": "Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives",
+   "src": "Insider Monkey",
+   "time": "2026-12-14T02:45:25Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-gobbling-broadcom-avgo-shares-024525142.html",
+   "sum": "Broadcom Inc. (NASDAQ:AVGO) is one of the 10 Stocks With Effortless Double-Digit Gains. Broadcom surged by 10.6 percent week-on-week, supported by four straight sessions of rally, as investor optimism was fueled by a stellar earnings performance, a highly optimistic outlook, and a looming dividend, among others. In an earnings call earlier in the week, the […]"
+  },
+  {
+   "t": "AVGO",
+   "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+   "src": "Stocktwits",
+   "time": "2026-12-14T02:04:48Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2",
+   "sum": "Tesla lost its merger premium, Nvidia faced Congress, and GameStop reached for fresh cash in a bruising week for market favorites."
+  },
+  {
+   "t": "",
+   "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+   "src": "Motley Fool",
+   "time": "2026-12-14T01:39:02Z",
+   "url": "https://www.fool.com/investing/2026/12/13/if-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends/",
+   "sum": "In the worst of the past four crashes, stocks lost more than half their value. The dividend fell far less."
+  },
+  {
+   "t": "META",
+   "title": "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T01:08:22Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html",
+   "sum": "The US dollar is flexing its muscle, the Federal Reserve is leaning back toward higher rates, and AI spending is pulling global money into a tight circle of market leaders. That mix can reward some companies and pressure others, which is why this moment matters. This article walks through 3 stocks from our AI and semiconductor screener that look especially exposed to these cross currents and explains what that might mean for your portfolio decisions. The three companies highlighted below are..."
+  },
+  {
+   "t": "MU",
+   "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+   "src": "Reuters",
+   "time": "2026-12-14T00:42:24Z",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
+   "sum": "By Wayne Cole SYDNEY, Dec 14 (Reuters) - Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of"
+  },
+  {
+   "t": "META",
+   "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
    "src": "TIKR",
-   "time": "2026-12-13T17:10:56Z",
-   "url": "https://www.tikr.com/blog/sandisks-ceo-reports-1700-year-over-year-growth-in-data-center-memory-peak-not-here?ref=yahoofinance&tlnk=yf-261213-mjg682gm",
-   "sum": "Key TakeawaysSandisk (SNDK) CEO David Goeckeler reported 1,700% year-over-year data center growth, even as Wall Street warns that memory prices could peak within a year. Micron Technology (MU) generated $18 billion in quarterly Core Data Center revenue, while Seagate Technology (STX) and Western Digital (WDC) reported total revenue growth of 61% and 55%, respectively."
+   "time": "2026-12-14T00:21:19Z",
+   "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm",
+   "sum": "Key TakeawaysA House bill introduced on Dec. 9, the TRACE Act, would make platforms like Hugging Face register anyone who downloads powerful AI models built by foreign adversaries, such as Alibaba’s Qwen."
+  },
+  {
+   "t": "",
+   "title": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-14T00:07:28Z",
+   "url": "https://247wallst.com/investing/2026/12/13/jim-cramer-says-investors-should-fear-losing-their-gains-more-than-paying-taxes/",
+   "sum": "Macy's shareholders sat on fat profits because selling meant writing a check to the IRS. Then the stock got cut in half. Jim Cramer says that tax-driven hesitation is the real trap, and the rules differ sharply depending on where you hold your shares."
+  },
+  {
+   "t": "MU",
+   "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
+   "src": "Barrons.com",
+   "time": "2026-12-13T23:05:00Z",
+   "url": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214?siteid=yhoof2&yptr=yahoo",
+   "sum": "The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls."
+  },
+  {
+   "t": "META",
+   "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
+   "src": "Motley Fool",
+   "time": "2026-12-13T22:57:02Z",
+   "url": "https://www.fool.com/investing/2026/12/13/meta-stock-is-back-in-positive-territory-for-2026-here-s-why-i-m-not-buying/",
+   "sum": "The Facebook parent's shares have gained about 23% in three weeks without a new earnings report."
+  },
+  {
+   "t": "AVGO",
+   "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
+   "src": "Motley Fool",
+   "time": "2026-12-13T22:30:02Z",
+   "url": "https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/",
+   "sum": "Marvell Technology is a rising star in the AI world."
+  },
+  {
+   "t": "",
+   "title": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-13T22:07:05Z",
+   "url": "https://247wallst.com/investing/2026/12/13/chamath-palihapitiya-warns-mortgage-rates-could-hit-9-if-the-fed-keeps-raising-rates/",
+   "sum": "Chamath Palihapitiya says one number for the Fed's policy rate would bust the housing market. The bond market and the Fed's own projections tell a more complicated story, and one yield matters more than the headline rate."
+  },
+  {
+   "t": "AVGO",
+   "title": "If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy",
+   "src": "Motley Fool",
+   "time": "2026-12-13T20:23:02Z",
+   "url": "https://www.fool.com/investing/2026/12/13/if-a-crash-hits-in-2027-these-2-ai-stocks-are-the-first-i-d-buy/",
+   "sum": "A market crash could create rare opportunities to buy leading AI companies at attractive valuations. Microsoft and Broadcom would be at the top of my shopping list."
   },
   {
    "t": "AVGO",
@@ -51,60 +155,12 @@
    "sum": "Broadcom's AI chip business alone is expected to outsell the whole company's fiscal 2026 revenue this year."
   },
   {
-   "t": "META",
-   "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-   "src": "Motley Fool",
-   "time": "2026-12-13T16:33:41Z",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/13/alphabet-vs-meta-platforms-which-artificial-intelligence-stock-is-a-better-buy-for-2027/",
-   "sum": "Alphabet's net margin of 50% stands out, but Meta Platforms' nearly 30% revenue growth tells a different story for investors."
-  },
-  {
-   "t": "MU",
-   "title": "Happy Holidays! Fuel prices are diving — for now",
-   "src": "TheStreet",
-   "time": "2026-12-13T16:33:00Z",
-   "url": "https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now",
-   "sum": "Oil prices, down a quarter since October, are accelerating. Here’s what’s ahead."
-  },
-  {
    "t": "DELL",
    "title": "“More DRAM per Server, More NAND per Server.” Units May Be Down, But Micron and Sandisk Still Win",
    "src": "TIKR",
    "time": "2026-12-13T16:06:51Z",
    "url": "https://www.tikr.com/blog/more-dram-per-server-more-nand-per-server-units-may-be-down-but-micron-and-sandisk-still-win?ref=yahoofinance&tlnk=yf-261213-rwf2gq34",
    "sum": "Key TakeawaysDell Technologies’ Jeff Clarke said customers are buying fewer servers, but each one holds more cores, DRAM and NAND. Micron and Sandisk are paid for every gigabyte, so more memory per server can keep their sales growing as unit counts fall."
-  },
-  {
-   "t": "MU",
-   "title": "“There Is a Financial Guarantee”: Sandisk’s CFO Says Customers Who Quit Contracts Pay a Penalty. The Floors Have Teeth",
-   "src": "TIKR",
-   "time": "2026-12-13T16:06:42Z",
-   "url": "https://www.tikr.com/blog/there-is-a-financial-guarantee-sandisks-cfo-says-customers-who-quit-contracts-pay-a-penalty-the-floors-have-teeth?ref=yahoofinance&tlnk=yf-261213-jm8v3j7j",
-   "sum": "Key TakeawaysSandisk’s CFO said on Dec. 10 that a customer that quits its multiyear supply contract pays a penalty."
-  },
-  {
-   "t": "META",
-   "title": "Opinion: “Meta Looks Really Good to Me,” per Dan Niles. Unlike Microsoft, It Has No Cloud Tied to OpenAI",
-   "src": "TIKR",
-   "time": "2026-12-13T15:49:48Z",
-   "url": "https://www.tikr.com/blog/opinion-meta-looks-really-good-to-me-per-dan-niles-unlike-microsoft-it-has-no-cloud-tied-to-openai?ref=yahoofinance&tlnk=yf-261213-mppm2g8r",
-   "sum": "Key TakeawaysMeta stock rose 10% in the week ended Dec. 11 while the S&P 500 fell 3%."
-  },
-  {
-   "t": "AVGO",
-   "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
-   "src": "TIKR",
-   "time": "2026-12-13T15:49:23Z",
-   "url": "https://www.tikr.com/blog/no-nvidia-chip-renter-should-trade-at-valuations-higher-than-nvidia-says-jim-chanos-a-warning-for-amd-and-broadcom?ref=yahoofinance&tlnk=yf-261213-qhqf6h98",
-   "sum": "Key TakeawaysShort seller Jim Chanos said “nobody in this space” should trade at a higher valuation than Nvidia, “the monopoly rent provider,” while talking about the companies that rent out its chips. At the Dec."
-  },
-  {
-   "t": "MU",
-   "title": "Opinion: Korea’s Chip Export Growth “May Have Topped”, per Ryan Detrick. SK Hynix Owners Should Watch the Comps",
-   "src": "TIKR",
-   "time": "2026-12-13T15:35:47Z",
-   "url": "https://www.tikr.com/blog/opinion-koreas-chip-export-growth-may-have-topped-per-ryan-detrick-sk-hynix-owners-should-watch-the-comps?ref=yahoofinance&tlnk=yf-261213-2qhjgj38",
-   "sum": "Key TakeawaysKorea’s chip exports rose 244% from a year earlier in early December, down from 265% growth in November. Ryan Detrick thinks the growth rate may have peaked, and SK hynix’s own figures back him up."
   },
   {
    "t": "MPWR",
@@ -123,38 +179,6 @@
    "sum": "Elon Musk says most neoclouds are doomed, but Meta and Amazon could be picking up some bargains in 2027."
   },
   {
-   "t": "AVGO",
-   "title": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia",
-   "src": "TIKR",
-   "time": "2026-12-13T13:35:36Z",
-   "url": "https://www.tikr.com/blog/broadcoms-mystery-ai-chip-customer-perhaps-the-fifth-is-xai-per-susquehanna-thats-a-warning-for-nvidia?ref=yahoofinance&tlnk=yf-261213-jp738c27",
-   "sum": "Key TakeawaysBroadcom says it works with all five top US AI labs, and a Susquehanna analyst guessed that the unnamed one is SpaceX’s xAI. SpaceX just agreed to lease up to $51."
-  },
-  {
-   "t": "SHOP",
-   "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-13T13:32:04Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
-   "sum": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom."
-  },
-  {
-   "t": "AVGO",
-   "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
-   "src": "Yahoo Finance",
-   "time": "2026-12-13T11:00:00Z",
-   "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
-   "sum": "After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge."
-  },
-  {
-   "t": "AVGO",
-   "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
-   "src": "Motley Fool",
-   "time": "2026-12-13T10:32:02Z",
-   "url": "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/",
-   "sum": "Thiel Macro made a semiconductor fund its largest holding in the third quarter."
-  },
-  {
    "t": "DAL",
    "title": "How Is Delta Air Lines' Stock Performance Compared to Other Industrial Stocks?",
    "src": "Barchart",
@@ -169,30 +193,6 @@
    "time": "2026-12-13T00:28:02Z",
    "url": "https://www.fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity/",
    "sum": "Leopold Aschenbrenner rose to investing stardom in 2026 on the back of some concentrated investments in many top AI stocks. This investor has some opinions on where things are going next."
-  },
-  {
-   "t": "DELL",
-   "title": "3 US AI Infrastructure Stocks Built for Higher Rates",
-   "src": "Simply Wall St.",
-   "time": "2026-12-12T23:13:06Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-231306934.html",
-   "sum": "Higher interest rates, stubborn inflation and a rush of AI-related tech spending are pulling markets in different directions, yet they are also quietly reshaping where capital flows. Investors who ignore how AI infrastructure links to this rate backdrop risk missing where money is actually being committed. This article explains that connection and outlines 3 stocks from our U.S. AI Infrastructure Enablers screener that appear positively exposed to the latest Fed-driven shift. The three stocks..."
-  },
-  {
-   "t": "DELL",
-   "title": "Michael Dell Bought Out His Own Shareholders in 2013. Carl Icahn Warned They Were Being ‘Forced to Sell’ Too Cheap. His Dell Shares Are Worth About $80 Billion Today",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T22:23:00Z",
-   "url": "https://247wallst.com/investing/2026/12/12/michael-dell-bought-out-his-own-shareholders-in-2013-carl-icahn-warned-they-were-being-forced-to-sell-too-cheap-his-dell-shares-are-worth-about-80-billion-today/",
-   "sum": "Michael Dell took Dell private in 2013 at $13.75 a share over Carl Icahn's objection. His Dell shares are worth about $80 billion after Friday's 9% drop. The investors he bought out got $13,880 per 1,000 shares."
-  },
-  {
-   "t": "",
-   "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T19:49:13Z",
-   "url": "https://247wallst.com/investing/2026/12/12/warren-buffett-first-bought-chevron-when-oil-fell-below-zero-heres-what-5000-invested-then-is-worth/",
-   "sum": "While the world panicked over oil prices below zero, Berkshire Hathaway quietly started buying an energy giant. Years later, a record production run and a Microsoft power deal raise a tougher question: is it still worth buying now?"
   }
  ]
 }
