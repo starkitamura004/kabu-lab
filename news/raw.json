@@ -1,30 +1,86 @@
 {
- "generated": "2026-12-14T03:32:22+00:00",
+ "generated": "2026-12-14T09:20:09+00:00",
  "asof": "2026-12-11",
  "items": [
   {
+   "t": "",
+   "title": "Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers— RH, WOOF, BIRK Stocks Drag",
+   "src": "Stocktwits",
+   "time": "2026-12-14T09:09:12Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-sink-but-sfix-chwy-chtr-find-buyers-rh-woof-birk-stocks-drag/cN5vYpZR9Ct",
+   "sum": "Earnings and guidance split the consumer trade, rewarding companies that showed momentum and punishing those that signaled a harder road."
+  },
+  {
+   "t": "MU",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+   "src": "Yahoo Finance",
+   "time": "2026-12-14T09:00:00Z",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
+   "sum": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus."
+  },
+  {
+   "t": "MU",
+   "title": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
+   "src": "Stocktwits",
+   "time": "2026-12-14T07:50:24Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-anthropic-ipo-lockup-expiry-to-keep-tech-investors-busy-as-holidays-approach/cN5vnZfR9C8",
+   "sum": "The quarterly reports will offer more clues about the AI market trends."
+  },
+  {
+   "t": "MU",
+   "title": "Asian Equities Rise as Tech Stocks Rebound",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-14T06:56:00Z",
+   "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd?siteid=yhoof2&yptr=yahoo",
+   "sum": "Risk sentiment improved after oil prices and Treasury yields closed lower last week."
+  },
+  {
+   "t": "META",
+   "title": "Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide",
+   "src": "The Independent",
+   "time": "2026-12-14T06:24:50Z",
+   "url": "https://www.independent.co.uk/tech/facebook-whatsapp-instagram-meta-down-latest-updates-b3102018.html",
+   "sum": "Meta says it is working to get things back to normal ‘as quickly as possible’"
+  },
+  {
+   "t": "META",
+   "title": "Instagram, WhatsApp and Facebook Face Widespread Outages as Meta Flags ‘High Disruptions’ (UPDATED)",
+   "src": "Benzinga",
+   "time": "2026-12-14T06:12:56Z",
+   "url": "https://finance.yahoo.com/media-advertising/articles/instagram-whatsapp-facebook-face-widespread-061256653.html",
+   "sum": "Editor’s Note: This story has been updated to reflect the latest developments in the Meta outage. Update: WhatsApp Business is now allowing some users to send messages, images and voice notes that were previously failing to deliver. Instagram and Facebook apps also appear to be functioning normally for some users. However, Meta’s status dashboard continues to flag high disruptions across Facebook Ads Manager, the Marketing API and the WhatsApp Business Platform On Sunday, Meta Platforms, Inc. (N"
+  },
+  {
+   "t": "MU",
+   "title": "Asia stocks rally into rate decisions, Nvidia test",
+   "src": "Reuters",
+   "time": "2026-12-14T04:43:53Z",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
+   "sum": "By Wayne Cole SYDNEY, Dec 14 (Reuters) - Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a packed week of"
+  },
+  {
+   "t": "MU",
+   "title": "Caris Life Sciences And 2 Other AI Stocks To Watch",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T04:23:35Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/caris-life-sciences-2-other-042335233.html",
+   "sum": "Fresh attention on AI spending after Oracle and Micron put data center demand and memory needs under the microscope has reminded investors that artificial intelligence is not just a story about mega caps. Smaller US companies building the tools, software, and infrastructure behind this trend offer focused ways to tap that spending. This article highlights three early stage AI specialists from the small cap universe to watch. The stocks highlighted below are just a first slice of the..."
+  },
+  {
    "t": "SHOP",
-   "title": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
+   "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
    "src": "Investor's Business Daily",
-   "time": "2026-12-14T03:25:10Z",
+   "time": "2026-12-14T04:05:48Z",
    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
    "sum": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom."
   },
   {
-   "t": "MU",
-   "title": "Micron Stock Is Down 28% Since June. Should You Buy the Dip?",
+   "t": "SHOP",
+   "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
    "src": "Motley Fool",
-   "time": "2026-12-14T03:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/13/micron-stock-is-down-28-since-june-should-you-buy-the-dip/",
-   "sum": "Micron could continue benefiting from memory demand for years to come."
-  },
-  {
-   "t": "MU",
-   "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
-   "src": "Simply Wall St.",
-   "time": "2026-12-14T03:10:32Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html",
-   "sum": "AI heavyweights have been on a rollercoaster lately, with Asian markets echoing Wall Street’s sharp swings and Nvidia under intense scrutiny after its steep drop since October. That kind of stress test can create mispriced opportunities, especially as earnings from Oracle, Micron and Nvidia coincide with big central bank decisions and a slump in oil. This piece walks through three stocks exposed to those headlines that deserve a closer look right now. The three stocks highlighted below are..."
+   "time": "2026-12-14T03:46:02Z",
+   "url": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/",
+   "sum": "Friday's jump made an expensive e-commerce stock even more expensive."
   },
   {
    "t": "SHOP",
@@ -75,14 +131,6 @@
    "sum": "The US dollar is flexing its muscle, the Federal Reserve is leaning back toward higher rates, and AI spending is pulling global money into a tight circle of market leaders. That mix can reward some companies and pressure others, which is why this moment matters. This article walks through 3 stocks from our AI and semiconductor screener that look especially exposed to these cross currents and explains what that might mean for your portfolio decisions. The three companies highlighted below are..."
   },
   {
-   "t": "MU",
-   "title": "Asia stocks bounce, eyes on central banks and Nvidia",
-   "src": "Reuters",
-   "time": "2026-12-14T00:42:24Z",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
-   "sum": "By Wayne Cole SYDNEY, Dec 14 (Reuters) - Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of"
-  },
-  {
    "t": "META",
    "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
    "src": "TIKR",
@@ -97,22 +145,6 @@
    "time": "2026-12-14T00:07:28Z",
    "url": "https://247wallst.com/investing/2026/12/13/jim-cramer-says-investors-should-fear-losing-their-gains-more-than-paying-taxes/",
    "sum": "Macy's shareholders sat on fat profits because selling meant writing a check to the IRS. Then the stock got cut in half. Jim Cramer says that tax-driven hesitation is the real trap, and the rules differ sharply depending on where you hold your shares."
-  },
-  {
-   "t": "MU",
-   "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
-   "src": "Barrons.com",
-   "time": "2026-12-13T23:05:00Z",
-   "url": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214?siteid=yhoof2&yptr=yahoo",
-   "sum": "The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls."
-  },
-  {
-   "t": "META",
-   "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
-   "src": "Motley Fool",
-   "time": "2026-12-13T22:57:02Z",
-   "url": "https://www.fool.com/investing/2026/12/13/meta-stock-is-back-in-positive-territory-for-2026-here-s-why-i-m-not-buying/",
-   "sum": "The Facebook parent's shares have gained about 23% in three weeks without a new earnings report."
   },
   {
    "t": "AVGO",
@@ -161,38 +193,6 @@
    "time": "2026-12-13T16:06:51Z",
    "url": "https://www.tikr.com/blog/more-dram-per-server-more-nand-per-server-units-may-be-down-but-micron-and-sandisk-still-win?ref=yahoofinance&tlnk=yf-261213-rwf2gq34",
    "sum": "Key TakeawaysDell Technologies’ Jeff Clarke said customers are buying fewer servers, but each one holds more cores, DRAM and NAND. Micron and Sandisk are paid for every gigabyte, so more memory per server can keep their sales growing as unit counts fall."
-  },
-  {
-   "t": "MPWR",
-   "title": "These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-13T14:07:42Z",
-   "url": "https://247wallst.com/investing/2026/12/13/these-3-chip-stocks-yield-less-than-3-but-dividend-growth-is-the-bigger-story/",
-   "sum": "Chip demand booms and busts, and a dividend that looks safe at the peak can crack in the downturn. One of these three payers raised its dividend 28% this year, while another has not raised its payout in two years."
-  },
-  {
-   "t": "META",
-   "title": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
-   "src": "Yahoo Finance",
-   "time": "2026-12-13T14:00:00Z",
-   "url": "https://finance.yahoo.com/markets/article/as-the-bank-of-nvidia-unwinds-meta-and-amazon-might-shop-for-neoclouds-in-2027-chart-of-the-day-140000464.html",
-   "sum": "Elon Musk says most neoclouds are doomed, but Meta and Amazon could be picking up some bargains in 2027."
-  },
-  {
-   "t": "DAL",
-   "title": "How Is Delta Air Lines' Stock Performance Compared to Other Industrial Stocks?",
-   "src": "Barchart",
-   "time": "2026-12-13T06:07:28Z",
-   "url": "https://www.barchart.com/story/news/9262438/how-is-delta-air-lines-stock-performance-compared-to-other-industrial-stocks",
-   "sum": "As Delta Air Lines has outpaced its industry peers over the past year, Wall Street analysts maintain a strongly optimistic outlook on the stock’s prospects."
-  },
-  {
-   "t": "SHOP",
-   "title": "Is Self-Improving AI an Investment Risk or Opportunity?",
-   "src": "Motley Fool",
-   "time": "2026-12-13T00:28:02Z",
-   "url": "https://www.fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity/",
-   "sum": "Leopold Aschenbrenner rose to investing stardom in 2026 on the back of some concentrated investments in many top AI stocks. This investor has some opinions on where things are going next."
   }
  ]
 }

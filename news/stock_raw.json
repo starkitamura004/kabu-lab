@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-14T03:31:47+00:00",
+ "generated": "2026-12-14T09:19:16+00:00",
  "items": [
+  {
+   "id": "8a93184832",
+   "t": "AAPL",
+   "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+   "src": "Stocktwits",
+   "time": "2026-12-14T06:26:40Z"
+  },
+  {
+   "id": "f29032eee2",
+   "t": "AAPL",
+   "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+   "src": "Benzinga",
+   "time": "2026-12-14T05:27:33Z"
+  },
+  {
+   "id": "cc697d137a",
+   "t": "AAPL",
+   "title": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
+   "src": "Stocktwits",
+   "time": "2026-12-14T04:25:37Z"
+  },
   {
    "id": "56837b693c",
    "t": "AAPL",
@@ -16,25 +37,11 @@
    "time": "2026-12-14T01:50:54Z"
   },
   {
-   "id": "1dd2da3a81",
-   "t": "AAPL",
-   "title": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-14T00:07:28Z"
-  },
-  {
-   "id": "fe2cb23cbc",
-   "t": "AAPL",
-   "title": "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
-   "src": "BeInCrypto",
-   "time": "2026-12-13T23:00:00Z"
-  },
-  {
-   "id": "aab73e0806",
-   "t": "AAPL",
-   "title": "QUAL’s Quality Screen Left $52,380 of a $300,000 Position on the Table Against IVV Over 10 Years",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-13T21:33:48Z"
+   "id": "f6b9461e03",
+   "t": "GOOG",
+   "title": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
+   "src": "Stocktwits",
+   "time": "2026-12-14T06:56:53Z"
   },
   {
    "id": "8b3b2705ea",
@@ -58,18 +65,25 @@
    "time": "2026-12-13T23:23:24Z"
   },
   {
-   "id": "3439199699",
-   "t": "GOOG",
-   "title": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
-   "src": "TIKR",
-   "time": "2026-12-13T22:20:31Z"
+   "id": "18be7843f3",
+   "t": "MSFT",
+   "title": "UK Atomic Energy Authority suspends Microsoft use after cyber breach",
+   "src": "Power Technology",
+   "time": "2026-12-14T08:47:06Z"
   },
   {
-   "id": "1cc4033cfa",
-   "t": "GOOG",
-   "title": "Can Sergey Brin's Ex-Wife Get $33.5M for Their Malibu Home? Median Prices There Just Fell Nearly 30%",
+   "id": "0fc1708447",
+   "t": "MSFT",
+   "title": "IndiGo cancels flights citing global Microsoft outage, shares down",
+   "src": "Investing.com",
+   "time": "2026-12-14T05:20:39Z"
+  },
+  {
+   "id": "e7c5912abf",
+   "t": "MSFT",
+   "title": "‘We Will Undoubtedly Regret It’: Daniel Newman Slams ‘Doomer Campaign’ by Frontier Labs as ‘Destructive’ to Promise of AI",
    "src": "Benzinga",
-   "time": "2026-12-13T21:00:07Z"
+   "time": "2026-12-14T04:39:57Z"
   },
   {
    "id": "2b832c41f9",
@@ -86,60 +100,53 @@
    "time": "2026-12-14T00:05:22Z"
   },
   {
-   "id": "6c9e7267d6",
-   "t": "MSFT",
-   "title": "Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge",
-   "src": "TIKR",
-   "time": "2026-12-13T23:50:57Z"
-  },
-  {
-   "id": "f393447eab",
-   "t": "MSFT",
-   "title": "Story of the MOST important startup in the world.",
-   "src": "My First Million",
-   "time": "2026-12-13T23:34:11Z"
-  },
-  {
-   "id": "7ed7cd94af",
-   "t": "MSFT",
-   "title": "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
-   "src": "TIKR",
-   "time": "2026-12-13T22:51:10Z"
-  },
-  {
-   "id": "6646d9a993",
+   "id": "e0a11df2bb",
    "t": "NVDA",
-   "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
-   "src": "Simply Wall St.",
-   "time": "2026-12-14T03:10:32Z"
-  },
-  {
-   "id": "71936ab687",
-   "t": "NVDA",
-   "title": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-14T03:05:19Z"
-  },
-  {
-   "id": "87471c4fc4",
-   "t": "NVDA",
-   "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
-   "src": "Yahoo Finance",
-   "time": "2026-12-14T02:57:39Z"
-  },
-  {
-   "id": "c8855d57a8",
-   "t": "NVDA",
-   "title": "History Says Investors Who Make This 1 Simple Decision During Market Downturns Are the Most Likely to Come Out Ahead",
+   "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
    "src": "Motley Fool",
-   "time": "2026-12-14T02:50:02Z"
+   "time": "2026-12-14T09:10:02Z"
   },
   {
-   "id": "aa084b1ea2",
+   "id": "0ec7d485e2",
    "t": "NVDA",
-   "title": "Jensen Huang's Nvidia gets a doubling call despite open probes",
-   "src": "TheStreet",
-   "time": "2026-12-14T02:47:00Z"
+   "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-14T09:07:40Z"
+  },
+  {
+   "id": "3253b60c24",
+   "t": "NVDA",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+   "src": "Yahoo Finance",
+   "time": "2026-12-14T09:00:00Z"
+  },
+  {
+   "id": "f3b69baf2b",
+   "t": "NVDA",
+   "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.",
+   "src": "Motley Fool",
+   "time": "2026-12-14T08:34:02Z"
+  },
+  {
+   "id": "7649b965e9",
+   "t": "NVDA",
+   "title": "5 Cheap Tech Stocks to Buy Before the New Year",
+   "src": "Motley Fool",
+   "time": "2026-12-14T08:34:02Z"
+  },
+  {
+   "id": "1400c8a9dd",
+   "t": "AMZN",
+   "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
+   "src": "Motley Fool",
+   "time": "2026-12-14T04:33:01Z"
+  },
+  {
+   "id": "1dd2da3a81",
+   "t": "AMZN",
+   "title": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-14T00:07:28Z"
   },
   {
    "id": "d4bb4c3372",
@@ -149,13 +156,6 @@
    "time": "2026-12-13T20:36:44Z"
   },
   {
-   "id": "09e42c8d95",
-   "t": "AMZN",
-   "title": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-13T20:20:38Z"
-  },
-  {
    "id": "dad9bd759d",
    "t": "VTI",
    "title": "Broad market vs. sector ETF trade-offs: diversification, cost, and timing risk",
@@ -163,18 +163,25 @@
    "time": "2026-12-11T20:45:42Z"
   },
   {
-   "id": "870a39d9ab",
+   "id": "fe575f7cde",
    "t": "META",
-   "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
-   "src": "TIKR",
-   "time": "2026-12-14T00:21:19Z"
+   "title": "Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide",
+   "src": "The Independent",
+   "time": "2026-12-14T06:24:50Z"
   },
   {
-   "id": "3b0dfca27f",
+   "id": "b3f40c1145",
    "t": "META",
-   "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
-   "src": "Motley Fool",
-   "time": "2026-12-13T22:57:02Z"
+   "title": "Instagram, WhatsApp and Facebook Face Widespread Outages as Meta Flags ‘High Disruptions’ (UPDATED)",
+   "src": "Benzinga",
+   "time": "2026-12-14T06:12:56Z"
+  },
+  {
+   "id": "71936ab687",
+   "t": "META",
+   "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-14T04:05:48Z"
   },
   {
    "id": "514323c111",
@@ -247,6 +254,20 @@
    "time": "2026-12-13T17:00:00Z"
   },
   {
+   "id": "a9828eeede",
+   "t": "TSLA",
+   "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
+   "src": "Stocktwits",
+   "time": "2026-12-14T07:38:15Z"
+  },
+  {
+   "id": "82d01d4901",
+   "t": "TSLA",
+   "title": "Elon Musk Agrees ‘Universal Epic Income’ Means Everyone Lives Better Than John D. Rockefeller as the Cost of a Great Life Drops Close to Zero",
+   "src": "Benzinga",
+   "time": "2026-12-14T02:30:05Z"
+  },
+  {
    "id": "f9e269c1cd",
    "t": "TSLA",
    "title": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
@@ -259,20 +280,6 @@
    "title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
    "src": "Simply Wall St.",
    "time": "2026-12-14T00:36:43Z"
-  },
-  {
-   "id": "ca4bef4d4f",
-   "t": "TSLA",
-   "title": "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
-   "src": "TIKR",
-   "time": "2026-12-13T22:51:44Z"
-  },
-  {
-   "id": "1df31235d0",
-   "t": "TSLA",
-   "title": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
-   "src": "Motley Fool",
-   "time": "2026-12-13T22:20:02Z"
   },
   {
    "id": "fc5e9e6e1e",
@@ -324,6 +331,13 @@
    "time": "2026-12-13T20:30:02Z"
   },
   {
+   "id": "09e42c8d95",
+   "t": "BRK.B",
+   "title": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-13T20:20:38Z"
+  },
+  {
    "id": "27ddd67e34",
    "t": "BRK.B",
    "title": "Warren Buffett Spent $244 Million on 2 Irish Banks That ‘Appeared Cheap’ But Lost Over 89%: ‘The Tennis Crowd Would Call My Mistakes Unforced Errors’",
@@ -336,6 +350,13 @@
    "title": "Warren Buffett's Final Scorecard: $1,000 Became $61 Million",
    "src": "Motley Fool",
    "time": "2026-12-13T13:13:01Z"
+  },
+  {
+   "id": "d959f84355",
+   "t": "WMT",
+   "title": "Lowe's (LOW) Stock Looks Undervalued As It Gains 8% In 3 Years",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T06:05:07Z"
   },
   {
    "id": "de41c6c43c",
@@ -366,13 +387,6 @@
    "time": "2026-12-13T17:17:00Z"
   },
   {
-   "id": "fd7ec35aa0",
-   "t": "WMT",
-   "title": "Georgia woman, 34, accused of hitting multiple Walmarts in 1 day to abuse a self-checkout glitch for $7,130 in refunds",
-   "src": "Moneywise",
-   "time": "2026-12-13T12:00:00Z"
-  },
-  {
    "id": "0d61ff1572",
    "t": "V",
    "title": "Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock",
@@ -394,18 +408,39 @@
    "time": "2026-12-12T16:00:00Z"
   },
   {
-   "id": "7aad622541",
+   "id": "3e2727fcd1",
    "t": "MU",
-   "title": "Micron Stock Is Down 28% Since June. Should You Buy the Dip?",
-   "src": "Motley Fool",
-   "time": "2026-12-14T03:20:02Z"
+   "title": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
+   "src": "Stocktwits",
+   "time": "2026-12-14T07:50:24Z"
+  },
+  {
+   "id": "375b165497",
+   "t": "MU",
+   "title": "Asian Equities Rise as Tech Stocks Rebound",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-14T06:56:00Z"
   },
   {
    "id": "7a6d37035a",
    "t": "MU",
-   "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+   "title": "Asia stocks rally into rate decisions, Nvidia test",
    "src": "Reuters",
-   "time": "2026-12-14T00:42:24Z"
+   "time": "2026-12-14T04:43:53Z"
+  },
+  {
+   "id": "216b9012d4",
+   "t": "MU",
+   "title": "Caris Life Sciences And 2 Other AI Stocks To Watch",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T04:23:35Z"
+  },
+  {
+   "id": "d9a2935b67",
+   "t": "JPM",
+   "title": "Top 3 Dividend Stocks To Watch In December 2026",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T05:12:04Z"
   },
   {
    "id": "b40e093397",
@@ -436,11 +471,11 @@
    "time": "2026-12-13T19:04:33Z"
   },
   {
-   "id": "610f7fffd5",
-   "t": "JPM",
-   "title": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-13T15:07:58Z"
+   "id": "c32796d99b",
+   "t": "SPY",
+   "title": "Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers— RH, WOOF, BIRK Stocks Drag",
+   "src": "Stocktwits",
+   "time": "2026-12-14T09:09:12Z"
   },
   {
    "id": "e6ea533c88",
@@ -464,13 +499,6 @@
    "time": "2026-12-12T19:49:13Z"
   },
   {
-   "id": "ba6b5e441d",
-   "t": "SPY",
-   "title": "This Christmas Season Is Looking a Lot Like 2018. Prepare for Santa to Deliver a Nasty Bear Market in Stocks.",
-   "src": "Barchart",
-   "time": "2026-12-12T15:00:02Z"
-  },
-  {
    "id": "0e404fb61f",
    "t": "AMD",
    "title": "Jim Cramer sends a strong signal to Intel stock investors",
@@ -492,11 +520,11 @@
    "time": "2026-12-13T15:49:23Z"
   },
   {
-   "id": "536356bbc1",
+   "id": "7ed272db0b",
    "t": "AMD",
-   "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
-   "src": "Benzinga",
-   "time": "2026-12-13T12:30:05Z"
+   "title": "Nvidia’s Competitors Are Trying to Close the Chip Gap. Investors Want In",
+   "src": "The Daily Upside",
+   "time": "2026-12-13T13:00:00Z"
   },
   {
    "id": "8e34b9dd59",
@@ -576,6 +604,27 @@
    "time": "2026-12-12T15:13:51Z"
   },
   {
+   "id": "fbd11ae4bf",
+   "t": "ABBV",
+   "title": "Viking Therapeutics (VKTX) Gets a Powerful Lift From This Potential Deal",
+   "src": "Insider Monkey",
+   "time": "2026-12-14T02:52:41Z"
+  },
+  {
+   "id": "d4a64b398a",
+   "t": "ABBV",
+   "title": "2 Dividend Kings to Buy in December and Hold for 20 Years",
+   "src": "Motley Fool",
+   "time": "2026-12-13T23:20:02Z"
+  },
+  {
+   "id": "7614e6a9d9",
+   "t": "ABBV",
+   "title": "Viking Therapeutics Has Rebounded 41% in Recent Weeks. Here's My Honest Take on Whether the Stock Is Still a Buy.",
+   "src": "Motley Fool",
+   "time": "2026-12-13T18:20:02Z"
+  },
+  {
    "id": "c05033b9b8",
    "t": "ASML",
    "title": "The 5 Best Dividend Stocks to Buy Right Now for 2027",
@@ -611,6 +660,20 @@
    "time": "2026-12-11T15:51:54Z"
   },
   {
+   "id": "56f86506e4",
+   "t": "COST",
+   "title": "BofA names top picks in European hearing aids sector",
+   "src": "Investing.com",
+   "time": "2026-12-14T07:01:08Z"
+  },
+  {
+   "id": "21186c74e8",
+   "t": "COST",
+   "title": "Costco Stock Faces Reality Check After Worst Week Since May – Here’s What Analysts See Ahead",
+   "src": "Stocktwits",
+   "time": "2026-12-14T03:37:31Z"
+  },
+  {
    "id": "31472b9724",
    "t": "COST",
    "title": "UBS stays bullish on Costco as tariff refunds cut members' prices",
@@ -630,20 +693,6 @@
    "title": "Costco is making a big change to the shopping experience",
    "src": "TheStreet",
    "time": "2026-12-13T16:07:00Z"
-  },
-  {
-   "id": "620bdf659d",
-   "t": "COST",
-   "title": "I'm Not Worried About the Nasdaq Sell-Off. Here's the Stock With a 22-Year Dividend Streak I'd Buy Instead.",
-   "src": "Motley Fool",
-   "time": "2026-12-13T13:27:01Z"
-  },
-  {
-   "id": "8f48ae1c33",
-   "t": "COST",
-   "title": "Costco’s Kirkland Brand Reached $100 Billion in Sales. Its CEO Says It Makes Suppliers “Think About Their Pricing”",
-   "src": "TIKR",
-   "time": "2026-12-13T11:14:05Z"
   },
   {
    "id": "34d8a55c7f",
@@ -672,13 +721,6 @@
    "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
    "src": "MT Newswires",
    "time": "2026-12-11T18:14:54Z"
-  },
-  {
-   "id": "4abecd0e80",
-   "t": "QQQ",
-   "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027",
-   "src": "GuruFocus.com",
-   "time": "2026-12-11T17:28:00Z"
   },
   {
    "id": "122e4edb6a",
@@ -749,6 +791,13 @@
    "title": "Palantir Is Defying the Tech Sell-Off—and Its Growth Story Could Get Stronger",
    "src": "MarketBeat",
    "time": "2026-12-13T14:05:00Z"
+  },
+  {
+   "id": "a7ed2320d9",
+   "t": "CVX",
+   "title": "Chevron Stock And 2 Oil Giants With Cash Flow Leverage To Crude Prices",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T04:24:39Z"
   },
   {
    "id": "0c8250c574",
@@ -828,6 +877,13 @@
    "time": "2026-12-14T03:17:00Z"
   },
   {
+   "id": "0cb52ab16f",
+   "t": "PANW",
+   "title": "Michael Burry Takes Aim at Palo Alto Networks Due to Its Rich Valuation, But PANW Stock Still Is a Good Buy Here",
+   "src": "Barchart",
+   "time": "2026-12-13T21:55:26Z"
+  },
+  {
    "id": "6587331dc5",
    "t": "PANW",
    "title": "Jefferies Raises Its Palo Alto Networks Target to $550. Is It Still Too Low?",
@@ -847,13 +903,6 @@
    "title": "AI Supervision “Could Be Bigger Than Cybersecurity,” Says Palo Alto’s CEO. Michael Burry Is Short. Who’s Right?",
    "src": "TIKR",
    "time": "2026-12-12T17:41:19Z"
-  },
-  {
-   "id": "b91998a859",
-   "t": "PANW",
-   "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
-   "src": "Barchart",
-   "time": "2026-12-12T17:00:02Z"
   },
   {
    "id": "16287fb379",
@@ -961,6 +1010,20 @@
    "time": "2026-12-11T21:45:03Z"
   },
   {
+   "id": "e8316c0d9f",
+   "t": "BAC",
+   "title": "MU, SNDK, SKHY In Focus: Memory Stocks Could Rally 40% Even As Chip Prices Cool, JPMorgan Reportedly Says – BofA Sees $2 Trillion Market",
+   "src": "Stocktwits",
+   "time": "2026-12-14T03:54:45Z"
+  },
+  {
+   "id": "610f7fffd5",
+   "t": "BAC",
+   "title": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-13T15:07:58Z"
+  },
+  {
    "id": "8bbb205476",
    "t": "BAC",
    "title": "Bank of America Cut Its Affirm Target. It Still Sees 56% Upside",
@@ -975,18 +1038,25 @@
    "time": "2026-12-13T08:00:00Z"
   },
   {
-   "id": "8dc5969946",
-   "t": "BAC",
-   "title": "Bank of America's CEO faces a reckoning on Wall Street",
-   "src": "TheStreet",
-   "time": "2026-12-12T22:47:00Z"
+   "id": "a35c2f8d36",
+   "t": "ORCL",
+   "title": "Analysts Lower ORCL Price Target But Remain Constructive Ahead Of Oracle’s Q2 Report — OpenAI’s New AI Model Launch Soothes Sentiment",
+   "src": "Stocktwits",
+   "time": "2026-12-14T08:50:25Z"
   },
   {
-   "id": "9671b37531",
+   "id": "556906f60b",
    "t": "ORCL",
-   "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
-   "src": "BeInCrypto",
-   "time": "2026-12-14T01:13:04Z"
+   "title": "Tom Lee Reveals 7 Picks For 2027 — Sees An AI ‘Demand Shock Ahead’ Amid CoreWeave And Oracle Funding Concerns",
+   "src": "Stocktwits",
+   "time": "2026-12-14T06:56:16Z"
+  },
+  {
+   "id": "f588955f95",
+   "t": "INTC",
+   "title": "What Is Intel (INTC) Telling Investors About Alleged Government Pressure?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T04:22:45Z"
   },
   {
    "id": "e5f881d7b7",
@@ -1001,13 +1071,6 @@
    "title": "Lawmakers Target Trump’s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One",
    "src": "TIKR",
    "time": "2026-12-13T17:05:36Z"
-  },
-  {
-   "id": "97a95c92b5",
-   "t": "INTC",
-   "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
-   "src": "MarketBeat",
-   "time": "2026-12-12T15:12:22Z"
   },
   {
    "id": "88e329b93c",
@@ -1101,6 +1164,20 @@
    "time": "2026-12-12T19:22:02Z"
   },
   {
+   "id": "cf1ad12e46",
+   "t": "MS",
+   "title": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia",
+   "src": "TIKR",
+   "time": "2026-12-14T05:46:44Z"
+  },
+  {
+   "id": "a87c8ebb9c",
+   "t": "MS",
+   "title": "Morgan Stanley And 2 Other Australian Dividend Stocks To Watch",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T05:12:38Z"
+  },
+  {
    "id": "4d889042d2",
    "t": "MS",
    "title": "Best CD rates today, Sunday, December 13, 2026: Earn 4.85% APY with multiple offers",
@@ -1122,11 +1199,11 @@
    "time": "2026-12-12T21:35:36Z"
   },
   {
-   "id": "b6f433693f",
-   "t": "MS",
-   "title": "Disney Is Up 21% in a Year. Morgan Stanley Sees More Upside",
+   "id": "7ed7cd94af",
+   "t": "CAT",
+   "title": "The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia",
    "src": "TIKR",
-   "time": "2026-12-12T17:36:29Z"
+   "time": "2026-12-13T22:51:10Z"
   },
   {
    "id": "ff594fb3f7",
@@ -1176,13 +1253,6 @@
    "title": "Amgen vs. Bristol Myers Squibb: Which Drugmaker Stock Is a Better Buy for 2027?",
    "src": "Motley Fool",
    "time": "2026-12-10T18:52:01Z"
-  },
-  {
-   "id": "6dbff48098",
-   "t": "AMGN",
-   "title": "Why Biotech Could Be the Next Big AI Trade in 2027: An ETF Perspective",
-   "src": "Zacks",
-   "time": "2026-12-10T16:34:00Z"
   },
   {
    "id": "13230d3b18",
@@ -1323,13 +1393,6 @@
    "title": "Palo Alto and Cloudflare Are “the Next Generation AI Based Security,” per Ted Mortonson. Money Is Following",
    "src": "TIKR",
    "time": "2026-12-13T21:58:58Z"
-  },
-  {
-   "id": "71c10221f2",
-   "t": "CRWD",
-   "title": "Cybersecurity Stocks Are Rallying, but Here’s Why Jim Cramer Isn’t Chasing",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T13:03:32Z"
   },
   {
    "id": "7605f87e13",
@@ -1500,6 +1563,20 @@
    "time": "2026-12-13T08:30:43Z"
   },
   {
+   "id": "4e67eef5d0",
+   "t": "DIS",
+   "title": "Reservoir Media (RSVR) Surges 5.9%: Is This an Indication of Further Gains?",
+   "src": "Zacks",
+   "time": "2026-12-14T06:20:00Z"
+  },
+  {
+   "id": "b6f433693f",
+   "t": "DIS",
+   "title": "Disney Is Up 21% in a Year. Morgan Stanley Sees More Upside",
+   "src": "TIKR",
+   "time": "2026-12-12T17:36:29Z"
+  },
+  {
    "id": "7d01777591",
    "t": "DIS",
    "title": "Netflix’s World Cup Deal Is an Expensive Way to Fix Its Engagement Problem",
@@ -1521,18 +1598,18 @@
    "time": "2026-12-11T17:03:42Z"
   },
   {
-   "id": "de84e580f8",
-   "t": "DIS",
-   "title": "Walt Disney (DIS) Names Jennifer Prince Its First Head Of Commercial Partnerships",
-   "src": "Simply Wall St.",
-   "time": "2026-12-11T14:18:46Z"
-  },
-  {
    "id": "9d6a926ad8",
    "t": "GILD",
    "title": "He Was Told His Hepatitis C Had No Cure. Now AI Is Chasing the Next Breakthrough, and 2027 Medicare Caps the Cure Below Part B Premiums",
    "src": "24/7 Wall St.",
    "time": "2026-12-12T22:02:05Z"
+  },
+  {
+   "id": "6dbff48098",
+   "t": "GILD",
+   "title": "Why Biotech Could Be the Next Big AI Trade in 2027: An ETF Perspective",
+   "src": "Zacks",
+   "time": "2026-12-10T16:34:00Z"
   },
   {
    "id": "e7708d1d87",
@@ -1584,6 +1661,13 @@
    "time": "2026-12-11T23:02:00Z"
   },
   {
+   "id": "f044e6c6f4",
+   "t": "MCD",
+   "title": "Here's How Many Shares of McDonald's You'd Need for $1,000 in Yearly Dividends",
+   "src": "Motley Fool",
+   "time": "2026-12-14T06:29:02Z"
+  },
+  {
    "id": "6b40cfe600",
    "t": "MCD",
    "title": "Should McDonald's Stock Be Your First Dividend King for 2027?",
@@ -1603,13 +1687,6 @@
    "title": "Why McDonald’s dropped a popular menu item after almost 50 years",
    "src": "TheStreet",
    "time": "2026-12-12T16:33:00Z"
-  },
-  {
-   "id": "71732c529d",
-   "t": "MCD",
-   "title": "A 67-Year-Old Will Wait Until 70 to Claim Social Security. Here’s the $450,000 Dividend Portfolio That Pays the Bills for the Three Years in Between",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-12T16:20:25Z"
   },
   {
    "id": "e3798f8c75",
@@ -1647,6 +1724,13 @@
    "time": "2026-12-12T11:26:02Z"
   },
   {
+   "id": "134a74ad2d",
+   "t": "SHOP",
+   "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
+   "src": "Motley Fool",
+   "time": "2026-12-14T03:46:02Z"
+  },
+  {
    "id": "f417554898",
    "t": "SHOP",
    "title": "Is Self-Improving AI an Investment Risk or Opportunity?",
@@ -1659,13 +1743,6 @@
    "title": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In?",
    "src": "Simply Wall St.",
    "time": "2026-12-12T16:07:42Z"
-  },
-  {
-   "id": "e85122b4d4",
-   "t": "SHOP",
-   "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
-   "src": "Simply Wall St.",
-   "time": "2026-12-12T15:10:50Z"
   },
   {
    "id": "c876cad4a6",
@@ -1750,6 +1827,13 @@
    "title": "3 Dividend Stocks to Buy in December and Hold Forever",
    "src": "Motley Fool",
    "time": "2026-12-13T12:25:01Z"
+  },
+  {
+   "id": "8f48ae1c33",
+   "t": "PEP",
+   "title": "Costco’s Kirkland Brand Reached $100 Billion in Sales. Its CEO Says It Makes Suppliers “Think About Their Pricing”",
+   "src": "TIKR",
+   "time": "2026-12-13T11:14:05Z"
   },
   {
    "id": "5e73c95901",
@@ -1892,6 +1976,13 @@
    "time": "2026-12-11T20:37:47Z"
   },
   {
+   "id": "337140b1c1",
+   "t": "BLK",
+   "title": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
+   "src": "Stocktwits",
+   "time": "2026-12-14T07:32:10Z"
+  },
+  {
    "id": "8c4fb34c02",
    "t": "BLK",
    "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
@@ -1920,11 +2011,11 @@
    "time": "2026-12-13T01:00:00Z"
   },
   {
-   "id": "e34a59e594",
-   "t": "BLK",
-   "title": "Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
-   "src": "Unchained",
-   "time": "2026-12-13T00:00:00Z"
+   "id": "490c55cd75",
+   "t": "NEE",
+   "title": "NextEra Energy (NEE) Stock Looks Fully Priced On Its Dividend Outlook",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T05:11:25Z"
   },
   {
    "id": "44bf07e8e3",
@@ -1953,13 +2044,6 @@
    "title": "Vistra Stock Lags Its Industry Over the Past Month: Buy Now or Wait?",
    "src": "Zacks",
    "time": "2026-12-11T15:14:00Z"
-  },
-  {
-   "id": "91dab722d4",
-   "t": "NEE",
-   "title": "A Memo To NextEra's FPL Team About Signing Data Centers",
-   "src": "Trefis",
-   "time": "2026-12-11T12:17:49Z"
   },
   {
    "id": "b54353a85a",
@@ -1995,6 +2079,13 @@
    "title": "Should Verizon Communications (VZ) Investors Worry About A New Collusion Claim?",
    "src": "Simply Wall St.",
    "time": "2026-12-11T19:17:25Z"
+  },
+  {
+   "id": "6646d9a993",
+   "t": "ADI",
+   "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T03:10:32Z"
   },
   {
    "id": "03e86fed17",
@@ -2086,13 +2177,6 @@
    "title": "Competition for Your Financial Advisor’s Business Is Heating Up",
    "src": "Barrons.com",
    "time": "2026-12-10T10:30:00Z"
-  },
-  {
-   "id": "c2f5484d70",
-   "t": "SCHW",
-   "title": "The Zacks Analyst Blog Highlights Robinhood, Interactive Brokers and Charles Schwab",
-   "src": "Zacks",
-   "time": "2026-12-10T06:16:00Z"
   },
   {
    "id": "1fd2875488",
@@ -2193,6 +2277,13 @@
    "time": "2026-12-11T16:19:29Z"
   },
   {
+   "id": "6b99e015f2",
+   "t": "BX",
+   "title": "What Is Blackstone (BX) Planning With Its Beauty Packaging Holding?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T04:22:43Z"
+  },
+  {
    "id": "d559527064",
    "t": "BX",
    "title": "Billionaire Stephen Schwarzman’s Blackstone Reported a $34.7 Billion 13F Portfolio, Led by Cheniere Energy Partners, Medline and Jersey Mike’s",
@@ -2219,13 +2310,6 @@
    "title": "Magnum hits record high as Blackstone, CD&R reportedly weigh bids",
    "src": "Investing.com",
    "time": "2026-12-11T09:55:39Z"
-  },
-  {
-   "id": "1ccd6b894f",
-   "t": "BX",
-   "title": "Relative Value in IPO Pricing: ICR Capital President & Chairman Don Duffy, Live from Nasdaq",
-   "src": "IPO-Edge.com",
-   "time": "2026-12-10T22:13:45Z"
   },
   {
    "id": "a11dc67ca0",
@@ -2298,6 +2382,13 @@
    "time": "2026-12-10T14:47:00Z"
   },
   {
+   "id": "000f6cf292",
+   "t": "LMT",
+   "title": "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk’s Worst Fear With ‘True Talent Is Treasure’",
+   "src": "Benzinga",
+   "time": "2026-12-14T02:34:27Z"
+  },
+  {
    "id": "01fbf351a0",
    "t": "LMT",
    "title": "What Is Lockheed Martin (LMT) Testing In Missile Defense And Space Welding?",
@@ -2324,13 +2415,6 @@
    "title": "SpaceX Flies Its Second NRO Spy-Satellite Mission in Six Days. Government Launch Is a Steady Paycheck",
    "src": "TIKR",
    "time": "2026-12-12T13:58:51Z"
-  },
-  {
-   "id": "0c78fc22d6",
-   "t": "LMT",
-   "title": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat – A Look At This Week’s Defense Contracts",
-   "src": "Stocktwits",
-   "time": "2026-12-12T12:00:00Z"
   },
   {
    "id": "522611f1c9",
@@ -2368,6 +2452,13 @@
    "time": "2026-12-10T14:14:00Z"
   },
   {
+   "id": "fd46e29b30",
+   "t": "CRM",
+   "title": "Salesforce Stock Leads 3 US Tech Names Shaping The Next Phase Of AI",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T05:13:20Z"
+  },
+  {
    "id": "08298a1455",
    "t": "CRM",
    "title": "Salesforce Sees “Stable Usage of Humans” but 6x the Agents. That’s a Problem for Its Seat Revenue",
@@ -2389,11 +2480,11 @@
    "time": "2026-12-13T09:35:56Z"
   },
   {
-   "id": "cdb8858f9c",
-   "t": "CRM",
-   "title": "Losing Control of AI Is “No Longer a Theoretical Risk,” Says Microsoft’s Brad Smith. Rules Are Coming for Microsoft Too",
-   "src": "TIKR",
-   "time": "2026-12-12T19:20:43Z"
+   "id": "8407196c3b",
+   "t": "CB",
+   "title": "Chubb Walks Away From $800 Million in Business as CEO Bets on Profits and Asia Growth",
+   "src": "MarketBeat",
+   "time": "2026-12-14T05:12:13Z"
   },
   {
    "id": "02160ead32",
@@ -2452,6 +2543,20 @@
    "time": "2026-12-10T12:11:00Z"
   },
   {
+   "id": "a50ff33a71",
+   "t": "SPGI",
+   "title": "S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain",
+   "src": "MarketBeat",
+   "time": "2026-12-14T04:12:11Z"
+  },
+  {
+   "id": "71732c529d",
+   "t": "SPGI",
+   "title": "A 67-Year-Old Will Wait Until 70 to Claim Social Security. Here’s the $450,000 Dividend Portfolio That Pays the Bills for the Three Years in Between",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-12T16:20:25Z"
+  },
+  {
    "id": "3f70f95464",
    "t": "SPGI",
    "title": "Bear Market Worries Are Growing on Wall Street. Here's the 1 Portfolio Move History Says Is Key Right Now.",
@@ -2471,13 +2576,6 @@
    "title": "3 Dividend Stocks That Make Money When Companies Borrow and Investors Buy ETFs",
    "src": "24/7 Wall St.",
    "time": "2026-12-11T16:17:53Z"
-  },
-  {
-   "id": "1d0dc8332f",
-   "t": "SPGI",
-   "title": "Why Did Entegris Stock Fall?",
-   "src": "Trefis",
-   "time": "2026-12-11T13:10:48Z"
   },
   {
    "id": "50336e89df",
@@ -2557,6 +2655,20 @@
    "time": "2026-12-12T07:07:12Z"
   },
   {
+   "id": "b91998a859",
+   "t": "FTNT",
+   "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+   "src": "Barchart",
+   "time": "2026-12-12T17:00:02Z"
+  },
+  {
+   "id": "71c10221f2",
+   "t": "FTNT",
+   "title": "Cybersecurity Stocks Are Rallying, but Here’s Why Jim Cramer Isn’t Chasing",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-12T13:03:32Z"
+  },
+  {
    "id": "10dddddb72",
    "t": "FTNT",
    "title": "Why Fortinet Stock Bumped Higher Today",
@@ -2578,32 +2690,25 @@
    "time": "2026-12-11T14:46:58Z"
   },
   {
+   "id": "1c42e2577a",
+   "t": "BA",
+   "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
+   "src": "Reuters",
+   "time": "2026-12-14T07:43:07Z"
+  },
+  {
+   "id": "1ed249df7e",
+   "t": "BA",
+   "title": "What Does Boeing (BA) Winning Up To 20 777 9 Jets In Vietnam Signal?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T05:10:37Z"
+  },
+  {
    "id": "bc7520f445",
    "t": "BA",
    "title": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
    "src": "Motley Fool",
    "time": "2026-12-12T09:26:01Z"
-  },
-  {
-   "id": "37b3eafd65",
-   "t": "BA",
-   "title": "Boeing begins sweeping layoffs, hundreds to stop working before Christmas",
-   "src": "TheStreet",
-   "time": "2026-12-11T23:33:00Z"
-  },
-  {
-   "id": "78cfc82521",
-   "t": "BA",
-   "title": "Boeing (BA) Rises Higher Than Market: Key Facts",
-   "src": "Zacks",
-   "time": "2026-12-11T21:45:02Z"
-  },
-  {
-   "id": "dedf4a54a8",
-   "t": "BA",
-   "title": "Down 35% From Its High, What Would It Take for Boeing to Recover?",
-   "src": "Motley Fool",
-   "time": "2026-12-11T15:20:02Z"
   },
   {
    "id": "a6a034530b",
@@ -2695,6 +2800,13 @@
    "title": "Got $2,000 to Invest Right Now? Here's the Exact ETF Portfolio I'd Build With It",
    "src": "Motley Fool",
    "time": "2026-12-11T22:35:01Z"
+  },
+  {
+   "id": "ca4bef4d4f",
+   "t": "UBER",
+   "title": "Is Wells Fargo Wrong to Give Up on Uber? Wall Street Still Sees $97",
+   "src": "TIKR",
+   "time": "2026-12-13T22:51:44Z"
   },
   {
    "id": "d6faaac35b",
@@ -3103,6 +3215,13 @@
    "time": "2026-12-10T12:05:25Z"
   },
   {
+   "id": "27363b5769",
+   "t": "MAR",
+   "title": "Marriott International invests in Oyo parent Prism’s IPO – report",
+   "src": "Hotel Management Network",
+   "time": "2026-12-14T09:02:58Z"
+  },
+  {
    "id": "77baa6aca1",
    "t": "MAR",
    "title": "3 Dividend Stocks That Collect Hotel Revenue Without Owning Most of the Hotels",
@@ -3208,18 +3327,18 @@
    "time": "2026-12-10T15:30:00Z"
   },
   {
-   "id": "36f200ecbf",
-   "t": "ICE",
-   "title": "Intercontinental Exchange (ICE) Stock Gets Fair Value Bump As Analyst Targets Shift",
+   "id": "335f773ca5",
+   "t": "GD",
+   "title": "General Dynamics Stock And Other Defense Shares In Focus As Pentagon Spending Stays Front And Center",
    "src": "Simply Wall St.",
-   "time": "2026-12-10T05:25:20Z"
+   "time": "2026-12-14T07:06:39Z"
   },
   {
-   "id": "4bcfec9139",
-   "t": "ICE",
-   "title": "Intercontinental Exchange (ICE) Adds USDC Margin But Is The Valuation Already Priced In",
-   "src": "Simply Wall St.",
-   "time": "2026-12-10T04:26:33Z"
+   "id": "0c78fc22d6",
+   "t": "GD",
+   "title": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat – A Look At This Week’s Defense Contracts",
+   "src": "Stocktwits",
+   "time": "2026-12-12T12:00:00Z"
   },
   {
    "id": "9612fd5935",
@@ -3234,13 +3353,6 @@
    "title": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors?",
    "src": "Simply Wall St.",
    "time": "2026-12-12T07:12:15Z"
-  },
-  {
-   "id": "ef14f44899",
-   "t": "GD",
-   "title": "ACHR Underperforms Industry in the Past 6 Months: Should You Buy?",
-   "src": "Zacks",
-   "time": "2026-12-11T13:18:00Z"
   },
   {
    "id": "84f2fdff63",
@@ -3334,6 +3446,13 @@
    "time": "2026-12-12T18:24:02Z"
   },
   {
+   "id": "f46abb7127",
+   "t": "SNDK",
+   "title": "NAND Contracts Could Be A Game Changer For Sandisk Stock (SNDK)",
+   "src": "Simply Wall St.",
+   "time": "2026-12-14T04:23:39Z"
+  },
+  {
    "id": "08007b4a5e",
    "t": "SNDK",
    "title": "Sandisk Stock Has Moved 10% or More in a Day 43 Times in 2026. Here's How Big a Position I Think Makes Sense.",
@@ -3346,13 +3465,6 @@
    "title": "Sandisk’s CEO Reports “1,700% Year-Over-Year Growth” in Data Center. Memory Peak? Not Here",
    "src": "TIKR",
    "time": "2026-12-13T17:10:56Z"
-  },
-  {
-   "id": "7596b02f75",
-   "t": "SNDK",
-   "title": "“There Is a Financial Guarantee”: Sandisk’s CFO Says Customers Who Quit Contracts Pay a Penalty. The Floors Have Teeth",
-   "src": "TIKR",
-   "time": "2026-12-13T16:06:42Z"
   },
   {
    "id": "2943872613",
@@ -3726,6 +3838,13 @@
    "time": "2026-12-11T13:39:00Z"
   },
   {
+   "id": "6ba12f4040",
+   "t": "AMT",
+   "title": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock.",
+   "src": "Barchart",
+   "time": "2026-12-13T23:02:39Z"
+  },
+  {
    "id": "aabe4cb12b",
    "t": "AMT",
    "title": "American Tower (AMT) Stock May Be 38% Undervalued On Chair Change##",
@@ -3754,13 +3873,6 @@
    "time": "2026-12-11T17:33:14Z"
   },
   {
-   "id": "9512e02b3a",
-   "t": "AMT",
-   "title": "Data Center ETFs to Benefit From US Crackdown on China's Access to Chips",
-   "src": "Zacks",
-   "time": "2026-12-11T13:23:00Z"
-  },
-  {
    "id": "e2a9e45149",
    "t": "SNPS",
    "title": "Why 2027 Could Be a Breakout Year for Synopsys Stock",
@@ -3775,6 +3887,13 @@
    "time": "2026-12-12T21:13:44Z"
   },
   {
+   "id": "97a95c92b5",
+   "t": "SNPS",
+   "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+   "src": "MarketBeat",
+   "time": "2026-12-12T15:12:22Z"
+  },
+  {
    "id": "4e4b0587ad",
    "t": "SNPS",
    "title": "Synopsys (SNPS) Beat And Unveiled Sentaurus II, Is The Discount Still Justified?",
@@ -3787,27 +3906,6 @@
    "title": "This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints",
    "src": "Investing.com",
    "time": "2026-12-11T21:06:15Z"
-  },
-  {
-   "id": "1e7283e2df",
-   "t": "MNST",
-   "title": "Hershey vs. Monster Beverage: Which Stock Is a Better Buy for 2027?",
-   "src": "Motley Fool",
-   "time": "2026-12-10T19:28:07Z"
-  },
-  {
-   "id": "b18e81e540",
-   "t": "MNST",
-   "title": "Coca-Cola Rises 8.8% in 3 Months: Should Investors Buy or Hold Now?",
-   "src": "Zacks",
-   "time": "2026-12-10T14:30:00Z"
-  },
-  {
-   "id": "c12aa23a86",
-   "t": "MNST",
-   "title": "3 Monster Stocks to Buy Before the End of the Year",
-   "src": "Motley Fool",
-   "time": "2026-12-10T11:05:01Z"
   },
   {
    "id": "4e16c85386",
