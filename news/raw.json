@@ -1,7 +1,55 @@
 {
- "generated": "2026-12-14T21:33:04+00:00",
+ "generated": "2026-12-14T22:46:26+00:00",
  "asof": "2026-12-14",
  "items": [
+  {
+   "t": "BA",
+   "title": "Why Nvidia Stock Will Be Nursing Its Scandal Hangover for a Long Time",
+   "src": "Barrons.com",
+   "time": "2026-12-14T22:18:00Z",
+   "url": "https://www.barrons.com/articles/nvidia-stock-price-scandal-jensen-huang-c966f6d2?siteid=yhoof2&yptr=yahoo",
+   "sum": "The stock’s woes could linger. Just ask investors in Target, Wells Fargo, Chipotle and Boeing."
+  },
+  {
+   "t": "DDOG",
+   "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+   "src": "Motley Fool",
+   "time": "2026-12-14T22:14:23Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
+   "sum": "Wall Street faced renewed selling pressure Monday as investors assessed whether strong AI demand can support lofty valuations and continued infrastructure spending."
+  },
+  {
+   "t": "",
+   "title": "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: ‘It’s Just Lazy’",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-14T22:07:02Z",
+   "url": "https://247wallst.com/investing/2026/12/14/jim-cramer-has-a-blunt-message-for-buy-and-hold-investors-its-just-lazy/",
+   "sum": "Cramer says an index fund beats the investor who never checks their stocks, yet he still calls holding lazy. With volatility spiking, which kind of holder is actually at risk, and does your own portfolio fit the warning?"
+  },
+  {
+   "t": "BA",
+   "title": "Vietnam Cuts Most Tariffs in New Trade Deal With US",
+   "src": "Bloomberg",
+   "time": "2026-12-14T21:52:14Z",
+   "url": "https://finance.yahoo.com/video/vietnam-cuts-most-tariffs-trade-215214929.html",
+   "sum": "President Donald Trump said the US reached a trade deal with Vietnam that eliminates almost all tariffs on US goods. Vietnam will also buy 20 Boeing jets and spend billions on US agriculture. Trump announced the deal with Vietnamese President To Lam at the G20 in Florida."
+  },
+  {
+   "t": "BA",
+   "title": "Stock Market Today: Dow Skids But Oracle Rallies; Cathie Wood Buys This Stock Amid 56% Dive",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-14T21:41:10Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-anthropic-stock-ant-ipo-lockup-expiration/?src=A00220&yptr=yahoo",
+   "sum": "The Dow Jones index fell Monday but Oracle rose. Anthropic gained on the stock market today. Cathie Wood snapped up a diving stock."
+  },
+  {
+   "t": "BMY",
+   "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
+   "src": "Barrons.com",
+   "time": "2026-12-14T21:36:00Z",
+   "url": "https://www.barrons.com/articles/stock-movers-4b141823?siteid=yhoof2&yptr=yahoo",
+   "sum": "Oracle advances in the run-up to the software company’s earnings, while Anthropic rises ahead of its post-IPO lockup expiring."
+  },
   {
    "t": "DDOG",
    "title": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
@@ -19,44 +67,12 @@
    "sum": "Bristol Myers Squibb reported a \"stunning\" failure on Monday. Its stroke prevention drug, milvexian, missed Phase 3 expectations."
   },
   {
-   "t": "BA",
-   "title": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
-   "src": "FreightWaves",
-   "time": "2026-12-14T21:10:18Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-wins-tentative-777-8-211018510.html",
-   "sum": "Boeing is closing in on Airbus’s lead in the large freighter market after securing a letter of intent from My Freighter for five 777-8 jets. The post Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter appeared first on FreightWaves."
-  },
-  {
-   "t": "BA",
-   "title": "Trump says he will sign trade deal with India after months of negotiations",
-   "src": "Reuters",
-   "time": "2026-12-14T21:08:29Z",
-   "url": "https://ca.finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html",
-   "sum": "By Andrea Shalal and Tanvi Mehta DORAL, Florida/NEW DELHI, Dec 14 (Reuters) - US President Donald Trump said he will sign a bilateral trade deal with India on Monday afternoon at the G20 summit in"
-  },
-  {
-   "t": "BA",
-   "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
-   "src": "Associated Press",
-   "time": "2026-12-14T20:45:26Z",
-   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html",
-   "sum": "and Vietnamese leaders have signed a trade deal that includes the purchase of Boeing planes and an end to nearly all tariffs on American goods, President Donald Trump said Monday on the sidelines of the Group of 20 summit.A major Vietnamese airline, which was not named, will buy more than 20 Boeing 777 planes, and U."
-  },
-  {
    "t": "BMY",
    "title": "Bristol-Myers Shares Fall After Milvexian Misses Goal in Stroke Trial",
    "src": "MT Newswires",
    "time": "2026-12-14T20:35:25Z",
    "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-shares-fall-milvexian-203525521.html",
    "sum": "Bristol-Myers Squibb's (BMY) shares plunged in Monday trading as its investigational blood thinner m"
-  },
-  {
-   "t": "BA",
-   "title": "Stock Market Today: Dow Skids But Oracle Rallies; Chipotle Skids Amid This AI Move (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-14T20:10:16Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-anthropic-stock-ant-ipo-lockup-expiration/?src=A00220&yptr=yahoo",
-   "sum": "The Dow Jones index falls Monday but Oracle rises. Anthropic reverses higher on the stock market today. Chipotle stock fell amid an AI move."
   },
   {
    "t": "TXN",
@@ -131,14 +147,6 @@
    "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
   },
   {
-   "t": "BMY",
-   "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
-   "src": "Barrons.com",
-   "time": "2026-12-14T18:03:00Z",
-   "url": "https://www.barrons.com/articles/stock-movers-4b141823?siteid=yhoof2&yptr=yahoo",
-   "sum": "Oracle advances in the run-up to the software company’s earnings, while Anthropic rises ahead of its post-IPO lockup expiring."
-  },
-  {
    "t": "INTC",
    "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
    "src": "24/7 Wall St.",
@@ -185,14 +193,6 @@
    "time": "2026-12-14T16:10:00Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-rises-103-buy-sell-161000176.html",
    "sum": "Advanced Micro Devices rides strong Data Center AI demand and robust 2027 growth prospects, but stretched valuation and supply-chain constraints warrant caution."
-  },
-  {
-   "t": "INTC",
-   "title": "UMC's AI Push Gains Momentum: Can Silicon Photonics Drive Growth?",
-   "src": "Zacks",
-   "time": "2026-12-14T16:05:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/umcs-ai-push-gains-momentum-160500221.html",
-   "sum": "UMC's silicon photonics push is gaining traction as commercial wafer shipments and rising customer demand create a new AI infrastructure growth opportunity."
   }
  ]
 }
