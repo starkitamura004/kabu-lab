@@ -1,197 +1,193 @@
 {
- "generated": "2026-12-14T22:44:01Z",
- "basis": "2026-12-14T21:33:04+00:00",
+ "generated": "2026-12-15T22:43:53Z",
+ "basis": "2026-12-15T22:01:30+00:00",
  "digest": [
   {
-   "text": "ダウなど主要指数が下落、FRBの利上げに景気後退を警告する声",
+   "text": "オラクルの好決算でも米国株は下落、ダウは年初来の上昇分を失う",
    "s": "neg"
   },
   {
-   "text": "BMYは主力候補薬の試験失敗で急落、ヘルスケア株も安い",
+   "text": "ファイザーの弱い2027年見通しでヘルスケア株が軒並み安",
    "s": "neg"
   },
   {
-   "text": "ソフト株は反発、オラクルや米越貿易協定のボーイングに注目",
-   "s": "mix"
+   "text": "利上げ観測でビットコインが4万5000ドル割れ、暗号資産株が下落",
+   "s": "neg"
   }
  ],
  "items": [
   {
    "t": "",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-14T20:10:16Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-anthropic-stock-ant-ipo-lockup-expiration/?src=A00220&yptr=yahoo",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-15T19:22:00Z",
+   "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?siteid=yhoof2&yptr=yahoo",
    "s": "neg",
-   "title": "ダウ下落もオラクルは上昇、アンソロピックも上げに転じる",
+   "title": "オラクル急伸も米国株は下落",
    "lines": [
-    "月曜のダウ平均は下落した一方、オラクルは上昇。",
-    "アンソロピックは株式市場で上げに転じた。チポトレはAI関連の動きで下落。"
+    "オラクルの好決算でも、市場全体を押し上げるには至らず米国株は下落した。"
    ]
   },
   {
    "t": "",
-   "src": "Benzinga",
-   "time": "2026-12-14T19:00:05Z",
-   "url": "https://finance.yahoo.com/economy/policy/articles/bill-ackman-sounds-recession-alarm-190005802.html",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-15T21:31:31Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
    "s": "neg",
-   "title": "アックマン氏、FRBの利上げで景気後退の恐れと警告",
+   "title": "ダウが2026年の上昇分を帳消し、卸売物価に不安",
    "lines": [
-    "FRBは政策金利を0.25%引き上げた。",
-    "ビル・アックマン氏は、金融環境がすでに大きく引き締まっており、景気後退を招きかねないと警告。"
+    "ダウ平均は卸売インフレへの不安で火曜に下落した。",
+    "中国向け半導体のニュースでエヌビディア株も下げた。オラクル株は決算後に急伸。"
    ]
   },
   {
    "t": "",
-   "src": "MT Newswires",
-   "time": "2026-12-14T18:13:56Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-fall-us-181356998.html",
-   "s": "neg",
-   "title": "米国株が午後に下落、IWMやIVVなど主要ETFも安い",
-   "lines": [
-    "幅広い市場に連動するETFのIWMとIVVが下落した。"
-   ]
-  },
-  {
-   "t": "BMY",
-   "src": "MT Newswires",
-   "time": "2026-12-14T20:35:25Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-shares-fall-milvexian-203525521.html",
-   "s": "neg",
-   "title": "ブリストル株が急落、抗血栓薬ミルベキシアンが脳卒中試験で目標未達",
-   "lines": [
-    "試験中の抗血栓薬ミルベキシアンが第3相の脳卒中試験で主要目標を達成できず、株価は急落。",
-    "別のミルベキシアン試験の中止に続く後退となった。"
-   ]
-  },
-  {
-   "t": "BMY",
    "src": "Investor's Business Daily",
-   "time": "2026-12-14T21:18:59Z",
-   "url": "https://www.investors.com/news/technology/bristol-myers-squibb-stock-milvexian-secondary-stroke-prevention/?src=A00220&yptr=yahoo",
-   "s": "mix",
-   "title": "ブリストルの「衝撃的」な失敗でM&Aが再び選択肢にとの見方",
+   "time": "2026-12-15T18:35:43Z",
+   "url": "https://www.investors.com/news/nasdaq-100-death-cross/?src=A00220&yptr=yahoo",
+   "s": "neg",
+   "title": "ナスダック100が「デッドクロス」を形成",
    "lines": [
-    "脳卒中予防薬ミルベキシアンが第3相で期待に届かなかった。",
-    "これを受けてM&Aが再び検討されるかが焦点になっている。"
+    "ナスダック100指数が火曜、不吉とされるチャートのサイン「デッドクロス」を形成した。"
    ]
   },
   {
-   "t": "BA",
+   "t": "ORCL",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-15T21:47:23Z",
+   "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
+   "s": "pos",
+   "title": "オラクル、クラウド需要で売上が予想超え",
+   "lines": [
+    "オラクル株は、第2四半期の売上が予想を上回ったことで火曜の取引で上昇した。",
+    "Citizensのウォルラベンス氏は、AIインフラ需要が実際に出てきたかを議論。"
+   ]
+  },
+  {
+   "t": "PFE",
    "src": "Yahoo Finance",
-   "time": "2026-12-14T17:12:14Z",
-   "url": "https://finance.yahoo.com/markets/stocks/article/boeing-stock-down-on-777x-engine-setback-as-first-deliveries-may-be-at-risk-171214296.html",
+   "time": "2026-12-15T21:21:22Z",
+   "url": "https://finance.yahoo.com/markets/stocks/article/pfizer-stock-drops-nearly-5-on-2027-warning-dragging-healthcare-sector-down-212122335.html",
    "s": "neg",
-   "title": "ボーイング株が下落、777Xのエンジン問題で初納入に遅れの恐れ",
+   "title": "ファイザー、2027年見通しで5%近く下落",
    "lines": [
-    "777X大型機の計画でまた問題が起き、ボーイング株が下落。",
-    "初回の納入が危ぶまれている。"
+    "主力薬の特許切れで、ファイザーなどは数十億ドルを失う見込み。",
+    "ファイザー株の下落がヘルスケア株全体を押し下げた。"
    ]
   },
   {
-   "t": "BA",
-   "src": "Associated Press",
-   "time": "2026-12-14T20:45:26Z",
-   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html",
-   "s": "pos",
-   "title": "米ベトナム貿易協定、ボーイング機購入とほぼ全関税撤廃を含む",
+   "t": "PFE",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T18:57:42Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stocks-fall-3-25-185742977.html",
+   "s": "neg",
+   "title": "ファイザーの2027年見通し、売上・利益とも2026年を下回る",
    "lines": [
-    "G20の場で署名され、ベトナムの大手航空会社がボーイング777を20機超購入する。",
-    "米国製品へのほぼすべての関税が撤廃される。"
+    "2027年の売上見通しは580億〜610億ドル、調整後EPSは2.70〜2.90ドル。",
+    "どちらも2026年の見通しの範囲を下回り、株価は3.25%下落した。"
    ]
   },
   {
-   "t": "BA",
-   "src": "FreightWaves",
-   "time": "2026-12-14T21:10:18Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-wins-tentative-777-8-211018510.html",
-   "s": "pos",
-   "title": "ボーイング、ウズベキスタンのMy Freighterから777-8の仮受注",
-   "lines": [
-    "5機分の基本合意書を獲得。",
-    "大型貨物機市場でエアバスとの差を縮めつつある。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Reuters",
-   "time": "2026-12-14T21:08:29Z",
-   "url": "https://ca.finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html",
-   "s": "neu",
-   "title": "トランプ氏、G20でインドとの貿易協定に署名へ",
-   "lines": [
-    "数か月の交渉を経て、月曜午後に二国間協定に署名すると表明。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Investing.com",
-   "time": "2026-12-14T19:58:38Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-semiconductor-stock-picks-195838169.html",
+   "t": "PFE",
+   "src": "Pharmaceutical Technology",
+   "time": "2026-12-15T18:32:03Z",
+   "url": "https://www.pharmaceutical-technology.com/news/pfizer-5bn-2027-revenue-headwinds-oncology-metabolic-pipeline/",
    "s": "mix",
-   "title": "シティが2027年の半導体トップピックを発表、予想は5〜10%下方修正",
+   "title": "ファイザー、がん・代謝の新薬で減収を補う方針",
    "lines": [
-    "シティは半導体サイクルを中盤〜終盤と判断。輸出規制などのリスクで予想を5〜10%引き下げた。",
-    "一方、2027年は米国の需要が中国向けの弱さをおおむね補うとの見方。"
+    "複数の特許切れが売上見通しに影を落とす中、ファイザーは研究開発に力を入れる。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "MT Newswires",
+   "time": "2026-12-15T18:23:26Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-fall-tuesday-182326218.html",
+   "s": "neg",
+   "title": "ヘルスケア株が火曜午後に下落",
+   "lines": [
+    "NYSEヘルスケア指数は1.2%下落した。"
+   ]
+  },
+  {
+   "t": "MU",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-15T17:45:05Z",
+   "url": "https://247wallst.com/investing/2026/12/15/micron-just-unlocked-a-35-billion-buyback-days-before-december-17-earnings/",
+   "s": "pos",
+   "title": "マイクロン、12月17日の決算直前に350億ドルの自社株買いが可能に",
+   "lines": [
+    "2年間の制限が切れ、6月の高値を大きく下回る株価で自社株買いができるようになった。"
+   ]
+  },
+  {
+   "t": "EQIX",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T18:40:05Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-stocks-rise-3-48-184005341.html",
+   "s": "pos",
+   "title": "バークレイズがエクイニクスを格上げ、株価3.48%高",
+   "lines": [
+    "バークレイズはデータセンター大手エクイニクスを「オーバーウエート」に格上げ。",
+    "デジタル・リアルティも引き上げ、今年の好調が2027年も続くとの見方。"
    ]
   },
   {
    "t": "DDOG",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T19:50:45Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-jump-5-95-195045651.html",
+   "s": "pos",
+   "title": "データドッグ株が5.95%高、ソフトウェア反発が2日目に",
+   "lines": [
+    "月曜の6.44%高に続く上昇で、会社からの発表はなかった。",
+    "幹部2人が株式売却の予定を届け出ている。"
+   ]
+  },
+  {
+   "t": "HOOD",
    "src": "TIKR",
-   "time": "2026-12-14T18:24:23Z",
-   "url": "https://www.tikr.com/blog/datadog-soars-8-snowflake-up-5-as-software-stocks-rebound-without-company-news?ref=yahoofinance&tlnk=yf-261214-gvvgpmvw",
-   "s": "pos",
-   "title": "データドッグ8%高、ソフトウェア株が金曜の売りから反発",
-   "lines": [
-    "会社のニュースはなかったが、スノーフレークも5%上昇。",
-    "データドッグは今四半期に約25%の売上成長を見込む。"
-   ]
-  },
-  {
-   "t": "SNOW",
-   "src": "TipRanks",
-   "time": "2026-12-14T21:19:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html",
-   "s": "pos",
-   "title": "スノーフレークはAI時代のソフト株で最も明確な勝ち組との見方",
-   "lines": [
-    "AI開発に必要なデータ管理で利用が広がり、株価は年初来20.81%上昇。",
-    "ServiceNowは50.68%、セールスフォースは37.88%の下落。"
-   ]
-  },
-  {
-   "t": "INTC",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-14T18:02:49Z",
-   "url": "https://247wallst.com/investing/2026/12/14/intel-is-down-4-today-and-16-over-the-past-month-erasing-part-of-its-big-2026-rally-what-will-it-take-to-get-intc-stock-back-to-60/",
+   "time": "2026-12-15T16:57:16Z",
+   "url": "https://www.tikr.com/blog/circle-sinks-7-coinbase-down-6-as-bitcoin-slides-on-rate-rise-expectations?ref=yahoofinance&tlnk=yf-261215-hh345qx5",
    "s": "neg",
-   "title": "インテル今日4%安・1か月で16%安、半導体株安につれる",
+   "title": "利上げ観測でビットコイン下落、暗号資産関連株が軒並み安",
    "lines": [
-    "半導体株全体と一緒に下落したが、AMDやエヌビディアよりは下げが小さい。",
-    "60ドル回復には4つの条件があり、ウォール街の見方は割れているという。"
+    "米国の追加利上げ観測でビットコインが下落し、サークルは7%安、コインベースも下落。",
+    "ロビンフッドやストラテジーも値下がりした。"
    ]
   },
   {
-   "t": "AMD",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-14T19:57:06Z",
-   "url": "https://247wallst.com/investing/2026/12/14/cathie-woods-ark-bought-11-million-of-amd-last-week-while-selling-nvidia-amd-stock-has-sunk-25-in-a-month-despite-a-94-gain-this-year/",
+   "t": "HOOD",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T19:46:40Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stocks-fall-3-99-194640936.html",
    "s": "mix",
-   "title": "ARKがAMDを1100万ドル購入しエヌビディアを売却",
+   "title": "ロビンフッド3.99%安、新たな「買い」評価も暗号資産安に負ける",
    "lines": [
-    "AMDは今年94%上昇したが、この1か月で25%下落。",
-    "キャシー・ウッド氏のARKがAI半導体で入れ替えを行った。"
+    "ジョーンズ・トレーディングは過去最高の入金を理由に目標87ドルで買い評価。",
+    "ただビットコインが4万5000ドルを割り、証券株が下げた。"
    ]
   },
   {
-   "t": "",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-14T18:15:15Z",
-   "url": "https://www.investors.com/research/ai-stock-palantir-pltr-arista-networks-anet/?src=A00220&yptr=yahoo",
-   "s": "pos",
-   "title": "パランティアなどAI株3銘柄にアナリストの強気評価",
+   "t": "HOOD",
+   "src": "TIKR",
+   "time": "2026-12-15T19:27:08Z",
+   "url": "https://www.tikr.com/blog/coinbase-falls-4-as-bitcoin-slides-below-45000-and-misses-tech-rebound?ref=yahoofinance&tlnk=yf-261215-4qfx3f5m",
+   "s": "neg",
+   "title": "コインベース4%安、ビットコインが4万5000ドル割れ",
    "lines": [
-    "パランティア、アリスタ・ネットワークス、モノリシック・パワーが買い場に近い。",
-    "アナリストは2026年と2027年の利益増を予想。"
+    "ハイテク株がオラクルの決算で反発する中、コインベースは下落。",
+    "売上の約半分が取引手数料で、ロビンフッドより暗号資産安の影響を受けやすい。"
+   ]
+  },
+  {
+   "t": "ORLY",
+   "src": "Barrons.com",
+   "time": "2026-12-15T18:49:00Z",
+   "url": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo",
+   "s": "pos",
+   "title": "DIYブームが来る？金利上昇で車を長く使う人が増加",
+   "lines": [
+    "金利が上がると車を長く乗り続ける人が増え、交換部品の購入が増えるとの見方。"
    ]
   }
  ]
