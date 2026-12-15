@@ -1,7 +1,103 @@
 {
- "generated": "2026-12-15T18:54:52+00:00",
+ "generated": "2026-12-15T21:41:34+00:00",
  "asof": "2026-12-15",
  "items": [
+  {
+   "t": "PFE",
+   "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down",
+   "src": "Yahoo Finance",
+   "time": "2026-12-15T21:21:22Z",
+   "url": "https://finance.yahoo.com/markets/stocks/article/pfizer-stock-drops-nearly-5-on-2027-warning-dragging-healthcare-sector-down-212122335.html",
+   "sum": "Patent expirations on several bestselling drugs will cost Pfizer and rivals billions."
+  },
+  {
+   "t": "",
+   "title": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-15T21:19:46Z",
+   "url": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/",
+   "sum": "Americans nearing retirement hold more stock than they did before the last big crash, and the AI trade is already cracking. The same portfolio hits two investors very differently depending on one number, and the gap could decide whether your money lasts."
+  },
+  {
+   "t": "PFE",
+   "title": "Stock Market Today: Dow Drops 600 Points On Hawkish Fed Talk; Pfizer Hit By Patent Cliff (Live Coverage)",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-15T19:59:07Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+   "sum": "The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings."
+  },
+  {
+   "t": "DDOG",
+   "title": "Datadog Stocks Jump 5.95% as Software Rebound Extends Into a Second Day",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T19:50:45Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-jump-5-95-195045651.html",
+   "sum": "Shares added to Monday's 6.44% gain with no company announcement, while two executives filed notices of proposed sales."
+  },
+  {
+   "t": "HOOD",
+   "title": "Robinhood Stocks Fall 3.99% as Crypto Slide Outweighs New Buy Rating From Jones",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T19:46:40Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stocks-fall-3-99-194640936.html",
+   "sum": "Jones Trading set an $87 target, citing record deposits, but Bitcoin's drop below $45,000 pulled brokers lower."
+  },
+  {
+   "t": "HOOD",
+   "title": "Coinbase Falls 4% as Bitcoin Slides Below $45,000 and Misses Tech Rebound",
+   "src": "TIKR",
+   "time": "2026-12-15T19:27:08Z",
+   "url": "https://www.tikr.com/blog/coinbase-falls-4-as-bitcoin-slides-below-45000-and-misses-tech-rebound?ref=yahoofinance&tlnk=yf-261215-4qfx3f5m",
+   "sum": "Key TakeawaysCoinbase fell 4% today as bitcoin slid below $45,000, while tech stocks rebounded on Oracle’s results. Trading still brings in about half of Coinbase’s revenue, leaving it far more exposed to a crypto slump than Robinhood."
+  },
+  {
+   "t": "SNDK",
+   "title": "U.S. Stocks Fall Despite Oracle Rally",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-15T19:22:00Z",
+   "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?siteid=yhoof2&yptr=yahoo",
+   "sum": "U.S. stocks fell as a strong report card from Oracle failed to deliver a miracle for the broader market."
+  },
+  {
+   "t": "SNDK",
+   "title": "2 AI Stocks That Could Be the Next NVIDIA by 2027",
+   "src": "Zacks",
+   "time": "2026-12-15T19:00:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-could-next-190000198.html",
+   "sum": "With NVIDIA facing headwinds, Micron and Sandisk offer compelling AI memory growth opportunities heading into 2027."
+  },
+  {
+   "t": "PFE",
+   "title": "Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T18:57:42Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stocks-fall-3-25-185742977.html",
+   "sum": "Pfizer guided 2027 revenue to $58.0 billion to $61.0 billion and adjusted EPS to $2.70 to $2.90, both below its 2026 ranges."
+  },
+  {
+   "t": "ORLY",
+   "title": "A DIY Boom Ahead?",
+   "src": "Barrons.com",
+   "time": "2026-12-15T18:49:00Z",
+   "url": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo",
+   "sum": "As interest rates rise, drivers keep their cars longer, prompting more purchases of replacement parts."
+  },
+  {
+   "t": "",
+   "title": "WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-15T18:41:39Z",
+   "url": "https://247wallst.com/investing/2026/12/15/wsj-says-retirees-are-60-in-stocks-its-really-a-handful-of-tech-giants-and-4-of-them-are-in-bear-markets/",
+   "sum": "Your retirement account may say 60% stocks, but your S&P 500 fund tells a more concentrated story. A handful of tech giants now drive the risk just as withdrawals begin, and the math on a $600,000 balance gets uncomfortable fast."
+  },
+  {
+   "t": "EQIX",
+   "title": "Equinix Stocks Rise 3.48% After Barclays Upgrades Data Center Landlord to Overweight",
+   "src": "GuruFocus.com",
+   "time": "2026-12-15T18:40:05Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equinix-stocks-rise-3-48-184005341.html",
+   "sum": "Barclays also lifted Digital Realty, saying it expects this year's strong performance to continue into 2027."
+  },
   {
    "t": "",
    "title": "Nasdaq-100 Flashes 'Death Cross' Signal. Is It Time To Flee The Stock Market?",
@@ -19,12 +115,28 @@
    "sum": "Pfizer is homing in on R&D as several patent expiries cast a shadow over the company’s revenue predictions."
   },
   {
+   "t": "SNDK",
+   "title": "Sandisk vs. Western Digital: Which Memory Stock Is a Better Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-15T18:24:02Z",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/15/sandisk-vs-western-digital-which-memory-stock-is-a-better-buy-for-2027/",
+   "sum": "Sandisk pairs high revenue growth with a debt-free balance sheet, while Western Digital relies on its hard disk drive strength in cloud storage."
+  },
+  {
    "t": "PFE",
    "title": "Sector Update: Healthcare Stocks Fall Tuesday Afternoon",
    "src": "MT Newswires",
    "time": "2026-12-15T18:23:26Z",
    "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-fall-tuesday-182326218.html",
    "sum": "Healthcare stocks fell Tuesday afternoon, with the NYSE Healthcare Index dropping 1.2% and the State"
+  },
+  {
+   "t": "SNDK",
+   "title": "Why It’s a Big Day for Anthropic Stock—and the AI Trade",
+   "src": "Barrons.com",
+   "time": "2026-12-15T18:21:00Z",
+   "url": "https://www.barrons.com/articles/anthropic-stock-ai-trade-85387840?siteid=yhoof2&yptr=yahoo",
+   "sum": "Plenty of early investors will be able to sell the AI lab’s shares on Tuesday—but perhaps they shouldn’t cash out just yet."
   },
   {
    "t": "",
@@ -35,22 +147,6 @@
    "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
   },
   {
-   "t": "PFE",
-   "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
-   "src": "Barrons.com",
-   "time": "2026-12-15T18:01:00Z",
-   "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
-   "sum": "Oracle rises after posting strong fiscal second-quarter earnings. It is lifting other AI stocks."
-  },
-  {
-   "t": "ARM",
-   "title": "Why Arm Holdings Stock Was Moving Higher Today",
-   "src": "Motley Fool",
-   "time": "2026-12-15T17:50:42Z",
-   "url": "https://www.fool.com/investing/2026/12/15/why-arm-holdings-stock-was-moving-higher-today/",
-   "sum": "Arm got a boost from a bullish analyst note and benefited from Oracle's strong quarter."
-  },
-  {
    "t": "HOOD",
    "title": "Coinbase’s 25% Collapse Over 1 Month: Goldman Sachs Expects 65% Returns For Buyers at Today’s Price",
    "src": "24/7 Wall St.",
@@ -59,36 +155,12 @@
    "sum": "Coinbase has sunk near its 52-week low while Wall Street analysts still see a big rebound. Behind that gap sits a diversification bet that may or may not offset a crypto slump still waiting for its bottom."
   },
   {
-   "t": "CEG",
-   "title": "Trump Media Stock Closes at an All-Time Low as Shareholders Approve a Fusion Merger",
+   "t": "SNDK",
+   "title": "Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings",
    "src": "24/7 Wall St.",
-   "time": "2026-12-15T17:43:25Z",
-   "url": "https://247wallst.com/investing/2026/12/15/trump-media-stock-closes-at-an-all-time-low-as-shareholders-approve-a-fusion-merger/",
-   "sum": "Shareholders cheered the fusion pivot, yet the stock sank anyway. Behind the lopsided vote sit a cash-hungry partner, auditors with doubts, and a bank that refused to say the price was fair."
-  },
-  {
-   "t": "ARM",
-   "title": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-15T17:33:09Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-   "sum": "The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings."
-  },
-  {
-   "t": "HPE",
-   "title": "CSCO is Overvalued at 20.79X P/E: Should You Still Buy the Stock?",
-   "src": "Zacks",
-   "time": "2026-12-15T17:32:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/csco-overvalued-20-79x-p-173200352.html",
-   "sum": "Cisco's accelerating AI infrastructure demand, growing Silicon One adoption and a $100 billion-plus networking refresh opportunity justify its premium valuation."
-  },
-  {
-   "t": "PFE",
-   "title": "Pfizer Stock Drops as Drugmaker Warns of a Difficult Year Ahead",
-   "src": "GuruFocus.com",
-   "time": "2026-12-15T17:04:52Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/pfizer-stock-drops-drugmaker-warns-170452470.html",
-   "sum": "Pfizer Stock Slips as 2027 Forecast Falls Short of Wall Street Expectations"
+   "time": "2026-12-15T17:45:05Z",
+   "url": "https://247wallst.com/investing/2026/12/15/micron-just-unlocked-a-35-billion-buyback-days-before-december-17-earnings/",
+   "sum": "A two-year restriction just expired, and Micron suddenly has room to buy back a slice of its own stock while shares sit well below their June peak. One investor explains why every dip sends him back to buy more."
   },
   {
    "t": "HOOD",
@@ -97,22 +169,6 @@
    "time": "2026-12-15T16:57:16Z",
    "url": "https://www.tikr.com/blog/circle-sinks-7-coinbase-down-6-as-bitcoin-slides-on-rate-rise-expectations?ref=yahoofinance&tlnk=yf-261215-hh345qx5",
    "sum": "Key TakeawaysCircle fell 7% today as bitcoin slid on expectations of more US rate rises, taking Coinbase, Robinhood and Strategy lower too. Circle earns most of its money from interest on USDC’s reserves, so higher rates should help it."
-  },
-  {
-   "t": "PFE",
-   "title": "Pfizer Warns of $5 Billion Revenue Hit From Patent Expirations",
-   "src": "GuruFocus.com",
-   "time": "2026-12-15T16:54:42Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/pfizer-warns-5-billion-revenue-165442469.html",
-   "sum": "The pharmaceutical giant expects a $5 billion revenue hit from growing generic and biosimilar competition."
-  },
-  {
-   "t": "ARM",
-   "title": "Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”",
-   "src": "TIKR",
-   "time": "2026-12-15T16:51:06Z",
-   "url": "https://www.tikr.com/blog/arm-soars-6-as-oracle-beats-and-says-its-ai-build-out-is-fully-funded?ref=yahoofinance&tlnk=yf-261215-hgc3m4gq",
-   "sum": "Key TakeawaysArm shares rose 5% today as AI chip stocks rallied on a blowout cloud quarter and a cloud giant’s word that its AI build-out is fully funded through fiscal 2030. Arm had no news of its own, so the bounce says more about AI spending sentiment after a 20% slide in the past month."
   },
   {
    "t": "",
@@ -137,62 +193,6 @@
    "time": "2026-12-15T16:41:09Z",
    "url": "https://247wallst.com/investing/2026/12/15/nvidia-just-introduced-buy-now-pay-later-to-the-ai-boom-thats-not-a-good-sign-for-wall-street/",
    "sum": "Nvidia is quietly letting its biggest customers pay a year late for the chips driving the AI boom. The fine print on receivables, guarantees, and cash flow reveals what that generosity is really hiding."
-  },
-  {
-   "t": "DDOG",
-   "title": "Datadog vs. UiPath: Which Stock Is a Better Buy for 2027?",
-   "src": "Motley Fool",
-   "time": "2026-12-15T16:35:02Z",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/15/datadog-vs-uipath-which-stock-is-a-better-buy-for-2027/",
-   "sum": "Datadog's 33,500 customers meet UiPath's heavy reliance on top clients, and the two take very different paths to enterprise spending."
-  },
-  {
-   "t": "",
-   "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
-   "src": "CryptoProwl",
-   "time": "2026-12-15T16:13:00Z",
-   "url": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400",
-   "sum": "Coinbase (NASDAQ: $COIN) on Tuesday began listing perpetual futures on 57 of the largest U.S.-listed stocks and exc..."
-  },
-  {
-   "t": "",
-   "title": "The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-15T16:07:06Z",
-   "url": "https://247wallst.com/investing/2026/12/15/the-3-million-retiree-and-nvidias-48-plunge-the-exact-nightmare-the-wall-street-journal-was-warning-about/",
-   "sum": "You never bought a single share of Nvidia, yet your S&P 500 fund quietly did. For a retiree drawing $10,000 a month, one stock's collapse inside a diversified fund can carry a surprisingly steep price in lost income."
-  },
-  {
-   "t": "HOOD",
-   "title": "24 States Could Hit Robinhood’s and DraftKings’ Prediction Markets",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-15T15:57:57Z",
-   "url": "https://247wallst.com/investing/2026/12/15/24-states-could-hit-robinhoods-and-draftkings-prediction-markets/",
-   "sum": "Two dozen attorneys general just took aim at the CFTC, and neither Robinhood nor DraftKings is named in the suit. One of them has far more to lose, and a procedural quirk may decide the fight."
-  },
-  {
-   "t": "",
-   "title": "This Mortgage Bond ETF Yields Over 4% and Pays Monthly but Income Isn’t the Whole Story",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-15T15:47:35Z",
-   "url": "https://247wallst.com/investing/2026/12/15/this-mortgage-bond-etf-yields-over-4-and-pays-monthly-but-income-isnt-the-whole-story/",
-   "sum": "A monthly check from government-backed mortgages sounds safe, yet the payout swings, the share price slides when rates climb, and the IRS may tax it harder than stock dividends. Before you chase the yield, check where you plan to hold it."
-  },
-  {
-   "t": "",
-   "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
-   "src": "MarketBeat",
-   "time": "2026-12-15T15:35:00Z",
-   "url": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "sum": "Cybersecurity stocks like BUG, SentinelOne, and Netskope are surging in late 2026 amid post-quantum encryption warnings, major breaches, and strong earnings, though valuations now exceed analyst price targets."
-  },
-  {
-   "t": "ORCL",
-   "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
-   "src": "Yahoo Finance",
-   "time": "2026-12-15T15:28:15Z",
-   "url": "https://finance.yahoo.com/technology/article/oracles-data-center-secret-70-of-new-ai-capacity-came-from-outside-its-biggest-sites-152815773.html",
-   "sum": "Oracle brought AI computing capacity online faster than it expected last quarter, helping it beat its revenue guidance by nearly $1 billion."
   }
  ]
 }
