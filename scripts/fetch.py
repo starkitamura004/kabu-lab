@@ -540,7 +540,18 @@ def main():
     (OUT / "t").mkdir(parents=True, exist_ok=True)
     ntk = sorted(px, key=lambda t: -caps[t])[:NEWS_TOP]
     ntk += [t for t in px if t not in ntk and ("w" in uni[t]["ix"] or (fund[t]["f"] or {}).get("etf"))]
-    snews = stock_news(ntk)
+    reuse = None
+    if os.environ.get("REUSE_STOCK_NEWS") == "1":
+        # Claude の翻訳を push しただけの実行では、銘柄ニュースを取り直さない（訳した見出しとずれないように）
+        try:
+            old = json.loads((ROOT / "news" / "stock_raw.json").read_text(encoding="utf-8"))
+            if old.get("items") and all(x.get("url") for x in old["items"]):
+                reuse = {}
+                for x in old["items"]:
+                    reuse.setdefault(x["t"], []).append({k: x[k] for k in ("id", "title", "src", "time", "url")})
+        except Exception:
+            reuse = None
+    snews = reuse if reuse is not None else stock_news(ntk)
     print(f"銘柄ニュース {len(snews)} 銘柄", flush=True)
     # Claude が毎日読んで見出しを日本語にするための元データ（直近4日分・重複なし。リポジトリに保存する）
     cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=4)).isoformat()
@@ -550,9 +561,10 @@ def main():
             if x["id"] in seen_ids or not x.get("time") or str(x["time"]) < cut:
                 continue
             seen_ids.add(x["id"])
-            sraw.append({"id": x["id"], "t": t, "title": x["title"], "src": x["src"], "time": x["time"]})
+            sraw.append({"id": x["id"], "t": t, "title": x["title"], "src": x["src"], "time": x["time"], "url": x["url"]})
     (ROOT / "news").mkdir(exist_ok=True)
-    (ROOT / "news" / "stock_raw.json").write_text(json.dumps(
+    if reuse is None:
+      (ROOT / "news" / "stock_raw.json").write_text(json.dumps(
         {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "items": sraw},
         ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"銘柄ニュース（直近4日）{len(sraw)} 本", flush=True)

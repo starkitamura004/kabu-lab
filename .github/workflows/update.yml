@@ -57,6 +57,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 株価・業績を取得
         env:
+          REUSE_STOCK_NEWS: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '要約（Claude）') && '1' || '0' }}
           DEEPL_KEY: ${{ secrets.DEEPL_KEY }} # 任意：ニュース見出しの和訳用（Settings → Secrets に登録）
         run: python scripts/fetch.py
       - name: ニュースをリポジトリに保存（Claude が読んで要約する）
