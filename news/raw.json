@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-15T21:41:34+00:00",
+ "generated": "2026-12-15T22:01:30+00:00",
  "asof": "2026-12-15",
  "items": [
+  {
+   "t": "ORCL",
+   "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-15T21:47:23Z",
+   "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
+   "sum": "Oracle stock (ORCL) climbed higher in Tuesday's regular trading hours after topping fiscal second quarter revenue estimates, driven by cloud computing demand.\n\nCitizens head of technology equity research Pat Walravens sits down with Deirdre Bosa to discuss whether this proves that demand for AI infrastructure is starting to materialize."
+  },
+  {
+   "t": "PFE",
+   "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-15T21:31:31Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+   "sum": "The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings."
+  },
   {
    "t": "PFE",
    "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down",
@@ -17,14 +33,6 @@
    "time": "2026-12-15T21:19:46Z",
    "url": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/",
    "sum": "Americans nearing retirement hold more stock than they did before the last big crash, and the AI trade is already cracking. The same portfolio hits two investors very differently depending on one number, and the gap could decide whether your money lasts."
-  },
-  {
-   "t": "PFE",
-   "title": "Stock Market Today: Dow Drops 600 Points On Hawkish Fed Talk; Pfizer Hit By Patent Cliff (Live Coverage)",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-15T19:59:07Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-   "sum": "The Dow Jones index falls Tuesday on wholesale inflation worries. Oracle stock soars after earnings."
   },
   {
    "t": "DDOG",
@@ -185,14 +193,6 @@
    "time": "2026-12-15T16:43:34Z",
    "url": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/",
    "sum": "Your index fund looks diversified across 505 stocks, but one chipmaker's bad day can drag the whole thing down. Check how many times you may own the same company across your IRA, 401(k), and brokerage account."
-  },
-  {
-   "t": "",
-   "title": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street.",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-15T16:41:09Z",
-   "url": "https://247wallst.com/investing/2026/12/15/nvidia-just-introduced-buy-now-pay-later-to-the-ai-boom-thats-not-a-good-sign-for-wall-street/",
-   "sum": "Nvidia is quietly letting its biggest customers pay a year late for the chips driving the AI boom. The fine print on receivables, guarantees, and cash flow reveals what that generosity is really hiding."
   }
  ]
 }

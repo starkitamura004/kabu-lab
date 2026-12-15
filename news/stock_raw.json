@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:40:59+00:00",
+ "generated": "2026-12-15T22:00:31+00:00",
  "items": [
   {
    "id": "784ecce521",
@@ -42,6 +42,14 @@
    "url": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103378.html"
   },
   {
+   "id": "7f937b125b",
+   "t": "GOOG",
+   "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-15T21:47:23Z",
+   "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html"
+  },
+  {
    "id": "32afccc61a",
    "t": "GOOG",
    "title": "Oracle jumps but US stocks close down as energy shares weigh",
@@ -64,14 +72,6 @@
    "src": "Insider Monkey",
    "time": "2026-12-15T21:10:59Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/ai-phase-2-why-smart-211059434.html"
-  },
-  {
-   "id": "0fbea25125",
-   "t": "GOOG",
-   "title": "Marvell’s (MRVL) Growth Has More Room to Run",
-   "src": "TipRanks",
-   "time": "2026-12-15T21:10:00Z",
-   "url": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html"
   },
   {
    "id": "271e3e452b",
@@ -98,20 +98,36 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html"
   },
   {
-   "id": "359c3d0e45",
+   "id": "12c1052e3e",
    "t": "NVDA",
-   "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-15T21:25:43Z",
-   "url": "https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo"
+   "title": "Nvidia stock hits lowest level since May 2025",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-15T21:58:40Z",
+   "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html"
   },
   {
-   "id": "78204dc197",
+   "id": "b733cba034",
    "t": "NVDA",
-   "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
+   "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
    "src": "Investor's Business Daily",
-   "time": "2026-12-15T21:16:23Z",
-   "url": "https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/?src=A00220&yptr=yahoo"
+   "time": "2026-12-15T21:49:02Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo"
+  },
+  {
+   "id": "15bba23dc6",
+   "t": "NVDA",
+   "title": "US Equity Markets End Lower Amid Broad Declines Led by Interest-Rate Sensitive Sectors",
+   "src": "MT Newswires",
+   "time": "2026-12-15T21:45:30Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-214530503.html"
+  },
+  {
+   "id": "af1374a9e5",
+   "t": "NVDA",
+   "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+   "src": "Reuters",
+   "time": "2026-12-15T21:36:04Z",
+   "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html"
   },
   {
    "id": "9c24be6245",
@@ -122,6 +138,14 @@
    "url": "https://finance.yahoo.com/video/investors-weigh-2027-price-targets-nvidia-buy-now--pay-later-chips-tech-leaders-at-g20-184507048.html"
   },
   {
+   "id": "e5e6837904",
+   "t": "AMZN",
+   "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-15T21:31:31Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo"
+  },
+  {
    "id": "3e5b9aae4a",
    "t": "AMZN",
    "title": "Prediction: Amazon Stock Will Be Worth This Much by the End of 2027",
@@ -130,12 +154,12 @@
    "url": "https://www.fool.com/investing/2026/12/15/prediction-amazon-stock-worth-this-much-by-end-2027/"
   },
   {
-   "id": "e5e6837904",
+   "id": "78204dc197",
    "t": "AMZN",
-   "title": "Stock Market Today: Dow Drops 600 Points On Hawkish Fed Talk; Pfizer Hit By Patent Cliff (Live Coverage)",
+   "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
    "src": "Investor's Business Daily",
-   "time": "2026-12-15T19:59:07Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo"
+   "time": "2026-12-15T21:16:23Z",
+   "url": "https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/?src=A00220&yptr=yahoo"
   },
   {
    "id": "b6287ab360",
@@ -202,12 +226,20 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-204806845.html"
   },
   {
-   "id": "30b09003b3",
-   "t": "META",
-   "title": "CoreWeave Slips 3% on a Cheaper $4.3 Billion Loan: Lenders Trust It More Than Shareholders Do",
-   "src": "TIKR",
-   "time": "2026-12-15T20:30:11Z",
-   "url": "https://www.tikr.com/blog/coreweave-slips-3-on-a-cheaper-4-3-billion-loan-lenders-trust-it-more-than-shareholders-do?ref=yahoofinance&tlnk=yf-261215-9h4gw83c"
+   "id": "b1dfd886a0",
+   "t": "AVGO",
+   "title": "Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery",
+   "src": "BeInCrypto",
+   "time": "2026-12-15T21:30:00Z",
+   "url": "https://beincrypto.com/bofa-top-chip-stocks-2027-recovery/?utm_source=yahoo&utm_medium=syndication"
+  },
+  {
+   "id": "0fbea25125",
+   "t": "AVGO",
+   "title": "Marvell’s (MRVL) Growth Has More Room to Run",
+   "src": "TipRanks",
+   "time": "2026-12-15T21:10:00Z",
+   "url": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html"
   },
   {
    "id": "3168df8cbe",
@@ -226,14 +258,6 @@
    "url": "https://www.fool.com/investing/2026/12/15/is-broadcom-a-smarter-ai-chip-bet-than-nvidia-right-now/"
   },
   {
-   "id": "29b233e936",
-   "t": "AVGO",
-   "title": "AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-15T19:02:25Z",
-   "url": "https://247wallst.com/investing/2026/12/15/amd-is-up-97-this-year-but-has-tumbled-21-in-the-past-month-can-amd-stock-climb-to-500-before-the-end-of-2027/"
-  },
-  {
    "id": "d7ff02253b",
    "t": "TSLA",
    "title": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
@@ -248,6 +272,14 @@
    "src": "Motley Fool",
    "time": "2026-12-15T21:15:01Z",
    "url": "https://www.fool.com/investing/2026/12/15/is-tesla-stock-a-smart-buy-after-its-failed-spacex-merger/"
+  },
+  {
+   "id": "03877067a3",
+   "t": "TSLA",
+   "title": "Tesla’s Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-15T21:06:00Z",
+   "url": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?siteid=yhoof2&yptr=yahoo"
   },
   {
    "id": "9584c7f1d6",
@@ -266,14 +298,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-turning-boeing-one-day-203005131.html"
   },
   {
-   "id": "f4373e574c",
-   "t": "TSLA",
-   "title": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
-   "src": "Stocktwits",
-   "time": "2026-12-15T20:19:30Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-ceo-elon-musk-eyes-fsd-approval-in-uk-by-q1-2027-after-eu-greenlight/cN5yXA7RabD"
-  },
-  {
    "id": "d48cbbe533",
    "t": "LLY",
    "title": "Novo Nordisk Is Down 21% in 2026 Despite the “Strongest Ever GLP-1 Launch by Volume.” Time to Buy?",
@@ -290,6 +314,14 @@
    "url": "https://247wallst.com/investing/2026/12/15/barclays-just-cut-its-hims-hers-stock-price-target-by-60/"
   },
   {
+   "id": "5fb285cbff",
+   "t": "LLY",
+   "title": "Pfizer leans on oncology, metabolic pipeline to offset $5bn+ revenue headwinds",
+   "src": "Pharmaceutical Technology",
+   "time": "2026-12-15T18:32:03Z",
+   "url": "https://www.pharmaceutical-technology.com/news/pfizer-5bn-2027-revenue-headwinds-oncology-metabolic-pipeline/"
+  },
+  {
    "id": "b9c9f3222c",
    "t": "LLY",
    "title": "Health Care Roundup: Market Talk",
@@ -304,14 +336,6 @@
    "src": "Trefis",
    "time": "2026-12-15T17:12:27Z",
    "url": "https://www.trefis.com/stock/iwf/articles/635104/iwf-or-vug-are-you-in-the-right-growth-fund/2026-12-15"
-  },
-  {
-   "id": "b639a5e452",
-   "t": "LLY",
-   "title": "The Obesity-Drug Boom Is Aging. Here's My Honest Take on Whether Investors Should Still Buy Eli Lilly and Novo Nordisk",
-   "src": "Motley Fool",
-   "time": "2026-12-15T16:35:02Z",
-   "url": "https://www.fool.com/investing/2026/12/15/the-obesity-drug-boom-is-aging-heres-my-honest-take-on-whether-investors-should-still-buy-eli-lilly-and-novo-nordisk/"
   },
   {
    "id": "4290fcc243",
@@ -352,6 +376,14 @@
    "src": "Barrons.com",
    "time": "2026-12-15T15:23:00Z",
    "url": "https://www.barrons.com/articles/warren-buffett-will-estate-planning-inheritance-3caed4dd?siteid=yhoof2&yptr=yahoo"
+  },
+  {
+   "id": "359c3d0e45",
+   "t": "WMT",
+   "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-15T21:25:43Z",
+   "url": "https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo"
   },
   {
    "id": "3cc4d9e3d2",
@@ -410,20 +442,20 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-2-23-185620098.html"
   },
   {
+   "id": "45ed5acb91",
+   "t": "MU",
+   "title": "Micron At Four Times Earnings Is Still A Buy",
+   "src": " TheStreet",
+   "time": "2026-12-15T18:37:17Z",
+   "url": "https://cdn.jwplayer.com/previews/dl3umH6B"
+  },
+  {
    "id": "81065d1700",
    "t": "MU",
    "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
    "src": "Motley Fool",
    "time": "2026-12-15T18:35:01Z",
    "url": "https://www.fool.com/investing/2026/12/15/not-nvidia-not-broadcom-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai-chip-stock-through-2030-it-would-be-this-one/"
-  },
-  {
-   "id": "9fcc2195db",
-   "t": "MU",
-   "title": "Why Micron Stock Keeps Going Up",
-   "src": "Motley Fool",
-   "time": "2026-12-15T18:27:01Z",
-   "url": "https://www.fool.com/investing/2026/12/15/why-micron-is-gaining-again/"
   },
   {
    "id": "3b184df092",
@@ -536,6 +568,14 @@
    "src": "CryptoProwl",
    "time": "2026-12-15T16:13:00Z",
    "url": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400"
+  },
+  {
+   "id": "29b233e936",
+   "t": "AMD",
+   "title": "AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-15T19:02:25Z",
+   "url": "https://247wallst.com/investing/2026/12/15/amd-is-up-97-this-year-but-has-tumbled-21-in-the-past-month-can-amd-stock-climb-to-500-before-the-end-of-2027/"
   },
   {
    "id": "9fa0d80c91",
@@ -690,6 +730,14 @@
    "url": "https://finance.yahoo.com/healthcare/articles/small-biotech-acquisition-candidates-adrx-134446520.html"
   },
   {
+   "id": "ba575fdd30",
+   "t": "ASML",
+   "title": "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding",
+   "src": "Motley Fool",
+   "time": "2026-12-15T21:50:02Z",
+   "url": "https://www.fool.com/investing/2026/12/15/monster-semiconductor-stocks-buy-before-20227-asml-avgo-marvell/"
+  },
+  {
    "id": "24da5a8fbd",
    "t": "ASML",
    "title": "5 Best 10x Stocks to Buy Now",
@@ -720,14 +768,6 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-15T13:07:59Z",
    "url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/"
-  },
-  {
-   "id": "d15de3ddbe",
-   "t": "ASML",
-   "title": "The Morning Risk Report: The Dutch Are Angry at U.S. Chip Policing",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-15T12:56:00Z",
-   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-the-dutch-are-angry-at-u-s-chip-policing-c21b471a?siteid=yhoof2&yptr=yahoo"
   },
   {
    "id": "7217722e2e",
@@ -1026,14 +1066,6 @@
    "url": "https://www.tikr.com/blog/cummins-vs-home-depot-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261215-8888wxp4"
   },
   {
-   "id": "af1374a9e5",
-   "t": "ORCL",
-   "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
-   "src": "Reuters",
-   "time": "2026-12-15T21:36:04Z",
-   "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html"
-  },
-  {
    "id": "099cdd0cdf",
    "t": "ORCL",
    "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
@@ -1160,14 +1192,6 @@
    "src": "Proactive",
    "time": "2026-12-15T18:23:00Z",
    "url": "https://www.proactiveinvestors.com/companies/news/1103614/disney-trades-in-line-with-the-s-p-500-but-bofa-sees-room-for-more-1103614.html"
-  },
-  {
-   "id": "6c0142fb1a",
-   "t": "BAC",
-   "title": "IonQ Soars 6% as BofA Stays Bullish on Quantum Into 2027: “The Scale Leader in Quantum”",
-   "src": "TIKR",
-   "time": "2026-12-15T16:58:43Z",
-   "url": "https://www.tikr.com/blog/ionq-soars-6-as-bofa-stays-bullish-on-quantum-into-2027-the-scale-leader-in-quantum?ref=yahoofinance&tlnk=yf-261215-23w995gv"
   },
   {
    "id": "760217199d",
@@ -1682,6 +1706,14 @@
    "url": "https://www.tikr.com/blog/trumps-labor-department-opens-401ks-to-private-markets-thats-great-news-for-goldman-sachs?ref=yahoofinance&tlnk=yf-261215-hg4r897v"
   },
   {
+   "id": "5f393c01e1",
+   "t": "GS",
+   "title": "Goldman Sachs Is Gibbons' Bank Pick For AI Financing",
+   "src": " TheStreet",
+   "time": "2026-12-15T18:39:40Z",
+   "url": "https://cdn.jwplayer.com/previews/yfBCSeRR"
+  },
+  {
    "id": "f287951187",
    "t": "GS",
    "title": "3 Financial Stocks Offering Shorter Duration Bond Defense If Recession Odds Rise",
@@ -1762,6 +1794,14 @@
    "url": "https://www.retailbankerinternational.com/news/monzo-funding-valuation/"
   },
   {
+   "id": "293c036fa4",
+   "t": "MCD",
+   "title": "Wells Fargo Raises Its McDonald’s Target to $320. Is It Still Too Low?",
+   "src": "TIKR",
+   "time": "2026-12-15T21:20:24Z",
+   "url": "https://www.tikr.com/blog/wells-fargo-raises-its-mcdonalds-target-to-320-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261215-863rj39g"
+  },
+  {
    "id": "7589e866fb",
    "t": "MCD",
    "title": "Food fight: McDonald’s franchisees object to expensive upgrades sought by corporate",
@@ -1792,14 +1832,6 @@
    "src": "Trefis",
    "time": "2026-12-15T15:06:10Z",
    "url": "https://www.trefis.com/stock/cmg/articles/635020/what-moved-chipotle-stock-on-monday/2026-12-15"
-  },
-  {
-   "id": "f2a449ee11",
-   "t": "MCD",
-   "title": "Business Wire Seeks a New CEO as AI Reshapes Corporate PR",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-15T14:31:00Z",
-   "url": "https://www.wsj.com/cmo-today/business-wire-seeks-a-new-ceo-as-ai-reshapes-corporate-pr-94b00026?siteid=yhoof2&yptr=yahoo"
   },
   {
    "id": "b5a61efff0",
@@ -2226,14 +2258,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-analog-devices-changed-221629672.html"
   },
   {
-   "id": "0967c63f45",
-   "t": "ADI",
-   "title": "Top Analyst Reports for Arista, Alibaba & Qualcomm",
-   "src": "Zacks",
-   "time": "2026-12-11T21:55:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-arista-alibaba-215500952.html"
-  },
-  {
    "id": "e6410a7fea",
    "t": "UNP",
    "title": "UNP Earns Multiple Customer Awards for Service Excellence",
@@ -2328,14 +2352,6 @@
    "src": "GuruFocus.com",
    "time": "2026-12-15T18:57:42Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stocks-fall-3-25-185742977.html"
-  },
-  {
-   "id": "5fb285cbff",
-   "t": "PFE",
-   "title": "Pfizer leans on oncology, metabolic pipeline to offset $5bn+ revenue headwinds",
-   "src": "Pharmaceutical Technology",
-   "time": "2026-12-15T18:32:03Z",
-   "url": "https://www.pharmaceutical-technology.com/news/pfizer-5bn-2027-revenue-headwinds-oncology-metabolic-pipeline/"
   },
   {
    "id": "9cf1812e6b",
@@ -2826,14 +2842,6 @@
    "url": "https://247wallst.com/investing/2026/12/15/marvell-is-up-79-this-year-including-3-today-can-mrvl-stock-hit-200-before-the-end-of-2027/"
   },
   {
-   "id": "836213bf35",
-   "t": "MRVL",
-   "title": "BofA’s top 5 U.S. semiconductor picks for 2027",
-   "src": "Investing.com",
-   "time": "2026-12-15T17:14:40Z",
-   "url": "https://finance.yahoo.com/technology/articles/bofa-top-5-us-semiconductor-171440551.html"
-  },
-  {
    "id": "efe529cf05",
    "t": "MO",
    "title": "Update: Market Chatter: Altria and Japan Tobacco's Joint Takeover Bid Rejected by Imperial Brands",
@@ -2888,14 +2896,6 @@
    "src": "Barchart",
    "time": "2026-12-15T12:25:19Z",
    "url": "https://www.barchart.com/story/news/9287885/the-post-quantum-y2k-why-hardware-first-fortinet-could-outpace-software-rivals"
-  },
-  {
-   "id": "89a9afe0d7",
-   "t": "FTNT",
-   "title": "Fortinet Sees $25 Billion Industrial Security Opportunity as Critical Infrastructure Threats Grow",
-   "src": "MarketBeat",
-   "time": "2026-12-14T22:12:15Z",
-   "url": "https://www.marketbeat.com/instant-alerts/event-fortinet-sees-25-billion-industrial-security-opportunity-as-critical-infrastructure-threats-grow-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance"
   },
   {
    "id": "86305c85c3",
@@ -3992,6 +3992,14 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-15T17:30:51Z",
    "url": "https://247wallst.com/investing/2026/12/15/20-years-on-wall-street-taught-me-5-large-cap-high-yield-reit-giants-you-never-sell/"
+  },
+  {
+   "id": "d2e195854b",
+   "t": "GLW",
+   "title": "Corning Is Down 64% From Its June High. Its Gen AI Sales Doubled, “Outpacing GPU Unit Growth.” Time to Buy?",
+   "src": "TIKR",
+   "time": "2026-12-15T20:36:42Z",
+   "url": "https://www.tikr.com/blog/corning-is-down-63-from-its-june-high-its-gen-ai-sales-doubled-outpacing-gpu-unit-growth-time-to-buy?ref=yahoofinance&tlnk=yf-261215-73g572p5"
   },
   {
    "id": "cfd552fa6f",
