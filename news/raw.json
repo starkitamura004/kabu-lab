@@ -1,7 +1,47 @@
 {
- "generated": "2026-12-16T22:13:58+00:00",
+ "generated": "2026-12-16T22:46:20+00:00",
  "asof": "2026-12-16",
  "items": [
+  {
+   "t": "SNDK",
+   "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-16T22:30:00Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+   "sum": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys."
+  },
+  {
+   "t": "",
+   "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-16T22:28:56Z",
+   "url": "https://247wallst.com/investing/2026/12/16/your-target-date-fund-gets-safer-at-65-as-the-wsj-reports-your-brokerage-account-got-riskier-without-you-touching-it/",
+   "sum": "A 60/40 portfolio left untouched since 2022 quietly stopped being 60/40, and the market never sent a notice. Find out how far it drifted, what a 2008-style drop would cost a new retiree now, and the three checks to run today."
+  },
+  {
+   "t": "AMD",
+   "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+   "src": "Motley Fool",
+   "time": "2026-12-16T22:16:53Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/",
+   "sum": "On Dec. 16, 2026, Nvidia shares climbed as chipmakers rallied on renewed AI momentum, with investors now watching for upcoming earnings guidance."
+  },
+  {
+   "t": "AMD",
+   "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+   "src": "Motley Fool",
+   "time": "2026-12-16T22:15:36Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+   "sum": "Tech shares bounced back from a multi-day slump as reports of expanded chip exports to China lifted sentiment, today, Dec. 16, 2026."
+  },
+  {
+   "t": "",
+   "title": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need ‘Dry Powder’",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-16T22:07:46Z",
+   "url": "https://247wallst.com/investing/2026/12/16/stocks-are-down-nearly-9-in-a-month-and-wes-moss-explains-why-investors-need-dry-powder/",
+   "sum": "A retiree who must sell stocks during a slide locks in losses at the worst moment. Wes Moss says four kinds of boring money prevent that, though each carries a cost that could quietly eat away at your returns."
+  },
   {
    "t": "GEV",
    "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
@@ -12,11 +52,11 @@
   },
   {
    "t": "SNDK",
-   "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-16T21:52:59Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-   "sum": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys."
+   "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-16T21:46:01Z",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+   "sum": "↗️ Anthropic (ANT): The AI company rose 1.7% after users on social media suggested that it had begun upgrading users to a more powerful version of its Claude Fable model."
   },
   {
    "t": "SNDK",
@@ -67,6 +107,14 @@
    "sum": "Nvidia’s regulatory storm has pushed many investors to reconsider how much risk they really want tied to one AI champion. Sudden investigations, governance questions and a share price that has already dropped about 50% from its October peak have opened the door for other stories to matter more. This piece walks through three stocks exposed to the same news currents and shows where some investors are now looking instead. The three stocks covered next are only a sample of what some investors..."
   },
   {
+   "t": "SNDK",
+   "title": "Tech Stocks Bounce Back",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-16T21:13:00Z",
+   "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
+   "sum": "Plus, Micron jumps and the dollar rally rolls on."
+  },
+  {
    "t": "ARM",
    "title": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
    "src": "Simply Wall St.",
@@ -83,36 +131,12 @@
    "sum": "Key TakeawaysJosh Brown questioned whether Sandisk (SNDK) could return to losses as the memory cycle turns. Sandisk’s multiyear contracts include financial guarantees and pricing floors that management estimates support gross margins of approximately 80% on contracted business."
   },
   {
-   "t": "AMD",
-   "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-16T20:57:31Z",
-   "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/",
-   "sum": "Bank of America just dethroned NVIDIA as its favorite chip stock, and Broadcom is the one wearing the crown. But a quiet warning about further chip losses and one looming March date could decide whether the rally holds."
-  },
-  {
-   "t": "SNDK",
+   "t": "STX",
    "title": "Sandisk Surges 12% Alongside Micron’s Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
    "src": "24/7 Wall St.",
    "time": "2026-12-16T20:56:49Z",
    "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/",
    "sum": "Sandisk jumped on news it had no part in, yet the shares still trail where they stood a month ago. The real question is whether falling spot prices will break the contract pricing that bulls are counting on."
-  },
-  {
-   "t": "SNDK",
-   "title": "Demand Is “Going to Go On for a Very Long Time,” Says Sandisk’s CEO. Bernstein’s Six-Month NAND Peak Looks Early",
-   "src": "TIKR",
-   "time": "2026-12-16T20:51:11Z",
-   "url": "https://www.tikr.com/blog/demand-is-going-to-go-on-for-a-very-long-time-says-sandisks-ceo-bernsteins-six-month-nand-peak-looks-early?ref=yahoofinance&tlnk=yf-261216-f4c5rwjq",
-   "sum": "Key TakeawaysSandisk CEO David Goeckeler said on Dec. 10 that data center demand for its flash will last a very long time."
-  },
-  {
-   "t": "AMD",
-   "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-16T20:40:52Z",
-   "url": "https://247wallst.com/investing/2026/12/16/michael-burry-swapped-his-last-nvidia-puts-for-long-dated-calls-today-nvda-stock-is-up-4-even-as-burry-warns-of-an-extended-bear-market/",
-   "sum": "The investor famous for betting against the housing bubble just dumped his last NVIDIA puts, yet he still sees a long AI downturn ahead. His reasoning, plus a Senate hearing looming over China chip sales, makes the next move anything but simple."
   },
   {
    "t": "",
@@ -137,14 +161,6 @@
    "time": "2026-12-16T20:33:26Z",
    "url": "https://247wallst.com/investing/2026/12/16/lock-in-committed-supply-of-a-critical-component-says-dan-ives-micron-just-jumped-8-on-an-8-5-billion-memory-deal-with-apple/",
    "sum": "Apple just committed billions to a single Micron factory, yet the chips it covers won't ship until 2028 and skip the memory inside your iPhone. So why did Sandisk and Western Digital outrun Micron on the news?"
-  },
-  {
-   "t": "AMD",
-   "title": "Cerebras Is the Real Winner of OpenAI’s IPO Plans. Its Backlog Rides on One Buyer",
-   "src": "TIKR",
-   "time": "2026-12-16T20:14:19Z",
-   "url": "https://www.tikr.com/blog/cerebras-is-the-real-winner-of-openais-ipo-plans-its-backlog-rides-on-one-buyer?ref=yahoofinance&tlnk=yf-261216-m5gmcfc4",
-   "sum": "Key TakeawaysCerebras shares jumped 8% today after Susquehanna initiated coverage, on the same day OpenAI was reported to be targeting an IPO next spring. OpenAI’s take-or-pay contract makes up most of Cerebras’ $26."
   },
   {
    "t": "GEV",
@@ -177,22 +193,6 @@
    "time": "2026-12-16T19:43:22Z",
    "url": "https://247wallst.com/investing/2026/12/16/the-dow-and-nasdaq-have-now-wiped-out-all-of-their-2026-gains/",
    "sum": "Five straight losing days have erased a year of progress, and the damage is not spread evenly. A few pricey stocks, a hot inflation reading, and one China report are driving the slide, but small caps tell a different story."
-  },
-  {
-   "t": "GEV",
-   "title": "Bloom Energy Soars 7%, GE Vernova Up 8% as AI Power Stocks Rebound From Selloff",
-   "src": "TIKR",
-   "time": "2026-12-16T19:42:59Z",
-   "url": "https://www.tikr.com/blog/bloom-energy-soars-7-ge-vernova-up-8-as-ai-power-stocks-rebound-from-selloff?ref=yahoofinance&tlnk=yf-261216-759pgh72",
-   "sum": "Key TakeawaysBloom Energy shares rose 7% today with no news of their own, as GE Vernova, Vertiv and other AI power stocks recovered from Tuesday’s selloff. Oracle saying its AI build-out is fully funded gives analysts one less reason to cut Bloom’s estimates, but no new reason to raise them."
-  },
-  {
-   "t": "MPWR",
-   "title": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
-   "src": "TIKR",
-   "time": "2026-12-16T19:38:58Z",
-   "url": "https://www.tikr.com/blog/nebius-soars-8-ase-technology-holding-co-up-8-as-ai-stocks-rebound-shrugging-off-bairds-target-cut?ref=yahoofinance&tlnk=yf-261216-2vqvf77j",
-   "sum": "Key TakeawaysNebius shares rose 8% today as AI stocks rebounded, after Jabil raised its outlook and now expects about $27. 6 billion of AI-related revenue, up 92%."
   }
  ]
 }
