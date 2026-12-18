@@ -1,195 +1,186 @@
 {
- "generated": "2026-12-17T22:44:26+00:00",
- "basis": "2026-12-17T22:06:58+00:00",
+ "generated": "2026-12-18T22:44:28+00:00",
+ "basis": "2026-12-18T22:07:55+00:00",
  "digest": [
   {
-   "text": "中国との貿易懸念が和らぎ、半導体・AI株が2日続けて上昇",
+   "text": "米国株は3日続けて上昇、S&P500は全11業種がプラスで終了",
    "s": "pos"
   },
   {
-   "text": "AI投資の資金繰り不安が後退し、ハイテク中心に米国株が上昇",
-   "s": "pos"
-  },
-  {
-   "text": "対中AI半導体をめぐる議会の追及や、景気後退を警戒する声も",
+   "text": "半導体株が反発、ただしマイクロンは好決算でも売られる",
    "s": "mix"
+  },
+  {
+   "text": "FRBのハマック氏が2027年の追加利上げを示唆し、金利が重し",
+   "s": "neg"
   }
  ],
  "items": [
   {
-   "t": "NVDA",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-17T21:26:40Z",
-   "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html",
-   "s": "pos",
-   "title": "AI関連株の買いが復活、資金調達への不安が和らぐ",
-   "lines": [
-    "AI設備の巨額投資を賄えるかという不安から、どう資金を出すかに議論が移った。",
-    "投資家が資金の出し方を見つけ始め、信頼が戻りハイテク株が上昇。"
-   ]
-  },
-  {
    "t": "",
    "src": "MT Newswires",
-   "time": "2026-12-17T18:14:13Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html",
+   "time": "2026-12-18T21:30:29Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213029954.html",
    "s": "pos",
-   "title": "昼すぎに米国株が上昇、主要ETFも高い",
+   "title": "米国株が幅広く上昇、S&P500の全11業種がプラス",
    "lines": [
-    "幅広い市場に連動するETFのIWMとIVVが上昇した。"
+    "金曜の米国株は主要指数がそろって上昇して取引を終えた。",
+    "S&P500の11業種すべてが値上がりした。"
    ]
   },
   {
-   "t": "STX",
-   "src": "TIKR",
-   "time": "2026-12-17T19:16:54Z",
-   "url": "https://www.tikr.com/blog/applied-materials-soars-6-lam-research-up-7-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-chv5r4pj",
+   "t": "",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-18T21:30:31Z",
+   "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
    "s": "pos",
-   "title": "アプライド6%高・ラム7%高、半導体株の上昇が2日続く",
+   "title": "乱高下の1週間、半導体株が大きく反発",
    "lines": [
-    "米中の半導体貿易をめぐる緊張が和らぐ兆しで半導体株が上昇。",
-    "アプライド・マテリアルズは2日続伸、ラムリサーチやシーゲイトも上昇。"
+    "半導体ETF（SOXX）は水曜と木曜に2日続けて5%上昇した。",
+    "荒れ気味の第4四半期の中で目立つ反発となった。"
    ]
   },
   {
-   "t": "STX",
-   "src": "TIKR",
-   "time": "2026-12-17T21:18:27Z",
-   "url": "https://www.tikr.com/blog/coherent-soars-11-lumentum-up-11-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-gpwchqp9",
-   "s": "pos",
-   "title": "コヒレント11%高・ルメンタム11%高、中国との貿易懸念が後退",
-   "lines": [
-    "中国との貿易不安の後退で半導体高が2日目に入り、コヒレントが11%上昇。",
-    "ルメンタム、シーゲイト、ラムリサーチなども上昇した。",
-    "BofAの数字では、コヒレントの新規売上の約85%が800G以上の製品。"
-   ]
-  },
-  {
-   "t": "ARM",
-   "src": "TIKR",
-   "time": "2026-12-17T20:08:30Z",
-   "url": "https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval?ref=yahoofinance&tlnk=yf-261217-c28rjv6p",
-   "s": "pos",
-   "title": "オラクル7%高、半導体輸出の緩和でAI相場が復活",
-   "lines": [
-    "エヌビディア主導の上昇で、アームやヴァーティブ、サンディスクなども上昇。",
-    "オラクルのニューメキシコの拠点向けガスパイプラインが承認された。"
-   ]
-  },
-  {
-   "t": "MPWR",
-   "src": "TIKR",
-   "time": "2026-12-17T20:09:23Z",
-   "url": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j",
-   "s": "pos",
-   "title": "アルファベット5%高、AI・半導体株が再び上昇",
-   "lines": [
-    "サイタイム、アーム、モノリシック・パワーはさらに大きく上昇。",
-    "SemiAnalysisは、グーグルのTPUがGB300より費用あたり効率が高いと分析。"
-   ]
-  },
-  {
-   "t": "STX",
-   "src": "TIKR",
-   "time": "2026-12-17T19:05:28Z",
-   "url": "https://www.tikr.com/blog/broadcom-soars-7-in-chip-rally-as-musk-calls-spacex-chip-report-not-true?ref=yahoofinance&tlnk=yf-261217-cmc9cf23",
-   "s": "pos",
-   "title": "ブロードコム7%高、マスク氏はSpaceXの半導体報道を否定",
-   "lines": [
-    "半導体株の上昇が2日目に入り、シーゲイトやラムリサーチも上昇した。",
-    "SpaceXがブロードコムとAI半導体を作るとの報道を、マスク氏は「事実でない」と否定。"
-   ]
-  },
-  {
-   "t": "ARM",
-   "src": "GuruFocus.com",
-   "time": "2026-12-17T17:56:17Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-jump-10-175617683.html",
-   "s": "pos",
-   "title": "アーム株10.19%高、英国が10年計画の中心にAIと半導体",
-   "lines": [
-    "英国政府の計画で国内の半導体産業を拡大する方針が示された。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "GuruFocus.com",
-   "time": "2026-12-17T17:55:27Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-stocks-surge-8-175527017.html",
-   "s": "pos",
-   "title": "マーベル株8.5%高、独自AIチップ銘柄が上昇をけん引",
-   "lines": [
-    "売上の84%がデータセンター向けで、AIへの見方の変化に敏感な銘柄。"
-   ]
-  },
-  {
-   "t": "NVDA",
-   "src": "Yahoo Finance",
-   "time": "2026-12-17T18:46:34Z",
-   "url": "https://finance.yahoo.com/markets/article/bipartisan-senators-slam-lutnicks-testimony-vow-to-expand-probe-into-ai-chip-sales-to-china-184634869.html",
-   "s": "neg",
-   "title": "対中AI半導体輸出、上院が調査拡大へ、フアンCEOの捜査要求も",
-   "lines": [
-    "超党派の上院議員が、AI半導体の対中輸出をめぐるラトニック商務長官の証言を批判。",
-    "別に、バンクス上院議員が司法省にエヌビディアのフアンCEOの捜査を求めた。"
-   ]
-  },
-  {
-   "t": "STX",
+   "t": "",
    "src": "24/7 Wall St.",
-   "time": "2026-12-17T19:06:56Z",
-   "url": "https://247wallst.com/investing/2026/12/17/sandisk-rises-6-despite-wells-fargo-slashing-its-price-target-to-100-from-163-as-memory-stocks-rally-ahead-of-microns-report/",
+   "time": "2026-12-18T17:43:09Z",
+   "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
+   "s": "neg",
+   "title": "FRBのハマック氏、2027年に「あと数回」の利上げを予想",
+   "lines": [
+    "株が大きく上げた日に、FRB高官が引き締めは終わっていないと示した。",
+    "米国債利回りがS&P500の利益利回りを上回っているとの指摘。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-18T21:32:16Z",
+   "url": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
+   "s": "pos",
+   "title": "年末までに1400億ドルの株式買いの可能性とJPモルガン",
+   "lines": [
+    "厳しい四半期で年金や資産配分型ファンドの比率が崩れ、株の買い戻しが必要との見方。",
+    "過去最大のオプション満期と薄商いの祝日週が控え、タイミングが重要と指摘。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-18T21:41:58Z",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "s": "pos",
+   "title": "株式市場は3日続けて力強く上昇、17銘柄が買い場とIBD",
+   "lines": [
+    "市場は3日間で力強く上昇した。",
+    "IBDはクラウドストライク、テスラ、スペースXなど17銘柄が買い場にあるとしている。"
+   ]
+  },
+  {
+   "t": "MU",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-18T18:05:25Z",
+   "url": "https://finance.yahoo.com/video/micron-delivers-monster-earnings-but-wall-street-isnt-buying-it-180525949.html",
+   "s": "neg",
+   "title": "マイクロンは驚異的な決算も株価は下落",
+   "lines": [
+    "売上高は前年比366%増、1株利益は約700%増で、見通し引き上げと自社株買いも発表。",
+    "それでも株価はマイナスで、成長の鈍化やAI向けメモリー需要がピークとの懸念が出た。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "GuruFocus.com",
+   "time": "2026-12-18T17:58:08Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stocks-jump-8-67-175808841.html",
+   "s": "pos",
+   "title": "クラウドストライク株8.67%高、ウェルズ・ファーゴが目標株価を280ドルに",
+   "lines": [
+    "ウェルズ・ファーゴはセキュリティを2027年の勝ち組に挙げた。",
+    "IT幹部は同社が来年予算のシェアを伸ばすと見ているとの調査結果。"
+   ]
+  },
+  {
+   "t": "PANW",
+   "src": "GuruFocus.com",
+   "time": "2026-12-18T17:58:03Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html",
+   "s": "pos",
+   "title": "パロアルト株7.41%高で最高値、目標株価は540ドルに",
+   "lines": [
+    "ウェルズ・ファーゴがセキュリティを2027年のソフトウェアの本命に挙げた。",
+    "目標株価の引き上げがセクター全体の上昇をけん引した。"
+   ]
+  },
+  {
+   "t": "FTNT",
+   "src": "GuruFocus.com",
+   "time": "2026-12-18T17:57:06Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-8-76-175706648.html",
+   "s": "pos",
+   "title": "フォーティネット株8.76%高、セキュリティ株の上昇が広がる",
+   "lines": [
+    "ウェルズ・ファーゴが2027年のソフトウェア見通しでセクター全体の目標株価を引き上げた。",
+    "フォーティネットがセキュリティ株の上昇を先導した。"
+   ]
+  },
+  {
+   "t": "APP",
+   "src": "TIKR",
+   "time": "2026-12-18T20:53:17Z",
+   "url": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life?ref=yahoofinance&tlnk=yf-261218-rmg23w9j",
+   "s": "pos",
+   "title": "アップラビン9%高、AI・広告テック株がそろって反発",
+   "lines": [
+    "会社のニュースはなく、トレードデスクやユニティ、アリスタも上昇した。",
+    "第3四半期の売上は55%増、純利益は72%増と、反発の裏付けが最も強いとの見方。"
+   ]
+  },
+  {
+   "t": "PLTR",
+   "src": "TIKR",
+   "time": "2026-12-18T19:24:05Z",
+   "url": "https://www.tikr.com/blog/18-upside-for-palantir-mizuho-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-4q7qg44g",
    "s": "mix",
-   "title": "サンディスク6%高、ただウェルズ・ファーゴは目標を100ドルに下げ",
+   "title": "みずほがパランティアの目標株価を245ドルから230ドルに下げ",
    "lines": [
-    "ウェルズ・ファーゴは目標株価を163ドルから100ドルに引き下げた。",
-    "それでもマイクロンの決算を前にメモリー株が上昇し、買いが続いた。"
+    "12月16日の引き下げだが、なお約18%の上昇余地を示す水準。"
    ]
   },
   {
-   "t": "STX",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-17T17:57:09Z",
-   "url": "https://247wallst.com/investing/2026/12/17/one-ai-storage-shortage-could-send-seagate-soaring-toward-1350/",
+   "t": "PLTR",
+   "src": "TipRanks",
+   "time": "2026-12-18T21:36:00Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-pltr-could-reach-213600324.html",
    "s": "pos",
-   "title": "AIストレージ不足でシーゲイトはさらに上昇との見方",
+   "title": "パランティア、AI普及の加速で200ドル超えもとの見方",
    "lines": [
-    "大手クラウド企業が何年も先までシーゲイトのHDDを予約しているという。",
-    "CEOは追加の生産分もすでに売り先が決まっていると認めている。"
+    "株価は11月20日の安値143.49ドルから約36%上げ、12月17日は194.80ドルで終了。",
+    "筆者は強気を維持し、52週高値212.94ドルに近づいていると指摘。"
    ]
   },
   {
-   "t": "",
+   "t": "ANT",
    "src": "24/7 Wall St.",
-   "time": "2026-12-17T21:32:51Z",
-   "url": "https://247wallst.com/investing/2026/12/17/ex-cisco-ceo-john-chambers-sees-up-to-40-odds-of-a-2027-recession/",
-   "s": "neg",
-   "title": "元シスコCEOのチェンバース氏、2027年の景気後退確率は最大40%",
+   "time": "2026-12-18T18:03:04Z",
+   "url": "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/",
+   "s": "mix",
+   "title": "アンソロピックが4%高で最高値、ナスダック100入りを前に",
    "lines": [
-    "AIに楽観的なことで知られる同氏が、初めて景気後退の見通しを示した。"
+    "指数ファンドは12月21日に買う必要があり、先回りの買いが入っている。1カ月で48%上昇。",
+    "一方でロックアップ解除や新株の供給、空売りの増加がリスクとの指摘も。"
    ]
   },
   {
    "t": "",
-   "src": "Trefis",
-   "time": "2026-12-17T19:29:37Z",
-   "url": "https://www.trefis.com/stock/spy/articles/635644/sell-stocks-before-january-a-slide-not-seen-since-1941/2026-12-17",
+   "src": "Barrons.com",
+   "time": "2026-12-18T19:24:00Z",
+   "url": "https://www.barrons.com/articles/consumer-stocks-christmas-tree-sales-holiday-spending-93354417?siteid=yhoof2&yptr=yahoo",
    "s": "neg",
-   "title": "S&P500、1941年以来の下落に近づくとの記事",
+   "title": "クリスマスツリーの売れ行き鈍化、個人消費に注意信号か",
    "lines": [
-    "見出しはS&P500が1941年以来の下落に近づいていると伝えている。"
-   ]
-  },
-  {
-   "t": "AMD",
-   "src": "Investing.com",
-   "time": "2026-12-17T20:15:28Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html",
-   "s": "neu",
-   "title": "エヌビディアとAMDの割安度を比較、エヌビディアは37%下落後",
-   "lines": [
-    "エヌビディアの株価は利益の13.1倍、AMDは97.4倍。",
-    "エヌビディアは純利益率が4倍以上で割安に見え、AMDは高い成長期待を反映との見方。"
+    "ニューヨーク市のツリー販売業者が売れ行きの鈍さを報告している。",
+    "消費支出の弱さを示す可能性があるとの見方。"
    ]
   }
  ]
