@@ -1,7 +1,31 @@
 {
- "generated": "2026-12-18T22:07:55+00:00",
+ "generated": "2026-12-18T22:46:06+00:00",
  "asof": "2026-12-18",
  "items": [
+  {
+   "t": "",
+   "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-18T22:33:17Z",
+   "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
+   "sum": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math."
+  },
+  {
+   "t": "CRWD",
+   "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+   "src": "Motley Fool",
+   "time": "2026-12-18T22:33:01Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
+   "sum": "Wall Street extended its powerful rebound despite weakness in semiconductor stocks, but elevated interest rates and questions about AI spending could test the market's momentum heading into 2027."
+  },
+  {
+   "t": "CRWD",
+   "title": "Stocks to Watch Recap: Micron, Nike, Stellantis",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-18T21:45:41Z",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/stocks-to-watch-micron-nike-nvidia-JWBVxsrBM8Nfh0rZ0pa9?siteid=yhoof2&yptr=yahoo",
+   "sum": "↘️ Micron Technology (MU): The memory-chip company’s revenue guidance for the current quarter disappointed some investors and sparked concerns that the AI-driven memory boom may be reaching a peak."
+  },
   {
    "t": "CRWD",
    "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
@@ -27,6 +51,14 @@
    "sum": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size."
   },
   {
+   "t": "RCL",
+   "title": "Stocks Gain To Close out the Week",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-18T21:31:00Z",
+   "url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?siteid=yhoof2&yptr=yahoo",
+   "sum": "Plus, Micron dips and consumer confidence improves"
+  },
+  {
    "t": "MU",
    "title": "Markets close out a roller-coaster week as chip stocks rebound",
    "src": "Yahoo Finance Video",
@@ -41,6 +73,14 @@
    "time": "2026-12-18T21:30:29Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213029954.html",
    "sum": "US equity indexes ended higher Friday as all 11 S&P 500 sectors advanced. * The University of Mic"
+  },
+  {
+   "t": "",
+   "title": "Anthropic Stock Soars on Nasdaq-100 Eve",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-18T21:15:38Z",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
+   "sum": "Shares of AI-lab Anthropic jumped 13% Friday as the stock prepares to join the Nasdaq-100 index Monday morning."
   },
   {
    "t": "APP",
@@ -153,46 +193,6 @@
    "time": "2026-12-18T17:59:00Z",
    "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
    "sum": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked."
-  },
-  {
-   "t": "CRWD",
-   "title": "CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner",
-   "src": "GuruFocus.com",
-   "time": "2026-12-18T17:58:08Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stocks-jump-8-67-175808841.html",
-   "sum": "Wells Fargo lifted its CrowdStrike target to $280 and found IT executives expect the company to gain budget share next year."
-  },
-  {
-   "t": "CRWD",
-   "title": "Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target",
-   "src": "GuruFocus.com",
-   "time": "2026-12-18T17:58:03Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html",
-   "sum": "Wells Fargo named cybersecurity a top software bet for 2027 and raised its Palo Alto target to $540, leading a sector-wide rally."
-  },
-  {
-   "t": "FTNT",
-   "title": "Fortinet Stocks Jump 8.76% as Cybersecurity Rally Broadens",
-   "src": "GuruFocus.com",
-   "time": "2026-12-18T17:57:06Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-8-76-175706648.html",
-   "sum": "Fortinet led the security group higher after Wells Fargo raised targets across the sector in its 2027 software outlook."
-  },
-  {
-   "t": "",
-   "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T17:43:09Z",
-   "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
-   "sum": "Stocks staged a blowout rally on the very day a Fed official signaled the tightening isn't over. With Treasury yields now beating what the S&P 500 earns, SPY buyers face a question about what they're actually paying for."
-  },
-  {
-   "t": "",
-   "title": "Anthropic's Nasdaq-100 Entry Could Trigger $18.7 Billion In Buying. But A Wave Of New Shares Is Coming.",
-   "src": "International Business Times",
-   "time": "2026-12-18T17:25:25Z",
-   "url": "https://www.ibtimes.com/anthropic-nasdaq-100-index-inclusion-etf-demand-3811067",
-   "sum": "The Claude maker's index inclusion follows a 68% gain since its IPO and comes as investors weigh its enterprise AI prospects against rising share-supply risks."
   }
  ]
 }
