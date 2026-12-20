@@ -18,7 +18,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "data" / "segments.json"
-UA = "kabu-lab personal research (starkitamura004@users.noreply.github.com)"
+UA = "kabu-lab starkitamura004@users.noreply.github.com"
 S = requests.Session()
 S.headers.update({"User-Agent": UA, "Accept-Encoding": "gzip, deflate"})
 
