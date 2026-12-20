@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T03:37:55+00:00",
+ "generated": "2026-12-20T03:46:17+00:00",
  "items": [
   {
    "id": "ca1ee9dad1",
@@ -42,86 +42,6 @@
    "url": "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/"
   },
   {
-   "id": "78efe35b34",
-   "t": "GOOG",
-   "title": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
-   "src": "TheStreet",
-   "time": "2026-12-19T23:07:00Z",
-   "url": "https://www.thestreet.com/investing/stocks/cramers-openai-warning-sends-a-signal-to-oracle-stock-investors"
-  },
-  {
-   "id": "ce0bc29109",
-   "t": "GOOG",
-   "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T20:07:25Z",
-   "url": "https://247wallst.com/investing/2026/12/19/bill-ackman-owns-30-million-uber-shares-jim-cramer-says-avoid-the-stock-as-waymo-and-tesla-robotaxis-close-in/"
-  },
-  {
-   "id": "43304fed5f",
-   "t": "GOOG",
-   "title": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
-   "src": "Motley Fool",
-   "time": "2026-12-19T17:35:01Z",
-   "url": "https://www.fool.com/investing/2026/12/19/berkshire-hathaway-owns-usd700-million-of-spacex-but-it-s-not-what-you-think/"
-  },
-  {
-   "id": "86a9b39673",
-   "t": "GOOG",
-   "title": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential",
-   "src": "Barchart",
-   "time": "2026-12-19T16:00:03Z",
-   "url": "https://www.barchart.com/story/news/9364881/google-stock-has-a-515-target-in-sight-as-investors-begin-to-recognize-alphabets-ai-potential"
-  },
-  {
-   "id": "89b4c99dc5",
-   "t": "GOOG",
-   "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-   "src": "TIKR",
-   "time": "2026-12-19T15:52:08Z",
-   "url": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9"
-  },
-  {
-   "id": "63129c0774",
-   "t": "MSFT",
-   "title": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
-   "src": "TIKR",
-   "time": "2026-12-19T23:36:18Z",
-   "url": "https://www.tikr.com/blog/iren-is-down-80-from-its-june-high-what-will-it-take-to-get-back-to-70?ref=yahoofinance&tlnk=yf-261219-xxpcrgx6"
-  },
-  {
-   "id": "3255766ae7",
-   "t": "MSFT",
-   "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T20:17:00Z",
-   "url": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/"
-  },
-  {
-   "id": "faaf6fc993",
-   "t": "MSFT",
-   "title": "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
-   "src": "TIKR",
-   "time": "2026-12-19T19:21:09Z",
-   "url": "https://www.tikr.com/blog/banks-face-a-massive-capex-cycle-for-a-post-quantum-world-per-josh-brown-thats-bad-news-for-jpmorgan?ref=yahoofinance&tlnk=yf-261219-4fh5c8gx"
-  },
-  {
-   "id": "6114093ace",
-   "t": "MSFT",
-   "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
-   "src": "TIKR",
-   "time": "2026-12-19T19:21:06Z",
-   "url": "https://www.tikr.com/blog/rumors-say-sam-might-get-replaced-at-openai-per-gary-marcus-microsoft-holders-should-brace?ref=yahoofinance&tlnk=yf-261219-wpr9x8wx"
-  },
-  {
-   "id": "5db799bbab",
-   "t": "MSFT",
-   "title": "What Atea (OB:ATEA) Holders Saw Early",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T19:07:11Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/atea-ob-atea-holders-saw-190711229.html"
-  },
-  {
    "id": "cb73cbf317",
    "t": "NVDA",
    "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
@@ -162,6 +82,86 @@
    "url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/"
   },
   {
+   "id": "0c7e022f38",
+   "t": "MSFT",
+   "title": "Microsoft has a $33 billion business investors may overlook",
+   "src": "TheStreet",
+   "time": "2026-12-20T03:33:00Z",
+   "url": "https://www.thestreet.com/investing/microsoft-has-a-33-billion-business-investors-may-overlook"
+  },
+  {
+   "id": "63129c0774",
+   "t": "MSFT",
+   "title": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
+   "src": "TIKR",
+   "time": "2026-12-19T23:36:18Z",
+   "url": "https://www.tikr.com/blog/iren-is-down-80-from-its-june-high-what-will-it-take-to-get-back-to-70?ref=yahoofinance&tlnk=yf-261219-xxpcrgx6"
+  },
+  {
+   "id": "3255766ae7",
+   "t": "MSFT",
+   "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T20:17:00Z",
+   "url": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/"
+  },
+  {
+   "id": "faaf6fc993",
+   "t": "MSFT",
+   "title": "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
+   "src": "TIKR",
+   "time": "2026-12-19T19:21:09Z",
+   "url": "https://www.tikr.com/blog/banks-face-a-massive-capex-cycle-for-a-post-quantum-world-per-josh-brown-thats-bad-news-for-jpmorgan?ref=yahoofinance&tlnk=yf-261219-4fh5c8gx"
+  },
+  {
+   "id": "6114093ace",
+   "t": "MSFT",
+   "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+   "src": "TIKR",
+   "time": "2026-12-19T19:21:06Z",
+   "url": "https://www.tikr.com/blog/rumors-say-sam-might-get-replaced-at-openai-per-gary-marcus-microsoft-holders-should-brace?ref=yahoofinance&tlnk=yf-261219-wpr9x8wx"
+  },
+  {
+   "id": "78efe35b34",
+   "t": "GOOG",
+   "title": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+   "src": "TheStreet",
+   "time": "2026-12-19T23:07:00Z",
+   "url": "https://www.thestreet.com/investing/stocks/cramers-openai-warning-sends-a-signal-to-oracle-stock-investors"
+  },
+  {
+   "id": "ce0bc29109",
+   "t": "GOOG",
+   "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T20:07:25Z",
+   "url": "https://247wallst.com/investing/2026/12/19/bill-ackman-owns-30-million-uber-shares-jim-cramer-says-avoid-the-stock-as-waymo-and-tesla-robotaxis-close-in/"
+  },
+  {
+   "id": "43304fed5f",
+   "t": "GOOG",
+   "title": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
+   "src": "Motley Fool",
+   "time": "2026-12-19T17:35:01Z",
+   "url": "https://www.fool.com/investing/2026/12/19/berkshire-hathaway-owns-usd700-million-of-spacex-but-it-s-not-what-you-think/"
+  },
+  {
+   "id": "86a9b39673",
+   "t": "GOOG",
+   "title": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential",
+   "src": "Barchart",
+   "time": "2026-12-19T16:00:03Z",
+   "url": "https://www.barchart.com/story/news/9364881/google-stock-has-a-515-target-in-sight-as-investors-begin-to-recognize-alphabets-ai-potential"
+  },
+  {
+   "id": "89b4c99dc5",
+   "t": "GOOG",
+   "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+   "src": "TIKR",
+   "time": "2026-12-19T15:52:08Z",
+   "url": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9"
+  },
+  {
    "id": "e2157bec5f",
    "t": "AMZN",
    "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
@@ -200,6 +200,46 @@
    "src": "Simply Wall St.",
    "time": "2026-12-19T20:06:31Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-joined-white-200631297.html"
+  },
+  {
+   "id": "7d5213dafb",
+   "t": "META",
+   "title": "Tech Billionaire Marc Andreessen’s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T21:03:50Z",
+   "url": "https://247wallst.com/investing/2026/12/19/tech-billionaire-marc-andreessens-firm-has-92-of-its-19-89-billion-stock-portfolio-in-just-one-stock/"
+  },
+  {
+   "id": "b24a880323",
+   "t": "META",
+   "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+   "src": "Benzinga",
+   "time": "2026-12-19T19:00:07Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html"
+  },
+  {
+   "id": "df08334d8b",
+   "t": "META",
+   "title": "500 Million Reasons to Buy Meta Platforms Stock Today",
+   "src": "Barchart",
+   "time": "2026-12-19T18:30:04Z",
+   "url": "https://www.barchart.com/story/news/9365947/500-million-reasons-to-buy-meta-platforms-stock-today"
+  },
+  {
+   "id": "041000f6e2",
+   "t": "META",
+   "title": "Meta’s new AI video tool sends a signal to Meta stock investors",
+   "src": "TheStreet",
+   "time": "2026-12-19T17:33:00Z",
+   "url": "https://www.thestreet.com/investing/stocks/metas-new-ai-video-tool-sends-a-signal-to-meta-stock-investors"
+  },
+  {
+   "id": "d8c3f5a742",
+   "t": "META",
+   "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-19T16:07:58Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html"
   },
   {
    "id": "526f0adeb9",
@@ -304,46 +344,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-19T11:11:07Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html"
-  },
-  {
-   "id": "7d5213dafb",
-   "t": "META",
-   "title": "Tech Billionaire Marc Andreessen’s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T21:03:50Z",
-   "url": "https://247wallst.com/investing/2026/12/19/tech-billionaire-marc-andreessens-firm-has-92-of-its-19-89-billion-stock-portfolio-in-just-one-stock/"
-  },
-  {
-   "id": "b24a880323",
-   "t": "META",
-   "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-   "src": "Benzinga",
-   "time": "2026-12-19T19:00:07Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html"
-  },
-  {
-   "id": "df08334d8b",
-   "t": "META",
-   "title": "500 Million Reasons to Buy Meta Platforms Stock Today",
-   "src": "Barchart",
-   "time": "2026-12-19T18:30:04Z",
-   "url": "https://www.barchart.com/story/news/9365947/500-million-reasons-to-buy-meta-platforms-stock-today"
-  },
-  {
-   "id": "041000f6e2",
-   "t": "META",
-   "title": "Meta’s new AI video tool sends a signal to Meta stock investors",
-   "src": "TheStreet",
-   "time": "2026-12-19T17:33:00Z",
-   "url": "https://www.thestreet.com/investing/stocks/metas-new-ai-video-tool-sends-a-signal-to-meta-stock-investors"
-  },
-  {
-   "id": "d8c3f5a742",
-   "t": "META",
-   "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T16:07:58Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html"
   },
   {
    "id": "0b3decddb5",
@@ -770,6 +770,30 @@
    "url": "https://www.trefis.com/stock/gild/articles/636260/should-you-buy-gilead-stock-for-its-cash-yield/2026-12-18"
   },
   {
+   "id": "6cd331d17a",
+   "t": "PLTR",
+   "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
+   "src": "Motley Fool",
+   "time": "2026-12-19T23:24:02Z",
+   "url": "https://www.fool.com/investing/2026/12/19/palantir-stock-back-where-it-started-2026-business-isnt/"
+  },
+  {
+   "id": "eb861edb00",
+   "t": "PLTR",
+   "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+   "src": "TIKR",
+   "time": "2026-12-19T15:06:28Z",
+   "url": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7"
+  },
+  {
+   "id": "8bb61b5780",
+   "t": "PLTR",
+   "title": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-19T13:00:09Z",
+   "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/?src=A00220&yptr=yahoo"
+  },
+  {
    "id": "a559494aa2",
    "t": "QQQ",
    "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
@@ -832,30 +856,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-18T17:09:43Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-tests-costco-stock-170943889.html"
-  },
-  {
-   "id": "6cd331d17a",
-   "t": "PLTR",
-   "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
-   "src": "Motley Fool",
-   "time": "2026-12-19T23:24:02Z",
-   "url": "https://www.fool.com/investing/2026/12/19/palantir-stock-back-where-it-started-2026-business-isnt/"
-  },
-  {
-   "id": "eb861edb00",
-   "t": "PLTR",
-   "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
-   "src": "TIKR",
-   "time": "2026-12-19T15:06:28Z",
-   "url": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7"
-  },
-  {
-   "id": "8bb61b5780",
-   "t": "PLTR",
-   "title": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-19T13:00:09Z",
-   "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/?src=A00220&yptr=yahoo"
   },
   {
    "id": "b08cf564e3",
@@ -1290,6 +1290,46 @@
    "url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how?ref=yahoofinance&tlnk=yf-261219-hpx46fxr"
   },
   {
+   "id": "d8fe15d95e",
+   "t": "AMGN",
+   "title": "Amgen's Broad Pipeline, MariTide Potential Support Growth Outlook, Oppenheimer Says",
+   "src": "MT Newswires",
+   "time": "2026-12-18T17:04:20Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/amgen-apos-broad-pipeline-maritide-170420578.html"
+  },
+  {
+   "id": "151cc6fd0c",
+   "t": "AMGN",
+   "title": "What Could Lift Regeneron Stock?",
+   "src": "Trefis",
+   "time": "2026-12-18T15:58:56Z",
+   "url": "https://www.trefis.com/stock/regn/articles/636791/what-could-lift-regeneron-stock/2026-12-18"
+  },
+  {
+   "id": "d404fc2044",
+   "t": "AMGN",
+   "title": "Amgen: 3 Key Takeaways for Long-Term Investors",
+   "src": "Motley Fool",
+   "time": "2026-12-18T01:01:10Z",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/17/amgen-3-key-takeaways-for-long-term-investors/"
+  },
+  {
+   "id": "5b028b7640",
+   "t": "AMGN",
+   "title": "Amgen Just Hiked Its Dividend by Almost 5%, But AMGN Stock Isn’t a Screaming Buy Here",
+   "src": "Barchart",
+   "time": "2026-12-18T00:30:03Z",
+   "url": "https://www.barchart.com/story/news/9340894/amgen-just-hiked-its-dividend-by-almost-5-but-amgn-stock-isnt-a-screaming-buy-here"
+  },
+  {
+   "id": "5758568eb0",
+   "t": "AMGN",
+   "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
+   "src": "Motley Fool",
+   "time": "2026-12-17T22:03:02Z",
+   "url": "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/"
+  },
+  {
    "id": "4047e0b213",
    "t": "IBM",
    "title": "Opinion: “The Quantum Computing Emperor Has No Clothes.” So Where Does That Leave IonQ and Rigetti?",
@@ -1346,46 +1386,6 @@
    "url": "https://www.tikr.com/blog/bmo-cut-its-morgan-stanley-target-to-190-from-210-it-still-sees-upside?ref=yahoofinance&tlnk=yf-261219-6xfvghr5"
   },
   {
-   "id": "d8fe15d95e",
-   "t": "AMGN",
-   "title": "Amgen's Broad Pipeline, MariTide Potential Support Growth Outlook, Oppenheimer Says",
-   "src": "MT Newswires",
-   "time": "2026-12-18T17:04:20Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/amgen-apos-broad-pipeline-maritide-170420578.html"
-  },
-  {
-   "id": "151cc6fd0c",
-   "t": "AMGN",
-   "title": "What Could Lift Regeneron Stock?",
-   "src": "Trefis",
-   "time": "2026-12-18T15:58:56Z",
-   "url": "https://www.trefis.com/stock/regn/articles/636791/what-could-lift-regeneron-stock/2026-12-18"
-  },
-  {
-   "id": "d404fc2044",
-   "t": "AMGN",
-   "title": "Amgen: 3 Key Takeaways for Long-Term Investors",
-   "src": "Motley Fool",
-   "time": "2026-12-18T01:01:10Z",
-   "url": "https://www.fool.com/earnings/takeaways/2026/12/17/amgen-3-key-takeaways-for-long-term-investors/"
-  },
-  {
-   "id": "5b028b7640",
-   "t": "AMGN",
-   "title": "Amgen Just Hiked Its Dividend by Almost 5%, But AMGN Stock Isn’t a Screaming Buy Here",
-   "src": "Barchart",
-   "time": "2026-12-18T00:30:03Z",
-   "url": "https://www.barchart.com/story/news/9340894/amgen-just-hiked-its-dividend-by-almost-5-but-amgn-stock-isnt-a-screaming-buy-here"
-  },
-  {
-   "id": "5758568eb0",
-   "t": "AMGN",
-   "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
-   "src": "Motley Fool",
-   "time": "2026-12-17T22:03:02Z",
-   "url": "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/"
-  },
-  {
    "id": "9c2ec6083d",
    "t": "CAT",
    "title": "Archrock: 3 Key Takeaways for Long-Term Investors",
@@ -1424,6 +1424,14 @@
    "src": "Bloomberg",
    "time": "2026-12-18T15:50:44Z",
    "url": "https://finance.yahoo.com/video/nike-slumps-weak-sales-mining-155044025.html"
+  },
+  {
+   "id": "4d0601d6d7",
+   "t": "LRCX",
+   "title": "Lam Research Stocks Fall 2.42% as Micron Trims Its First-Half Capex Plan",
+   "src": "GuruFocus.com",
+   "time": "2026-12-18T18:06:58Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-fall-2-180658709.html"
   },
   {
    "id": "bd53372fa1",
@@ -1466,22 +1474,6 @@
    "url": "https://www.trefis.com/stock/dis/articles/636773/disney-stock-what-happens-before-summer/2026-12-18"
   },
   {
-   "id": "a83073f5b6",
-   "t": "LIN",
-   "title": "Air Products and Linde Have Paid Dividends for Decades. Here’s How Much Retirees Need to Collect $833 a Month",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T16:07:39Z",
-   "url": "https://247wallst.com/investing/2026/12/19/air-products-and-linde-have-paid-dividends-for-decades-heres-how-much-retirees-need-to-collect-833-a-month/"
-  },
-  {
-   "id": "dd9cab7021",
-   "t": "LIN",
-   "title": "15 Times XLB Fell This Far. A Year Later: 8 Up, 7 Down",
-   "src": "Trefis",
-   "time": "2026-12-17T13:47:15Z",
-   "url": "https://www.trefis.com/stock/xlb/articles/635611/15-times-xlb-fell-this-far-a-year-later-8-up-7-down/2026-12-17"
-  },
-  {
    "id": "be7c4c2b7c",
    "t": "GS",
    "title": "Goldman Sees $225 Billion of “Shell Financing” Next Year. Chips Are Easy to Borrow Against; Neocloud Buildings Aren’t",
@@ -1512,6 +1504,22 @@
    "src": "TIKR",
    "time": "2026-12-19T10:50:46Z",
    "url": "https://www.tikr.com/blog/nvidia-could-cover-up-to-25-of-losses-on-anthropics-17-billion-chip-loan-its-financing-role-isnt-over?ref=yahoofinance&tlnk=yf-261219-5rxqwgvw"
+  },
+  {
+   "id": "a83073f5b6",
+   "t": "LIN",
+   "title": "Air Products and Linde Have Paid Dividends for Decades. Here’s How Much Retirees Need to Collect $833 a Month",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T16:07:39Z",
+   "url": "https://247wallst.com/investing/2026/12/19/air-products-and-linde-have-paid-dividends-for-decades-heres-how-much-retirees-need-to-collect-833-a-month/"
+  },
+  {
+   "id": "dd9cab7021",
+   "t": "LIN",
+   "title": "15 Times XLB Fell This Far. A Year Later: 8 Up, 7 Down",
+   "src": "Trefis",
+   "time": "2026-12-17T13:47:15Z",
+   "url": "https://www.trefis.com/stock/xlb/articles/635611/15-times-xlb-fell-this-far-a-year-later-8-up-7-down/2026-12-17"
   },
   {
    "id": "8da6107565",
@@ -1602,134 +1610,6 @@
    "url": "https://www.tikr.com/blog/the-first-black-friday-in-the-agentic-era-shopify-just-gained-14-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261217-2vxcf63r"
   },
   {
-   "id": "09ecdc9e8b",
-   "t": "DIS",
-   "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-20T01:00:00Z",
-   "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?siteid=yhoof2&yptr=yahoo"
-  },
-  {
-   "id": "3527543eac",
-   "t": "DIS",
-   "title": "Wall Street Forgot About Disney’s $60 Billion Parks Plan. 2027 Is When It Starts to Matter.",
-   "src": "Motley Fool",
-   "time": "2026-12-19T12:27:01Z",
-   "url": "https://www.fool.com/investing/2026/12/19/wall-street-forgot-about-disney-s-usd60-billion-parks-plan-2027-is-when-it-starts-to-matter/"
-  },
-  {
-   "id": "4070f6aa08",
-   "t": "DIS",
-   "title": "Walt Disney (DIS) Expands Shanghai Disney Resort Digital Push With New China Partnership",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T05:12:56Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-expands-shanghai-051256352.html"
-  },
-  {
-   "id": "ff6c07544f",
-   "t": "DIS",
-   "title": "Wall Street raises alarm over Disney's $400 million Marvel bet",
-   "src": "TheStreet",
-   "time": "2026-12-19T03:47:00Z",
-   "url": "https://www.thestreet.com/entertainment/wall-street-raises-alarm-over-disneys-400-million-marvel-bet"
-  },
-  {
-   "id": "4d0601d6d7",
-   "t": "LRCX",
-   "title": "Lam Research Stocks Fall 2.42% as Micron Trims Its First-Half Capex Plan",
-   "src": "GuruFocus.com",
-   "time": "2026-12-18T18:06:58Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-fall-2-180658709.html"
-  },
-  {
-   "id": "0a77449bd5",
-   "t": "VZ",
-   "title": "Verizon or Amcor: Only One Gets My Dividend Dollars for the Next 10 Years",
-   "src": "TIKR",
-   "time": "2026-12-19T16:38:39Z",
-   "url": "https://www.tikr.com/blog/verizon-or-amcor-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261219-hq5h4wxj"
-  },
-  {
-   "id": "8ae2bd2523",
-   "t": "VZ",
-   "title": "Verizon's price hike could cost some families $240 a year",
-   "src": "TheStreet",
-   "time": "2026-12-19T15:07:00Z",
-   "url": "https://www.thestreet.com/technology/verizons-price-hike-could-cost-some-families-240-a-year"
-  },
-  {
-   "id": "f5f136d6c2",
-   "t": "VZ",
-   "title": "Prediction: Here's the Verizon Stock Price I Expect in 5 Years",
-   "src": "Motley Fool",
-   "time": "2026-12-19T14:03:01Z",
-   "url": "https://www.fool.com/investing/2026/12/19/prediction-here-s-the-verizon-stock-price-i-expect-in-5-years/"
-  },
-  {
-   "id": "fcf72b0809",
-   "t": "AXP",
-   "title": "Here's What $5,000 in American Express Stock Could Grow Into in 10 Years",
-   "src": "Motley Fool",
-   "time": "2026-12-19T22:43:02Z",
-   "url": "https://www.fool.com/investing/2026/12/19/here-s-what-usd5-000-in-american-express-stock-could-grow-into-in-10-years/"
-  },
-  {
-   "id": "ba4283cd71",
-   "t": "AXP",
-   "title": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders",
-   "src": "Stocktwits",
-   "time": "2026-12-18T23:51:36Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-fiserv-expands-amex-pact-and-quantum-defense-as-inflation-pressures-lenders/cNd32MxRa5M"
-  },
-  {
-   "id": "9f22e3c5c4",
-   "t": "AXP",
-   "title": "Week’s Best: Markets Recently Corrected. What Now?",
-   "src": "Barrons.com",
-   "time": "2026-12-18T19:21:00Z",
-   "url": "https://www.barrons.com/advisor/articles/weeks-best-markets-recently-corrected-what-now-affe9ef4?siteid=yhoof2&yptr=yahoo"
-  },
-  {
-   "id": "59d7501f51",
-   "t": "AXP",
-   "title": "Amex, Fiserv expand ties",
-   "src": "Payments Dive",
-   "time": "2026-12-18T15:13:00Z",
-   "url": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/"
-  },
-  {
-   "id": "78ce4c0d77",
-   "t": "GILD",
-   "title": "Gilead Sciences or Kraft Heinz: The One Dividend Stock I’d Hold for the Next 20 Years",
-   "src": "TIKR",
-   "time": "2026-12-19T15:08:32Z",
-   "url": "https://www.tikr.com/blog/gilead-sciences-or-kraft-heinz-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261219-xgxq4w46"
-  },
-  {
-   "id": "46cdf68555",
-   "t": "GILD",
-   "title": "The Best Defensive Stocks to Buy in an Uncertain Market",
-   "src": "Kiplinger",
-   "time": "2026-12-18T13:19:07Z",
-   "url": "https://www.kiplinger.com/investing/stocks/best-defensive-stocks-to-buy-now"
-  },
-  {
-   "id": "3ad1bd3afb",
-   "t": "GILD",
-   "title": "What Gilead Sciences Stock FDA HIV Filing Means For Shareholders",
-   "src": "Simply Wall St.",
-   "time": "2026-12-17T21:13:08Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/gilead-sciences-stock-fda-hiv-211308085.html"
-  },
-  {
-   "id": "17f6fea2e4",
-   "t": "GILD",
-   "title": "Move Over Magnificent Seven: Market Expert Says ‘Time to Go From MAG to G.L.A.M.’ – Here’s the 4 Stocks",
-   "src": "Benzinga",
-   "time": "2026-12-17T18:30:11Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/move-over-magnificent-seven-market-183011152.html"
-  },
-  {
    "id": "795753e915",
    "t": "GEV",
    "title": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
@@ -1768,6 +1648,126 @@
    "src": "TIKR",
    "time": "2026-12-18T13:08:40Z",
    "url": "https://www.tikr.com/blog/ge-vernova-stock-bank-of-america-1310-price-target?ref=yahoofinance&tlnk=yf-261218-x2xfhvv5"
+  },
+  {
+   "id": "09ecdc9e8b",
+   "t": "DIS",
+   "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+   "src": "The Wall Street Journal",
+   "time": "2026-12-20T01:00:00Z",
+   "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?siteid=yhoof2&yptr=yahoo"
+  },
+  {
+   "id": "3527543eac",
+   "t": "DIS",
+   "title": "Wall Street Forgot About Disney’s $60 Billion Parks Plan. 2027 Is When It Starts to Matter.",
+   "src": "Motley Fool",
+   "time": "2026-12-19T12:27:01Z",
+   "url": "https://www.fool.com/investing/2026/12/19/wall-street-forgot-about-disney-s-usd60-billion-parks-plan-2027-is-when-it-starts-to-matter/"
+  },
+  {
+   "id": "4070f6aa08",
+   "t": "DIS",
+   "title": "Walt Disney (DIS) Expands Shanghai Disney Resort Digital Push With New China Partnership",
+   "src": "Simply Wall St.",
+   "time": "2026-12-19T05:12:56Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-expands-shanghai-051256352.html"
+  },
+  {
+   "id": "ff6c07544f",
+   "t": "DIS",
+   "title": "Wall Street raises alarm over Disney's $400 million Marvel bet",
+   "src": "TheStreet",
+   "time": "2026-12-19T03:47:00Z",
+   "url": "https://www.thestreet.com/entertainment/wall-street-raises-alarm-over-disneys-400-million-marvel-bet"
+  },
+  {
+   "id": "0a77449bd5",
+   "t": "VZ",
+   "title": "Verizon or Amcor: Only One Gets My Dividend Dollars for the Next 10 Years",
+   "src": "TIKR",
+   "time": "2026-12-19T16:38:39Z",
+   "url": "https://www.tikr.com/blog/verizon-or-amcor-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261219-hq5h4wxj"
+  },
+  {
+   "id": "8ae2bd2523",
+   "t": "VZ",
+   "title": "Verizon's price hike could cost some families $240 a year",
+   "src": "TheStreet",
+   "time": "2026-12-19T15:07:00Z",
+   "url": "https://www.thestreet.com/technology/verizons-price-hike-could-cost-some-families-240-a-year"
+  },
+  {
+   "id": "f5f136d6c2",
+   "t": "VZ",
+   "title": "Prediction: Here's the Verizon Stock Price I Expect in 5 Years",
+   "src": "Motley Fool",
+   "time": "2026-12-19T14:03:01Z",
+   "url": "https://www.fool.com/investing/2026/12/19/prediction-here-s-the-verizon-stock-price-i-expect-in-5-years/"
+  },
+  {
+   "id": "78ce4c0d77",
+   "t": "GILD",
+   "title": "Gilead Sciences or Kraft Heinz: The One Dividend Stock I’d Hold for the Next 20 Years",
+   "src": "TIKR",
+   "time": "2026-12-19T15:08:32Z",
+   "url": "https://www.tikr.com/blog/gilead-sciences-or-kraft-heinz-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261219-xgxq4w46"
+  },
+  {
+   "id": "46cdf68555",
+   "t": "GILD",
+   "title": "The Best Defensive Stocks to Buy in an Uncertain Market",
+   "src": "Kiplinger",
+   "time": "2026-12-18T13:19:07Z",
+   "url": "https://www.kiplinger.com/investing/stocks/best-defensive-stocks-to-buy-now"
+  },
+  {
+   "id": "3ad1bd3afb",
+   "t": "GILD",
+   "title": "What Gilead Sciences Stock FDA HIV Filing Means For Shareholders",
+   "src": "Simply Wall St.",
+   "time": "2026-12-17T21:13:08Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/gilead-sciences-stock-fda-hiv-211308085.html"
+  },
+  {
+   "id": "17f6fea2e4",
+   "t": "GILD",
+   "title": "Move Over Magnificent Seven: Market Expert Says ‘Time to Go From MAG to G.L.A.M.’ – Here’s the 4 Stocks",
+   "src": "Benzinga",
+   "time": "2026-12-17T18:30:11Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/move-over-magnificent-seven-market-183011152.html"
+  },
+  {
+   "id": "fcf72b0809",
+   "t": "AXP",
+   "title": "Here's What $5,000 in American Express Stock Could Grow Into in 10 Years",
+   "src": "Motley Fool",
+   "time": "2026-12-19T22:43:02Z",
+   "url": "https://www.fool.com/investing/2026/12/19/here-s-what-usd5-000-in-american-express-stock-could-grow-into-in-10-years/"
+  },
+  {
+   "id": "ba4283cd71",
+   "t": "AXP",
+   "title": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders",
+   "src": "Stocktwits",
+   "time": "2026-12-18T23:51:36Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-fiserv-expands-amex-pact-and-quantum-defense-as-inflation-pressures-lenders/cNd32MxRa5M"
+  },
+  {
+   "id": "9f22e3c5c4",
+   "t": "AXP",
+   "title": "Week’s Best: Markets Recently Corrected. What Now?",
+   "src": "Barrons.com",
+   "time": "2026-12-18T19:21:00Z",
+   "url": "https://www.barrons.com/advisor/articles/weeks-best-markets-recently-corrected-what-now-affe9ef4?siteid=yhoof2&yptr=yahoo"
+  },
+  {
+   "id": "59d7501f51",
+   "t": "AXP",
+   "title": "Amex, Fiserv expand ties",
+   "src": "Payments Dive",
+   "time": "2026-12-18T15:13:00Z",
+   "url": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/"
   },
   {
    "id": "ec3d7eac57",
@@ -1914,6 +1914,46 @@
    "url": "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth?ref=yahoofinance&tlnk=yf-261218-88mm93jh"
   },
   {
+   "id": "daef2b02c2",
+   "t": "TMUS",
+   "title": "Is The Market Underpricing T-Mobile Stock?",
+   "src": "Trefis",
+   "time": "2026-12-18T15:56:50Z",
+   "url": "https://www.trefis.com/stock/tmus/articles/636792/is-the-market-underpricing-t-mobile-stock/2026-12-18"
+  },
+  {
+   "id": "ae5e75b1e8",
+   "t": "TMUS",
+   "title": "Verizon Rides on AI Infrastructure Growth: Can Momentum Sustain?",
+   "src": "Zacks",
+   "time": "2026-12-18T14:09:00Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/verizon-rides-ai-infrastructure-growth-140900370.html"
+  },
+  {
+   "id": "408243718f",
+   "t": "TMUS",
+   "title": "Enterprise Products or Amdocs: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+   "src": "TIKR",
+   "time": "2026-12-18T12:21:08Z",
+   "url": "https://www.tikr.com/blog/enterprise-products-or-amdocs-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261218-x65mm54m"
+  },
+  {
+   "id": "33b1b47216",
+   "t": "TMUS",
+   "title": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now",
+   "src": "Barrons.com",
+   "time": "2026-12-18T10:00:00Z",
+   "url": "https://www.barrons.com/articles/robinhood-reddit-doordash-tax-loss-harvesting-stocks-f6b47c72?siteid=yhoof2&yptr=yahoo"
+  },
+  {
+   "id": "fa797206da",
+   "t": "TMUS",
+   "title": "Is Robot And Vehicle AI Connectivity Altering The Investment Case For T Mobile (TMUS)?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-18T04:25:58Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/robot-vehicle-ai-connectivity-altering-042558308.html"
+  },
+  {
    "id": "c3d1a16017",
    "t": "C",
    "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
@@ -1986,30 +2026,6 @@
    "url": "https://www.trefis.com/stock/pcg/articles/636338/how-has-pg-e-pcg-stock-s-story-changed/2026-12-18"
   },
   {
-   "id": "0d87195084",
-   "t": "BLK",
-   "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T19:06:36Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html"
-  },
-  {
-   "id": "903492e6ba",
-   "t": "BLK",
-   "title": "Why BlackRock (BLK) Is Getting Attention Today",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T18:09:15Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-blackrock-blk-getting-attention-180915779.html"
-  },
-  {
-   "id": "a408447900",
-   "t": "BLK",
-   "title": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T17:13:59Z",
-   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/an-etf-executive-predicted-a-blackrock-xrp-etf-by-early-2027-what-is-blackrock-saying-now/"
-  },
-  {
    "id": "d12325eb63",
    "t": "UNP",
    "title": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review",
@@ -2042,44 +2058,28 @@
    "url": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17"
   },
   {
-   "id": "daef2b02c2",
-   "t": "TMUS",
-   "title": "Is The Market Underpricing T-Mobile Stock?",
-   "src": "Trefis",
-   "time": "2026-12-18T15:56:50Z",
-   "url": "https://www.trefis.com/stock/tmus/articles/636792/is-the-market-underpricing-t-mobile-stock/2026-12-18"
-  },
-  {
-   "id": "ae5e75b1e8",
-   "t": "TMUS",
-   "title": "Verizon Rides on AI Infrastructure Growth: Can Momentum Sustain?",
-   "src": "Zacks",
-   "time": "2026-12-18T14:09:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/verizon-rides-ai-infrastructure-growth-140900370.html"
-  },
-  {
-   "id": "408243718f",
-   "t": "TMUS",
-   "title": "Enterprise Products or Amdocs: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
-   "src": "TIKR",
-   "time": "2026-12-18T12:21:08Z",
-   "url": "https://www.tikr.com/blog/enterprise-products-or-amdocs-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261218-x65mm54m"
-  },
-  {
-   "id": "33b1b47216",
-   "t": "TMUS",
-   "title": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now",
-   "src": "Barrons.com",
-   "time": "2026-12-18T10:00:00Z",
-   "url": "https://www.barrons.com/articles/robinhood-reddit-doordash-tax-loss-harvesting-stocks-f6b47c72?siteid=yhoof2&yptr=yahoo"
-  },
-  {
-   "id": "fa797206da",
-   "t": "TMUS",
-   "title": "Is Robot And Vehicle AI Connectivity Altering The Investment Case For T Mobile (TMUS)?",
+   "id": "0d87195084",
+   "t": "BLK",
+   "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
    "src": "Simply Wall St.",
-   "time": "2026-12-18T04:25:58Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/robot-vehicle-ai-connectivity-altering-042558308.html"
+   "time": "2026-12-19T19:06:36Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html"
+  },
+  {
+   "id": "903492e6ba",
+   "t": "BLK",
+   "title": "Why BlackRock (BLK) Is Getting Attention Today",
+   "src": "Simply Wall St.",
+   "time": "2026-12-19T18:09:15Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-blackrock-blk-getting-attention-180915779.html"
+  },
+  {
+   "id": "a408447900",
+   "t": "BLK",
+   "title": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T17:13:59Z",
+   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/an-etf-executive-predicted-a-blackrock-xrp-etf-by-early-2027-what-is-blackrock-saying-now/"
   },
   {
    "id": "937032aaf3",
@@ -2234,6 +2234,46 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-schw-saying-thinkorswim-071506773.html"
   },
   {
+   "id": "fd0597b4c4",
+   "t": "COP",
+   "title": "Tanker Attacks Made Oil Pricier But These 3 Funds Split The Theme",
+   "src": "Simply Wall St.",
+   "time": "2026-12-18T13:08:50Z",
+   "url": "https://finance.yahoo.com/energy/articles/tanker-attacks-made-oil-pricier-130850710.html"
+  },
+  {
+   "id": "8d1de8dc23",
+   "t": "COP",
+   "title": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
+   "src": "Zacks",
+   "time": "2026-12-17T22:00:02Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-cop-rises-trails-market-220002160.html"
+  },
+  {
+   "id": "cec7a12e38",
+   "t": "COP",
+   "title": "10 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
+   "src": "Insider Monkey",
+   "time": "2026-12-17T00:44:35Z",
+   "url": "https://finance.yahoo.com/energy/articles/10-energy-stocks-hedge-funds-004435574.html"
+  },
+  {
+   "id": "7215d89352",
+   "t": "COP",
+   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-16T17:30:51Z",
+   "url": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/"
+  },
+  {
+   "id": "0ba3773544",
+   "t": "COP",
+   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-16T14:20:06Z",
+   "url": "https://247wallst.com/investing/2026/12/16/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-3/"
+  },
+  {
    "id": "3c01715075",
    "t": "TJX",
    "title": "Super Saturday Could Break Records, But One Retail Stock Stands Out",
@@ -2280,46 +2320,6 @@
    "src": "MT Newswires",
    "time": "2026-12-18T18:49:18Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/t-pay-15-million-settle-184918716.html"
-  },
-  {
-   "id": "fd0597b4c4",
-   "t": "COP",
-   "title": "Tanker Attacks Made Oil Pricier But These 3 Funds Split The Theme",
-   "src": "Simply Wall St.",
-   "time": "2026-12-18T13:08:50Z",
-   "url": "https://finance.yahoo.com/energy/articles/tanker-attacks-made-oil-pricier-130850710.html"
-  },
-  {
-   "id": "8d1de8dc23",
-   "t": "COP",
-   "title": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
-   "src": "Zacks",
-   "time": "2026-12-17T22:00:02Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-cop-rises-trails-market-220002160.html"
-  },
-  {
-   "id": "cec7a12e38",
-   "t": "COP",
-   "title": "10 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
-   "src": "Insider Monkey",
-   "time": "2026-12-17T00:44:35Z",
-   "url": "https://finance.yahoo.com/energy/articles/10-energy-stocks-hedge-funds-004435574.html"
-  },
-  {
-   "id": "7215d89352",
-   "t": "COP",
-   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-16T17:30:51Z",
-   "url": "https://247wallst.com/investing/2026/12/16/20-years-on-wall-street-taught-me-5-large-cap-high-yield-energy-giants-you-never-sell/"
-  },
-  {
-   "id": "0ba3773544",
-   "t": "COP",
-   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-16T14:20:06Z",
-   "url": "https://247wallst.com/investing/2026/12/16/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-3/"
   },
   {
    "id": "2d7e9db78b",
@@ -2434,6 +2434,22 @@
    "url": "https://247wallst.com/investing/2026/12/18/stanley-druckenmiller-opened-a-new-western-digital-stake-in-the-third-quarter-today-its-sliding-5-on-microns-demand-warning/"
   },
   {
+   "id": "0e4287f03a",
+   "t": "FTNT",
+   "title": "Fortinet (FTNT) Stock Could Be Fully Priced After Firewall Breach News",
+   "src": "Simply Wall St.",
+   "time": "2026-12-19T11:09:37Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-could-fully-110937226.html"
+  },
+  {
+   "id": "aa7ebb9bc6",
+   "t": "FTNT",
+   "title": "What Barchart Options Data Says Could Come Next for FTNT Stock as Cybersecurity Rally Boosts Fortinet",
+   "src": "Barchart",
+   "time": "2026-12-18T19:59:04Z",
+   "url": "https://www.barchart.com/story/news/9354981/what-barchart-options-data-says-could-come-next-for-ftnt-stock-as-cybersecurity-rally-boosts-fortinet"
+  },
+  {
    "id": "44664fb5eb",
    "t": "LMT",
    "title": "What Does Lockheed Martin (LMT) Guam Defense Contract Mean For Investors?",
@@ -2456,6 +2472,22 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-18T22:00:53Z",
    "url": "https://247wallst.com/investing/2026/12/18/if-a-bear-market-comes-these-defense-dividend-stocks-are-the-safe-place-to-be/"
+  },
+  {
+   "id": "c9f42d9008",
+   "t": "WDC",
+   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+   "src": "Motley Fool",
+   "time": "2026-12-18T22:06:54Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
+  },
+  {
+   "id": "7f7e2f6954",
+   "t": "WDC",
+   "title": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
+   "src": "TIKR",
+   "time": "2026-12-18T19:07:45Z",
+   "url": "https://www.tikr.com/blog/import-prices-smashed-all-estimates-on-memory-chips-microns-pricing-power-is-now-the-feds-problem-too?ref=yahoofinance&tlnk=yf-261218-9qvjvq5c"
   },
   {
    "id": "902775eb22",
@@ -2536,6 +2568,46 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-16T21:05:34Z",
    "url": "https://247wallst.com/investing/2026/12/16/the-firms-that-own-the-data-centers-the-buyouts-and-the-credit-funds-90000-across-these-3-alternative-asset-managers-pays-more-than-5200-a-year/"
+  },
+  {
+   "id": "cbe4aef49a",
+   "t": "SPGI",
+   "title": "A 55-year-old pulled his retirement fund from the market in 2022 — the cost of staying in cash is staggering",
+   "src": "Moneywise",
+   "time": "2026-12-19T19:30:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/55-old-pulled-retirement-fund-193000021.html"
+  },
+  {
+   "id": "0cb32690f6",
+   "t": "SPGI",
+   "title": "Consumer Sentiment Rises to 10-Month High, Tops Forecast",
+   "src": "Bloomberg",
+   "time": "2026-12-18T20:19:38Z",
+   "url": "https://finance.yahoo.com/video/consumer-sentiment-rises-10-month-201938394.html"
+  },
+  {
+   "id": "c5b56d5715",
+   "t": "SPGI",
+   "title": "The Case For An Explosive Rally In 2027, And A Year-End Rally In 2026",
+   "src": "Zacks",
+   "time": "2026-12-18T18:18:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/case-explosive-rally-2027-end-181800633.html"
+  },
+  {
+   "id": "36de129701",
+   "t": "SPGI",
+   "title": "4 Elite Dividend Stocks That Pay You Every Quarter Through Recessions and Rate Shocks",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-18T14:57:52Z",
+   "url": "https://247wallst.com/investing/2026/12/18/4-elite-dividend-stocks-that-pay-you-every-quarter-through-recessions-and-rate-shocks/"
+  },
+  {
+   "id": "d923494ffd",
+   "t": "SPGI",
+   "title": "Carnival posts record fourth-quarter revenue as 2027 forecast falls short of expectations",
+   "src": "Proactive",
+   "time": "2026-12-18T14:44:00Z",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103830/carnival-posts-record-fourth-quarter-revenue-as-2027-forecast-falls-short-of-expectations-1103830.html"
   },
   {
    "id": "178e2330ba",
@@ -2650,100 +2722,12 @@
    "url": "https://www.barrons.com/articles/buffett-berkshire-board-cook-8ec87cc3?siteid=yhoof2&yptr=yahoo"
   },
   {
-   "id": "cbe4aef49a",
-   "t": "SPGI",
-   "title": "A 55-year-old pulled his retirement fund from the market in 2022 — the cost of staying in cash is staggering",
-   "src": "Moneywise",
-   "time": "2026-12-19T19:30:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/55-old-pulled-retirement-fund-193000021.html"
-  },
-  {
-   "id": "0cb32690f6",
-   "t": "SPGI",
-   "title": "Consumer Sentiment Rises to 10-Month High, Tops Forecast",
-   "src": "Bloomberg",
-   "time": "2026-12-18T20:19:38Z",
-   "url": "https://finance.yahoo.com/video/consumer-sentiment-rises-10-month-201938394.html"
-  },
-  {
-   "id": "c5b56d5715",
-   "t": "SPGI",
-   "title": "The Case For An Explosive Rally In 2027, And A Year-End Rally In 2026",
-   "src": "Zacks",
-   "time": "2026-12-18T18:18:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/case-explosive-rally-2027-end-181800633.html"
-  },
-  {
-   "id": "36de129701",
-   "t": "SPGI",
-   "title": "4 Elite Dividend Stocks That Pay You Every Quarter Through Recessions and Rate Shocks",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T14:57:52Z",
-   "url": "https://247wallst.com/investing/2026/12/18/4-elite-dividend-stocks-that-pay-you-every-quarter-through-recessions-and-rate-shocks/"
-  },
-  {
-   "id": "d923494ffd",
-   "t": "SPGI",
-   "title": "Carnival posts record fourth-quarter revenue as 2027 forecast falls short of expectations",
-   "src": "Proactive",
-   "time": "2026-12-18T14:44:00Z",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103830/carnival-posts-record-fourth-quarter-revenue-as-2027-forecast-falls-short-of-expectations-1103830.html"
-  },
-  {
-   "id": "0e4287f03a",
-   "t": "FTNT",
-   "title": "Fortinet (FTNT) Stock Could Be Fully Priced After Firewall Breach News",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T11:09:37Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-could-fully-110937226.html"
-  },
-  {
-   "id": "aa7ebb9bc6",
-   "t": "FTNT",
-   "title": "What Barchart Options Data Says Could Come Next for FTNT Stock as Cybersecurity Rally Boosts Fortinet",
-   "src": "Barchart",
-   "time": "2026-12-18T19:59:04Z",
-   "url": "https://www.barchart.com/story/news/9354981/what-barchart-options-data-says-could-come-next-for-ftnt-stock-as-cybersecurity-rally-boosts-fortinet"
-  },
-  {
    "id": "6f27b6ba42",
    "t": "MO",
    "title": "Eastman Chemical or Altria: Only One Gets My Dividend Dollars for the Next 10 Years",
    "src": "TIKR",
    "time": "2026-12-19T21:07:49Z",
    "url": "https://www.tikr.com/blog/eastman-chemical-or-altria-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261219-7ch8cw7j"
-  },
-  {
-   "id": "eec1ab2897",
-   "t": "CRM",
-   "title": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell",
-   "src": "Barchart",
-   "time": "2026-12-19T15:17:58Z",
-   "url": "https://www.barchart.com/story/news/9364630/1-analyst-sees-a-tough-2027-ahead-for-salesforce-downgrades-crm-stock-to-sell"
-  },
-  {
-   "id": "6e17bea69e",
-   "t": "CRM",
-   "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
-   "src": "TIKR",
-   "time": "2026-12-19T15:06:30Z",
-   "url": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3"
-  },
-  {
-   "id": "189f0b7569",
-   "t": "CRM",
-   "title": "Adobe’s Chances of Success? “A 0% Chance. It’s Too Late,” per Jason Lemkin. Adobe Holders Should Hope He’s Wrong",
-   "src": "TIKR",
-   "time": "2026-12-18T20:33:54Z",
-   "url": "https://www.tikr.com/blog/adobes-chances-of-success-a-0-chance-its-too-late-per-jason-lemkin-adobe-holders-should-hope-hes-wrong?ref=yahoofinance&tlnk=yf-261218-q8mgvwh8"
-  },
-  {
-   "id": "2c2a2d2376",
-   "t": "CRM",
-   "title": "Adobe’s Zero-Growth Guide Is “Your Last Flashing Red Warning Sign.” The SaaSpocalypse is Here.",
-   "src": "TIKR",
-   "time": "2026-12-18T20:08:56Z",
-   "url": "https://www.tikr.com/blog/adobes-zero-growth-guide-is-your-last-flashing-red-warning-sign-the-saaspocalypse-is-here?ref=yahoofinance&tlnk=yf-261218-p75wf4cm"
   },
   {
    "id": "76875f95ac",
@@ -2778,6 +2762,78 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-prologis-pld-194742722.html"
   },
   {
+   "id": "eec1ab2897",
+   "t": "CRM",
+   "title": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell",
+   "src": "Barchart",
+   "time": "2026-12-19T15:17:58Z",
+   "url": "https://www.barchart.com/story/news/9364630/1-analyst-sees-a-tough-2027-ahead-for-salesforce-downgrades-crm-stock-to-sell"
+  },
+  {
+   "id": "6e17bea69e",
+   "t": "CRM",
+   "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
+   "src": "TIKR",
+   "time": "2026-12-19T15:06:30Z",
+   "url": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3"
+  },
+  {
+   "id": "189f0b7569",
+   "t": "CRM",
+   "title": "Adobe’s Chances of Success? “A 0% Chance. It’s Too Late,” per Jason Lemkin. Adobe Holders Should Hope He’s Wrong",
+   "src": "TIKR",
+   "time": "2026-12-18T20:33:54Z",
+   "url": "https://www.tikr.com/blog/adobes-chances-of-success-a-0-chance-its-too-late-per-jason-lemkin-adobe-holders-should-hope-hes-wrong?ref=yahoofinance&tlnk=yf-261218-q8mgvwh8"
+  },
+  {
+   "id": "2c2a2d2376",
+   "t": "CRM",
+   "title": "Adobe’s Zero-Growth Guide Is “Your Last Flashing Red Warning Sign.” The SaaSpocalypse is Here.",
+   "src": "TIKR",
+   "time": "2026-12-18T20:08:56Z",
+   "url": "https://www.tikr.com/blog/adobes-zero-growth-guide-is-your-last-flashing-red-warning-sign-the-saaspocalypse-is-here?ref=yahoofinance&tlnk=yf-261218-p75wf4cm"
+  },
+  {
+   "id": "d17542fb8c",
+   "t": "BA",
+   "title": "What Could Boeing (BA) Gain From Its 20 Freighter Order?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-20T03:11:07Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-boeing-ba-gain-20-031107110.html"
+  },
+  {
+   "id": "4e113528bf",
+   "t": "BA",
+   "title": "Is Boeing (BA) Cheap After The New 777X Engine Setback?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-20T02:07:38Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-cheap-777x-engine-020738038.html"
+  },
+  {
+   "id": "4c32f182d2",
+   "t": "BA",
+   "title": "Down 81%, Is Archer Aviation Stock a Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-20T00:39:02Z",
+   "url": "https://www.fool.com/investing/2026/12/19/down-81-is-archer-aviation-stock-a-buy-for-2027/"
+  },
+  {
+   "id": "a37164bd55",
+   "t": "BA",
+   "title": "Boeing and Airbus Can’t Build Planes Without These Dividend Growers. Retirees Should Look at Them for 2027",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T19:07:41Z",
+   "url": "https://247wallst.com/investing/2026/12/19/boeing-and-airbus-cant-build-planes-without-these-dividend-growers-retirees-should-look-at-them-for-2027/"
+  },
+  {
+   "id": "0f4ccf2029",
+   "t": "BA",
+   "title": "Can Boeing Stock Recover From Its Latest Setback?",
+   "src": "Motley Fool",
+   "time": "2026-12-19T13:10:01Z",
+   "url": "https://www.fool.com/investing/2026/12/19/can-boeing-stock-recover-from-its-latest-setback/"
+  },
+  {
    "id": "0465a0f549",
    "t": "SCHD",
    "title": "I Just Bought More SCHD. Here's Where I Think It Will Be by 2035.",
@@ -2808,6 +2864,38 @@
    "src": "Trefis",
    "time": "2026-12-18T13:58:15Z",
    "url": "https://www.trefis.com/stock/nvda/articles/635579/400-000-of-your-2-million-is-one-stock-what-are-your-choices/2026-12-18"
+  },
+  {
+   "id": "39be9cdcff",
+   "t": "ADP",
+   "title": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-18T17:08:34Z",
+   "url": "https://www.investors.com/research/earnings-preview/paychex-stock-kb-home-earnings-calendar-christmas-week/?src=A00220&yptr=yahoo"
+  },
+  {
+   "id": "0b07a1e24a",
+   "t": "ADP",
+   "title": "Has Buying ADP Stock At A High Paid Off?",
+   "src": "Trefis",
+   "time": "2026-12-18T15:45:58Z",
+   "url": "https://www.trefis.com/stock/adp/articles/636790/has-buying-adp-stock-at-a-high-paid-off-2/2026-12-18"
+  },
+  {
+   "id": "9ab835edee",
+   "t": "ADP",
+   "title": "Toast Expands Restaurant Footprint With Vertex to Drive Growth",
+   "src": "Zacks",
+   "time": "2026-12-18T14:24:00Z",
+   "url": "https://finance.yahoo.com/small-business/articles/toast-expands-restaurant-footprint-vertex-142400749.html"
+  },
+  {
+   "id": "e61cd3ef3c",
+   "t": "ADP",
+   "title": "Accenture to Report Q1 Earnings: Here's What Investors Should Know",
+   "src": "Zacks",
+   "time": "2026-12-16T15:45:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/accenture-report-q1-earnings-heres-154500249.html"
   },
   {
    "id": "834658b37e",
@@ -2856,94 +2944,6 @@
    "src": "Trefis",
    "time": "2026-12-18T11:11:33Z",
    "url": "https://www.trefis.com/stock/low/articles/636263/should-you-pick-lowe-s-stock-over-its-rivals/2026-12-18"
-  },
-  {
-   "id": "c9f42d9008",
-   "t": "WDC",
-   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
-   "src": "Motley Fool",
-   "time": "2026-12-18T22:06:54Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
-  },
-  {
-   "id": "7f7e2f6954",
-   "t": "WDC",
-   "title": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
-   "src": "TIKR",
-   "time": "2026-12-18T19:07:45Z",
-   "url": "https://www.tikr.com/blog/import-prices-smashed-all-estimates-on-memory-chips-microns-pricing-power-is-now-the-feds-problem-too?ref=yahoofinance&tlnk=yf-261218-9qvjvq5c"
-  },
-  {
-   "id": "39be9cdcff",
-   "t": "ADP",
-   "title": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-18T17:08:34Z",
-   "url": "https://www.investors.com/research/earnings-preview/paychex-stock-kb-home-earnings-calendar-christmas-week/?src=A00220&yptr=yahoo"
-  },
-  {
-   "id": "0b07a1e24a",
-   "t": "ADP",
-   "title": "Has Buying ADP Stock At A High Paid Off?",
-   "src": "Trefis",
-   "time": "2026-12-18T15:45:58Z",
-   "url": "https://www.trefis.com/stock/adp/articles/636790/has-buying-adp-stock-at-a-high-paid-off-2/2026-12-18"
-  },
-  {
-   "id": "9ab835edee",
-   "t": "ADP",
-   "title": "Toast Expands Restaurant Footprint With Vertex to Drive Growth",
-   "src": "Zacks",
-   "time": "2026-12-18T14:24:00Z",
-   "url": "https://finance.yahoo.com/small-business/articles/toast-expands-restaurant-footprint-vertex-142400749.html"
-  },
-  {
-   "id": "e61cd3ef3c",
-   "t": "ADP",
-   "title": "Accenture to Report Q1 Earnings: Here's What Investors Should Know",
-   "src": "Zacks",
-   "time": "2026-12-16T15:45:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/accenture-report-q1-earnings-heres-154500249.html"
-  },
-  {
-   "id": "d17542fb8c",
-   "t": "BA",
-   "title": "What Could Boeing (BA) Gain From Its 20 Freighter Order?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-20T03:11:07Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/could-boeing-ba-gain-20-031107110.html"
-  },
-  {
-   "id": "4e113528bf",
-   "t": "BA",
-   "title": "Is Boeing (BA) Cheap After The New 777X Engine Setback?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-20T02:07:38Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-cheap-777x-engine-020738038.html"
-  },
-  {
-   "id": "4c32f182d2",
-   "t": "BA",
-   "title": "Down 81%, Is Archer Aviation Stock a Buy for 2027?",
-   "src": "Motley Fool",
-   "time": "2026-12-20T00:39:02Z",
-   "url": "https://www.fool.com/investing/2026/12/19/down-81-is-archer-aviation-stock-a-buy-for-2027/"
-  },
-  {
-   "id": "a37164bd55",
-   "t": "BA",
-   "title": "Boeing and Airbus Can’t Build Planes Without These Dividend Growers. Retirees Should Look at Them for 2027",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T19:07:41Z",
-   "url": "https://247wallst.com/investing/2026/12/19/boeing-and-airbus-cant-build-planes-without-these-dividend-growers-retirees-should-look-at-them-for-2027/"
-  },
-  {
-   "id": "0f4ccf2029",
-   "t": "BA",
-   "title": "Can Boeing Stock Recover From Its Latest Setback?",
-   "src": "Motley Fool",
-   "time": "2026-12-19T13:10:01Z",
-   "url": "https://www.fool.com/investing/2026/12/19/can-boeing-stock-recover-from-its-latest-setback/"
   },
   {
    "id": "fe156a1e59",
@@ -3202,6 +3202,30 @@
    "url": "https://247wallst.com/investing/2026/12/17/20-years-on-wall-street-taught-me-5-large-cap-high-yield-utility-giants-you-never-sell/"
   },
   {
+   "id": "94eacee576",
+   "t": "HCA",
+   "title": "Nashville's next act: Becoming a health tech powerhouse",
+   "src": "Axios",
+   "time": "2026-12-19T19:17:11Z",
+   "url": "https://www.axios.com/local/nashville/2026/12/19/nashville-health-care-innovation-capital#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI"
+  },
+  {
+   "id": "2e4ccff8b3",
+   "t": "HCA",
+   "title": "Newly uninsured patients cost HCA about $400 million last quarter. Next quarter, you pay America’s late-care tax",
+   "src": "Fortune",
+   "time": "2026-12-19T13:30:00Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/newly-uninsured-patients-cost-hca-133000480.html"
+  },
+  {
+   "id": "63a64de1c5",
+   "t": "HCA",
+   "title": "Health Care Made 6 Of Every 10 New Jobs. Is The Job Market Weaker Than It Looks?",
+   "src": "Trefis",
+   "time": "2026-12-16T18:16:26Z",
+   "url": "https://www.trefis.com/stock/spy/articles/631216/health-care-made-6-of-every-10-new-jobs-is-the-job-market-weaker-than-it-looks/2026-12-16"
+  },
+  {
    "id": "b5a336cfd0",
    "t": "CVS",
    "title": "Split Plan Might Change The Bull Case For CVS Health (CVS)",
@@ -3314,30 +3338,6 @@
    "url": "https://www.ibtimes.com/justice-department-five-banks-political-religious-debanking-3810983"
   },
   {
-   "id": "94eacee576",
-   "t": "HCA",
-   "title": "Nashville's next act: Becoming a health tech powerhouse",
-   "src": "Axios",
-   "time": "2026-12-19T19:17:11Z",
-   "url": "https://www.axios.com/local/nashville/2026/12/19/nashville-health-care-innovation-capital#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI"
-  },
-  {
-   "id": "2e4ccff8b3",
-   "t": "HCA",
-   "title": "Newly uninsured patients cost HCA about $400 million last quarter. Next quarter, you pay America’s late-care tax",
-   "src": "Fortune",
-   "time": "2026-12-19T13:30:00Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/newly-uninsured-patients-cost-hca-133000480.html"
-  },
-  {
-   "id": "63a64de1c5",
-   "t": "HCA",
-   "title": "Health Care Made 6 Of Every 10 New Jobs. Is The Job Market Weaker Than It Looks?",
-   "src": "Trefis",
-   "time": "2026-12-16T18:16:26Z",
-   "url": "https://www.trefis.com/stock/spy/articles/631216/health-care-made-6-of-every-10-new-jobs-is-the-job-market-weaker-than-it-looks/2026-12-16"
-  },
-  {
    "id": "966c2c3c1a",
    "t": "MRNA",
    "title": "Moderna Skyrocketed in 2026. Here’s My Prediction for 2027.",
@@ -3360,6 +3360,46 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-17T13:17:55Z",
    "url": "https://247wallst.com/investing/2026/12/17/southern-companys-data-center-electricity-usage-jumped-59-but-duke-energy-offers-a-higher-dividend-yield/"
+  },
+  {
+   "id": "8e015f3cfc",
+   "t": "CEG",
+   "title": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
+   "src": "TIKR",
+   "time": "2026-12-19T11:26:36Z",
+   "url": "https://www.tikr.com/blog/oklo-stock-nuclear-rally-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-9754h6j3"
+  },
+  {
+   "id": "b7ae268534",
+   "t": "CEG",
+   "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
+   "src": "Motley Fool",
+   "time": "2026-12-18T23:05:01Z",
+   "url": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/"
+  },
+  {
+   "id": "94078c1dac",
+   "t": "CEG",
+   "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+   "src": "TIKR",
+   "time": "2026-12-18T20:52:12Z",
+   "url": "https://www.tikr.com/blog/nuscale-soars-15-as-nuclear-stocks-rally-white-house-adviser-hails-the-new-american-nuclear-renaissance?ref=yahoofinance&tlnk=yf-261218-825qr26h"
+  },
+  {
+   "id": "09c17581a2",
+   "t": "CEG",
+   "title": "Constellation Energy (CEG) Rolls Out Project Atlas For Its Nuclear Fleet",
+   "src": "Simply Wall St.",
+   "time": "2026-12-18T18:09:36Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/constellation-energy-ceg-rolls-project-180936889.html"
+  },
+  {
+   "id": "cf562e4e94",
+   "t": "CEG",
+   "title": "What Could Go Wrong With Vistra Stock?",
+   "src": "Trefis",
+   "time": "2026-12-18T17:19:11Z",
+   "url": "https://www.trefis.com/stock/vst/articles/636856/what-could-go-wrong-with-vistra-stock/2026-12-18"
   },
   {
    "id": "767813b3f3",
@@ -3490,6 +3530,38 @@
    "url": "https://www.fool.com/earnings/takeaways/2026/12/18/cvr-energy-3-key-takeaways-for-long-term-investors/"
   },
   {
+   "id": "9b7072ea05",
+   "t": "MSI",
+   "title": "ERIC Expands Enterprise Communications With RCS & Video Capabilities",
+   "src": "Zacks",
+   "time": "2026-12-17T12:37:00Z",
+   "url": "https://finance.yahoo.com/technology/articles/eric-expands-enterprise-communications-rcs-123700501.html"
+  },
+  {
+   "id": "d257254e6e",
+   "t": "MSI",
+   "title": "Should Motorola Solutions' Recent High Stop You From Buying?",
+   "src": "Trefis",
+   "time": "2026-12-17T12:28:18Z",
+   "url": "https://www.trefis.com/stock/msi/articles/635857/should-motorola-solutions-recent-high-stop-you-from-buying/2026-12-17"
+  },
+  {
+   "id": "87d399dcf1",
+   "t": "MSI",
+   "title": "Motorola's Counter-Drone Award Expands Military Growth Prospects",
+   "src": "Zacks",
+   "time": "2026-12-17T12:20:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/motorolas-counter-drone-award-expands-122000156.html"
+  },
+  {
+   "id": "d341af7bb2",
+   "t": "MSI",
+   "title": "Does Video Security Demand Change The Bull Case For Motorola Solutions Stock (MSI)?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-16T12:10:01Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-video-security-demand-change-121001412.html"
+  },
+  {
    "id": "506e914f46",
    "t": "MMM",
    "title": "3M Gains From Strength in Safety & Industrial Unit: Can It Sustain?",
@@ -3618,38 +3690,6 @@
    "url": "https://www.tikr.com/blog/a-400000-portfolio-in-prudential-comcast-and-regions-financial-pays-20448-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261217-22498phw"
   },
   {
-   "id": "9b7072ea05",
-   "t": "MSI",
-   "title": "ERIC Expands Enterprise Communications With RCS & Video Capabilities",
-   "src": "Zacks",
-   "time": "2026-12-17T12:37:00Z",
-   "url": "https://finance.yahoo.com/technology/articles/eric-expands-enterprise-communications-rcs-123700501.html"
-  },
-  {
-   "id": "d257254e6e",
-   "t": "MSI",
-   "title": "Should Motorola Solutions' Recent High Stop You From Buying?",
-   "src": "Trefis",
-   "time": "2026-12-17T12:28:18Z",
-   "url": "https://www.trefis.com/stock/msi/articles/635857/should-motorola-solutions-recent-high-stop-you-from-buying/2026-12-17"
-  },
-  {
-   "id": "87d399dcf1",
-   "t": "MSI",
-   "title": "Motorola's Counter-Drone Award Expands Military Growth Prospects",
-   "src": "Zacks",
-   "time": "2026-12-17T12:20:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/motorolas-counter-drone-award-expands-122000156.html"
-  },
-  {
-   "id": "d341af7bb2",
-   "t": "MSI",
-   "title": "Does Video Security Demand Change The Bull Case For Motorola Solutions Stock (MSI)?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-16T12:10:01Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/does-video-security-demand-change-121001412.html"
-  },
-  {
    "id": "ce09bae8e0",
    "t": "WMB",
    "title": "Williams Companies: 3 Key Takeaways for Long-Term Investors",
@@ -3752,46 +3792,6 @@
    "src": "Barrons.com",
    "time": "2026-12-17T16:20:00Z",
    "url": "https://www.barrons.com/articles/carmax-earnings-stock-price-75346681?siteid=yhoof2&yptr=yahoo"
-  },
-  {
-   "id": "8e015f3cfc",
-   "t": "CEG",
-   "title": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
-   "src": "TIKR",
-   "time": "2026-12-19T11:26:36Z",
-   "url": "https://www.tikr.com/blog/oklo-stock-nuclear-rally-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-9754h6j3"
-  },
-  {
-   "id": "b7ae268534",
-   "t": "CEG",
-   "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-   "src": "Motley Fool",
-   "time": "2026-12-18T23:05:01Z",
-   "url": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/"
-  },
-  {
-   "id": "94078c1dac",
-   "t": "CEG",
-   "title": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
-   "src": "TIKR",
-   "time": "2026-12-18T20:52:12Z",
-   "url": "https://www.tikr.com/blog/nuscale-soars-15-as-nuclear-stocks-rally-white-house-adviser-hails-the-new-american-nuclear-renaissance?ref=yahoofinance&tlnk=yf-261218-825qr26h"
-  },
-  {
-   "id": "09c17581a2",
-   "t": "CEG",
-   "title": "Constellation Energy (CEG) Rolls Out Project Atlas For Its Nuclear Fleet",
-   "src": "Simply Wall St.",
-   "time": "2026-12-18T18:09:36Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/constellation-energy-ceg-rolls-project-180936889.html"
-  },
-  {
-   "id": "cf562e4e94",
-   "t": "CEG",
-   "title": "What Could Go Wrong With Vistra Stock?",
-   "src": "Trefis",
-   "time": "2026-12-18T17:19:11Z",
-   "url": "https://www.trefis.com/stock/vst/articles/636856/what-could-go-wrong-with-vistra-stock/2026-12-18"
   },
   {
    "id": "98ad4ebe04",
@@ -3946,30 +3946,6 @@
    "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/"
   },
   {
-   "id": "d1d6a66ada",
-   "t": "NOC",
-   "title": "Can RTX's $1.9B Patriot Contract Boost Its European Defense Business?",
-   "src": "Zacks",
-   "time": "2026-12-18T13:01:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rtxs-1-9b-patriot-contract-130100440.html"
-  },
-  {
-   "id": "5dab8e00b6",
-   "t": "NOC",
-   "title": "Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business?",
-   "src": "Zacks",
-   "time": "2026-12-18T11:59:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lmts-pac-3-edge-development-115900453.html"
-  },
-  {
-   "id": "da10b4b745",
-   "t": "NOC",
-   "title": "Can AVAV's P550 Drone Create New Opportunities in the Defense Market?",
-   "src": "Zacks",
-   "time": "2026-12-18T11:58:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-p550-drone-create-opportunities-115800505.html"
-  },
-  {
    "id": "cfa4f6e192",
    "t": "MCO",
    "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
@@ -4000,6 +3976,54 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-16T12:12:09Z",
    "url": "https://247wallst.com/investing/2026/12/16/icahn-enterprises-stock-plunges-25-after-moodys-cuts-it-2-notches-deeper-into-junk/"
+  },
+  {
+   "id": "4b63237ed4",
+   "t": "ADBE",
+   "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+   "src": "Motley Fool",
+   "time": "2026-12-18T23:05:01Z",
+   "url": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/"
+  },
+  {
+   "id": "94a544605a",
+   "t": "ADBE",
+   "title": "“What’s the Catalyst for Adobe to Ever Return to Growth?” Asks Jason Lemkin. Salesforce Holders Should Ask Too",
+   "src": "TIKR",
+   "time": "2026-12-18T20:07:10Z",
+   "url": "https://www.tikr.com/blog/whats-the-catalyst-for-adobe-to-ever-return-to-growth-asks-jason-lemkin-salesforce-holders-should-ask-too?ref=yahoofinance&tlnk=yf-261218-x364r5mq"
+  },
+  {
+   "id": "a1341c8c2a",
+   "t": "ADBE",
+   "title": "ServiceNow Hit 52-Week Low This Week After a 15% Crash In a Month. Is the Re-Rating “Overdone”?",
+   "src": "TIKR",
+   "time": "2026-12-18T15:37:42Z",
+   "url": "https://www.tikr.com/blog/servicenow-stock-52-week-low-ai-software-selloff?ref=yahoofinance&tlnk=yf-261218-4gj4wmqj"
+  },
+  {
+   "id": "d1d6a66ada",
+   "t": "NOC",
+   "title": "Can RTX's $1.9B Patriot Contract Boost Its European Defense Business?",
+   "src": "Zacks",
+   "time": "2026-12-18T13:01:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rtxs-1-9b-patriot-contract-130100440.html"
+  },
+  {
+   "id": "5dab8e00b6",
+   "t": "NOC",
+   "title": "Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business?",
+   "src": "Zacks",
+   "time": "2026-12-18T11:59:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lmts-pac-3-edge-development-115900453.html"
+  },
+  {
+   "id": "da10b4b745",
+   "t": "NOC",
+   "title": "Can AVAV's P550 Drone Create New Opportunities in the Defense Market?",
+   "src": "Zacks",
+   "time": "2026-12-18T11:58:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-p550-drone-create-opportunities-115800505.html"
   },
   {
    "id": "56e640a0fa",
@@ -4112,30 +4136,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-18T16:10:56Z",
    "url": "https://finance.yahoo.com/healthcare/articles/elevance-health-elv-undervalued-following-161056615.html"
-  },
-  {
-   "id": "4b63237ed4",
-   "t": "ADBE",
-   "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
-   "src": "Motley Fool",
-   "time": "2026-12-18T23:05:01Z",
-   "url": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/"
-  },
-  {
-   "id": "94a544605a",
-   "t": "ADBE",
-   "title": "“What’s the Catalyst for Adobe to Ever Return to Growth?” Asks Jason Lemkin. Salesforce Holders Should Ask Too",
-   "src": "TIKR",
-   "time": "2026-12-18T20:07:10Z",
-   "url": "https://www.tikr.com/blog/whats-the-catalyst-for-adobe-to-ever-return-to-growth-asks-jason-lemkin-salesforce-holders-should-ask-too?ref=yahoofinance&tlnk=yf-261218-x364r5mq"
-  },
-  {
-   "id": "a1341c8c2a",
-   "t": "ADBE",
-   "title": "ServiceNow Hit 52-Week Low This Week After a 15% Crash In a Month. Is the Re-Rating “Overdone”?",
-   "src": "TIKR",
-   "time": "2026-12-18T15:37:42Z",
-   "url": "https://www.tikr.com/blog/servicenow-stock-52-week-low-ai-software-selloff?ref=yahoofinance&tlnk=yf-261218-4gj4wmqj"
   },
   {
    "id": "0ce5688d34",
