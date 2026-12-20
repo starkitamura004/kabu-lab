@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-20T21:40:30+00:00",
+ "generated": "2026-12-20T22:24:28+00:00",
  "items": [
+  {
+   "id": "8889115d7a",
+   "t": "AAPL",
+   "title": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
+   "src": "BeInCrypto",
+   "time": "2026-12-20T22:09:08Z",
+   "url": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication"
+  },
   {
    "id": "674447c458",
    "t": "AAPL",
@@ -32,14 +40,6 @@
    "src": "Fortune",
    "time": "2026-12-20T12:30:00Z",
    "url": "https://finance.yahoo.com/media-advertising/articles/jeff-bezos-liverpool-silicon-valley-123000578.html"
-  },
-  {
-   "id": "edd607e4d4",
-   "t": "AAPL",
-   "title": "Prediction: This Will Be the First Stock to Reach a $4 Trillion Valuation in 2027",
-   "src": "Motley Fool",
-   "time": "2026-12-20T11:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-first-stock-to-reach-a-usd4-trillion-valuation-in-2027/"
   },
   {
    "id": "c9d56febe9",
@@ -314,6 +314,14 @@
    "url": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors"
   },
   {
+   "id": "046c89ea79",
+   "t": "LLY",
+   "title": "Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors",
+   "src": "Motley Fool",
+   "time": "2026-12-20T22:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/20/eli-lilly-s-ceo-david-ricks-just-announced-great-news-for-investors/"
+  },
+  {
    "id": "f2eaf11dc9",
    "t": "LLY",
    "title": "Opinion: GLP-1s Are “the More Transformative Technology,” per Scott Galloway. Their Sales Now Top OpenAI and Anthropic Combined, He Says",
@@ -344,14 +352,6 @@
    "src": "Motley Fool",
    "time": "2026-12-20T12:30:01Z",
    "url": "https://www.fool.com/investing/2026/12/20/is-eli-lilly-still-a-buy-after-its-huge-run-here-s-what-i-d-do-before-2027/"
-  },
-  {
-   "id": "170aa2951d",
-   "t": "LLY",
-   "title": "The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s Good News for Eli Lilly",
-   "src": "TIKR",
-   "time": "2026-12-20T10:50:51Z",
-   "url": "https://www.tikr.com/blog/the-fda-approved-novos-glemway-and-novos-stock-still-fell-thats-good-news-for-eli-lilly?ref=yahoofinance&tlnk=yf-261220-3h24q4x7"
   },
   {
    "id": "b82fa2365c",
@@ -386,6 +386,14 @@
    "url": "https://thehustle.videonest.co/videos/2693916/toys-r-us-is-back-from-the-dead-or-is-it-C_XcUAny79"
   },
   {
+   "id": "5b43d8b4d5",
+   "t": "MU",
+   "title": "Micron CEO drops a bombshell after Micron’s huge earnings beat",
+   "src": "TheStreet",
+   "time": "2026-12-20T21:40:56Z",
+   "url": "https://www.thestreet.com/investing/stocks/mu-micron-ceo-sanjay-mehrotra-says-data-center-demand-is-stronger-than-the-company-projected"
+  },
+  {
    "id": "dc61f492e9",
    "t": "MU",
    "title": "AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust",
@@ -408,14 +416,6 @@
    "src": "TIKR",
    "time": "2026-12-20T16:51:15Z",
    "url": "https://www.tikr.com/blog/80-of-our-volume-for-fiscal-2027-is-already-committed-says-microns-ceo-bears-are-fighting-over-the-last-20?ref=yahoofinance&tlnk=yf-261220-4c2j2p9m"
-  },
-  {
-   "id": "b5c1ef3400",
-   "t": "MU",
-   "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
-   "src": "TIKR",
-   "time": "2026-12-20T16:51:04Z",
-   "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv"
   },
   {
    "id": "f6e4476092",
@@ -522,6 +522,14 @@
    "url": "https://www.tikr.com/blog/bmo-raises-its-visa-target-to-485-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261219-4h83282p"
   },
   {
+   "id": "b5c1ef3400",
+   "t": "AMD",
+   "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
+   "src": "TIKR",
+   "time": "2026-12-20T16:51:04Z",
+   "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv"
+  },
+  {
    "id": "d184ea419c",
    "t": "AMD",
    "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027",
@@ -544,6 +552,14 @@
    "src": "TIKR",
    "time": "2026-12-20T08:02:00Z",
    "url": "https://www.tikr.com/blog/nvidia-is-trading-closer-to-meme-stocks-than-a-megacap-its-earnings-estimates-arent?ref=yahoofinance&tlnk=yf-261220-9mmc5x24"
+  },
+  {
+   "id": "48855962f1",
+   "t": "JNJ",
+   "title": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-20T22:07:14Z",
+   "url": "https://247wallst.com/investing/2026/12/20/retirees-who-bought-bristol-myers-for-the-dividend-just-lost-10-in-a-week-abbvie-holders-got-a-5-raise/"
   },
   {
    "id": "1bdc4af501",
@@ -576,14 +592,6 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-19T19:08:16Z",
    "url": "https://247wallst.com/personal-finance/2026/12/19/their-house-is-paid-off-and-two-pensions-cover-the-bills-a-350000-dividend-portfolio-is-their-travel-fund/"
-  },
-  {
-   "id": "d1a5452bf6",
-   "t": "JNJ",
-   "title": "The Same $2,000 Monthly Dividend Check Can Take Very Different Nest Eggs. Four Portfolios, Four Price Tags",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T18:07:46Z",
-   "url": "https://247wallst.com/personal-finance/2026/12/19/the-same-2000-monthly-dividend-check-can-take-very-different-nest-eggs-four-portfolios-four-price-tags/"
   },
   {
    "id": "2a40b1fe46",
@@ -736,14 +744,6 @@
    "src": "Zacks",
    "time": "2026-12-18T13:05:00Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/abbv-slips-below-50-day-130500575.html"
-  },
-  {
-   "id": "f336db0e81",
-   "t": "ABBV",
-   "title": "Should You Buy Gilead Stock For Its Cash Yield?",
-   "src": "Trefis",
-   "time": "2026-12-18T11:17:54Z",
-   "url": "https://www.trefis.com/stock/gild/articles/636260/should-you-buy-gilead-stock-for-its-cash-yield/2026-12-18"
   },
   {
    "id": "6b32ce90b7",
@@ -1682,6 +1682,14 @@
    "url": "https://www.kiplinger.com/investing/stocks/best-defensive-stocks-to-buy-now"
   },
   {
+   "id": "f336db0e81",
+   "t": "GILD",
+   "title": "Should You Buy Gilead Stock For Its Cash Yield?",
+   "src": "Trefis",
+   "time": "2026-12-18T11:17:54Z",
+   "url": "https://www.trefis.com/stock/gild/articles/636260/should-you-buy-gilead-stock-for-its-cash-yield/2026-12-18"
+  },
+  {
    "id": "3ad1bd3afb",
    "t": "GILD",
    "title": "What Gilead Sciences Stock FDA HIV Filing Means For Shareholders",
@@ -1794,14 +1802,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/continue-hold-abbott-stock-portfolio-150200928.html"
   },
   {
-   "id": "d21582ebb9",
-   "t": "ABT",
-   "title": "Abbott (ABT) Rises But Trails Market: What Investors Should Know",
-   "src": "Zacks",
-   "time": "2026-12-16T21:50:02Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-rises-trails-market-215002076.html"
-  },
-  {
    "id": "a6f60583a3",
    "t": "QCOM",
    "title": "Sandisk Is Up 211% This Year While Western Digital Is Only Up 112%: Which Is the Better Buy?",
@@ -1872,38 +1872,6 @@
    "src": "TIKR",
    "time": "2026-12-18T12:21:08Z",
    "url": "https://www.tikr.com/blog/enterprise-products-or-amdocs-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261218-x65mm54m"
-  },
-  {
-   "id": "ff4850b260",
-   "t": "C",
-   "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
-   "src": "Investing.com",
-   "time": "2026-12-20T08:07:50Z",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/citi-weighs-bitcoin-four-cycle-080750705.html"
-  },
-  {
-   "id": "e0a8518a2e",
-   "t": "C",
-   "title": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch",
-   "src": "Simply Wall St.",
-   "time": "2026-12-20T06:13:05Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-facing-rising-061305308.html"
-  },
-  {
-   "id": "c3d1a16017",
-   "t": "C",
-   "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-19T14:01:51Z",
-   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/can-bitcoin-get-back-above-58000-before-year-end-gemini-responds-to-fidelitys-jurrien-timmer/"
-  },
-  {
-   "id": "a28d03f24f",
-   "t": "C",
-   "title": "Citigroup Is Down 7% in 2026. Oppenheimer Sees 41% Upside From Here",
-   "src": "TIKR",
-   "time": "2026-12-19T06:52:30Z",
-   "url": "https://www.tikr.com/blog/citigroup-is-down-7-in-2026-oppenheimer-sees-41-upside-from-here?ref=yahoofinance&tlnk=yf-261219-wfx6rqgv"
   },
   {
    "id": "e06d0d259a",
@@ -1978,6 +1946,14 @@
    "url": "https://www.trefis.com/stock/xli/articles/635621/all-83-stocks-in-xli-are-already-in-your-s-p-500-fund-why-add-it/2026-12-17"
   },
   {
+   "id": "e9610eaecb",
+   "t": "BLK",
+   "title": "60% of Gen X Say They're on Track to Retire. BlackRock Says Their 401(k)s Could Fall $17,000 a Year Short",
+   "src": "Benzinga",
+   "time": "2026-12-20T21:00:07Z",
+   "url": "https://finance.yahoo.com/markets/articles/60-gen-x-theyre-track-210007471.html"
+  },
+  {
    "id": "0555cbb215",
    "t": "BLK",
    "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
@@ -2008,14 +1984,6 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-19T17:13:59Z",
    "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/an-etf-executive-predicted-a-blackrock-xrp-etf-by-early-2027-what-is-blackrock-saying-now/"
-  },
-  {
-   "id": "795753e915",
-   "t": "BLK",
-   "title": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
-   "src": "TIKR",
-   "time": "2026-12-19T15:07:30Z",
-   "url": "https://www.tikr.com/blog/ai-is-driving-a-third-of-the-growth-of-the-economy-per-rick-rieder-a-capex-pause-hits-everyone?ref=yahoofinance&tlnk=yf-261219-m9cfjwf2"
   },
   {
    "id": "937032aaf3",
@@ -2202,20 +2170,20 @@
    "url": "https://www.marketbeat.com/articles/super-saturday-could-break-records-but-one-retail-stock-stands-out/?utm_source=yahoofinance&utm_medium=yahoofinance"
   },
   {
+   "id": "8884760ca9",
+   "t": "T",
+   "title": "How to Play AST SpaceMobile Stock on a Key Step for Its Public Safety Readiness Program",
+   "src": "Barchart",
+   "time": "2026-12-20T15:43:24Z",
+   "url": "https://www.barchart.com/story/news/9371699/how-to-play-ast-spacemobile-stock-on-a-key-step-for-its-public-safety-readiness-program"
+  },
+  {
    "id": "35eca398f8",
    "t": "T",
    "title": "Musk: “Taxpayer Subsidies Are Not Needed for Starlink.” That’s Great News for SpaceX’s Subscriber Growth",
    "src": "TIKR",
    "time": "2026-12-19T16:05:31Z",
    "url": "https://www.tikr.com/blog/musk-taxpayer-subsidies-are-not-needed-for-starlink-thats-great-news-for-spacexs-subscriber-growth?ref=yahoofinance&tlnk=yf-261219-ff53q9x9"
-  },
-  {
-   "id": "dcb5cea067",
-   "t": "T",
-   "title": "Should Data Breach Settlement Require Action From AT&T (T) Investors?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T10:08:30Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/data-breach-settlement-require-action-100830641.html"
   },
   {
    "id": "5640ceb35e",
@@ -2570,6 +2538,14 @@
    "url": "https://www.tikr.com/blog/eastman-chemical-or-altria-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261219-7ch8cw7j"
   },
   {
+   "id": "d1a5452bf6",
+   "t": "MO",
+   "title": "The Same $2,000 Monthly Dividend Check Can Take Very Different Nest Eggs. Four Portfolios, Four Price Tags",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T18:07:46Z",
+   "url": "https://247wallst.com/personal-finance/2026/12/19/the-same-2000-monthly-dividend-check-can-take-very-different-nest-eggs-four-portfolios-four-price-tags/"
+  },
+  {
    "id": "76875f95ac",
    "t": "PLD",
    "title": "How Many Shares of Rexford Industrial Realty, Prologis or Public Storage Pay $1,000 a Month in Dividends?",
@@ -2584,14 +2560,6 @@
    "src": "Reuters",
    "time": "2026-12-18T16:35:53Z",
    "url": "https://uk.finance.yahoo.com/news/uk-dealmaking-highest-since-2021-050614089.html"
-  },
-  {
-   "id": "6c71a77e00",
-   "t": "PLD",
-   "title": "Prologis (PLD) Stock Sinks As Market Gains: What You Should Know",
-   "src": "Zacks",
-   "time": "2026-12-16T22:00:02Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/prologis-pld-stock-sinks-market-220002202.html"
   },
   {
    "id": "6cc7cc8f78",
@@ -2872,14 +2840,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-18T05:19:33Z",
    "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-stock-trial-051933303.html"
-  },
-  {
-   "id": "ac9941da87",
-   "t": "BMY",
-   "title": "Bristol Myers Squibb (BMY) Stock Still Trades Below Fair Value After 21% Gain",
-   "src": "Simply Wall St.",
-   "time": "2026-12-18T00:17:13Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-bmy-stock-001713598.html"
   },
   {
    "id": "412fd7d5ae",
@@ -3192,14 +3152,6 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-18T16:47:01Z",
    "url": "https://247wallst.com/investing/2026/12/18/former-fda-commissioner-scott-gottlieb-says-merck-and-modernas-cancer-vaccine-could-be-approved-in-2027/"
-  },
-  {
-   "id": "966c2c3c1a",
-   "t": "MRNA",
-   "title": "Moderna Skyrocketed in 2026. Here’s My Prediction for 2027.",
-   "src": "Motley Fool",
-   "time": "2026-12-18T15:35:02Z",
-   "url": "https://www.fool.com/investing/2026/12/18/moderna-skyrocketed-in-2026-here-s-my-prediction-for-2027/"
   },
   {
    "id": "73ce21d3a0",
@@ -4168,6 +4120,46 @@
    "src": "Simply Wall St.",
    "time": "2026-12-19T00:16:37Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/voya-financial-voya-undervalued-arthur-001637764.html"
+  },
+  {
+   "id": "fa07ce3e70",
+   "t": "MELI",
+   "title": "Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.",
+   "src": "Motley Fool",
+   "time": "2026-12-20T12:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/20/why-wait-for-a-market-crash-3-top-stocks-trading-at-bargain-prices-to-buy-now/"
+  },
+  {
+   "id": "9265583f04",
+   "t": "MELI",
+   "title": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
+   "src": "Motley Fool",
+   "time": "2026-12-18T12:56:01Z",
+   "url": "https://www.fool.com/investing/2026/12/18/mercadolibre-is-down-more-than-35-from-its-high-history-says-this-is-when-to-buy/"
+  },
+  {
+   "id": "dd9b936677",
+   "t": "MELI",
+   "title": "2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off",
+   "src": "Motley Fool",
+   "time": "2026-12-18T10:22:01Z",
+   "url": "https://www.fool.com/investing/2026/12/18/2-unstoppable-growth-stocks-to-buy-in-december-s-market-sell-off/"
+  },
+  {
+   "id": "0273066f9f",
+   "t": "MELI",
+   "title": "MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-17T18:18:25Z",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/17/mercadolibre-vs-target-which-stock-is-a-better-buy-for-2027/"
+  },
+  {
+   "id": "310da690c1",
+   "t": "MELI",
+   "title": "Prediction: $10,000 in MercadoLibre Stock Will Be Worth This Much in 2031",
+   "src": "Motley Fool",
+   "time": "2026-12-17T13:02:01Z",
+   "url": "https://www.fool.com/investing/2026/12/17/prediction-usd10-000-in-mercadolibre-stock-will-be-worth-this-much-in-2031/"
   },
   {
    "id": "3a7247e074",
