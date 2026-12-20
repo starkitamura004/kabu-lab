@@ -120,6 +120,11 @@ nav.tabs{grid-template-columns:repeat(5,1fr)!important}
 .tsu{font-style:normal;font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;margin-left:6px;vertical-align:2px;border:1px solid var(--line);color:var(--mute);display:inline-block;white-space:nowrap}
 .pmsg{font-size:14px;padding:9px 12px;border-radius:10px;background:color-mix(in srgb,var(--up) 12%,transparent);margin:0 0 10px}
 .tpbox{font-size:14px;line-height:1.55;padding:9px 11px;border-radius:10px;margin:8px 0;background:color-mix(in srgb,var(--up) 12%,transparent)}.tpbox b{color:var(--up)}.tpbox button{display:block;margin-top:6px}
+.segw{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.segbar{width:100%;height:auto}
+.segd{display:flex;gap:12px;align-items:center}.segd svg{width:116px;height:116px;flex:none}.segd ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;font-size:13px}
+.segd li{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:2px 6px;align-items:center;padding:3px 0;border-bottom:1px solid var(--line)}.segd li:last-child{border:0}.segd li i{width:10px;height:10px;border-radius:3px}
+.segd li b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.segd li span{font-variant-numeric:tabular-nums;text-align:right}.segd li .sv{grid-column:2;font-size:11.5px;color:var(--mute);text-align:left}
+@media(min-width:700px){.segw{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:6px}.legend i{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:5px}
 .bar{display:grid;grid-template-columns:6.8em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px;padding:4px 0}
 .bar .t{height:14px;position:relative;background:var(--bg);border-radius:4px}.bar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
@@ -722,6 +727,26 @@ function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
 const xf=(v,d=1,s='倍')=>v==null||!isFinite(v)?'—':v.toFixed(d)+s;
 
 /* ---------- 銘柄：業績 ---------- */
+/* 部門別の売上（SECの決算書類から） */
+let SEG={},SEGJA={};
+const SEGC=['#2f6fde','#14a05a','#f2a516','#a78bfa','#ff3d7f','#06b6d4','#e5484d','#7c8a99','#8b5cf6','#84cc16','#f97316','#64748b'];
+function segCard(t){const G=SEG[t];if(!G||!Array.isArray(G.q)||G.q.length<2)return'';
+  const Q=G.q.slice(-8),L=Q[Q.length-1],ja=n=>(SEGJA[t]&&SEGJA[t][n])||SEGJA['*']&&SEGJA['*'][n]||n;
+  const names=[...new Set(Q.flatMap(q=>Object.keys(q.v)))].sort((a,b)=>(L.v[b]||0)-(L.v[a]||0)),col=n=>SEGC[names.indexOf(n)%SEGC.length];
+  const ql=e=>{const d=new Date(e+'T00:00:00');const m=d.getMonth()+1,y=String(d.getFullYear()).slice(2),m0=((m+9)%12)+1;return`${y}年${m0}-${m}月`};
+  const oku=v=>v>=100?Math.round(v/100).toLocaleString()+'億ドル':(v/100).toFixed(1)+'億ドル';
+  const tot=q=>Object.values(q.v).reduce((a,b)=>a+b,0),mx=Math.max(...Q.map(tot)),W=320,H=170,bw=W/Q.length;
+  const bars=Q.map((q,i)=>{let y=H;const x=i*bw+bw*.18,w=bw*.64;const segs=names.map(n=>{const v=q.v[n]||0,h=v/mx*(H-18);y-=h;return v?`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${Math.max(0,h-.6).toFixed(1)}" fill="${col(n)}"/>`:''}).join('');
+    return segs+`<text x="${(x+w/2).toFixed(1)}" y="${(y-4).toFixed(1)}" text-anchor="middle" font-size="9" fill="var(--mute)">${Math.round(tot(q)/100)}</text><text x="${(x+w/2).toFixed(1)}" y="${H+12}" text-anchor="middle" font-size="8.5" fill="var(--mute)">${ql(q.end).replace('年','/')}</text>`}).join('');
+  const T=tot(L);let a=-Math.PI/2;const R=52,r0=32,C=58;
+  const arcs=names.filter(n=>L.v[n]).map(n=>{const f=L.v[n]/T,a0=a,a1=a+f*2*Math.PI;a=a1;if(f>.9999)return`<circle cx="${C}" cy="${C}" r="${(R+r0)/2}" fill="none" stroke="${col(n)}" stroke-width="${R-r0}"/>`;const lg=f>.5?1:0,pt=(rr,tt)=>`${(C+rr*Math.cos(tt)).toFixed(2)} ${(C+rr*Math.sin(tt)).toFixed(2)}`;return`<path d="M${pt(R,a0)}A${R} ${R} 0 ${lg} 1 ${pt(R,a1)}L${pt(r0,a1)}A${r0} ${r0} 0 ${lg} 0 ${pt(r0,a0)}Z" fill="${col(n)}" stroke="var(--card)" stroke-width="1.5"/>`}).join('');
+  const prev=Q.find(q=>{const d=(new Date(L.end)-new Date(q.end))/864e5;return d>330&&d<400});
+  const rows=names.filter(n=>L.v[n]).map(n=>{const v=L.v[n],y=prev&&prev.v[n]?(v/prev.v[n]-1)*100:null;return`<li><i style="background:${col(n)}"></i><b>${esc(ja(n))}</b><span>${(v/T*100).toFixed(1)}%</span><span class="sv">${oku(v)}</span><span class="${y==null?'':y>=0?'up':'dn'}" style="min-width:4.2em;text-align:right">${y==null?'—':pct(y)}</span></li>`}).join('');
+  const top=names[0],sh=L.v[top]/T*100,shP=prev&&prev.v[top]?prev.v[top]/tot(prev)*100:null;
+  return`<div class="card segc"><h2>部門別の売上</h2><p class="lead" style="margin:0 0 8px">${ql(L.end)}期は売上の<b>${sh.toFixed(0)}%</b>が「${esc(ja(top))}」${shP!=null?`（1年前は${shP.toFixed(0)}%）`:''}。${G.axis==='product'?'製品・サービス別の内訳。':''}</p>
+    <div class="segw"><div><p class="note" style="margin:0 0 4px">四半期ごとの売上（億ドル）</p><svg viewBox="0 0 ${W} ${H+16}" class="segbar" role="img" aria-label="四半期ごとの部門別売上">${bars}</svg></div>
+    <div><p class="note" style="margin:0 0 4px">${ql(L.end)}期の構成と前年比</p><div class="segd"><svg viewBox="0 0 116 116" role="img" aria-label="部門別の構成比">${arcs}<text x="58" y="55" text-anchor="middle" font-size="9" fill="var(--mute)">売上</text><text x="58" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">${oku(T)}</text></svg><ul>${rows}</ul></div></div></div>
+    <p class="note">出所：SEC（米証券取引委員会）に出された決算書類（XBRL）から自動で取り出した値。第4四半期は「通期−第3四半期までの累計」で計算。部門の名前や区分は会社の開示どおりで、誤りを含むことがあります。</p></div>`}
 function profileCard(o){const P=PROF[o.t];if(!P){const R=o.raw||{};if(!R.sum)return'';return`<div class="card"><h2>事業概要</h2>${R.ind?`<p class="lead" style="margin-bottom:6px">業種：${esc(R.ind)}</p>`:''}<p style="margin:0;font-size:14px" lang="en">${esc(R.sum)}</p><p class="note">会社の説明（英語・Yahoo Finance）。AIタブの「会社概要」で日本語の解説を聞けます。</p></div>`}
   return`<div class="card"><h2>事業概要と収益構造</h2><p style="margin:0 0 8px;font-size:15px">${esc(P.s)}</p>
    <div class="stance"><div style="background:var(--bg)"><span style="background:var(--b1)">稼ぎ方</span><span style="color:inherit;background:none;text-align:left;font-size:15px;font-weight:400">${esc(P.m)}</span></div></div>
@@ -755,7 +780,7 @@ function donut(vals,cols,center,sub){const C=2*Math.PI*42,t=sum(vals);let off=0;
 function renderFund(o){const F=o.F,q=F.q,n=q.length,el=$('#s-fund');
   if(!n){el.innerHTML=`<div class="card"><h2>業績</h2><p class="lead">この銘柄の決算データが取れませんでした。翌朝の更新で入ることがあります。</p></div>`;return}
   const q8=q.slice(-8),off=n-q8.length,last=q[n-1],ya=n>=5?q[n-5]:null,yoy=i=>i>=4&&q[i-4].rev?(q[i].rev/q[i-4].rev-1)*100:null,hasSeg=!!(F.segs&&last.seg&&ya&&ya.seg);
-  let h=profileCard(o)+beatCard(o)+`<div class="card"><h2>四半期の売上の推移</h2>`;
+  let h=profileCard(o)+segCard(o.t)+beatCard(o)+`<div class="card"><h2>四半期の売上の推移</h2>`;
   if(hasSeg){const s0=last.seg[0]/last.rev,s0y=ya.seg[0]/ya.rev;h+=`<p class="lead">${last.lab.replace('|','')}期は売上の<b>${Math.round(s0*100)}%</b>が${esc(F.segs[0])}。1年前の${Math.round(s0y*100)}%から${s0>s0y?'比率が上がった':'比率が下がった'}。</p>`}
   else h+=`<p class="lead">直近の${last.lab.replace('|','')}期の売上は<b>${oku(last.rev)}</b>${ya?`、前年同期比 <b class="${cls(yoy(n-1))}">${pct(yoy(n-1))}</b>`:''}。${F.demo?'':'部門別の売上は無料データでは取れないため、合計で表示しています。'}</p>`;
   h+=`<h3>四半期の${hasSeg?'部門別':''}売上${F.qNext?'と次の四半期の予想':''}（億ドル）</h3><div class="fig" style="min-height:250px"><svg id="fq"></svg></div><div class="legend">`+
@@ -1074,6 +1099,8 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
       F:{fwd:lf.fwd,psrNow:lf.psr,revTTM:lf.rev,g:lf.g,perT:lf.pe}}});
   S.forEach(o=>analyze(o));ETFS=S.filter(o=>o.etf);S=S.filter(o=>!o.etf);if(S.length<20)throw new Error('few');IXS=(j.indices||[]).filter(x=>Array.isArray(x.c)&&x.c.length>21&&x.c.every(v=>typeof v==='number'));NEWS=Array.isArray(j.news)?j.news:[];LIVE=true}
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
+  try{const r=await fetch('data/segments.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&j.items)SEG=j.items}}catch(e){}
+  try{const r=await fetch('data/segnames_ja.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&typeof j==='object')SEGJA=j}}catch(e){}
   try{const r=await fetch('data/profiles_auto.json',{cache:'no-cache'});if(r.ok){const a=await r.json();if(a&&typeof a==='object')for(const k in a)if(!PROF[k]&&a[k]&&typeof a[k].s==='string')PROF[k]=a[k]}}catch(e){}
   try{const r=await fetch('data/macro.json',{cache:'no-cache'});renderMacro(r.ok?await r.json():null)}catch(e){renderMacro(null)}
   try{const r=await fetch('data/news_ja.json',{cache:'no-cache'});if(r.ok)NJA=await r.json()}catch(e){NJA=null}

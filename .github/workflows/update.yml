@@ -60,11 +60,16 @@ jobs:
           REUSE_STOCK_NEWS: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '要約（Claude）') && '1' || '0' }}
           DEEPL_KEY: ${{ secrets.DEEPL_KEY }} # 任意：ニュース見出しの和訳用（Settings → Secrets に登録）
         run: python scripts/fetch.py
+      - name: 部門別の売上を取得（SEC の決算書類。新しい書類がある会社だけ読む）
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python scripts/segments.py
       - name: ニュースをリポジトリに保存（Claude が読んで要約する）
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news/raw.json news/stock_raw.json news/profile_raw.json
+          [ -f site/data/segments.json ] && git add site/data/segments.json
           if ! git diff --cached --quiet; then
             git commit -m "ニュースを更新 $(date -u +%F)"
             git pull --rebase origin main && git push || echo "ニュースの保存に失敗（次回に再試行）"
