@@ -259,7 +259,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
   <div class="sub" data-label="割安度" id="s-val" hidden></div>
   <div class="sub" data-label="AI" id="s-ai" hidden><div class="card"><h2>Claudeに分析レポートを書いてもらう</h2>
     <p class="lead">この画面の数値と、Claudeが知っている会社の情報をもとに、結論・強み・注意点をまとめます。</p>
-    <div style="margin-top:10px"><button class="btn" id="aiRun" hidden>レポートを作る</button><p class="note" id="aiNo" hidden>この表示環境ではClaudeを呼び出せません。下のボタンから外部のAIで聞けます。</p></div>
+    <div style="margin-top:10px"><button class="btn" id="aiRun" hidden>レポートを作る</button><div id="aiNo" hidden><p class="note" style="margin:0 0 8px">この画面の数値（株価・テクニカル・業績の予想比・割安度・マクロの方針など）をまとめた依頼文を作って、Claudeのアプリで開くよ。</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" id="aiExt" href="https://claude.ai/new" target="_blank" rel="noopener">Claudeでレポートを作る</a><button class="btn ghost" id="aiCopy" type="button">依頼文をコピー</button></div><p class="note" id="aiCopyMsg" style="margin-top:6px"></p></div></div>
     <div id="aiOut" aria-live="polite"></div></div>
     <div class="card"><h2>外部のAIに聞く（質問文入りで開く）</h2>
     <div class="seg" id="aiTo"><button data-to="chatgpt" class="on">ChatGPT</button><button data-to="claude">Claude</button></div>
@@ -577,7 +577,8 @@ function fundCard(o){const f=fundScore(o);
    ${f.partial?'<p class="note">データの無い項目は除いて、100点満点に換算しています。</p>':''}<p class="note">機械的な集計で、売買の推奨ではありません。</p></div>`}
 
 /* ---------- マクロ環境（Global Macro Terminal の要点） ---------- */
-function renderMacro(m){const card=$('#macroCard'),line=$('#macroLine');const S_=k=>typeof m[k]==='string'?m[k]:'';
+let MACJ=null;
+function renderMacro(m){MACJ=m;const card=$('#macroCard'),line=$('#macroLine');const S_=k=>typeof m[k]==='string'?m[k]:'';
   if(!m||!/^\d{4}-\d{2}-\d{2}$/.test(S_('asof'))||!S_('stance')){card.hidden=line.hidden=true;return}
   const url=/^https:\/\//.test(S_('url'))?m.url:'https://claude.ai/artifact/LqjoUFHw8NE2wV4AHUGVax',lv=['amber','calm'].includes(m.lv)?m.lv:'red';
   const age=Math.floor((Date.now()-Date.parse(m.asof+'T12:00:00Z'))/864e5),md_=m.asof.slice(5).replace('-','/');
@@ -823,10 +824,19 @@ ${LIVE?`【注意】下の数値はYahoo Financeから自動取得した${md(DAT
 ${q?`直近四半期（${q.lab.replace('|','')}期）の売上 ${oku(q.rev)}（前年比 ${pct(s.yoy)}）${q.gm!=null?`、売上総利益率 ${Math.round(q.gm*100)}%`:''}${F.segs&&q.seg?`、主力部門「${F.segs[0]}」比率 ${Math.round(q.seg[0]/q.rev*100)}%`:''}`:'決算データなし'}
 予想PER ${xf(F.fwd)}、PSR ${xf(F.psrNow)}${F.an?`、目標株価平均 ${px(F.an.mean)}（${F.an.n}人）`:''}
 次の決算 ${o.ed?md(o.ed):'不明'}`}
+function promptExt(o){const F=o.F,q=(F.q||[]),n=q.length,L=q[n-1];let x=prompt(o);
+  try{const f=fundScore(o);if(f.total!=null)x+=`\nファンダメンタル判定 ${f.total}/100（${f.lab}）：`+f.ax.filter(a=>a[1]!=null).map(a=>`${a[0]}${a[1]}/${a[2]}`).join('・')}catch(e){}
+  if(L){const es=surp(L.eps,L.eest),rs=surp(L.rev,L.rest);if(es!=null||rs!=null)x+=`\n直近決算の予想比：${es!=null?`EPS ${pct(es)}`:''}${es!=null&&rs!=null?'、':''}${rs!=null?`売上 ${pct(rs)}`:''}`}
+  const st=STORY[o.t];if(st&&st.lv)x+=`\nアプリの自動チェック：${st.name}（${st.sig.map(z=>z[0]).join('／')}）`;
+  if(MACJ&&typeof MACJ.stance==='string')x+=`\n市場全体（マクロ）の方針：${MACJ.stance}。${typeof MACJ.act==='string'?MACJ.act:''}`;
+  const P=PROF[o.t];if(P&&P.s)x+=`\n事業の要約（アプリ内の解説）：${P.s}`;
+  x+=`\n---\nウェブ検索が使えるなら、直近の決算発表とニュースも確認して、上の数値と食い違う点があれば指摘してください。`;
+  return x}
 function renderAI(o){const Q=[['会社概要',`${o.name}（${o.t}）の会社概要、主な製品、競合状況を日本語でわかりやすく教えてください。`],['決算まとめ',`${o.t}（${o.name}）の直近決算のハイライト・ローライト・競争優位性を日本語の箇条書きでわかりやすくまとめてください。`],['最新ニュース',`${o.t}（${o.name}）の直近1週間の重要ニュースを日本語で3つ要約し、株価への影響の見方を教えてください。`]];
   const url=q=>AITO==='claude'?'https://claude.ai/new?q='+encodeURIComponent(q):'https://chatgpt.com/?q='+encodeURIComponent(q);
   $('#aiList').innerHTML=Q.map(([l,q],i)=>`<div class="ai"><p><b>${l}</b>${esc(q.slice(0,32))}…</p><button class="btn ghost" data-copy="${i}">コピー</button><a class="btn" href="${esc(url(q))}" target="_blank" rel="noopener">開く</a></div>`).join('');
-  $('#aiList').dataset.q=JSON.stringify(Q.map(x=>x[1]))}
+  $('#aiList').dataset.q=JSON.stringify(Q.map(x=>x[1]));
+  {const pe=promptExt(o);$('#aiExt').href='https://claude.ai/new?q='+encodeURIComponent(pe);$('#aiExt').dataset.p=pe;$('#aiCopyMsg').textContent=''}}
 let SAMP=null,aiCtl=null;
 
 /* ---------- 画面切替 ---------- */
@@ -1037,6 +1047,7 @@ $('#hmMode').addEventListener('click',e=>{const b=e.target.closest('button');if(
 $('#hmBig').addEventListener('click',e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);$('#hmWrap').style.aspectRatio=on?'1/2':'1/1.25'});
 $('#aiTo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;AITO=b.dataset.to;$('#aiTo').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderAI(CO)});
 const ch=$('#chart');ch.addEventListener('pointermove',e=>{if(!G)return;const r=ch.getBoundingClientRect();xinfo(clamp(Math.floor((e.clientX-r.left-G.pl)/G.cw),0,G.n-1),true)});ch.addEventListener('pointerleave',()=>G&&xinfo(G.n-1));
+$('#aiCopy').addEventListener('click',async()=>{const t=$('#aiExt').dataset.p||'';try{await navigator.clipboard.writeText(t);$('#aiCopyMsg').textContent='コピーしたよ。Claudeのアプリに貼り付けてね。'}catch(e){$('#aiCopyMsg').textContent='コピーできませんでした。'}});
 $('#aiRun').addEventListener('click',async()=>{if(!SAMP)return;const out=$('#aiOut'),btn=$('#aiRun'),o=CO;if(aiCtl)aiCtl.abort();aiCtl=new AbortController();out.dataset.t=CUR;out.textContent='考え中…';btn.disabled=true;
   try{const r=await SAMP(prompt(o),{signal:aiCtl.signal,modelTier:'default',onText:({text})=>{out.textContent=text}});out.textContent=r.text}
   catch(err){if(err&&err.code==='not_granted'){btn.hidden=true;$('#aiNo').hidden=false;out.textContent=''}else if(err&&err.name!=='AbortError')out.textContent=err&&err.code==='rate_limited'?'少し時間をおいてもう一度試してね。':'うまく作れませんでした。もう一度試してね。'}
