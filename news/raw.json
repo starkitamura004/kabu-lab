@@ -1,198 +1,198 @@
 {
- "generated": "2026-12-19T01:03:04+00:00",
+ "generated": "2026-12-20T03:38:19+00:00",
  "asof": "2026-12-18",
  "items": [
   {
-   "t": "CSCO",
-   "title": "Cisco Systems (CSCO) Warns Of Active Exploitation Of A CVSS 10 Firewall Flaw",
-   "src": "Simply Wall St.",
-   "time": "2026-12-18T23:15:30Z",
-   "url": "https://finance.yahoo.com/technology/articles/cisco-systems-csco-warns-active-231530692.html",
-   "sum": "Cisco Systems (NasdaqGS: CSCO) disclosed a maximum severity CVSS 10.0 flaw in Secure Firewall ASA and FTD software now under active attack. The vulnerability enables remote code execution without authentication on devices running IKEv2 remote access VPN client or SSL VPN features. Cisco reported no workaround for affected appliances and instructed customers to apply immediate software upgrades to limit exposure. This active exploitation of Cisco Secure Firewall software runs alongside..."
+   "t": "MU",
+   "title": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market ‘Totally Undersupplied’ Through 2028",
+   "src": "Benzinga",
+   "time": "2026-12-20T02:30:04Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-slides-nearly-7-023004891.html",
+   "sum": "Quick Read Micron CEO Sanjay Mehrotra says the memory market remains severely undersupplied, as surging demand from AI data centers outpaces available supply. Tight memory supply could support pricing and revenue growth for chipmakers, but it also raises questions about..."
+  },
+  {
+   "t": "MU",
+   "title": "Micron Trimmed Its First-Half Capex to $24 Billion From $25 Billion. Holding Back Supply Protects Its Pricing",
+   "src": "TIKR",
+   "time": "2026-12-20T00:50:19Z",
+   "url": "https://www.tikr.com/blog/micron-trimmed-its-first-half-capex-to-24-billion-from-25-billion-holding-back-supply-protects-its-pricing?ref=yahoofinance&tlnk=yf-261219-f9grjrq4",
+   "sum": "Key TakeawaysMicron now expects about $24 billion of capital spending in the first half of fiscal 2027, down from the roughly $25 billion it projected in September. Micron is holding back new supply while customer demand runs above it."
   },
   {
    "t": "",
-   "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+   "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
    "src": "24/7 Wall St.",
-   "time": "2026-12-18T22:33:17Z",
-   "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
-   "sum": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math."
+   "time": "2026-12-20T00:33:49Z",
+   "url": "https://247wallst.com/investing/etf/2026/12/19/qqq-is-the-growth-fund-everyone-knows-fidelitys-blue-chip-growth-etf-has-averaged-about-17-4-a-year-since-2020/",
+   "sum": "QQQ follows a rigid rulebook, and that rulebook leaves some of today's biggest growth names on the sidelines. One lesser-known Fidelity fund goes shopping where QQQ can't, but it charges more and carries risks worth knowing first."
   },
   {
-   "t": "CRWD",
-   "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+   "t": "MU",
+   "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
+   "src": "Investing.com",
+   "time": "2026-12-20T00:25:00Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html",
+   "sum": "Investing.com -- Yorkville Ives & Co. remains bullish on technology stocks heading into 2027, arguing that markets are pricing in an overly pessimistic outlook for artificial intelligence demand."
+  },
+  {
+   "t": "MU",
+   "title": "Why Is Micron Technology (MU) Spending $25 Billion On U.S. HBM Packaging?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-20T00:11:12Z",
+   "url": "https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html",
+   "sum": "Micron Technology (NasdaqGS:MU) announced plans for a US$25b advanced packaging facility for high bandwidth memory in Marcy, New York. The project is described as Micron's first U.S. advanced packaging site and one of the largest such U.S. efforts in two decades. Micron also outlined a US$600m partnership with Wolfspeed focused on materials and capabilities tied to New York semiconductor operations. This Micron advanced packaging and Wolfspeed partnership move links into wider trends and..."
+  },
+  {
+   "t": "MU",
+   "title": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
+   "src": "TIKR",
+   "time": "2026-12-20T00:06:22Z",
+   "url": "https://www.tikr.com/blog/micron-says-one-humanoid-could-need-over-100gb-of-dram-robot-fleets-would-compete-with-ai-servers-for-its-wafers?ref=yahoofinance&tlnk=yf-261219-mvjxj69c",
+   "sum": "Key TakeawaysMicron CEO Sanjay Mehrotra said on the company’s Dec. 17 earnings call that high-end humanoid robots need more than 100GB of DRAM and multiple terabytes of storage."
+  },
+  {
+   "t": "PLTR",
+   "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
    "src": "Motley Fool",
-   "time": "2026-12-18T22:33:01Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
-   "sum": "Wall Street extended its powerful rebound despite weakness in semiconductor stocks, but elevated interest rates and questions about AI spending could test the market's momentum heading into 2027."
+   "time": "2026-12-19T23:24:02Z",
+   "url": "https://www.fool.com/investing/2026/12/19/palantir-stock-back-where-it-started-2026-business-isnt/",
+   "sum": "But does that mean investors should buy the stock?"
+  },
+  {
+   "t": "PLTR",
+   "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+   "src": "Benzinga",
+   "time": "2026-12-19T19:00:07Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html",
+   "sum": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund..."
   },
   {
    "t": "CRWD",
-   "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-   "src": "Barrons.com",
-   "time": "2026-12-18T22:14:00Z",
-   "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-   "sum": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked."
+   "title": "Up 118% in 2026, Is CrowdStrike Stock Still a Good Buy?",
+   "src": "Barchart",
+   "time": "2026-12-19T17:16:42Z",
+   "url": "https://www.barchart.com/story/news/9365464/up-118-in-2026-is-crowdstrike-stock-still-a-good-buy",
+   "sum": "CRWD stock is up this year but remains volatile. Here is what CrowdStrike's record quarter, Zscaler deal, and AI push mean for investors."
+  },
+  {
+   "t": "",
+   "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T16:57:30Z",
+   "url": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/",
+   "sum": "Trump's blunt answer about Lisa Cook may have handed her lawyers the very evidence the Supreme Court said it would need. Meanwhile, bond buyers are watching, and so is every investor holding an S&P 500 index fund."
+  },
+  {
+   "t": "",
+   "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+   "src": "Motley Fool",
+   "time": "2026-12-19T16:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/",
+   "sum": "Investors might welcome an index fund that isn't pushed around by the volatile tech sector."
+  },
+  {
+   "t": "PANW",
+   "title": "Palo Alto Networks vs. Atlassian: Which Stock Is a Better Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-19T16:20:02Z",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/19/palo-alto-networks-vs-atlassian-which-stock-is-a-better-buy-for-2027/",
+   "sum": "Palo Alto's platform push meets Atlassian's product-led growth, and a 2027 pick hinges on valuation."
   },
   {
    "t": "CRWD",
-   "title": "5 Top Momentum Stocks for 2027",
-   "src": "Zacks",
-   "time": "2026-12-18T22:12:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/5-top-momentum-stocks-2027-221200370.html",
-   "sum": "Momentum begets more momentum. Who has it going into 2027?"
+   "title": "Okta Stock: CFO Sold $11.8 Million 2 Days Before Cyber Stocks Took Off",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T16:12:32Z",
+   "url": "https://247wallst.com/investing/2026/12/19/okta-stock-cfo-sold-11-8-million-2-days-before-cyber-stocks-took-off/",
+   "sum": "Okta's CFO cashed out a big block of shares just before a Bank of America note sent security stocks surging. Was the timing luck, or does a pre-set trading plan explain it, and what should investors watch next?"
   },
   {
-   "t": "CSCO",
-   "title": "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
+   "t": "PANW",
+   "title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
    "src": "Simply Wall St.",
-   "time": "2026-12-18T22:11:20Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html",
-   "sum": "If you only looked at Arista Networks’s latest quarterly headlines, with record Q3 revenue and fatter net margins, you might assume the share price simply tracked textbook business progress. Investors who held Arista Networks over the past year are up 76.3%, including dividends. If you had been deciding on 17 December 2025, with bulls focused on AI networking demand and bears warning about hyperscaler reliance, how would you have weighed that upside against concentration risk and fierce new..."
+   "time": "2026-12-19T15:09:32Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-selloff-puts-palo-alto-150932159.html",
+   "sum": "Nvidia’s 40% valuation reset has not just reshaped headline indices. It has shaken how investors think about AI-linked growth and the risks that come with it. That mix of dependence and doubt can create opportunity for anyone tracking the companies most exposed to this AI buildout story. This article walks through 3 stocks from our US AI-linked large-cap screener that are closely tied to the same forces now driving Nvidia’s fortunes. The stocks highlighted below are only a starter set, while..."
   },
   {
-   "t": "CSCO",
-   "title": "How Investors Are Reacting To Cisco Stock AI Infrastructure Demand",
-   "src": "Simply Wall St.",
-   "time": "2026-12-18T22:10:01Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
-   "sum": "Cisco Systems filed a US$31.99m shelf registration for 266,226 common shares tied to an ESOP offering and deepened its AI focus by appointing Turing Award winner Dr. Richard Sutton as Chief AI Advisor while funding a CAD 9m agentic AI research consortium with the University of Alberta and Amii. The combination of ESOP related equity, a new AI leadership role, and the CUACAR consortium points to Cisco using both talent and long term research partnerships to align employees, academic labs, and..."
+   "t": "PLTR",
+   "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+   "src": "TIKR",
+   "time": "2026-12-19T15:06:28Z",
+   "url": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7",
+   "sum": "Key TakeawaysThe Trump administration has asked Congress for about $50 billion in extra Pentagon funding, mostly for AI computing power, The Washington Post reported. Amazon (AMZN:NASDAQ), Microsoft (MSFT:NASDAQ), Oracle (ORCL:NYSE) and Alphabet (GOOG) already hold Pentagon cloud contracts, so they’d be the first to compete for the money."
   },
   {
-   "t": "CSCO",
-   "title": "Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-18T21:49:32Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-survey-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-   "sum": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open."
-  },
-  {
-   "t": "CRWD",
-   "title": "Stocks to Watch Recap: Micron, Nike, Stellantis",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-18T21:45:41Z",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/stocks-to-watch-micron-nike-nvidia-JWBVxsrBM8Nfh0rZ0pa9?siteid=yhoof2&yptr=yahoo",
-   "sum": "↘️ Micron Technology (MU): The memory-chip company’s revenue guidance for the current quarter disappointed some investors and sparked concerns that the AI-driven memory boom may be reaching a peak."
+   "t": "MU",
+   "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
+   "src": "Yahoo Finance",
+   "time": "2026-12-19T14:00:00Z",
+   "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
+   "sum": "Micron's earnings Thursday were a Wall Street head-scratcher, but memory prices themselves are flashing a warning."
   },
   {
    "t": "CRWD",
-   "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
    "src": "Investor's Business Daily",
-   "time": "2026-12-18T21:41:58Z",
+   "time": "2026-12-19T13:03:42Z",
    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
    "sum": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones."
   },
   {
-   "t": "PLTR",
-   "title": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
-   "src": "TipRanks",
-   "time": "2026-12-18T21:36:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-pltr-could-reach-213600324.html",
-   "sum": "Palantir Technologies (PLTR) stock could reach above $200 levels with faster artificial intelligence (AI) adoption, in my view. The stock has rallied tremendously in recent weeks, surging nearly 36% off its November 20 low of $143.49 to close at $194.80 on December 17, according to TipRanks market data. Yet, I remain Bullish on the enterprise software provider. The stock is now nudging closer to its 52-week high of $212.94 in October, and the underlying business momentum justifies the run, as bo"
+   "t": "FTNT",
+   "title": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
+   "src": "Investor's Business Daily",
+   "time": "2026-12-19T13:00:09Z",
+   "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/?src=A00220&yptr=yahoo",
+   "sum": "Palantir and Fortinet lead five growth stocks that triggered buy points this past week, with strong relative strength."
   },
   {
    "t": "",
-   "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
+   "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
    "src": "24/7 Wall St.",
-   "time": "2026-12-18T21:32:16Z",
-   "url": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
-   "sum": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size."
-  },
-  {
-   "t": "MU",
-   "title": "Markets close out a roller-coaster week as chip stocks rebound",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-18T21:30:31Z",
-   "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
-   "sum": "Yahoo Finance's Brooke DiPalma and Jake Conley close out the week by recapping the moves in the major market averages (^GSPC, ^IXIC, ^DJI) following another roller-coaster week on Wall Street.\n\nAmong the week's highlights was a sharp rebound in semiconductor stocks, with the iShares Semiconductor ETF (SOXX) posting back-to-back 5% gains on Wednesday and Thursday amid an otherwise turbulent fourth quarter."
+   "time": "2026-12-19T12:17:51Z",
+   "url": "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/",
+   "sum": "A furious three-day rally erased most of the damage, but the S&P 500 must clear one exact line on one exact day. Eight thin holiday sessions, a key inflation report, and a 5% Treasury yield stand in the way."
   },
   {
    "t": "",
-   "title": "Anthropic Stock Soars on Nasdaq-100 Eve",
-   "src": "The Wall Street Journal",
-   "time": "2026-12-18T21:15:38Z",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
-   "sum": "Shares of AI-lab Anthropic jumped 13% Friday as the stock prepares to join the Nasdaq-100 index Monday morning."
+   "title": "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-19T12:01:27Z",
+   "url": "https://247wallst.com/investing/2026/12/19/the-magnificent-7-are-set-to-trail-the-other-493-stocks-for-the-first-time-since-2022/",
+   "sum": "Big Tech has carried Wall Street's profit story for years, but 2027 forecasts hint at a changing of the guard. Two chipmakers still hold the headline number, and record margins leave little room for disappointment."
   },
   {
    "t": "PLTR",
-   "title": "“Customers Own the Model, but Palantir Still Owns the Factory.” That Keeps Its Pricing Power Intact",
-   "src": "TIKR",
-   "time": "2026-12-18T20:10:57Z",
-   "url": "https://www.tikr.com/blog/customers-own-the-model-but-palantir-still-owns-the-factory-that-keeps-its-pricing-power-intact?ref=yahoofinance&tlnk=yf-261218-jmw9qmpj",
-   "sum": "Key TakeawaysPalantir and Thinking Machines Lab now let AIP customers fine-tune open-weight models on their own data and own the models they train. A theCUBE Research analyst calls that ownership marketing, since Palantir still runs the platform that builds and runs the models."
+   "title": "MarketBeat Week In Review - 12/14 - 12/18",
+   "src": "MarketBeat",
+   "time": "2026-12-19T12:00:00Z",
+   "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "sum": "A tech-led rally revives Santa Claus rally hopes ahead of the Dec. 23 PCE report, as MarketBeat recaps its most popular stock analyses from Hughes, Quirke, Markoch, Hasson, Miller, Reiff, Schmidt, Johnson, and Frank."
   },
   {
-   "t": "PLTR",
-   "title": "18% Upside for Palantir? Mizuho Thinks So, and Here’s How",
-   "src": "TIKR",
-   "time": "2026-12-18T19:24:05Z",
-   "url": "https://www.tikr.com/blog/18-upside-for-palantir-mizuho-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-4q7qg44g",
-   "sum": "Key TakeawaysPalantir Technologies (PLTR) received a price target cut from $245 to $230 from Mizuho on Dec. 16, implying approximately 18% upside."
+   "t": "FTNT",
+   "title": "Fortinet (FTNT) Stock Could Be Fully Priced After Firewall Breach News",
+   "src": "Simply Wall St.",
+   "time": "2026-12-19T11:09:37Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-could-fully-110937226.html",
+   "sum": "Fortinet has been on a powerful run, and with the stock recently closing at US$189.82, the question on the table is whether that price is properly supported by the cash it can generate over time. With sentiment swinging around cybersecurity headlines and new AI tools, the real issue is what those stories add up to when you look at the company's cash flows. Over the past 3 years, Fortinet has returned 220.3%, which puts a lot of weight on the idea that its future cash flows can justify a much..."
   },
   {
    "t": "",
-   "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-   "src": "Barrons.com",
-   "time": "2026-12-18T19:24:00Z",
-   "url": "https://www.barrons.com/articles/consumer-stocks-christmas-tree-sales-holiday-spending-93354417?siteid=yhoof2&yptr=yahoo",
-   "sum": "Christmas tree vendors are reporting slower sales in New York City, a potential warning sign for consumer spending."
-  },
-  {
-   "t": "PLTR",
-   "title": "Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy?",
-   "src": "Motley Fool",
-   "time": "2026-12-18T18:56:01Z",
-   "url": "https://www.fool.com/investing/2026/12/18/anthropic-vs-palantir-which-ai-software-stock-is-the-better-buy/",
-   "sum": "Anthropic's IPO drew a wave of bullish analysts, while the growth of Palantir's U.S. commercial business is accelerating."
+   "title": "Opinion: “The Entire Market Right Now Is the AI Trade.” Index Fund Holders Own Nvidia’s Risk Either Way",
+   "src": "TIKR",
+   "time": "2026-12-19T11:06:59Z",
+   "url": "https://www.tikr.com/blog/opinion-the-entire-market-right-now-is-the-ai-trade-index-fund-holders-own-nvidias-risk-either-way?ref=yahoofinance&tlnk=yf-261219-7g4x8fjv",
+   "sum": "Key TakeawaysPublic COO Stephen Sikes said “the entire market right now is the AI trade,” and information technology made up 35. 65% of the SPDR S&P 500 ETF as of Dec."
   },
   {
    "t": "CRWD",
-   "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
-   "src": "Barrons.com",
-   "time": "2026-12-18T18:46:00Z",
-   "url": "https://www.barrons.com/articles/microsoft-stock-palo-alto-crowdstrike-ai-selling-7b9b92f7?siteid=yhoof2&yptr=yahoo",
-   "sum": "Some artificial-intelligence stocks are under pressure. A handful of tech stocks are thriving."
-  },
-  {
-   "t": "MU",
-   "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-18T18:38:32Z",
-   "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
-   "sum": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti."
-  },
-  {
-   "t": "",
-   "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
-   "src": "Trefis",
-   "time": "2026-12-18T18:31:51Z",
-   "url": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
-   "sum": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
-  },
-  {
-   "t": "PANW",
-   "title": "Cybersecurity’s ‘New Golden Age’ Makes SentinelOne’s Future Look Bright",
-   "src": "Barrons.com",
-   "time": "2026-12-18T18:22:00Z",
-   "url": "https://www.barrons.com/articles/cybersecurity-sentinelone-stock-price-rating-ai-efc286f3?siteid=yhoof2&yptr=yahoo",
-   "sum": "The cybersecurity stock that often gets overshadowed by larger players like CrowdStrike and Palo Alto Networks looks set for even more gains ahead."
-  },
-  {
-   "t": "PANW",
-   "title": "Three Stocks Trade In Buy Zones, Including One You Probably Missed",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-18T18:09:09Z",
-   "url": "https://www.investors.com/stock-lists/new-highs/copa-airlines-cpa-stock-palo-alto-arista/?src=A00220&yptr=yahoo",
-   "sum": "Falling oil prices are giving a boost to airline stocks, and Copa Holdings is in buy range."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-18T18:08:11Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
+   "title": "Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?",
+   "src": "TIKR",
+   "time": "2026-12-19T09:50:16Z",
+   "url": "https://www.tikr.com/blog/wells-fargo-raises-its-zscaler-target-to-315-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261219-ggw4q22w",
+   "sum": "Key TakeawaysWells Fargo raised its Zscaler price target to $315 from $260 on Dec. 18 and kept its Overweight rating, putting the target 11% above that day’s close."
   }
  ]
 }
