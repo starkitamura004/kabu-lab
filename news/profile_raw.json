@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:27:01+00:00",
+ "generated": "2026-12-20T21:40:30+00:00",
  "items": [
   {
    "t": "ABNB",
@@ -7,6 +7,13 @@
    "sector": "一般消費",
    "ind": "Travel Services",
    "sum": "Airbnb, Inc., together with its subsidiaries, operates a platform for stays, experiences, and services worldwide. The company's marketplace connects hosts and guests online or through mobile devices to book spaces, experiences, and services. It also offers gift cards. The company was formerly known as AirBed & Breakfast, Inc. and changed its name to Airbnb, Inc. in November 2010. Airbnb, Inc. was founded in 2007 and is headquartered in San Francisco, California."
+  },
+  {
+   "t": "AEE",
+   "name": "Ameren",
+   "sector": "公益",
+   "ind": "Utilities - Regulated Electric",
+   "sum": "Ameren Corporation, together with its subsidiaries, operates as a public utility holding company in the United States. The company operates through four segments: Ameren Missouri, Ameren Illinois Electric Distribution, Ameren Illinois Natural Gas, and Ameren Transmission. It engages in the rate-regulated electric generation, transmission, and distribution business and natural gas transmission and distribution business. The company also generates electricity through coal, nuclear, and natural gas, as well as renewable energy, including hydroelectric, wind, methane gas, and solar energy centers. It serves residential, commercial, and industrial customers. Ameren Corporation was founded in 1881"
   }
  ]
 }

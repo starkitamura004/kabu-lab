@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-20T21:27:42+00:00",
+ "generated": "2026-12-20T21:41:04+00:00",
  "asof": "2026-12-18",
  "items": [
+  {
+   "t": "",
+   "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-20T21:33:46Z",
+   "url": "https://247wallst.com/investing/etf/2026/12/20/spy-holders-pay-about-687-4-million-a-year-in-fees-spym-tracks-the-same-sp-500-for-less-than-a-quarter-of-spys-rate/",
+   "sum": "Your S&P 500 fund deducts its fee quietly, in up years, down years, and flat ones. State Street sells a near-identical twin that charges far less, so what are SPY holders actually getting for the difference?"
+  },
   {
    "t": "MU",
    "title": "AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust",
@@ -185,14 +193,6 @@
    "time": "2026-12-20T14:00:00Z",
    "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html",
    "sum": "The AI build-out rivals the railroads in the 1800s, but cheaper AI no longer brings the flood of new demand it used to."
-  },
-  {
-   "t": "CRWD",
-   "title": "Chinese AI hacking tool fuels surge in attacks on global banks: WSJ",
-   "src": "Investing.com",
-   "time": "2026-12-20T11:31:29Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-hacking-tool-fuels-113129085.html",
-   "sum": "Investing.com -- An artificial intelligence-powered hacking tool developed by a Chinese cybersecurity researcher is fueling a surge in cyberattacks against financial institutions and technology companies, The Wall Street Journal reported Sunday."
   }
  ]
 }
