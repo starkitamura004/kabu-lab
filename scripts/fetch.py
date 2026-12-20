@@ -284,6 +284,8 @@ def fundamentals(t):
             if fut:
                 f["ed"] = min(fut).strftime("%Y-%m-%d")
             past = ed[ed.index <= now].sort_index()
+            if len(past):
+                f["led"] = past.index[-1].strftime("%Y-%m-%d")  # 直近の決算発表日
             for x in q:
                 qe = pd.Timestamp(x["d"])
                 qe = qe.tz_localize(tz) if tz is not None else qe
@@ -348,7 +350,7 @@ def log_estimates(f, elog):
 
 
 def need_refresh(t, old, today):
-    """決算データを取り直すか：初めて／8日以上前／決算発表の前後／曜日の割り当て日。"""
+    """決算データを取り直すか：初めて／8日以上前／決算発表の2日前から発表後2週間／曜日の割り当て日。"""
     if not old or not old.get("f"):
         return True
     try:
@@ -359,6 +361,10 @@ def need_refresh(t, old, today):
         return True
     ed = old["f"].get("ed")
     if ed and dt.date.fromisoformat(ed) <= today + dt.timedelta(days=2) and ts < today:
+        return True
+    # 決算発表のあと2週間は毎日取り直す（Yahoo が決算書の数字を反映するまで数日かかることがあるため）
+    led = old["f"].get("led")
+    if led and ts < today and (today - dt.date.fromisoformat(led)).days <= 14:
         return True
     return ts < today and zlib.crc32(t.encode()) % 5 == today.weekday() % 5
 
