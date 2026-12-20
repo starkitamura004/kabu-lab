@@ -264,7 +264,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
   <div class="sub" data-label="割安度" id="s-val" hidden></div>
   <div class="sub" data-label="AI" id="s-ai" hidden><div class="card"><h2>Claudeに分析レポートを書いてもらう</h2>
     <p class="lead">この画面の数値と、Claudeが知っている会社の情報をもとに、結論・強み・注意点をまとめます。</p>
-    <div style="margin-top:10px"><button class="btn" id="aiRun" hidden>レポートを作る</button><div id="aiNo" hidden><p class="note" style="margin:0 0 8px">この画面の数値（株価・テクニカル・業績の予想比・割安度・マクロの方針など）をまとめた依頼文を作って、Claudeのアプリで開くよ。保有中の銘柄なら、買値・損益・買った理由も入れて「持ち続けるか」の判断材料も頼むよ（依頼文はClaudeに送るときだけ使われる）。</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" id="aiExt" href="https://claude.ai/new" target="_blank" rel="noopener">Claudeでレポートを作る</a><button class="btn ghost" id="aiCopy" type="button">依頼文をコピー</button></div><p class="note" id="aiCopyMsg" style="margin-top:6px"></p></div></div>
+    <div style="margin-top:10px"><button class="btn" id="aiRun" hidden>レポートを作る</button><div id="aiNo" hidden><p class="note" style="margin:0 0 8px">この画面の数値（株価・テクニカル・業績の予想比・割安度・マクロの方針など）をまとめた依頼文を作って、Claudeのアプリで開くよ。グラフや表の入った1枚のレポートページで返してもらう形。保有中の銘柄なら、買値・損益・買った理由も入れて「持ち続けるか」の判断材料も頼むよ（依頼文はClaudeに送るときだけ使われる）。</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" id="aiExt" href="https://claude.ai/new" target="_blank" rel="noopener">Claudeでレポートを作る</a><button class="btn ghost" id="aiCopy" type="button">依頼文をコピー</button></div><p class="note" id="aiCopyMsg" style="margin-top:6px"></p></div></div>
     <div id="aiOut" aria-live="polite"></div></div>
     <div class="card"><h2>外部のAIに聞く（質問文入りで開く）</h2>
     <div class="seg" id="aiTo"><button data-to="chatgpt" class="on">ChatGPT</button><button data-to="claude">Claude</button></div>
@@ -849,7 +849,21 @@ ${LIVE?`【注意】下の数値はYahoo Financeから自動取得した${md(DAT
 ${q?`直近四半期（${q.lab.replace('|','')}期）の売上 ${oku(q.rev)}（前年比 ${pct(s.yoy)}）${q.gm!=null?`、売上総利益率 ${Math.round(q.gm*100)}%`:''}${F.segs&&q.seg?`、主力部門「${F.segs[0]}」比率 ${Math.round(q.seg[0]/q.rev*100)}%`:''}`:'決算データなし'}
 予想PER ${xf(F.fwd)}、PSR ${xf(F.psrNow)}${F.an?`、目標株価平均 ${px(F.an.mean)}（${F.an.n}人）`:''}
 次の決算 ${o.ed?md(o.ed):'不明'}`}
-function promptExt(o){const F=o.F,q=(F.q||[]),n=q.length,L=q[n-1];let x=prompt(o);
+function promptExt(o){const F=o.F,q=(F.q||[]),n=q.length,L=q[n-1];const base=prompt(o);
+  let x=`あなたは日本の個人投資家向けの株式アナリスト兼デザイナーです。${o.t}（${o.name}、${o.sector}）の分析レポートを、見やすいビジュアルのレポートとして作ってください。
+【形式】文章だけの回答にせず、1枚のHTMLページ（アーティファクト）にしてください。スマホで縦に読みやすいカード型のレイアウト、ダークとライトどちらでも読める配色、グラフはSVGかChart.jsで。日本語・やさしい言葉で、数字は大きく、文章は短く。
+【構成】
+1. 結論カード：スタンス（注目／WATCH／警戒のどれに近いか）を色付きのバッジで。理由を3行。売買の推奨ではないと小さく明記
+2. 株価とテクニカル：主な指標を小さなタイル（株価・前日比・52週高値比・200日線比・RSI・テクニカル判定）で。下の「株価の推移」から折れ線グラフ
+3. 業績：下の「四半期の業績」から売上の棒グラフとEPS（実績と予想）のグラフ。直近決算の予想比を大きく
+4. 事業の中身：部門別の売上（直近4〜8四半期の積み上げ棒グラフと、直近期の構成比のドーナツ、部門ごとの前年比）。ウェブ検索で会社の決算資料を確認して作り、出典を書く。確認できない場合はそう書く
+5. 強み・注意点：それぞれ3つをアイコン付きのカードで
+6. 割安度：予想PER・PSR・目標株価との差を表かゲージで
+（下に「私の保有状況」があれば）7. 保有の判断材料：買った理由が今も成り立っているか、持ち続ける・一部利確・買い増し・売却を検討する条件を、区分に合わせて表で
+最後に「数値は自動取得・ウェブ検索の値で誤りを含むことがある」と小さく書いてください。
+${base.slice(base.indexOf('---画面の値---'))}`;
+  if(n){x+=`\n---四半期の業績（古い順）---\n`+q.slice(-8).map(z=>`${String(z.lab||'').replace('|','')}：売上 ${z.rev!=null?oku(z.rev):'—'}${z.rest!=null?`（予想 ${oku(z.rest)}）`:''}、EPS ${z.eps!=null?z.eps.toFixed(2):'—'}${z.eest!=null?`（予想 ${z.eest.toFixed(2)}）`:''}`).join('\n')}
+  if(o.c&&o.c.length>30){const D=o.d||DATES,N=o.c.length,pts=[];for(let i=Math.max(0,N-252);i<N;i+=21)pts.push(`${D[i]?md(D[i]):''} ${o.c[i]!=null?o.c[i].toFixed(2):''}`);pts.push(`${D[N-1]?md(D[N-1]):''} ${o.c[N-1].toFixed(2)}`);x+=`\n---株価の推移（約1か月ごと、直近1年）---\n`+pts.join('、')}
   try{const f=fundScore(o);if(f.total!=null)x+=`\nファンダメンタル判定 ${f.total}/100（${f.lab}）：`+f.ax.filter(a=>a[1]!=null).map(a=>`${a[0]}${a[1]}/${a[2]}`).join('・')}catch(e){}
   if(L){const es=surp(L.eps,L.eest),rs=surp(L.rev,L.rest);if(es!=null||rs!=null)x+=`\n直近決算の予想比：${es!=null?`EPS ${pct(es)}`:''}${es!=null&&rs!=null?'、':''}${rs!=null?`売上 ${pct(rs)}`:''}`}
   const st=STORY[o.t];if(st&&st.lv)x+=`\nアプリの自動チェック：${st.name}（${st.sig.map(z=>z[0]).join('／')}）`;
