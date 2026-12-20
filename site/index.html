@@ -259,7 +259,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
   <div class="sub" data-label="割安度" id="s-val" hidden></div>
   <div class="sub" data-label="AI" id="s-ai" hidden><div class="card"><h2>Claudeに分析レポートを書いてもらう</h2>
     <p class="lead">この画面の数値と、Claudeが知っている会社の情報をもとに、結論・強み・注意点をまとめます。</p>
-    <div style="margin-top:10px"><button class="btn" id="aiRun" hidden>レポートを作る</button><div id="aiNo" hidden><p class="note" style="margin:0 0 8px">この画面の数値（株価・テクニカル・業績の予想比・割安度・マクロの方針など）をまとめた依頼文を作って、Claudeのアプリで開くよ。</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" id="aiExt" href="https://claude.ai/new" target="_blank" rel="noopener">Claudeでレポートを作る</a><button class="btn ghost" id="aiCopy" type="button">依頼文をコピー</button></div><p class="note" id="aiCopyMsg" style="margin-top:6px"></p></div></div>
+    <div style="margin-top:10px"><button class="btn" id="aiRun" hidden>レポートを作る</button><div id="aiNo" hidden><p class="note" style="margin:0 0 8px">この画面の数値（株価・テクニカル・業績の予想比・割安度・マクロの方針など）をまとめた依頼文を作って、Claudeのアプリで開くよ。保有中の銘柄なら、買値・損益・買った理由も入れて「持ち続けるか」の判断材料も頼むよ（依頼文はClaudeに送るときだけ使われる）。</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" id="aiExt" href="https://claude.ai/new" target="_blank" rel="noopener">Claudeでレポートを作る</a><button class="btn ghost" id="aiCopy" type="button">依頼文をコピー</button></div><p class="note" id="aiCopyMsg" style="margin-top:6px"></p></div></div>
     <div id="aiOut" aria-live="polite"></div></div>
     <div class="card"><h2>外部のAIに聞く（質問文入りで開く）</h2>
     <div class="seg" id="aiTo"><button data-to="chatgpt" class="on">ChatGPT</button><button data-to="claude">Claude</button></div>
@@ -830,6 +830,17 @@ function promptExt(o){const F=o.F,q=(F.q||[]),n=q.length,L=q[n-1];let x=prompt(o
   const st=STORY[o.t];if(st&&st.lv)x+=`\nアプリの自動チェック：${st.name}（${st.sig.map(z=>z[0]).join('／')}）`;
   if(MACJ&&typeof MACJ.stance==='string')x+=`\n市場全体（マクロ）の方針：${MACJ.stance}。${typeof MACJ.act==='string'?MACJ.act:''}`;
   const P=PROF[o.t];if(P&&P.s)x+=`\n事業の要約（アプリ内の解説）：${P.s}`;
+  const hs=pLoad().open.filter(h=>h.t===o.t);
+  if(hs.length){const KN={trade:'売買（損切りあり）',semi:'準コア（出口ルールあり）',core:'長期コア'};
+    x+=`\n---私の保有状況---`;
+    for(const h of hs){const r=pEval(h),k=h.kind==='core'?'core':h.kind==='semi'?'semi':'trade';
+      x+=`\n区分：${KN[k]}／${+h.qty.toFixed(3)}株・平均買値 ${px(h.px)}${h.date?`（${h.date}購入）`:''}${r.pl!=null?`／損益 ${sgn(r.pl)}（${usd((o.last-h.px)*h.qty).replace(/^\$/,'+$')}）`:''}`;
+      if(k==='trade')x+=`\n損切りライン ${px(r.stop)}${h.target?`、目標株価 ${px(h.target)}`:''}`;
+      if(k==='semi')x+=`\n出口のルール：${h.exit==='low'?'終値が直近60日の安値を割ったら':h.exit==='px'?'終値が'+px(h.stop||0)+'を割ったら':'終値が200日線を3%以上下回ったら'}${r.stop?`（今の出口ライン ${px(r.stop)}）`:''}、利確の目安 +${h.tp1||30}%と+${Math.max(h.tp2||60,h.tp1||30)}%で1/3ずつ（済み ${h.tpDone||0}/2）`;
+      if(k==='core'){if(h.plan&&h.plan.amt>0)x+=`\n積立：${h.plan.freq==='w'?'毎週':'毎月'} ${usd(h.plan.amt)}`;if(r.dip)x+=`\nアプリの押し目判定：${r.dip.name}`}
+      if(r.w&&r.w.length)x+=`\nアプリの警告：${r.w.map(z=>z[0]).join('・')}`;
+      if(h.memo)x+=`\n買った理由・メモ：${h.memo}`}
+    x+=`\n上のレポートのあとに【保有の判断材料】として、買った理由が今も成り立っているか、持ち続ける・一部利確・買い増し・売却をそれぞれ検討したほうがいい条件を、私の区分（売買・準コア・長期コア）に合わせて整理してください。最終判断は私がするので、売買の指示ではなく判断材料として書いてください。`}
   x+=`\n---\nウェブ検索が使えるなら、直近の決算発表とニュースも確認して、上の数値と食い違う点があれば指摘してください。`;
   return x}
 function renderAI(o){const Q=[['会社概要',`${o.name}（${o.t}）の会社概要、主な製品、競合状況を日本語でわかりやすく教えてください。`],['決算まとめ',`${o.t}（${o.name}）の直近決算のハイライト・ローライト・競争優位性を日本語の箇条書きでわかりやすくまとめてください。`],['最新ニュース',`${o.t}（${o.name}）の直近1週間の重要ニュースを日本語で3つ要約し、株価への影響の見方を教えてください。`]];
