@@ -1052,6 +1052,7 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
       F:{fwd:lf.fwd,psrNow:lf.psr,revTTM:lf.rev,g:lf.g,perT:lf.pe}}});
   S.forEach(o=>analyze(o));ETFS=S.filter(o=>o.etf);S=S.filter(o=>!o.etf);if(S.length<20)throw new Error('few');IXS=(j.indices||[]).filter(x=>Array.isArray(x.c)&&x.c.length>21&&x.c.every(v=>typeof v==='number'));NEWS=Array.isArray(j.news)?j.news:[];LIVE=true}
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
+  try{const r=await fetch('data/profiles_auto.json',{cache:'no-cache'});if(r.ok){const a=await r.json();if(a&&typeof a==='object')for(const k in a)if(!PROF[k]&&a[k]&&typeof a[k].s==='string')PROF[k]=a[k]}}catch(e){}
   try{const r=await fetch('data/macro.json',{cache:'no-cache'});renderMacro(r.ok?await r.json():null)}catch(e){renderMacro(null)}
   try{const r=await fetch('data/news_ja.json',{cache:'no-cache'});if(r.ok)NJA=await r.json()}catch(e){NJA=null}
   try{const r=await fetch('data/news_stock_ja.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&j.items&&typeof j.items==='object')STJ=j.items}}catch(e){STJ={}}

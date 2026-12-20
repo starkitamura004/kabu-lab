@@ -64,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news/raw.json news/stock_raw.json
+          git add news/raw.json news/stock_raw.json news/profile_raw.json
           if ! git diff --cached --quiet; then
             git commit -m "ニュースを更新 $(date -u +%F)"
             git pull --rebase origin main && git push || echo "ニュースの保存に失敗（次回に再試行）"

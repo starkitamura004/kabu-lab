@@ -568,6 +568,24 @@ def main():
         {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "items": sraw},
         ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"銘柄ニュース（直近4日）{len(sraw)} 本", flush=True)
+    # 日本語の事業概要がまだ無い銘柄の英語の説明（Claude が日本語の解説を書くための元データ）
+    try:
+        have = set(json.loads((ROOT / "site" / "data" / "profiles.json").read_text(encoding="utf-8")))
+        ap = ROOT / "site" / "data" / "profiles_auto.json"
+        if ap.exists():
+            have |= set(json.loads(ap.read_text(encoding="utf-8")))
+        praw = []
+        for t in sorted(px):
+            f = fund[t]["f"] or {}
+            if t in have or f.get("etf") or not f.get("sum"):
+                continue
+            praw.append({"t": t, "name": uni[t]["name"], "sector": uni[t]["sector"] or f.get("sec") or "", "ind": f.get("ind") or "", "sum": f["sum"][:700]})
+        (ROOT / "news" / "profile_raw.json").write_text(json.dumps(
+            {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "items": praw},
+            ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"事業概要が英語のままの銘柄 {len(praw)}", flush=True)
+    except Exception as e:
+        print("profile_raw 失敗", e, flush=True)
     market = []
     for t in sorted(px):
         p, f = px[t], fund[t]["f"]
