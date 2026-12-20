@@ -1,0 +1,33 @@
+name: 部門別売上の取得（手動）
+
+# SEC の決算書類から部門別の売上を取り直す。ふだんは「毎朝データ更新」の中で自動で動く。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  seg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scripts/segments.py
+      - name: 保存してページを作り直す
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/segments.json
+          if ! git diff --cached --quiet; then
+            git commit -m "部門別の売上を更新 $(date -u +%F)"
+            git pull --rebase origin main && git push
+            gh workflow run update.yml --ref main -R "$GITHUB_REPOSITORY"
+          fi

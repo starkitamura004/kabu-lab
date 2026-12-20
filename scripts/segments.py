@@ -49,11 +49,13 @@ def get(url, **kw):
             r = S.get(url, timeout=30, **kw)
             if r.status_code == 200:
                 return r
+            print("  SEC", r.status_code, url[:90], flush=True)
             if r.status_code in (403, 429):
                 time.sleep(2 + k * 3)
                 continue
             return None
-        except requests.RequestException:
+        except requests.RequestException as e:
+            print("  SEC 接続エラー", type(e).__name__, url[:90], flush=True)
             time.sleep(1 + k)
     return None
 
