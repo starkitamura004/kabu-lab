@@ -1,186 +1,207 @@
 {
- "generated": "2026-12-18T22:44:28+00:00",
- "basis": "2026-12-18T22:07:55+00:00",
+ "generated": "2026-12-21T22:43:10Z",
+ "basis": "2026-12-21T22:14:25+00:00",
  "digest": [
   {
-   "text": "米国株は3日続けて上昇、S&P500は全11業種がプラスで終了",
+   "text": "米国株は通信サービスとエネルギー主導で幅広く上昇",
    "s": "pos"
   },
   {
-   "text": "半導体株が反発、ただしマイクロンは好決算でも売られる",
-   "s": "mix"
+   "text": "対中装置輸出の規制案でAMATなど半導体装置株が下落",
+   "s": "neg"
   },
   {
-   "text": "FRBのハマック氏が2027年の追加利上げを示唆し、金利が重し",
-   "s": "neg"
+   "text": "GMがゴールドマンの推奨で6%高、自動車株も上昇",
+   "s": "pos"
   }
  ],
  "items": [
   {
    "t": "",
    "src": "MT Newswires",
-   "time": "2026-12-18T21:30:29Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213029954.html",
+   "time": "2026-12-21T21:12:26Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-211226671.html",
    "s": "pos",
-   "title": "米国株が幅広く上昇、S&P500の全11業種がプラス",
+   "title": "米国株は幅広く上昇、通信サービスとエネルギーが主導",
    "lines": [
-    "金曜の米国株は主要指数がそろって上昇して取引を終えた。",
-    "S&P500の11業種すべてが値上がりした。"
+    "月曜の米国株は主要指数がそろって上昇して終えた。",
+    "通信サービスとエネルギーが上昇をけん引した。"
    ]
   },
   {
-   "t": "",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-18T21:30:31Z",
-   "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
-   "s": "pos",
-   "title": "乱高下の1週間、半導体株が大きく反発",
-   "lines": [
-    "半導体ETF（SOXX）は水曜と木曜に2日続けて5%上昇した。",
-    "荒れ気味の第4四半期の中で目立つ反発となった。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T17:43:09Z",
-   "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
+   "t": "AMAT",
+   "src": "TIKR",
+   "time": "2026-12-21T17:58:50Z",
+   "url": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx",
    "s": "neg",
-   "title": "FRBのハマック氏、2027年に「あと数回」の利上げを予想",
+   "title": "中国向け装置の輸出規制案でAMATが5%安",
    "lines": [
-    "株が大きく上げた日に、FRB高官が引き締めは終わっていないと示した。",
-    "米国債利回りがS&P500の利益利回りを上回っているとの指摘。"
+    "下院が対中半導体装置の輸出規制を強める上院法案の採決を準備し、Applied Materialsが5%下落。",
+    "ASMLやSandiskも下げた。",
+    "中国にある一部装置の保守にも許可が必要になる可能性があり、保守収入も危うくなる。"
+   ]
+  },
+  {
+   "t": "GM",
+   "src": "TIKR",
+   "time": "2026-12-21T20:07:20Z",
+   "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77",
+   "s": "pos",
+   "title": "GMが6%高、ゴールドマンが推奨し27年の利益増を予想",
+   "lines": [
+    "Goldman SachsがGMを推奨銘柄に挙げ、GM株は6%上昇。Toyota、Stellantis、Fordも上げた。",
+    "同社は2027年に業界利益が20%増えると予想。需要はほぼ横ばいでもコスト低下が効くとの見方。"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "src": "Trefis",
+   "time": "2026-12-21T19:30:11Z",
+   "url": "https://www.trefis.com/stock/amat/articles/636944/applied-materials-stock-at-328-china-buys-more-than-the-u-s-europe-and-japan-together/2026-12-21",
+   "s": "mix",
+   "title": "AMATの売上の27%は中国、規制リスクに注目",
+   "lines": [
+    "中国はAMATの2026年度売上の27%（93.3億ドル）で、米欧日の合計より多い。",
+    "中国売上が半分になると営業利益が推計21%減るとの試算。",
+    "過去4回の輸出規制後、21営業日後に株価が上だったのは3回だった。"
+   ]
+  },
+  {
+   "t": "BA",
+   "src": "Investing.com",
+   "time": "2026-12-21T18:52:45Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-says-ge-engine-fix-185245126.html",
+   "s": "pos",
+   "title": "ボーイング、777X承認にはGEエンジンの改善がカギ",
+   "lines": [
+    "ボーイングはGE9Xエンジンの耐久性問題の解決が777Xの承認と納入に重要だと説明。",
+    "GEは12月13日に設計の方針変更を発表していた。",
+    "ボーイング株は2.5%、GE Aerospaceは2.2%上昇。"
    ]
   },
   {
    "t": "",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T21:32:16Z",
-   "url": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
-   "s": "pos",
-   "title": "年末までに1400億ドルの株式買いの可能性とJPモルガン",
+   "src": "Trefis",
+   "time": "2026-12-21T20:30:04Z",
+   "url": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21",
+   "s": "neu",
+   "title": "今週の注目はAnthropic、インフレ指標、年末ラリー",
    "lines": [
-    "厳しい四半期で年金や資産配分型ファンドの比率が崩れ、株の買い戻しが必要との見方。",
-    "過去最大のオプション満期と薄商いの祝日週が控え、タイミングが重要と指摘。"
+    "S&P500は先週3日間で5.9%上昇したが、11月18日の水準に戻っただけ。",
+    "Anthropicのナスダック100入り後の値動き、水曜のPCE物価指標、年末ラリーの有無が注目点。",
+    "Anthropic株は指数入り直後に下落した（Motley Fool）。"
    ]
   },
   {
    "t": "",
-   "src": "Investor's Business Daily",
-   "time": "2026-12-18T21:41:58Z",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "src": "Trefis",
+   "time": "2026-12-21T20:50:04Z",
+   "url": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21",
    "s": "pos",
-   "title": "株式市場は3日続けて力強く上昇、17銘柄が買い場とIBD",
+   "title": "S&P500が3日連続で1%超上昇、過去は1年後に85%上昇",
    "lines": [
-    "市場は3日間で力強く上昇した。",
-    "IBDはクラウドストライク、テスラ、スペースXなど17銘柄が買い場にあるとしている。"
+    "S&P500は12月18日までの3日間、毎日1%超上昇。1950年以降で40回目。",
+    "過去39回では1年後に33回（85%）上昇し、中央値は17.9%高だった。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "Trefis",
+   "time": "2026-12-21T20:30:04Z",
+   "url": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21",
+   "s": "mix",
+   "title": "利上げでAI投資ブームは止まる？過去は利上げだけでは終わらず",
+   "lines": [
+    "FRBは12月9日に利上げし、1月にも追加利上げが見込まれている。",
+    "Amazonなど4社の直近4四半期の投資額は6150億ドルで、稼いだ現金の約91%。Amazonは1.28倍。",
+    "FRBより各社の手元資金の方が重要との見方。"
    ]
   },
   {
    "t": "MU",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-18T18:05:25Z",
-   "url": "https://finance.yahoo.com/video/micron-delivers-monster-earnings-but-wall-street-isnt-buying-it-180525949.html",
-   "s": "neg",
-   "title": "マイクロンは驚異的な決算も株価は下落",
-   "lines": [
-    "売上高は前年比366%増、1株利益は約700%増で、見通し引き上げと自社株買いも発表。",
-    "それでも株価はマイナスで、成長の鈍化やAI向けメモリー需要がピークとの懸念が出た。"
-   ]
-  },
-  {
-   "t": "CRWD",
-   "src": "GuruFocus.com",
-   "time": "2026-12-18T17:58:08Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-stocks-jump-8-67-175808841.html",
-   "s": "pos",
-   "title": "クラウドストライク株8.67%高、ウェルズ・ファーゴが目標株価を280ドルに",
-   "lines": [
-    "ウェルズ・ファーゴはセキュリティを2027年の勝ち組に挙げた。",
-    "IT幹部は同社が来年予算のシェアを伸ばすと見ているとの調査結果。"
-   ]
-  },
-  {
-   "t": "PANW",
-   "src": "GuruFocus.com",
-   "time": "2026-12-18T17:58:03Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html",
-   "s": "pos",
-   "title": "パロアルト株7.41%高で最高値、目標株価は540ドルに",
-   "lines": [
-    "ウェルズ・ファーゴがセキュリティを2027年のソフトウェアの本命に挙げた。",
-    "目標株価の引き上げがセクター全体の上昇をけん引した。"
-   ]
-  },
-  {
-   "t": "FTNT",
-   "src": "GuruFocus.com",
-   "time": "2026-12-18T17:57:06Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-stocks-jump-8-76-175706648.html",
-   "s": "pos",
-   "title": "フォーティネット株8.76%高、セキュリティ株の上昇が広がる",
-   "lines": [
-    "ウェルズ・ファーゴが2027年のソフトウェア見通しでセクター全体の目標株価を引き上げた。",
-    "フォーティネットがセキュリティ株の上昇を先導した。"
-   ]
-  },
-  {
-   "t": "APP",
-   "src": "TIKR",
-   "time": "2026-12-18T20:53:17Z",
-   "url": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life?ref=yahoofinance&tlnk=yf-261218-rmg23w9j",
-   "s": "pos",
-   "title": "アップラビン9%高、AI・広告テック株がそろって反発",
-   "lines": [
-    "会社のニュースはなく、トレードデスクやユニティ、アリスタも上昇した。",
-    "第3四半期の売上は55%増、純利益は72%増と、反発の裏付けが最も強いとの見方。"
-   ]
-  },
-  {
-   "t": "PLTR",
-   "src": "TIKR",
-   "time": "2026-12-18T19:24:05Z",
-   "url": "https://www.tikr.com/blog/18-upside-for-palantir-mizuho-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-4q7qg44g",
+   "src": "Trefis",
+   "time": "2026-12-21T17:40:04Z",
+   "url": "https://www.trefis.com/stock/mu/articles/636965/micron-stock-fell-34-as-sales-doubled-peak-in/2026-12-21",
    "s": "mix",
-   "title": "みずほがパランティアの目標株価を245ドルから230ドルに下げ",
+   "title": "マイクロン株は売上倍増でも高値から34%安",
    "lines": [
-    "12月16日の引き下げだが、なお約18%の上昇余地を示す水準。"
+    "Micronは12月18日に806.37ドルで終え、6月の最高値から34%下落。",
+    "四半期売上は過去最高の636億ドル。",
+    "過去のメモリーサイクルでは最高売上の時期に株価が天井をつけることが多かった。"
    ]
   },
   {
-   "t": "PLTR",
-   "src": "TipRanks",
-   "time": "2026-12-18T21:36:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-pltr-could-reach-213600324.html",
-   "s": "pos",
-   "title": "パランティア、AI普及の加速で200ドル超えもとの見方",
+   "t": "KLAC",
+   "src": "TIKR",
+   "time": "2026-12-21T17:50:30Z",
+   "url": "https://www.tikr.com/blog/micron-5x-forward-earnings-700-percent-eps-jump-margins?ref=yahoofinance&tlnk=yf-261221-gxjrcm43",
+   "s": "neu",
+   "title": "マイクロンは利益735%増でもPER5倍未満",
    "lines": [
-    "株価は11月20日の安値143.49ドルから約36%上げ、12月17日は194.80ドルで終了。",
-    "筆者は強気を維持し、52週高値212.94ドルに近づいていると指摘。"
+    "Micronの第1四半期の調整後EPSは735%増え、予想の約700%増を上回った。",
+    "それでも予想PERは5倍未満。同じAI投資の恩恵を受けるSeagateは13倍、KLAは23倍。",
+    "80%超の利益率が続くか投資家は疑っている。"
    ]
   },
   {
-   "t": "ANT",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T18:03:04Z",
-   "url": "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/",
+   "t": "LHX",
+   "src": "Trefis",
+   "time": "2026-12-21T19:10:18Z",
+   "url": "https://www.trefis.com/stock/lmt/articles/636969/the-defense-bill-failed-after-65-years-when-congress-really-cut-lockheed-returned-92-in-a/2026-12-21",
    "s": "mix",
-   "title": "アンソロピックが4%高で最高値、ナスダック100入りを前に",
+   "title": "国防権限法案が上院で頓挫、過去の予算削減時は防衛株が上昇",
    "lines": [
-    "指数ファンドは12月21日に買う必要があり、先回りの買いが入っている。1カ月で48%上昇。",
-    "一方でロックアップ解除や新株の供給、空売りの増加がリスクとの指摘も。"
+    "上院は12月20日、年次の国防権限法案の審議入りに4票足りず、65年続いた成立が途切れた。",
+    "ただしこの法案は予算額ではなくルールを決めるもの。",
+    "2013年の強制歳出削減後、大手防衛6社は1年で平均75%上昇した。"
    ]
   },
   {
    "t": "",
-   "src": "Barrons.com",
-   "time": "2026-12-18T19:24:00Z",
-   "url": "https://www.barrons.com/articles/consumer-stocks-christmas-tree-sales-holiday-spending-93354417?siteid=yhoof2&yptr=yahoo",
-   "s": "neg",
-   "title": "クリスマスツリーの売れ行き鈍化、個人消費に注意信号か",
+   "src": "Trefis",
+   "time": "2026-12-21T20:40:16Z",
+   "url": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21",
+   "s": "neu",
+   "title": "年末ラリーは3年連続で不発、それでも翌年の上昇率はほぼ同じ",
    "lines": [
-    "ニューヨーク市のツリー販売業者が売れ行きの鈍さを報告している。",
-    "消費支出の弱さを示す可能性があるとの見方。"
+    "S&P500は2023〜2025年の年末期間に3年連続で下落。1950年以降初めて。",
+    "過去17回の不発後、翌年に上昇したのは12回（71%）で、ラリーがあった年の74%とほぼ同じ。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "Trefis",
+   "time": "2026-12-21T19:00:09Z",
+   "url": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21",
+   "s": "neu",
+   "title": "2026年は均等加重がS&P500を5.8ポイント上回る",
+   "lines": [
+    "平均的な銘柄は今年、指数を配当込みで5.8ポイント上回り、上昇年では2010年以来の大差。",
+    "上位10社の寄与は0.3ポイントだけ。過去の同様の差は翌年の手がかりにならなかった。"
+   ]
+  },
+  {
+   "t": "TGT",
+   "src": "Yahoo Finance",
+   "time": "2026-12-21T17:48:00Z",
+   "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html",
+   "s": "neu",
+   "title": "Amazon、外部のAI買い物エージェントに商品推薦を開放",
+   "lines": [
+    "AmazonはAIアシスタントInstinctの米国利用者が、Alexa for Shoppingの商品推薦を使えるようにしたと発表。",
+    "Amazonの広告を表示し、競合を除くことが条件。"
+   ]
+  },
+  {
+   "t": "TGT",
+   "src": "Trefis",
+   "time": "2026-12-21T17:50:19Z",
+   "url": "https://www.trefis.com/stock/has/articles/636960/toy-prices-jumped-8-7-the-most-since-1981-hasbro-is-up-37-mattel-down-30/2026-12-21",
+   "s": "neu",
+   "title": "おもちゃ価格が8.7%上昇、Hasbroは37%高・Mattelは30%安",
+   "lines": [
+    "11月までの1年でおもちゃの価格は8.7%上がり、1981年2月以来の上昇率。",
+    "Magicカードが主力のHasbro株は37%高、おもちゃ専業のMattel株は30%安と明暗が分かれた。"
    ]
   }
  ]
