@@ -1,7 +1,47 @@
 {
- "generated": "2026-12-21T22:45:07+00:00",
+ "generated": "2026-12-22T07:08:12+00:00",
  "asof": "2026-12-21",
  "items": [
+  {
+   "t": "GM",
+   "title": "General Motors (GM) Moved Higher, What Is Behind The Attention Now?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-22T06:09:22Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-moved-higher-060922957.html",
+   "sum": "General Motors joins the NASDAQ-100 General Motors (GM) has been added to the NASDAQ-100 Index, putting the automaker alongside many of the largest non financial companies listed on Nasdaq and drawing fresh attention to the stock. Index inclusion comes on the back of strong price momentum in General Motors, with a 1-day share price return of 7.44% and a 30-day share price return of 16.16% lifting the stock to US$91.43, while a 3-year total shareholder return of 161.42% signals that recent..."
+  },
+  {
+   "t": "KLAC",
+   "title": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+   "src": "Stocktwits",
+   "time": "2026-12-22T02:49:37Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq",
+   "sum": "The Match Act, part of the new legislation passed by Congress, restricts sales of semiconductor-manufacturing equipment to adversary markets."
+  },
+  {
+   "t": "LHX",
+   "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+   "src": "Stocktwits",
+   "time": "2026-12-22T02:15:43Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo",
+   "sum": "Morningstar’s chief U.S. market strategist Dave Sekera said the market is likely underestimating growth in Broadcom’s semiconductors."
+  },
+  {
+   "t": "LRCX",
+   "title": "Chips’ Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron’s Bounce May Not Hold",
+   "src": "TIKR",
+   "time": "2026-12-22T00:36:27Z",
+   "url": "https://www.tikr.com/blog/chips-best-two-days-since-2002-look-like-a-dot-com-bear-market-rally-per-btig-microns-bounce-may-not-hold?ref=yahoofinance&tlnk=yf-261221-327r9gpw",
+   "sum": "Key TakeawaysThe Philadelphia Semiconductor Index gained 15% on Dec. 16 and 17, its best two days since 2002."
+  },
+  {
+   "t": "",
+   "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+   "src": "Stocktwits",
+   "time": "2026-12-22T00:17:46Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV",
+   "sum": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday."
+  },
   {
    "t": "GM",
    "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
@@ -153,46 +193,6 @@
    "time": "2026-12-21T18:52:45Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-says-ge-engine-fix-185245126.html",
    "sum": "Investing.com -- Boeing Co (NYSE:BA) said Monday that resolving a durability issue with GE Aerospace’s (NYSE:GE) GE9X engine will be critical to securing regulatory approval and initiating deliveries for the long-delayed 777X jetliner. Shares of Boeing rose 2.5% amid the update, while GE Aerospace gained 2.2%."
-  },
-  {
-   "t": "BA",
-   "title": "Boeing sees GE engine issue fix as key to 777X certification",
-   "src": "Reuters",
-   "time": "2026-12-21T18:25:34Z",
-   "url": "https://finance.yahoo.com/technology/articles/boeing-sees-ge-engine-issue-182534214.html",
-   "sum": "Dec 21 () - Boeing said on Monday resolving a durability issue with GE Aerospace's engine for its 777X jet would be critical ‌to securing certification and delivering the aircraft to customers, as it ‌grapples with a recent setback. GE Aerospace said on December 13 it was changing its approach ​to the 777X engine's mid-seal design after a fix for a durability issue identified earlier this year fell short."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-21T18:06:36Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-180636449.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded Inve"
-  },
-  {
-   "t": "AMAT",
-   "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs",
-   "src": "TIKR",
-   "time": "2026-12-21T17:58:50Z",
-   "url": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx",
-   "sum": "Key TakeawaysApplied Materials fell 5% as the House prepared to vote on a Senate bill tightening chip-equipment exports to China, and ASML and Sandisk fell with it. The bill could require a license to service some machines already in China, putting service revenue at risk too."
-  },
-  {
-   "t": "KLAC",
-   "title": "Nova Stock Falls After Chairman Eitan Oppenhaim Sets Exit Date",
-   "src": "GuruFocus.com",
-   "time": "2026-12-21T17:50:57Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nova-stock-falls-chairman-eitan-175057096.html",
-   "sum": "Nova Taps Technology Industry Veteran to Lead Board Starting in 2027"
-  },
-  {
-   "t": "KLAC",
-   "title": "Micron Trades Below 5x Despite a 735% Earnings Jump. Investors Doubt 80%+ Margins Can Last.",
-   "src": "TIKR",
-   "time": "2026-12-21T17:50:30Z",
-   "url": "https://www.tikr.com/blog/micron-5x-forward-earnings-700-percent-eps-jump-margins?ref=yahoofinance&tlnk=yf-261221-gxjrcm43",
-   "sum": "Key TakeawaysMicron Technology (MU:NASDAQ)‘s fiscal Q1 adjusted EPS rose 735%, beating the roughly 700% jump analysts expected. The stock trades under 5x forward earnings, while Seagate Technology (STX:NASDAQ) and KLA (KLAC:NASDAQ), which serve the same AI buildout, trade at 13x and 23."
   }
  ]
 }
