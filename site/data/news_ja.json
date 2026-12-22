@@ -1,207 +1,202 @@
 {
- "generated": "2026-12-21T22:43:10Z",
- "basis": "2026-12-21T22:14:25+00:00",
+ "generated": "2026-12-22T22:45:11+00:00",
+ "basis": "2026-12-22T22:00:28+00:00",
  "digest": [
   {
-   "text": "米国株は通信サービスとエネルギー主導で幅広く上昇",
-   "s": "pos"
-  },
-  {
-   "text": "対中装置輸出の規制案でAMATなど半導体装置株が下落",
+   "text": "下院が対中チップ輸出規制法案を331対0で可決、半導体株が大きく下落",
    "s": "neg"
   },
   {
-   "text": "GMがゴールドマンの推奨で6%高、自動車株も上昇",
-   "s": "pos"
+   "text": "光通信・AIインフラ株も急落、コヒレント13%安・バーティブ7%安",
+   "s": "neg"
+  },
+  {
+   "text": "米株は昼過ぎに下落、主要ETFもそろって下げる",
+   "s": "neg"
   }
  ],
  "items": [
   {
    "t": "",
    "src": "MT Newswires",
-   "time": "2026-12-21T21:12:26Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-211226671.html",
-   "s": "pos",
-   "title": "米国株は幅広く上昇、通信サービスとエネルギーが主導",
-   "lines": [
-    "月曜の米国株は主要指数がそろって上昇して終えた。",
-    "通信サービスとエネルギーが上昇をけん引した。"
-   ]
-  },
-  {
-   "t": "AMAT",
-   "src": "TIKR",
-   "time": "2026-12-21T17:58:50Z",
-   "url": "https://www.tikr.com/blog/applied-materials-sinks-5-sandisk-down-1-as-house-readies-vote-on-china-chip-equipment-curbs?ref=yahoofinance&tlnk=yf-261221-rpm4v5vx",
+   "time": "2026-12-22T18:10:21Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
    "s": "neg",
-   "title": "中国向け装置の輸出規制案でAMATが5%安",
+   "title": "米株が昼過ぎに下落、主要ETFもそろって下げる",
    "lines": [
-    "下院が対中半導体装置の輸出規制を強める上院法案の採決を準備し、Applied Materialsが5%下落。",
-    "ASMLやSandiskも下げた。",
-    "中国にある一部装置の保守にも許可が必要になる可能性があり、保守収入も危うくなる。"
+    "IWMやIVVなど市場全体に連動するETFが下落した。",
+    "同じ日に下院が対中チップ輸出規制法案を可決し、半導体株が売られた。"
    ]
   },
   {
-   "t": "GM",
+   "t": "COHR",
    "src": "TIKR",
-   "time": "2026-12-21T20:07:20Z",
-   "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77",
-   "s": "pos",
-   "title": "GMが6%高、ゴールドマンが推奨し27年の利益増を予想",
+   "time": "2026-12-22T19:11:29Z",
+   "url": "https://www.tikr.com/blog/coherent-sinks-13-astera-labs-down-7-as-house-unanimously-passes-chip-export-curbs?ref=yahoofinance&tlnk=yf-261222-chwf6vcw",
+   "s": "neg",
+   "title": "コヒレント13%安、下院がチップ輸出規制を全会一致で可決",
    "lines": [
-    "Goldman SachsがGMを推奨銘柄に挙げ、GM株は6%上昇。Toyota、Stellantis、Fordも上げた。",
-    "同社は2027年に業界利益が20%増えると予想。需要はほぼ横ばいでもコスト低下が効くとの見方。"
+    "下院が331対0でチップ輸出規制法案をトランプ大統領に送付。",
+    "アステラ・ラボ7%安、アプライド・オプトエレクトロニクスも下落。",
+    "法案は最先端のAIチップと半導体製造装置が対象。"
    ]
   },
   {
-   "t": "AMAT",
-   "src": "Trefis",
-   "time": "2026-12-21T19:30:11Z",
-   "url": "https://www.trefis.com/stock/amat/articles/636944/applied-materials-stock-at-328-china-buys-more-than-the-u-s-europe-and-japan-together/2026-12-21",
+   "t": "MRVL",
+   "src": "GuruFocus.com",
+   "time": "2026-12-22T19:43:26Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-forecasts-3-9-billion-194326582.html",
    "s": "mix",
-   "title": "AMATの売上の27%は中国、規制リスクに注目",
+   "title": "マーベル、四半期売上39億ドルを予想も株価8.5%安",
    "lines": [
-    "中国はAMATの2026年度売上の27%（93.3億ドル）で、米欧日の合計より多い。",
-    "中国売上が半分になると営業利益が推計21%減るとの試算。",
-    "過去4回の輸出規制後、21営業日後に株価が上だったのは3回だった。"
+    "輸出規制法案の採決を受け、他の半導体株とともに下落。",
+    "会社の予想は1四半期で24%の成長を意味する。"
    ]
   },
   {
-   "t": "BA",
-   "src": "Investing.com",
-   "time": "2026-12-21T18:52:45Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-says-ge-engine-fix-185245126.html",
-   "s": "pos",
-   "title": "ボーイング、777X承認にはGEエンジンの改善がカギ",
+   "t": "MRVL",
+   "src": "GuruFocus.com",
+   "time": "2026-12-22T20:19:02Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-falls-7-china-201902182.html",
+   "s": "neg",
+   "title": "マーベル7%安、量子耐性の認証取得も法案が影",
    "lines": [
-    "ボーイングはGE9Xエンジンの耐久性問題の解決が777Xの承認と納入に重要だと説明。",
-    "GEは12月13日に設計の方針変更を発表していた。",
-    "ボーイング株は2.5%、GE Aerospaceは2.2%上昇。"
+    "同じ日にセキュリティ製品が耐量子暗号の認証を取得した。",
+    "それでも対中チップ法案の影響で株価は下落した。"
    ]
   },
   {
-   "t": "",
-   "src": "Trefis",
-   "time": "2026-12-21T20:30:04Z",
-   "url": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21",
-   "s": "neu",
-   "title": "今週の注目はAnthropic、インフレ指標、年末ラリー",
-   "lines": [
-    "S&P500は先週3日間で5.9%上昇したが、11月18日の水準に戻っただけ。",
-    "Anthropicのナスダック100入り後の値動き、水曜のPCE物価指標、年末ラリーの有無が注目点。",
-    "Anthropic株は指数入り直後に下落した（Motley Fool）。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Trefis",
-   "time": "2026-12-21T20:50:04Z",
-   "url": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21",
-   "s": "pos",
-   "title": "S&P500が3日連続で1%超上昇、過去は1年後に85%上昇",
-   "lines": [
-    "S&P500は12月18日までの3日間、毎日1%超上昇。1950年以降で40回目。",
-    "過去39回では1年後に33回（85%）上昇し、中央値は17.9%高だった。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Trefis",
-   "time": "2026-12-21T20:30:04Z",
-   "url": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21",
-   "s": "mix",
-   "title": "利上げでAI投資ブームは止まる？過去は利上げだけでは終わらず",
-   "lines": [
-    "FRBは12月9日に利上げし、1月にも追加利上げが見込まれている。",
-    "Amazonなど4社の直近4四半期の投資額は6150億ドルで、稼いだ現金の約91%。Amazonは1.28倍。",
-    "FRBより各社の手元資金の方が重要との見方。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "Trefis",
-   "time": "2026-12-21T17:40:04Z",
-   "url": "https://www.trefis.com/stock/mu/articles/636965/micron-stock-fell-34-as-sales-doubled-peak-in/2026-12-21",
-   "s": "mix",
-   "title": "マイクロン株は売上倍増でも高値から34%安",
-   "lines": [
-    "Micronは12月18日に806.37ドルで終え、6月の最高値から34%下落。",
-    "四半期売上は過去最高の636億ドル。",
-    "過去のメモリーサイクルでは最高売上の時期に株価が天井をつけることが多かった。"
-   ]
-  },
-  {
-   "t": "KLAC",
+   "t": "LITE",
    "src": "TIKR",
-   "time": "2026-12-21T17:50:30Z",
-   "url": "https://www.tikr.com/blog/micron-5x-forward-earnings-700-percent-eps-jump-margins?ref=yahoofinance&tlnk=yf-261221-gxjrcm43",
-   "s": "neu",
-   "title": "マイクロンは利益735%増でもPER5倍未満",
+   "time": "2026-12-22T19:41:03Z",
+   "url": "https://www.tikr.com/blog/lumentum-sinks-8-with-marvell-as-congress-sends-chip-export-curbs-to-trump?ref=yahoofinance&tlnk=yf-261222-2778vqjm",
+   "s": "neg",
+   "title": "ルメンタム8%安、買収元マーベルとともに下落",
    "lines": [
-    "Micronの第1四半期の調整後EPSは735%増え、予想の約700%増を上回った。",
-    "それでも予想PERは5倍未満。同じAI投資の恩恵を受けるSeagateは13倍、KLAは23倍。",
-    "80%超の利益率が続くか投資家は疑っている。"
+    "下院の331対0の可決を受けて下落。ASMLなども下げた。",
+    "別の記事では9.01%安とされ、買収条件は1株につきマーベル株4.5株。",
+    "株価はマーベルの提示額より13%低い水準との指摘。"
    ]
   },
   {
-   "t": "LHX",
-   "src": "Trefis",
-   "time": "2026-12-21T19:10:18Z",
-   "url": "https://www.trefis.com/stock/lmt/articles/636969/the-defense-bill-failed-after-65-years-when-congress-really-cut-lockheed-returned-92-in-a/2026-12-21",
+   "t": "SNDK",
+   "src": "TIKR",
+   "time": "2026-12-22T17:55:33Z",
+   "url": "https://www.tikr.com/blog/sandisk-sinks-7-on-chip-export-bill-mast-calls-it-the-most-comprehensive-package?ref=yahoofinance&tlnk=yf-261222-3p2gvhpc",
+   "s": "neg",
+   "title": "サンディスク7%安、チップ輸出法案が重荷",
+   "lines": [
+    "法案はAIチップ、計算能力の貸し出し、製造装置が対象。",
+    "サンディスクへの影響は主に中国の需要を通じてとの見方。",
+    "889億ドルの受注残は時価総額の91%に当たるが、12カ月内に売上になるのは約5分の1との指摘。"
+   ]
+  },
+  {
+   "t": "VRT",
+   "src": "TIKR",
+   "time": "2026-12-22T20:01:28Z",
+   "url": "https://www.tikr.com/blog/bloom-energy-falls-3-vertiv-down-7-as-chip-export-curbs-hit-ai-infrastructure-stocks?ref=yahoofinance&tlnk=yf-261222-wg9529g4",
+   "s": "neg",
+   "title": "チップ規制でAIインフラ株も安い、バーティブ7%安",
+   "lines": [
+    "ブルーム・エナジー3%安、GEベルノバも半導体株とともに下落。",
+    "ブルームには独自の材料はなく、第3四半期売上の97%は米国。"
+   ]
+  },
+  {
+   "t": "NBIS",
+   "src": "TIKR",
+   "time": "2026-12-22T17:35:11Z",
+   "url": "https://www.tikr.com/blog/nebius-sinks-7-as-chip-export-curbs-overshadow-778-million-israel-deal-critical-milestone?ref=yahoofinance&tlnk=yf-261222-29g2j3mq",
    "s": "mix",
-   "title": "国防権限法案が上院で頓挫、過去の予算削減時は防衛株が上昇",
+   "title": "ネビウス7%安、イスラエルとの7.78億ドル契約も規制が影",
    "lines": [
-    "上院は12月20日、年次の国防権限法案の審議入りに4票足りず、65年続いた成立が途切れた。",
-    "ただしこの法案は予算額ではなくルールを決めるもの。",
-    "2013年の強制歳出削減後、大手防衛6社は1年で平均75%上昇した。"
+    "対中チップ輸出規制でAI株が売られ、7%下落した。",
+    "イスラエル政府と6年・7.78億ドルのAI計算契約を結んだばかり。"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "src": "TipRanks",
+   "time": "2026-12-22T21:18:00Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html",
+   "s": "mix",
+   "title": "マーベルは急成長も、AI投資とルメンタム買収に懸念",
+   "lines": [
+    "第3四半期の売上は過去最高の31.55億ドル、84%がデータセンター。",
+    "2028年度の売上見通しを200億ドルから220億ドル超に引き上げた。",
+    "一方でAI投資やルメンタム買収計画への懸念が残るとの見方。"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "src": "Trefis",
+   "time": "2026-12-22T19:50:05Z",
+   "url": "https://www.trefis.com/stock/nvda/articles/637560/your-spy-holds-about-540-per-10-000-in-nvidia/2026-12-22",
+   "s": "neu",
+   "title": "S&P500連動のSPY、1万ドルあたり約540ドルがエヌビディア",
+   "lines": [
+    "SPYの約23%はエヌビディアと大手クラウド5社に集中。",
+    "10月初め以降の指数の下げの半分超はエヌビディアによるもの。"
+   ]
+  },
+  {
+   "t": "SNDK",
+   "src": "TipRanks",
+   "time": "2026-12-22T20:53:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-sndk-looks-too-205300560.html",
+   "s": "pos",
+   "title": "サンディスク株はNAND不安でも割安すぎるとの見方",
+   "lines": [
+    "筆者は予想利益の約3.25倍で割安すぎると指摘。",
+    "会社によると、大口顧客は確保済み以上のストレージを求めている。"
+   ]
+  },
+  {
+   "t": "LITE",
+   "src": "Simply Wall St.",
+   "time": "2026-12-22T20:07:30Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-marvell-deal-200730107.html",
+   "s": "mix",
+   "title": "ルメンタム、マーベルの買収話で割安との見方",
+   "lines": [
+    "株価は688.78ドル、7日で19.78%高、30日で49.56%高。",
+    "ただし90日では27.16%下落しており、マーベル株の動きに左右される。"
+   ]
+  },
+  {
+   "t": "AXTI",
+   "src": "TIKR",
+   "time": "2026-12-22T17:36:22Z",
+   "url": "https://www.tikr.com/blog/axt-is-down-73-from-its-may-high-even-though-demand-is-outpacing-supply-time-to-buy?ref=yahoofinance&tlnk=yf-261222-hrc58w2p",
+   "s": "mix",
+   "title": "AXT株は5月高値から76%安、事業は好調",
+   "lines": [
+    "光通信株の売りでAXT株は5月26日の高値から76%下落。",
+    "一方、第3四半期の売上は162%増で過去最高だった。"
+   ]
+  },
+  {
+   "t": "AAOI",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-22T18:53:27Z",
+   "url": "https://247wallst.com/investing/2026/12/22/cfo-stefan-murry-sold-about-147000-of-applied-optoelectronics-stock-this-month-today-its-sinking-10-as-china-chip-curbs-hit-optical-stocks/",
+   "s": "neg",
+   "title": "アプライド・オプトエレクトロニクス10%安、CFOは今月株を売却",
+   "lines": [
+    "対中チップ規制で光通信株が下落した。",
+    "CFOは今月約14.7万ドル分の自社株を売却していた。"
    ]
   },
   {
    "t": "",
-   "src": "Trefis",
-   "time": "2026-12-21T20:40:16Z",
-   "url": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21",
+   "src": "Benzinga",
+   "time": "2026-12-22T20:30:05Z",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-could-20-203005268.html",
    "s": "neu",
-   "title": "年末ラリーは3年連続で不発、それでも翌年の上昇率はほぼ同じ",
+   "title": "トランプ氏、3%利下げなら10年で20兆ドルの効果と主張",
    "lines": [
-    "S&P500は2023〜2025年の年末期間に3年連続で下落。1950年以降初めて。",
-    "過去17回の不発後、翌年に上昇したのは12回（71%）で、ラリーがあった年の74%とほぼ同じ。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Trefis",
-   "time": "2026-12-21T19:00:09Z",
-   "url": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21",
-   "s": "neu",
-   "title": "2026年は均等加重がS&P500を5.8ポイント上回る",
-   "lines": [
-    "平均的な銘柄は今年、指数を配当込みで5.8ポイント上回り、上昇年では2010年以来の大差。",
-    "上位10社の寄与は0.3ポイントだけ。過去の同様の差は翌年の手がかりにならなかった。"
-   ]
-  },
-  {
-   "t": "TGT",
-   "src": "Yahoo Finance",
-   "time": "2026-12-21T17:48:00Z",
-   "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html",
-   "s": "neu",
-   "title": "Amazon、外部のAI買い物エージェントに商品推薦を開放",
-   "lines": [
-    "AmazonはAIアシスタントInstinctの米国利用者が、Alexa for Shoppingの商品推薦を使えるようにしたと発表。",
-    "Amazonの広告を表示し、競合を除くことが条件。"
-   ]
-  },
-  {
-   "t": "TGT",
-   "src": "Trefis",
-   "time": "2026-12-21T17:50:19Z",
-   "url": "https://www.trefis.com/stock/has/articles/636960/toy-prices-jumped-8-7-the-most-since-1981-hasbro-is-up-37-mattel-down-30/2026-12-21",
-   "s": "neu",
-   "title": "おもちゃ価格が8.7%上昇、Hasbroは37%高・Mattelは30%安",
-   "lines": [
-    "11月までの1年でおもちゃの価格は8.7%上がり、1981年2月以来の上昇率。",
-    "Magicカードが主力のHasbro株は37%高、おもちゃ専業のMattel株は30%安と明暗が分かれた。"
+    "FRBが3%利下げすれば借入費用が減り政府の節約になると主張。"
    ]
   }
  ]
