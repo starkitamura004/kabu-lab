@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-22T07:16:45+00:00",
+ "generated": "2026-12-22T08:23:24+00:00",
  "items": [
+  {
+   "id": "f9c71ad8fb",
+   "t": "AAPL",
+   "title": "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
+   "src": "Motley Fool",
+   "time": "2026-12-22T08:05:02Z",
+   "url": "https://www.fool.com/investing/2026/12/22/should-you-buy-the-best-performing-magnificent-seven-stock-of-2026/"
+  },
   {
    "id": "e6917b2559",
    "t": "AAPL",
@@ -32,14 +40,6 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-21T21:51:48Z",
    "url": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/"
-  },
-  {
-   "id": "4c5a12be30",
-   "t": "AAPL",
-   "title": "Cybersecurity firm warns iPhone users to act now to avoid hacks",
-   "src": "TheStreet",
-   "time": "2026-12-21T21:37:36Z",
-   "url": "https://www.thestreet.com/crypto/markets/cybersecurity-firm-warns-iphone-users-to-act-now-to-avoid-hacks"
   },
   {
    "id": "60f1be01cb",
@@ -122,6 +122,38 @@
    "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/"
   },
   {
+   "id": "ee723d23d5",
+   "t": "NVDA",
+   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over?",
+   "src": "Motley Fool",
+   "time": "2026-12-22T07:48:11Z",
+   "url": "https://www.fool.com/investing/2026/12/22/nvidia-stock-just-had-its-second-best-day-of-2026-is-the-worst-over/"
+  },
+  {
+   "id": "908e874561",
+   "t": "NVDA",
+   "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
+   "src": "Stocktwits",
+   "time": "2026-12-22T07:33:32Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/mu-nvda-amd-beth-kindig-next-gen-ai-memory-worsen-dram-shortage/cNdhIOaRa4B"
+  },
+  {
+   "id": "d46ed700a3",
+   "t": "NVDA",
+   "title": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First — Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
+   "src": "Stocktwits",
+   "time": "2026-12-22T07:25:51Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-march-2027-tech-recovery-3-things-right-jim-cramer-nvda-orcl-turning-tide/cNdhIPYRa4I"
+  },
+  {
+   "id": "c65f939a52",
+   "t": "NVDA",
+   "title": "Asian stocks take a pause as global rebound runs out of steam",
+   "src": "AFP",
+   "time": "2026-12-22T07:21:22Z",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html"
+  },
+  {
    "id": "8faf3d0d78",
    "t": "NVDA",
    "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
@@ -130,28 +162,12 @@
    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"
   },
   {
-   "id": "917e3e17b8",
-   "t": "NVDA",
-   "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-   "src": "Stocktwits",
-   "time": "2026-12-22T06:45:07Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d"
-  },
-  {
-   "id": "9ede7cead7",
-   "t": "NVDA",
-   "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
-   "src": "TIKR",
-   "time": "2026-12-22T06:43:04Z",
-   "url": "https://www.tikr.com/blog/chip-operating-margins-are-forecast-to-hit-60-next-year-double-the-previous-peak-podcast-says-can-nvidia-hold-them?ref=yahoofinance&tlnk=yf-261222-4wq3xcqq"
-  },
-  {
-   "id": "bbdaeaf55d",
-   "t": "NVDA",
-   "title": "Is Broadcom a Millionaire-Maker Stock?",
-   "src": "Motley Fool",
-   "time": "2026-12-22T06:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/"
+   "id": "9a5980d3ec",
+   "t": "AMZN",
+   "title": "Zacks Industry Outlook Highlights Planet Labs, Telesat and Satellogic",
+   "src": "Zacks",
+   "time": "2026-12-22T06:32:00Z",
+   "url": "https://finance.yahoo.com/technology/articles/zacks-industry-outlook-highlights-planet-063200268.html"
   },
   {
    "id": "117db3bcf7",
@@ -184,14 +200,6 @@
    "src": "Stocktwits",
    "time": "2026-12-22T04:07:20Z",
    "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-achr-stock-sells-nvda-meta-pltr-amzn/cNdhTuaRaEw"
-  },
-  {
-   "id": "6cc59b75cd",
-   "t": "AMZN",
-   "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
-   "src": "Motley Fool",
-   "time": "2026-12-22T01:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/"
   },
   {
    "id": "ffc0266d29",
@@ -290,6 +298,14 @@
    "url": "https://www.trefis.com/stock/voo/articles/636988/voo-lost-93-measured-in-nvidia-in-2019-nvidia-was-its-38th-stock/2026-12-21"
   },
   {
+   "id": "bbdaeaf55d",
+   "t": "AVGO",
+   "title": "Is Broadcom a Millionaire-Maker Stock?",
+   "src": "Motley Fool",
+   "time": "2026-12-22T06:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/"
+  },
+  {
    "id": "80aa03924c",
    "t": "AVGO",
    "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
@@ -320,6 +336,14 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-21T19:58:10Z",
    "url": "https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/"
+  },
+  {
+   "id": "6cc59b75cd",
+   "t": "TSLA",
+   "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+   "src": "Motley Fool",
+   "time": "2026-12-22T01:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/"
   },
   {
    "id": "08eddf777f",
@@ -458,6 +482,22 @@
    "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html"
   },
   {
+   "id": "123c72e65b",
+   "t": "MU",
+   "title": "Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said.",
+   "src": "Motley Fool",
+   "time": "2026-12-22T07:41:01Z",
+   "url": "https://www.fool.com/investing/2026/12/22/does-micron-s-massive-share-repurchase-plan-make-the-stock-a-buy-here-s-what-warren-buffett-might-have-said/"
+  },
+  {
+   "id": "917e3e17b8",
+   "t": "MU",
+   "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+   "src": "Stocktwits",
+   "time": "2026-12-22T06:45:07Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d"
+  },
+  {
    "id": "24936594a3",
    "t": "MU",
    "title": "Micron’s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
@@ -466,20 +506,12 @@
    "url": "https://www.tikr.com/blog/microns-phone-and-pc-unit-grew-just-3-and-missed-estimates-by-5-consumers-are-pushing-back-on-memory-prices?ref=yahoofinance&tlnk=yf-261221-wchm6wrm"
   },
   {
-   "id": "731d445b73",
-   "t": "MU",
-   "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
-   "src": "TIKR",
-   "time": "2026-12-22T00:36:31Z",
-   "url": "https://www.tikr.com/blog/opinion-memory-stocks-are-starting-to-look-interesting-after-their-derating-micron-is-where-that-starts?ref=yahoofinance&tlnk=yf-261221-8pxp6937"
-  },
-  {
-   "id": "6e96d0ec96",
-   "t": "MU",
-   "title": "Chips’ Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron’s Bounce May Not Hold",
-   "src": "TIKR",
-   "time": "2026-12-22T00:36:27Z",
-   "url": "https://www.tikr.com/blog/chips-best-two-days-since-2002-look-like-a-dot-com-bear-market-rally-per-btig-microns-bounce-may-not-hold?ref=yahoofinance&tlnk=yf-261221-327r9gpw"
+   "id": "f460e9b45e",
+   "t": "JPM",
+   "title": "JP Morgan picks seven European internet stocks for 2027",
+   "src": "Investing.com",
+   "time": "2026-12-22T07:59:44Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jp-morgan-picks-seven-european-075944351.html"
   },
   {
    "id": "e995c16c62",
@@ -512,14 +544,6 @@
    "src": "GuruFocus.com",
    "time": "2026-12-21T16:24:14Z",
    "url": "https://finance.yahoo.com/technology/articles/jpmorgan-names-top-7-semiconductor-162414023.html"
-  },
-  {
-   "id": "c55ee5bc6c",
-   "t": "JPM",
-   "title": "SpaceX Stock Fell 22% in Its First Month in the Nasdaq-100. Now It’s Anthropic’s Turn",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T14:37:02Z",
-   "url": "https://247wallst.com/investing/2026/12/21/spacex-stock-fell-22-in-its-first-month-in-the-nasdaq-100-now-its-anthropics-turn/"
   },
   {
    "id": "8f6408a7e4",
@@ -730,6 +754,14 @@
    "url": "https://www.trefis.com/stock/v/articles/637069/what-will-decide-visa-stock-over-the-next-six-months/2026-12-21"
   },
   {
+   "id": "00b2ed3282",
+   "t": "CSCO",
+   "title": "Jim Cramer Sees More Upside In CSCO, ANET Stocks After More Than 70% Rally This Year — Why This Strategist Is Buying Cisco For 2027",
+   "src": "Stocktwits",
+   "time": "2026-12-22T07:21:27Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-sees-more-upside-in-csco-anet-stocks-after-more-than-70-rally-this-year/cNdh46vRa4E"
+  },
+  {
    "id": "21bcf5f5e8",
    "t": "CSCO",
    "title": "3 AI Infrastructure Stocks Facing A Critical Test In Cloud And Data Centers",
@@ -762,12 +794,12 @@
    "url": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21"
   },
   {
-   "id": "3c1932ca9c",
-   "t": "CSCO",
-   "title": "Cybersecurity Spending Set to Hit $362B in 2027: 3 Stocks to Watch",
-   "src": "Zacks",
-   "time": "2026-12-21T19:00:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-spending-set-hit-362b-190000911.html"
+   "id": "555a841800",
+   "t": "ASML",
+   "title": "ASML to continue expansion plans despite US 'Match Act'",
+   "src": "Reuters",
+   "time": "2026-12-22T07:21:47Z",
+   "url": "https://finance.yahoo.com/technology/articles/asml-continue-expansion-plans-despite-072147924.html"
   },
   {
    "id": "4472be9df3",
@@ -800,14 +832,6 @@
    "src": "Bloomberg",
    "time": "2026-12-21T22:21:08Z",
    "url": "https://finance.yahoo.com/video/congress-passes-bills-curb-chinas-222108053.html"
-  },
-  {
-   "id": "2b7b633476",
-   "t": "ASML",
-   "title": "ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales",
-   "src": "GuruFocus.com",
-   "time": "2026-12-21T19:26:11Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stock-falls-2-7-192611802.html"
   },
   {
    "id": "a840e2c273",
@@ -978,6 +1002,14 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-planning-exclusive-220654870.html"
   },
   {
+   "id": "2955e07a6d",
+   "t": "ORCL",
+   "title": "Cognizant introduces agentic AI offering for Oracle enterprise finance",
+   "src": "Verdict",
+   "time": "2026-12-22T07:15:01Z",
+   "url": "https://www.verdict.co.uk/cognizant-introduces-agentic-ai-oracle/"
+  },
+  {
    "id": "ed6ba7f26f",
    "t": "ORCL",
    "title": "Another Pipeline Delay Just Hit the AI Project Bloom Energy Is Counting On. Is BE Stock at Risk?",
@@ -1000,14 +1032,6 @@
    "src": "Trefis",
    "time": "2026-12-21T20:40:16Z",
    "url": "https://www.trefis.com/stock/orcl/articles/636904/oracle-s-322-billion-promise-7-years-of-cash-off-the-books/2026-12-21"
-  },
-  {
-   "id": "b19e740fc5",
-   "t": "ORCL",
-   "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
-   "src": "Trefis",
-   "time": "2026-12-21T20:30:04Z",
-   "url": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21"
   },
   {
    "id": "0b8b462f3c",
@@ -1130,6 +1154,14 @@
    "url": "https://finance.yahoo.com/healthcare/articles/merck-mrk-expands-ai-vaccine-171446831.html"
   },
   {
+   "id": "115420b173",
+   "t": "HD",
+   "title": "Jefferies identifies key opportunities and risks for hardlines retailers in 2027",
+   "src": "Investing.com",
+   "time": "2026-12-22T08:13:02Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-identifies-key-opportunities-risks-081302369.html"
+  },
+  {
    "id": "a96b1c8f05",
    "t": "HD",
    "title": "Home Depot's Roofing Business Faces Pressure: Can SRS Rebound?",
@@ -1144,14 +1176,6 @@
    "src": "Motley Fool",
    "time": "2026-12-21T16:47:52Z",
    "url": "https://www.fool.com/investing/2026/12/21/peter-schiff-predicts-a-housing-collapse-bigger-than-2008-should-you-buy-home-depot-or-lowe-s-stock/"
-  },
-  {
-   "id": "2a50221342",
-   "t": "HD",
-   "title": "Home Depot Stock in 2030: The Bull, Base, and Bear Cases",
-   "src": "Motley Fool",
-   "time": "2026-12-21T04:50:02Z",
-   "url": "https://www.fool.com/investing/2026/12/20/home-depot-stock-in-2030-the-bull-base-and-bear-cases/"
   },
   {
    "id": "dda7df8718",
@@ -1434,14 +1458,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-vertiv-092900459.html"
   },
   {
-   "id": "a45f701b31",
-   "t": "ANET",
-   "title": "Cisco Went “From Zero to $9.3 Billion” in AI Orders in Two Years. GPUs Are “Useless” Without the Network",
-   "src": "TIKR",
-   "time": "2026-12-20T03:50:25Z",
-   "url": "https://www.tikr.com/blog/cisco-went-from-zero-to-9-3-billion-in-ai-orders-in-two-years-gpus-are-useless-without-the-network?ref=yahoofinance&tlnk=yf-261220-wrh4xq5v"
-  },
-  {
    "id": "25188b58c2",
    "t": "AMGN",
    "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
@@ -1610,6 +1626,14 @@
    "url": "https://finance.yahoo.com/media-advertising/articles/world-cup-rights-impact-netflix-010933899.html"
   },
   {
+   "id": "6e96d0ec96",
+   "t": "LRCX",
+   "title": "Chips’ Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron’s Bounce May Not Hold",
+   "src": "TIKR",
+   "time": "2026-12-22T00:36:27Z",
+   "url": "https://www.tikr.com/blog/chips-best-two-days-since-2002-look-like-a-dot-com-bear-market-rally-per-btig-microns-bounce-may-not-hold?ref=yahoofinance&tlnk=yf-261221-327r9gpw"
+  },
+  {
    "id": "d23be3de49",
    "t": "LRCX",
    "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
@@ -1648,6 +1672,14 @@
    "src": "Yahoo Personal Finance",
    "time": "2026-12-21T11:00:00Z",
    "url": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-monday-december-21-2026-earn-470-apy-110000509.html"
+  },
+  {
+   "id": "e3c4f46884",
+   "t": "LIN",
+   "title": "Citi names top North American chemical stock picks for 2027",
+   "src": "Investing.com",
+   "time": "2026-12-22T07:21:29Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-names-top-north-american-072129403.html"
   },
   {
    "id": "9231ec5eda",
@@ -1842,6 +1874,14 @@
    "url": "https://www.trefis.com/stock/dis/articles/637237/disney-stock-at-129-parks-bet-not-marvel/2026-12-21"
   },
   {
+   "id": "ca07e910ef",
+   "t": "VZ",
+   "title": "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
+   "src": "Stocktwits",
+   "time": "2026-12-22T07:25:25Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/asts-nokia-ligado-fcc-96-satellite-broadband-plan/cNdhIP9Ra44"
+  },
+  {
    "id": "2c8ee91401",
    "t": "VZ",
    "title": "AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal",
@@ -1872,14 +1912,6 @@
    "src": "Motley Fool",
    "time": "2026-12-21T20:57:02Z",
    "url": "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/"
-  },
-  {
-   "id": "4646dd2768",
-   "t": "VZ",
-   "title": "Verizon Is Up 33% This Year and Still Pays 5.6%. Here’s What $10,000 Pays Retirees Every Year",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T19:17:33Z",
-   "url": "https://247wallst.com/investing/2026/12/21/verizon-is-up-33-this-year-and-still-pays-5-6-heres-what-10000-pays-retirees-every-year/"
   },
   {
    "id": "47f2495600",
@@ -2074,14 +2106,6 @@
    "url": "https://247wallst.com/investing/2026/12/21/the-real-risk-lies-in-rushing-says-michael-saylor-on-bitcoins-quantum-threat-strategy-stock-is-down-61-this-year-as-citi-cuts-its-target-by-more-than-half/"
   },
   {
-   "id": "589fcf5502",
-   "t": "C",
-   "title": "Citi Sees 57% Upside in Its Top Chemicals Stock for 2027",
-   "src": "GuruFocus.com",
-   "time": "2026-12-21T16:47:03Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-sees-57-upside-top-164703667.html"
-  },
-  {
    "id": "f8c3b6ddf9",
    "t": "ARM",
    "title": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach",
@@ -2152,14 +2176,6 @@
    "src": "Zacks",
    "time": "2026-12-21T12:28:00Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-bolsters-fy2027-outlook-qnx-122800998.html"
-  },
-  {
-   "id": "c5286bc519",
-   "t": "TMUS",
-   "title": "AST SpaceMobile Just Scored a Major Wireless Deal. What Could Come Next for ASTS Stock, According to Barchart Options Data",
-   "src": "Barchart",
-   "time": "2026-12-21T18:53:26Z",
-   "url": "https://www.barchart.com/story/news/9383615/ast-spacemobile-just-scored-a-major-wireless-deal-what-could-come-next-for-asts-stock-according-to-barchart-options-data"
   },
   {
    "id": "2541fc4d44",
@@ -2504,14 +2520,6 @@
    "src": "MarketBeat",
    "time": "2026-12-18T16:40:00Z",
    "url": "https://www.marketbeat.com/articles/super-saturday-could-break-records-but-one-retail-stock-stands-out/?utm_source=yahoofinance&utm_medium=yahoofinance"
-  },
-  {
-   "id": "9cbafd9c27",
-   "t": "T",
-   "title": "Why AST SpaceMobile Stock Is Skyrocketing Again Today",
-   "src": "Motley Fool",
-   "time": "2026-12-21T19:07:01Z",
-   "url": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/"
   },
   {
    "id": "8e2ffce8a7",
@@ -3034,6 +3042,14 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/could-uber-uber-change-exclusive-200535532.html"
   },
   {
+   "id": "a45b486e17",
+   "t": "ETN",
+   "title": "Zacks Industry Outlook Highlights Eaton, Emerson Electric, Powell Industries and Franklin Electric",
+   "src": "Zacks",
+   "time": "2026-12-22T06:38:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-eaton-063800112.html"
+  },
+  {
    "id": "548647565c",
    "t": "ETN",
    "title": "Can Powell Sustain Margin Momentum Amid Cost Pressures?",
@@ -3056,14 +3072,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-20T17:08:33Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-170833812.html"
-  },
-  {
-   "id": "a877d8c508",
-   "t": "ETN",
-   "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
-   "src": "Motley Fool",
-   "time": "2026-12-20T16:03:01Z",
-   "url": "https://www.fool.com/investing/2026/12/20/didn-t-get-anthropic-shares-at-usd74-3-industrial-stocks-that-get-paid-every-time-it-spends-a-dollar-on-data-centers/"
   },
   {
    "id": "50b5e2a198",
@@ -3120,14 +3128,6 @@
    "src": "TIKR",
    "time": "2026-12-20T10:12:15Z",
    "url": "https://www.tikr.com/blog/lowes-or-portland-general-electric-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261220-rgmp8wq5"
-  },
-  {
-   "id": "d8bb5fcc8e",
-   "t": "LOW",
-   "title": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
-   "src": "TIKR",
-   "time": "2026-12-19T11:38:13Z",
-   "url": "https://www.tikr.com/blog/mortgages-are-never-going-back-to-three-percent-says-bofas-savita-subramanian-that-could-unlock-home-depot?ref=yahoofinance&tlnk=yf-261219-j3j7m7j3"
   },
   {
    "id": "5660360fb1",
@@ -3410,6 +3410,14 @@
    "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-southern-company-vs-regions-financial?ref=yahoofinancedividend&tlnk=yf-261220-qmxx4g93"
   },
   {
+   "id": "731d445b73",
+   "t": "SNDK",
+   "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
+   "src": "TIKR",
+   "time": "2026-12-22T00:36:31Z",
+   "url": "https://www.tikr.com/blog/opinion-memory-stocks-are-starting-to-look-interesting-after-their-derating-micron-is-where-that-starts?ref=yahoofinance&tlnk=yf-261221-8pxp6937"
+  },
+  {
    "id": "6ed0c9bcd1",
    "t": "SNDK",
    "title": "AI Is “Absolutely Fundamentally Changing Our Business,” Says Micron’s CEO. Wall Street Still Calls It a Cycle. Who’s Right?",
@@ -3528,6 +3536,14 @@
    "src": "Fortune",
    "time": "2026-12-19T13:30:00Z",
    "url": "https://finance.yahoo.com/healthcare/articles/newly-uninsured-patients-cost-hca-133000480.html"
+  },
+  {
+   "id": "4cffe631bc",
+   "t": "GD",
+   "title": "3 Defense Stocks Retail Investors Are Watching After New US Iran Tensions",
+   "src": "Simply Wall St.",
+   "time": "2026-12-22T08:06:48Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-080648233.html"
   },
   {
    "id": "1815780238",
@@ -3690,6 +3706,14 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/gallaghers-gorst-compass-deal-expands-140500443.html"
   },
   {
+   "id": "8fa5464595",
+   "t": "COF",
+   "title": "Why Capital One Financial (COF) Bears Were Right Before The Drop",
+   "src": "Simply Wall St.",
+   "time": "2026-12-22T07:09:55Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-capital-one-financial-cof-070955680.html"
+  },
+  {
    "id": "ea045338d0",
    "t": "COF",
    "title": "Capital One Financial to Buy Cars.com in $993 Million Deal",
@@ -3704,14 +3728,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-21T17:14:38Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-cof-agreed-171438399.html"
-  },
-  {
-   "id": "a1fa7dc062",
-   "t": "COF",
-   "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-   "src": "Associated Press",
-   "time": "2026-12-21T17:12:27Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-buying-cars-171227365.html"
   },
   {
    "id": "3bb4509966",
@@ -4032,14 +4048,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-19T18:09:11Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/socar-agreement-altering-investment-case-180911874.html"
-  },
-  {
-   "id": "0a2403e490",
-   "t": "EMR",
-   "title": "Emerson Electric (EMR) Signs SOCAR Partnership, Is The Stock Fully Priced?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T16:07:55Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/emerson-electric-emr-signs-socar-160755526.html"
   },
   {
    "id": "48aa7d7a57",
