@@ -216,47 +216,82 @@ def cell(series, col, scale=1.0, nd=3):
     return None if pd.isna(v) else r(float(v) / scale, nd)
 
 
-def _mid(row):
-    b, a, l = (float(row.get(k) or 0) for k in ("bid", "ask", "lastPrice"))
-    return ((b + a) / 2, (a - b) / ((b + a) / 2)) if b > 0 and a > 0 else (l, None)
+def _bs(S, K, T, v, call, rate=0.04):
+    if v <= 0 or T <= 0:
+        return max(0.0, S - K) if call else max(0.0, K - S)
+    d1 = (math.log(S / K) + (rate + v * v / 2) * T) / (v * math.sqrt(T))
+    d2 = d1 - v * math.sqrt(T)
+    N = lambda x: 0.5 * (1 + math.erf(x / math.sqrt(2)))
+    return S * N(d1) - K * math.exp(-rate * T) * N(d2) if call else K * math.exp(-rate * T) * N(-d2) - S * N(-d1)
+
+
+def _iv(S, K, T, prc, call):
+    """オプションの値段から逆算したIV（二分法）。求まらなければ None。"""
+    lo, hi = 0.01, 5.0
+    if not (_bs(S, K, T, lo, call) < prc < _bs(S, K, T, hi, call)):
+        return None
+    for _ in range(60):
+        m = (lo + hi) / 2
+        lo, hi = (m, hi) if _bs(S, K, T, m, call) < prc else (lo, m)
+    return (lo + hi) / 2
+
+
+def _px(row, now):
+    """オプション1つの値段：売値と買値があれば中間、なければ直近の約定値（4日以内のものだけ）。"""
+    b, a = float(row.get("bid") or 0), float(row.get("ask") or 0)
+    if b > 0 and a > 0:
+        return (b + a) / 2, (a - b) / ((b + a) / 2)
+    l, ts = float(row.get("lastPrice") or 0), row.get("lastTradeDate")
+    try:
+        fresh = ts is not None and (now - pd.Timestamp(ts).tz_convert("UTC")).days <= 4
+    except Exception:
+        fresh = False
+    return (l, None) if l > 0 and fresh else (None, None)
 
 
 def implied_vol(t, price, ed=None):
-    """約1か月先の満期で、現在値に近い行使価格のコール・プットのIV平均（年率%）と、
-    同じ満期でのコール・デビット・スプレッドの目安（買い＝現在値付近、売り＝+1σ付近）。"""
+    """約1か月先の満期で、現在値に近い行使価格のコール・プットから逆算したIV平均（年率%）と、
+    同じ満期でのコール・デビット・スプレッドの目安（買い＝現在値付近、売り＝+1σ付近）。
+    市場が閉まっている時間は売値・買値が0になるので、そのときは直近の約定値を使う。"""
     try:
         tk = yf.Ticker(ysym(t))
         exps = tk.options
         if not exps:
             return None, None
         today = dt.date.today()
+        now = pd.Timestamp.now(tz="UTC")
         exp = next((e for e in exps if (dt.date.fromisoformat(e) - today).days >= 25), exps[-1])
         dte = (dt.date.fromisoformat(exp) - today).days
+        if dte <= 0:
+            return None, None
+        T = dte / 365
         ch = tk.option_chain(exp)
         vals = []
-        for side in (ch.calls, ch.puts):
+        for side, call in ((ch.calls, True), (ch.puts, False)):
             near = side.iloc[(side["strike"] - price).abs().argsort()[:2]]
-            vals += [float(v) for v in near["impliedVolatility"] if v and v > 0.01]
-        iv = r(sum(vals) / len(vals) * 100, 1) if vals else None
+            for _, row in near.iterrows():
+                prc, _ = _px(row, now)
+                v = _iv(price, float(row["strike"]), T, prc, call) if prc else None
+                if v and 0.03 < v < 4:
+                    vals.append(v)
+        if len(vals) < 2:
+            return None, None
+        iv = r(sum(vals) / len(vals) * 100, 1)
         sp = None
-        if iv and dte > 0:
-            em = price * iv / 100 * math.sqrt(dte / 365)  # 満期までの予想の値動き幅（±1σ）
-            c = ch.calls.reset_index(drop=True)
-            k1 = c.iloc[(c["strike"] - price).abs().argsort()[:1]].iloc[0]
-            up = c[c["strike"] > k1["strike"]]
-            if len(up):
-                k2 = up.iloc[(up["strike"] - (price + em)).abs().argsort()[:1]].iloc[0]
-                m1, b1 = _mid(k1)
-                m2, b2 = _mid(k2)
-                db = m1 - m2
-                w = float(k2["strike"] - k1["strike"])
-                if 0 < db < w:
-                    oi = min(int(k1.get("openInterest") or 0), int(k2.get("openInterest") or 0))
-                    sp = {"x": exp, "d": dte, "em": r(em, 2), "k1": float(k1["strike"]), "k2": float(k2["strike"]),
-                          "db": r(db, 2), "oi": oi,
-                          "ba": r(max(b1, b2) * 100, 0) if b1 is not None and b2 is not None else None,
-                          "ve": int((k1.get("volume") or 0) if k1.get("volume") == k1.get("volume") else 0),
-                          **({"ex": 1} if ed and today <= dt.date.fromisoformat(ed) <= dt.date.fromisoformat(exp) else {})}
+        em = price * iv / 100 * math.sqrt(T)  # 満期までの予想の値動き幅（±1σ）
+        c = ch.calls.reset_index(drop=True)
+        k1 = c.iloc[(c["strike"] - price).abs().argsort()[:1]].iloc[0]
+        up = c[c["strike"] > k1["strike"]]
+        if len(up):
+            k2 = up.iloc[(up["strike"] - (price + em)).abs().argsort()[:1]].iloc[0]
+            (m1, b1), (m2, b2) = _px(k1, now), _px(k2, now)
+            w = float(k2["strike"] - k1["strike"])
+            if m1 and m2 and 0 < m1 - m2 < w:
+                oi = min(int(k1.get("openInterest") or 0), int(k2.get("openInterest") or 0))
+                sp = {"x": exp, "d": dte, "em": r(em, 2), "k1": float(k1["strike"]), "k2": float(k2["strike"]),
+                      "db": r(m1 - m2, 2), "oi": oi,
+                      "ba": r(max(b1, b2) * 100, 0) if b1 is not None and b2 is not None else None,
+                      **({"ex": 1} if ed and today <= dt.date.fromisoformat(ed) <= dt.date.fromisoformat(exp) else {})}
         return iv, sp
     except Exception:
         return None, None
@@ -628,14 +663,19 @@ def main():
         print(f"事業概要が英語のままの銘柄 {len(praw)}", flush=True)
     except Exception as e:
         print("profile_raw 失敗", e, flush=True)
+    prev = {m["t"]: m for m in ((get_json(base + "market.json") if base else None) or {}).get("stocks", [])
+            if isinstance(m, dict) and m.get("iv", 0) and m["iv"] >= 5}
     ivh = (get_json(base + "ivhist.json") if base else None) or {}  # 毎日のIVの記録（IVランク用）
+    ivh = {k: [x for x in v if isinstance(x, list) and len(x) == 2 and x[1] >= 5] for k, v in ivh.items() if isinstance(v, list)}
     data_day = dates[-1].strftime("%Y-%m-%d")
     market = []
     for t in sorted(px):
         p, f = px[t], fund[t]["f"]
         price = p["c"][-1]
         iv, sp = implied_vol(t, price, f.get("ed")) if t in iv_set else (None, None)
-        if iv:
+        if t in iv_set and not iv and prev.get(t, {}).get("iv"):
+            iv, sp = prev[t]["iv"], prev[t].get("sp")  # 市場が閉まっていて取れないときは前回の値を使う
+        elif iv:
             h = [x for x in ivh.get(t, []) if x[0] != data_day][-259:]
             ivh[t] = h + [[data_day, iv]]
         cap = f.get("cap") or 0
@@ -669,6 +709,7 @@ def main():
     for x in data["news"]:
         x.pop("sum", None)  # 画面用のデータには要約文を入れない（軽くするため）
     (OUT / "market.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"IV {sum(1 for m in market if m.get('iv'))} 銘柄・スプレッドの目安 {sum(1 for m in market if m.get('sp'))} 銘柄", flush=True)
     (OUT / "ivhist.json").write_text(json.dumps(ivh, separators=(",", ":")), encoding="utf-8")
     (OUT / "fund.json").write_text(json.dumps(fund, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     old = OUT / "data.json"

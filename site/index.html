@@ -1124,7 +1124,7 @@ function renderOpt(){const A=[...S,...ETFS].filter(o=>o.iv!=null&&o.hv>0),pos=ne
   $('#emHot').innerHTML=hot.length?hot.map(row).join(''):'<p class="note">データなし</p>';
   // コール・デビット・スプレッド
   const W=A.filter(o=>o.sp&&o.up),ex=W.filter(o=>o.sp.ex),hi=W.filter(o=>!o.sp.ex&&ivLv(o)[0]==='割高');
-  const liq=o=>(o.sp.oi>=100&&o.sp.ba!=null&&o.sp.ba<=15)?['◯','g']:(o.sp.oi>=20?['△','w']:['×','w']);
+  const liq=o=>{const p=o.sp;if(p.ba!=null)return p.oi>=100&&p.ba<=15?['◯','g']:p.oi>=20&&p.ba<=35?['△','w']:['×','w'];return p.oi>=500?['◯','g']:p.oi>=50?['△','w']:['×','w']};
   const C=W.filter(o=>!o.sp.ex&&ivLv(o)[0]!=='割高'&&liq(o)[0]!=='×').map(o=>({o,sc:o.score+(ivLv(o)[0]==='割安'?2:0)+(liq(o)[0]==='◯'?1:0)+(pos.has(o.t)||fav.has(o.t)?.5:0)})).sort((a,b)=>b.sc-a.sc).slice(0,8).map(x=>x.o);
   CDS=C.map(o=>o.t);
   $('#cds').innerHTML=C.length?C.map(o=>{const p=o.sp,w=p.k2-p.k1,mx=w-p.db,be=p.k1+p.db,lv=ivLv(o),lq=liq(o),pos1=o.hits.filter(h=>h[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,2).map(h=>SHORT0[h[1]]||h[1]).join('・');
@@ -1132,7 +1132,7 @@ function renderOpt(){const A=[...S,...ETFS].filter(o=>o.iv!=null&&o.hv>0),pos=ne
     <div class="lg"><div><span>買い／売り</span><b>$${p.k1}／$${p.k2}</b></div><div><span>支払い（1枚）</span><b>約$${Math.round(p.db*100)}</b></div><div><span>最大利益</span><b class="up">約$${Math.round(mx*100)}</b></div></div>
     <div class="ft"><span>損益分岐 $${be.toFixed(2)}（${pct((be/o.last-1)*100,1)}）</span><span>最大利益は満期に$${p.k2}以上（${pct((p.k2/o.last-1)*100,1)}）</span><span>利益÷損失 ${(mx/p.db).toFixed(1)}倍</span></div>
     <div class="ft" style="margin-top:4px"><span>IV <span class="tag ${lv[1]}">${lv[0]}</span> ${ivTxt(o)}</span><span>取引の多さ <span class="tag ${lq[1]}">${lq[0]}</span> 建玉${p.oi}${p.ba!=null?`・売買差${p.ba}%`:''}</span>${pos1?`<span>材料：${esc(pos1)}</span>`:''}</div></div>`}).join(''):'<p class="note">今日は条件に合う銘柄なし。</p>';
-  $('#cdsNote').innerHTML=`条件：上昇トレンド（終値と50日線が200日線より上）。除外：満期までに決算あり ${ex.length}銘柄・IVが割高 ${hi.length}銘柄・取引が少なすぎる銘柄。値段は前日終値時点の売値と買値の中間で、実際とずれるよ。<b>最大損失＝支払い額</b>。発注前にmoomooの板で必ず確認してね。投資助言ではなく、機械的な集計です。`}
+  $('#cdsNote').innerHTML=`条件：上昇トレンド（終値と50日線が200日線より上）。除外：満期までに決算あり ${ex.length}銘柄・IVが割高 ${hi.length}銘柄・取引が少なすぎる銘柄。値段は前日の売値と買値の中間（取れないときは最後の約定値）で、実際とずれるよ。<b>最大損失＝支払い額</b>。発注前にmoomooの板で必ず確認してね。投資助言ではなく、機械的な集計です。`}
 function spOk(p){if(!p||typeof p!=='object')return null;const n=['d','em','k1','k2','db'];if(!n.every(k=>typeof p[k]==='number'&&isFinite(p[k]))||!/^\d{4}-\d\d-\d\d$/.test(p.x||''))return null;if(!(p.db>0&&p.k2>p.k1&&p.db<p.k2-p.k1))return null;return p}
 function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('short');DATES=D;ND=D.length;IDX=j.idx;const n=new Date();TODAY=new Date(n.getFullYear(),n.getMonth(),n.getDate());
   S=j.stocks.filter(x=>Array.isArray(x.c)&&x.c.length>=260&&x.c.length<=ND&&x.c.every(v=>v!=null&&v>0)).map(x=>{const ed=x.ed?dt(x.ed):null,c=x.c,lf=x.lf||{};
