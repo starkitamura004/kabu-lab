@@ -216,23 +216,50 @@ def cell(series, col, scale=1.0, nd=3):
     return None if pd.isna(v) else r(float(v) / scale, nd)
 
 
-def implied_vol(t, price):
-    """約1か月先の満期で、現在値に近い行使価格のコール・プットのIV平均（年率%）。"""
+def _mid(row):
+    b, a, l = (float(row.get(k) or 0) for k in ("bid", "ask", "lastPrice"))
+    return ((b + a) / 2, (a - b) / ((b + a) / 2)) if b > 0 and a > 0 else (l, None)
+
+
+def implied_vol(t, price, ed=None):
+    """約1か月先の満期で、現在値に近い行使価格のコール・プットのIV平均（年率%）と、
+    同じ満期でのコール・デビット・スプレッドの目安（買い＝現在値付近、売り＝+1σ付近）。"""
     try:
         tk = yf.Ticker(ysym(t))
         exps = tk.options
         if not exps:
-            return None
+            return None, None
         today = dt.date.today()
-        exp = next((e for e in exps if (dt.date.fromisoformat(e) - today).days >= 20), exps[-1])
+        exp = next((e for e in exps if (dt.date.fromisoformat(e) - today).days >= 25), exps[-1])
+        dte = (dt.date.fromisoformat(exp) - today).days
         ch = tk.option_chain(exp)
         vals = []
         for side in (ch.calls, ch.puts):
             near = side.iloc[(side["strike"] - price).abs().argsort()[:2]]
             vals += [float(v) for v in near["impliedVolatility"] if v and v > 0.01]
-        return r(sum(vals) / len(vals) * 100, 1) if vals else None
+        iv = r(sum(vals) / len(vals) * 100, 1) if vals else None
+        sp = None
+        if iv and dte > 0:
+            em = price * iv / 100 * math.sqrt(dte / 365)  # 満期までの予想の値動き幅（±1σ）
+            c = ch.calls.reset_index(drop=True)
+            k1 = c.iloc[(c["strike"] - price).abs().argsort()[:1]].iloc[0]
+            up = c[c["strike"] > k1["strike"]]
+            if len(up):
+                k2 = up.iloc[(up["strike"] - (price + em)).abs().argsort()[:1]].iloc[0]
+                m1, b1 = _mid(k1)
+                m2, b2 = _mid(k2)
+                db = m1 - m2
+                w = float(k2["strike"] - k1["strike"])
+                if 0 < db < w:
+                    oi = min(int(k1.get("openInterest") or 0), int(k2.get("openInterest") or 0))
+                    sp = {"x": exp, "d": dte, "em": r(em, 2), "k1": float(k1["strike"]), "k2": float(k2["strike"]),
+                          "db": r(db, 2), "oi": oi,
+                          "ba": r(max(b1, b2) * 100, 0) if b1 is not None and b2 is not None else None,
+                          "ve": int((k1.get("volume") or 0) if k1.get("volume") == k1.get("volume") else 0),
+                          **({"ex": 1} if ed and today <= dt.date.fromisoformat(ed) <= dt.date.fromisoformat(exp) else {})}
+        return iv, sp
     except Exception:
-        return None
+        return None, None
 
 
 def fundamentals(t):
@@ -347,6 +374,15 @@ def log_estimates(f, elog):
                 x["rest"] = elog[k]  # 発表前に記録した売上予想（十億ドル）
                 break
     f["elog"] = dict(sorted(elog.items())[-12:])
+
+
+def ivrank(h):
+    """過去の記録の中で、今のIVがどの位置か（0＝最低、100＝最高）。記録が20日未満なら None。"""
+    if not h or len(h) < 20:
+        return None
+    v = [x[1] for x in h]
+    lo, hi = min(v), max(v)
+    return {"r": round((v[-1] - lo) / (hi - lo) * 100) if hi > lo else 50, "n": len(v)}
 
 
 def need_refresh(t, old, today):
@@ -592,11 +628,16 @@ def main():
         print(f"事業概要が英語のままの銘柄 {len(praw)}", flush=True)
     except Exception as e:
         print("profile_raw 失敗", e, flush=True)
+    ivh = (get_json(base + "ivhist.json") if base else None) or {}  # 毎日のIVの記録（IVランク用）
+    data_day = dates[-1].strftime("%Y-%m-%d")
     market = []
     for t in sorted(px):
         p, f = px[t], fund[t]["f"]
         price = p["c"][-1]
-        iv = implied_vol(t, price) if t in iv_set else None
+        iv, sp = implied_vol(t, price, f.get("ed")) if t in iv_set else (None, None)
+        if iv:
+            h = [x for x in ivh.get(t, []) if x[0] != data_day][-259:]
+            ivh[t] = h + [[data_day, iv]]
         cap = f.get("cap") or 0
         u = uni[t]
         name = u["name"] if u["name"] != t else (f.get("name") or t)
@@ -610,6 +651,8 @@ def main():
             continue  # 1年分そろわない銘柄は、市場一覧から外す（銘柄ページは見られる）
         market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap,
                        "c": p["c"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:], "iv": iv, "ed": f.get("ed"),
+                       **({"ivr": ivrank(ivh.get(t))} if iv and ivrank(ivh.get(t)) is not None else {}),
+                       **({"sp": sp} if sp else {}),
                        "lf": light(f, price, cap), **({"etf": 1} if etf else {})})
 
     if len([m for m in market if not m.get("etf")]) < 50:
@@ -626,6 +669,7 @@ def main():
     for x in data["news"]:
         x.pop("sum", None)  # 画面用のデータには要約文を入れない（軽くするため）
     (OUT / "market.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "ivhist.json").write_text(json.dumps(ivh, separators=(",", ":")), encoding="utf-8")
     (OUT / "fund.json").write_text(json.dumps(fund, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     old = OUT / "data.json"
     if old.exists():
