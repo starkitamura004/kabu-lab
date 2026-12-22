@@ -1,6 +1,14 @@
 {
- "generated": "2026-12-22T22:00:03+00:00",
+ "generated": "2026-12-22T22:54:34+00:00",
  "items": [
+  {
+   "id": "d4a00d8341",
+   "t": "AAPL",
+   "title": "Why Apple Remains Matt Maley’s Favorite Big Tech Stock",
+   "src": " TheStreet",
+   "time": "2026-12-22T22:21:30Z",
+   "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html"
+  },
   {
    "id": "9e6c6c6289",
    "t": "AAPL",
@@ -20,7 +28,7 @@
   {
    "id": "51c3ff8330",
    "t": "AAPL",
-   "title": "How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall",
+   "title": "How Wall Street legend Carl Icahn lost most of his $26B fortune — and the disastrous bets behind his downfall",
    "src": "NY Post",
    "time": "2026-12-22T20:21:17Z",
    "url": "https://nypost.com/2026/12/22/business/how-wall-street-legend-carl-icahn-lost-more-than-96-of-his-25b-fortune-and-the-disastrous-bets-behind-his-downfall/"
@@ -34,12 +42,20 @@
    "url": "https://247wallst.com/investing/etf/2026/12/22/your-2026-rmd-is-due-dec-31-and-missing-it-costs-25-these-2-etfs-are-where-the-money-goes-after-it-lands/"
   },
   {
-   "id": "cb9e969366",
-   "t": "AAPL",
-   "title": "Apple Stock At $337.76: Own More Than You Think?",
-   "src": "Trefis",
-   "time": "2026-12-22T19:10:04Z",
-   "url": "https://www.trefis.com/stock/aapl/articles/637242/apple-stock-at-337-76-own-more-than-you-think/2026-12-21"
+   "id": "424eaf82df",
+   "t": "GOOGL",
+   "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+   "src": "Motley Fool",
+   "time": "2026-12-22T22:28:02Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+  },
+  {
+   "id": "e4d23f0eea",
+   "t": "GOOGL",
+   "title": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens - Bloomberg",
+   "src": "Investing.com",
+   "time": "2026-12-22T22:08:10Z",
+   "url": "https://finance.yahoo.com/energy/articles/brookfield-sells-3b-hydropower-stake-220810891.html"
   },
   {
    "id": "5d8b9bb0bc",
@@ -58,28 +74,12 @@
    "url": "https://www.tikr.com/blog/gemini-passes-openai-and-anthropic-in-daily-developer-spending-on-openrouter-alphabets-price-cuts-are-working?ref=yahoofinance&tlnk=yf-261222-xvf94233"
   },
   {
-   "id": "e04ed733e9",
+   "id": "36cc16e22b",
    "t": "GOOGL",
-   "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
-   "src": "MT Newswires",
-   "time": "2026-12-22T20:53:47Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html"
-  },
-  {
-   "id": "c3cdb967d3",
-   "t": "GOOGL",
-   "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
-   "src": "Yahoo Finance",
-   "time": "2026-12-22T20:39:37Z",
-   "url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html"
-  },
-  {
-   "id": "a6d4fd2dc2",
-   "t": "GOOGL",
-   "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
-   "src": "TipRanks",
-   "time": "2026-12-22T19:04:46Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html"
+   "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+   "src": "Bloomberg",
+   "time": "2026-12-22T21:01:21Z",
+   "url": "https://finance.yahoo.com/energy/articles/brookfield-sells-google-tied-hydropower-210121011.html"
   },
   {
    "id": "0a3975ced8",
@@ -104,14 +104,6 @@
    "src": "Yahoo Finance",
    "time": "2026-12-22T19:37:31Z",
    "url": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html"
-  },
-  {
-   "id": "00fe52f6b1",
-   "t": "MSFT",
-   "title": "What Would CoreWeave's CEO Say About The Slide?",
-   "src": "Trefis",
-   "time": "2026-12-22T19:07:31Z",
-   "url": "https://www.trefis.com/stock/crwv/articles/637570/what-would-coreweave-s-ceo-say-about-the-slide/2026-12-22"
   },
   {
    "id": "9d4e7f6fb2",
@@ -146,28 +138,36 @@
    "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html"
   },
   {
-   "id": "fc47088f02",
+   "id": "e3573b166a",
    "t": "AMZN",
-   "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
+   "title": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber",
    "src": "Reuters",
-   "time": "2026-12-22T21:32:26Z",
-   "url": "https://finance.yahoo.com/news/spacex-aims-cap-starship-flight-100521517.html"
+   "time": "2026-12-22T22:41:47Z",
+   "url": "https://finance.yahoo.com/news/us-judge-blocks-york-city-223516546.html"
   },
   {
-   "id": "3deed4e81d",
+   "id": "f466da396f",
    "t": "AMZN",
-   "title": "Is Vistra (VST) Undervalued Following Its PHLX Utility Sector Index Inclusion?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-22T21:12:32Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-undervalued-following-phlx-211232085.html"
+   "title": "Which Dates Could Move UPS Stock The Most?",
+   "src": "Trefis",
+   "time": "2026-12-22T22:17:13Z",
+   "url": "https://www.trefis.com/stock/ups/articles/637582/which-dates-could-move-ups-stock-the-most/2026-12-22"
   },
   {
-   "id": "a415fd0880",
+   "id": "433d1a3269",
    "t": "AMZN",
-   "title": "Amazon (AMZN) Backs 12 Pennsylvania SMRs In Long Term Nuclear Power Deal",
+   "title": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
    "src": "Simply Wall St.",
-   "time": "2026-12-22T21:11:47Z",
-   "url": "https://finance.yahoo.com/energy/articles/amazon-amzn-backs-12-pennsylvania-211147797.html"
+   "time": "2026-12-22T22:10:17Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-why-getting-221017841.html"
+  },
+  {
+   "id": "496f0e2b36",
+   "t": "AMZN",
+   "title": "3 Reasons to Buy Amazon Stock Like There's No Tomorrow",
+   "src": "Motley Fool",
+   "time": "2026-12-22T22:10:01Z",
+   "url": "https://www.fool.com/investing/2026/12/22/3-reasons-to-buy-amazon-stock-like-theres-no-tomorrow/"
   },
   {
    "id": "374f7202da",
@@ -192,6 +192,14 @@
    "src": "Trefis",
    "time": "2026-12-22T20:50:04Z",
    "url": "https://www.trefis.com/stock/spy/articles/637751/is-2-million-enough-to-retire-at-65/2026-12-22"
+  },
+  {
+   "id": "c3cdb967d3",
+   "t": "META",
+   "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+   "src": "Yahoo Finance",
+   "time": "2026-12-22T20:39:37Z",
+   "url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html"
   },
   {
    "id": "595bf397b1",
@@ -258,6 +266,14 @@
    "url": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21"
   },
   {
+   "id": "14126ca124",
+   "t": "AVGO",
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "src": "Motley Fool",
+   "time": "2026-12-22T22:40:02Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/"
+  },
+  {
    "id": "029e053455",
    "t": "AVGO",
    "title": "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
@@ -274,20 +290,20 @@
    "url": "https://www.fool.com/investing/2026/12/22/nvidia-vs-broadcom-which-artificial-intelligence-ai-chip-stock-is-the-better-buy-into-2027/"
   },
   {
-   "id": "75b59cdda6",
-   "t": "AVGO",
-   "title": "Has iShares DYNF Earned Its Higher Fee?",
-   "src": "Trefis",
-   "time": "2026-12-22T20:38:00Z",
-   "url": "https://www.trefis.com/stock/dynf/articles/637718/ishares-dynf-or-an-s-p-500-fund-worth-the-fee/2026-12-22"
-  },
-  {
    "id": "7742900f80",
    "t": "TSLA",
    "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
    "src": "Motley Fool",
    "time": "2026-12-22T21:50:02Z",
    "url": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/"
+  },
+  {
+   "id": "37d2e2369a",
+   "t": "TSLA",
+   "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
+   "src": "LA Times",
+   "time": "2026-12-22T21:47:24Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html"
   },
   {
    "id": "c7fb1bfb05",
@@ -312,14 +328,6 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-22T20:16:15Z",
    "url": "https://247wallst.com/technology-3/2026/12/22/teslas-8-billion-chip-gamble-what-do-shareholders-get/"
-  },
-  {
-   "id": "565a238ff7",
-   "t": "TSLA",
-   "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-   "src": "Motley Fool",
-   "time": "2026-12-22T19:42:01Z",
-   "url": "https://www.fool.com/investing/2026/12/22/prediction-these-will-be-spacexs-and-teslas-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/"
   },
   {
    "id": "10e5056b11",
@@ -394,6 +402,14 @@
    "url": "https://247wallst.com/investing/2026/12/21/novo-nordisk-stock-at-11-times-earnings-vs-eli-lilly-at-43-which-is-the-better-buy/"
   },
   {
+   "id": "00638e3a09",
+   "t": "WMT",
+   "title": "Pfizer’s Six Percent Dividend Pays Investors To Wait",
+   "src": " TheStreet",
+   "time": "2026-12-22T22:21:30Z",
+   "url": "https://finance.yahoo.com/video/pfizer-six-percent-dividend-pays-222130775.html"
+  },
+  {
    "id": "920c84c63d",
    "t": "WMT",
    "title": "Costco shares big expansion plans as competition heats up",
@@ -426,14 +442,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-stocks-ai-marketing-141116513.html"
   },
   {
-   "id": "68eac99151",
-   "t": "WMT",
-   "title": "Walmart makes big change to take business from Amazon",
-   "src": "TheStreet",
-   "time": "2026-12-22T14:03:00Z",
-   "url": "https://www.thestreet.com/retail/walmart-using-stores-to-fulfill-online-delivery-orders-take-business-from-amazon"
-  },
-  {
    "id": "094e16798e",
    "t": "MU",
    "title": "SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears",
@@ -450,14 +458,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/argus-cuts-micron-stock-target-201707190.html"
   },
   {
-   "id": "a287ad3e73",
-   "t": "MU",
-   "title": "Jim Cramer: Selling Memory Is “a Real Bad Idea.” Micron’s Sold-Out 2027 HBM Says He Has a Point",
-   "src": "TIKR",
-   "time": "2026-12-22T20:06:20Z",
-   "url": "https://www.tikr.com/blog/jim-cramer-selling-memory-is-a-real-bad-idea-microns-sold-out-2027-hbm-says-he-has-a-point?ref=yahoofinance&tlnk=yf-261222-j8rr742x"
-  },
-  {
    "id": "651c7d08d2",
    "t": "JPM",
    "title": "Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1.09T",
@@ -472,6 +472,14 @@
    "src": "Investing.com",
    "time": "2026-12-22T20:57:43Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-bank-stocks-205743879.html"
+  },
+  {
+   "id": "75b59cdda6",
+   "t": "JPM",
+   "title": "Has iShares DYNF Earned Its Higher Fee?",
+   "src": "Trefis",
+   "time": "2026-12-22T20:38:00Z",
+   "url": "https://www.trefis.com/stock/dynf/articles/637718/ishares-dynf-or-an-s-p-500-fund-worth-the-fee/2026-12-22"
   },
   {
    "id": "c835b19ec0",
@@ -538,12 +546,12 @@
    "url": "https://www.trefis.com/stock/nvda/articles/637568/is-nvidia-stock-a-buy-right-now-2/2026-12-22"
   },
   {
-   "id": "f22d187880",
-   "t": "AMD",
-   "title": "2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead",
-   "src": "Zacks",
-   "time": "2026-12-22T19:00:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushed-mag-190000853.html"
+   "id": "fbbc353b30",
+   "t": "JNJ",
+   "title": "Johnson & Johnson (JNJ) Stock Could Be 47% Below Fair Value Despite Myeloma Trial Data",
+   "src": "Simply Wall St.",
+   "time": "2026-12-22T22:09:50Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-could-220950602.html"
   },
   {
    "id": "ac1e5d951d",
@@ -568,14 +576,6 @@
    "src": "MT Newswires",
    "time": "2026-12-22T18:58:25Z",
    "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-tuesday-185825106.html"
-  },
-  {
-   "id": "e960923589",
-   "t": "JNJ",
-   "title": "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle",
-   "src": "Insider Monkey",
-   "time": "2026-12-22T17:57:29Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-iphone-wearables-mac-175729340.html"
   },
   {
    "id": "67b5874a88",
@@ -946,20 +946,20 @@
    "url": "https://www.trefis.com/stock/nvda/articles/637560/your-spy-holds-about-540-per-10-000-in-nvidia/2026-12-22"
   },
   {
+   "id": "84aee79680",
+   "t": "CVX",
+   "title": "Chevron Offers A Dividend And Energy Exposure At Eleven Times Earnings",
+   "src": " TheStreet",
+   "time": "2026-12-22T22:21:31Z",
+   "url": "https://finance.yahoo.com/video/chevron-offers-dividend-energy-exposure-222131375.html"
+  },
+  {
    "id": "28173ff5b4",
    "t": "CVX",
    "title": "How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From",
    "src": "24/7 Wall St.",
    "time": "2026-12-22T14:17:00Z",
    "url": "https://247wallst.com/investing/2026/12/22/how-to-build-1000-a-month-in-dividend-income-with-chevron-the-stock-berkshire-collects-600-million-a-year-from/"
-  },
-  {
-   "id": "dfc95358bb",
-   "t": "CVX",
-   "title": "The Dogs of the Dow Buys the Dow’s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-22T14:05:10Z",
-   "url": "https://247wallst.com/personal-finance/2026/12/22/the-dogs-of-the-dow-buys-the-dows-10-highest-yielders-once-a-year-and-ignores-everything-else-would-that-pay-a-retiree-enough-on-300000/"
   },
   {
    "id": "6fffa05141",
@@ -1002,6 +1002,14 @@
    "url": "https://www.thestreet.com/investing/stocks/ba-boeing-says-ge-aerospace-ge9x-engine-durability-issue-critical-to-777x-certification-deliveries"
   },
   {
+   "id": "413f25c267",
+   "t": "GE",
+   "title": "A Nearly $45 Million Reason to Buy GE Aerospace Stock Today",
+   "src": "Barchart",
+   "time": "2026-12-22T16:42:21Z",
+   "url": "https://www.barchart.com/story/news/9397985/a-nearly-45-million-reason-to-buy-ge-aerospace-stock-today"
+  },
+  {
    "id": "1060e8f00f",
    "t": "GE",
    "title": "Own GE Vernova? Its $46 Billion Prepaid Isn't Yours",
@@ -1024,14 +1032,6 @@
    "src": "Investing.com",
    "time": "2026-12-21T18:52:45Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-says-ge-engine-fix-185245126.html"
-  },
-  {
-   "id": "396e8a8308",
-   "t": "GE",
-   "title": "The 1 AI Infrastructure Stock I'd Buy Before 2027",
-   "src": "Motley Fool",
-   "time": "2026-12-21T18:39:01Z",
-   "url": "https://www.fool.com/investing/2026/12/21/the-1-ai-infrastructure-stock-id-buy-before-2027/"
   },
   {
    "id": "0025223117",
@@ -1080,6 +1080,14 @@
    "src": "Zacks",
    "time": "2026-12-22T14:39:00Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-floor-decor-143900687.html"
+  },
+  {
+   "id": "dfc95358bb",
+   "t": "HD",
+   "title": "The Dogs of the Dow Buys the Dow’s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-22T14:05:10Z",
+   "url": "https://247wallst.com/personal-finance/2026/12/22/the-dogs-of-the-dow-buys-the-dows-10-highest-yielders-once-a-year-and-ignores-everything-else-would-that-pay-a-retiree-enough-on-300000/"
   },
   {
    "id": "1f4ace9337",
@@ -1322,6 +1330,14 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stock-drops-growth-201224812.html"
   },
   {
+   "id": "a287ad3e73",
+   "t": "AMAT",
+   "title": "Jim Cramer: Selling Memory Is “a Real Bad Idea.” Micron’s Sold-Out 2027 HBM Says He Has a Point",
+   "src": "TIKR",
+   "time": "2026-12-22T20:06:20Z",
+   "url": "https://www.tikr.com/blog/jim-cramer-selling-memory-is-a-real-bad-idea-microns-sold-out-2027-hbm-says-he-has-a-point?ref=yahoofinance&tlnk=yf-261222-j8rr742x"
+  },
+  {
    "id": "c0537af516",
    "t": "AMAT",
    "title": "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill?",
@@ -1408,6 +1424,14 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-21T18:02:06Z",
    "url": "https://247wallst.com/investing/2026/12/21/amgen-stock-is-up-45-and-has-passed-wall-streets-average-target-time-to-take-profits/"
+  },
+  {
+   "id": "e960923589",
+   "t": "IBM",
+   "title": "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle",
+   "src": "Insider Monkey",
+   "time": "2026-12-22T17:57:29Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-iphone-wearables-mac-175729340.html"
   },
   {
    "id": "f8205ce1d2",
@@ -1650,6 +1674,14 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-justify-price-200849081.html"
   },
   {
+   "id": "cb9e969366",
+   "t": "DELL",
+   "title": "Apple Stock At $337.76: Own More Than You Think?",
+   "src": "Trefis",
+   "time": "2026-12-22T19:10:04Z",
+   "url": "https://www.trefis.com/stock/aapl/articles/637242/apple-stock-at-337-76-own-more-than-you-think/2026-12-21"
+  },
+  {
    "id": "7a109f60b8",
    "t": "DELL",
    "title": "Super Micro Falls 2% on “Most Comprehensive” Chip Export Curbs",
@@ -1754,20 +1786,20 @@
    "url": "https://www.barchart.com/story/news/9392282/get-paid-to-wait-buy-disney-at-a-discount-or-earn-options-income"
   },
   {
-   "id": "e4454d597e",
-   "t": "VZ",
-   "title": "Is AST SpaceMobile Stock A Buy At $33?",
-   "src": "Trefis",
-   "time": "2026-12-22T20:30:05Z",
-   "url": "https://www.trefis.com/stock/asts/articles/637550/is-ast-spacemobile-stock-a-buy-at-33/2026-12-22"
-  },
-  {
    "id": "253ab65626",
    "t": "VZ",
    "title": "Did Verizon's Dividends Make Up For Its Lagging Stock?",
    "src": "Trefis",
    "time": "2026-12-22T20:30:05Z",
    "url": "https://www.trefis.com/stock/vz/articles/637641/did-verizon-s-dividends-make-up-for-its-lagging-stock/2026-12-22"
+  },
+  {
+   "id": "e4454d597e",
+   "t": "VZ",
+   "title": "Is AST SpaceMobile Stock A Buy At $33?",
+   "src": "Trefis",
+   "time": "2026-12-22T20:30:05Z",
+   "url": "https://www.trefis.com/stock/asts/articles/637550/is-ast-spacemobile-stock-a-buy-at-33/2026-12-22"
   },
   {
    "id": "98642f5a36",
@@ -2082,6 +2114,22 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-us-tmus-asking-141013915.html"
   },
   {
+   "id": "25cec2a14c",
+   "t": "NEE",
+   "title": "How Many Shares of Public Service Enterprise, AEP or NextEra Energy Pay $1,000 a Month in Dividends?",
+   "src": "TIKR",
+   "time": "2026-12-22T21:50:21Z",
+   "url": "https://www.tikr.com/blog/how-many-shares-of-public-service-enterprise-aep-or-nextera-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261222-w27mqwwc"
+  },
+  {
+   "id": "c6375e4196",
+   "t": "NEE",
+   "title": "Five Years of Dividends and a Double-Digit Gain in 2026 Have Left $1,000 in Dominion Energy Worth Less Than $1,150",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-22T21:49:23Z",
+   "url": "https://247wallst.com/investing/2026/12/22/five-years-of-dividends-and-a-double-digit-gain-in-2026-have-left-1000-in-dominion-energy-worth-less-than-1150/"
+  },
+  {
    "id": "aa75dab20d",
    "t": "NEE",
    "title": "What Will Decide Vistra Stock Over The Next Six Months?",
@@ -2104,22 +2152,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-22T16:10:45Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/southern-investors-looking-closer-drawing-161045689.html"
-  },
-  {
-   "id": "e50ad34be2",
-   "t": "NEE",
-   "title": "Only 3 Shopping Days Until Christmas: These High-Yield Dividend Stocks Are on the Clearance Rack",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-22T13:25:31Z",
-   "url": "https://247wallst.com/investing/2026/12/22/only-3-shopping-days-until-christmas-these-high-yield-dividend-stocks-are-on-the-clearance-rack/"
-  },
-  {
-   "id": "f6b2392209",
-   "t": "NEE",
-   "title": "How to Build $900 a Month in Tax-Free Dividend Income Inside a Roth IRA With 3 Utility Stocks",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-22T13:17:45Z",
-   "url": "https://247wallst.com/investing/2026/12/22/how-to-build-900-a-month-in-tax-free-dividend-income-inside-a-roth-ira-with-3-utility-stocks/"
   },
   {
    "id": "133d5afbf0",
@@ -2434,6 +2466,14 @@
    "url": "https://www.marketbeat.com/articles/2-beaten-down-etfs-that-could-make-a-comeback-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance"
   },
   {
+   "id": "03bcabd01c",
+   "t": "TJX",
+   "title": "Stark Enterprises sells Jackson Twp. shopping plaza, new stores coming",
+   "src": "The Repository",
+   "time": "2026-12-22T22:41:10Z",
+   "url": "https://www.cantonrep.com/story/business/2026/12/22/stark-enterprises-sells-belden-park-crossings-shopping-center/93346290007/"
+  },
+  {
    "id": "6517627984",
    "t": "TJX",
    "title": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year",
@@ -2488,14 +2528,6 @@
    "src": "24/7 Wall St.",
    "time": "2026-12-21T20:17:11Z",
    "url": "https://247wallst.com/investing/2026/12/21/pfizer-pays-6-6-but-hasnt-raised-its-dividend-since-early-2025-retirees-are-being-paid-to-wait-or-set-up-for-a-cut/"
-  },
-  {
-   "id": "8e2ffce8a7",
-   "t": "PFE",
-   "title": "Pfizer Has Huge, Unusual Call Options Activity - Is PFE Too Cheap?",
-   "src": "Barchart",
-   "time": "2026-12-21T18:30:03Z",
-   "url": "https://www.barchart.com/story/news/9383422/pfizer-has-huge-unusual-call-options-activity-is-pfe-too-cheap"
   },
   {
    "id": "55b2d5461d",
@@ -2914,6 +2946,14 @@
    "url": "https://www.tikr.com/blog/how-many-shares-of-rexford-industrial-realty-prologis-or-public-storage-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261219-3j7m39q4"
   },
   {
+   "id": "6099e3d956",
+   "t": "CRM",
+   "title": "Is Salesforce (CRM) Reasonable After Its 41% Slide And AI Push?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-22T22:09:48Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-reasonable-41-slide-220948073.html"
+  },
+  {
    "id": "aa59cf65af",
    "t": "CRM",
    "title": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend?",
@@ -2936,14 +2976,6 @@
    "src": "TheStreet",
    "time": "2026-12-22T16:07:00Z",
    "url": "https://www.thestreet.com/investing/salesforce-ceo-benioff-saaspocalypse-returns"
-  },
-  {
-   "id": "a3932bd522",
-   "t": "CRM",
-   "title": "Anthropic Is Working “to Replace as Many Third-Party Dependencies” as It Can, Says Its CEO. That’s Bad News for Salesforce and ServiceNow",
-   "src": "TIKR",
-   "time": "2026-12-22T13:53:10Z",
-   "url": "https://www.tikr.com/blog/anthropic-is-working-to-replace-as-many-third-party-dependencies-as-it-can-says-its-ceo-thats-bad-news-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261222-x8967rw6"
   },
   {
    "id": "180eec05ff",
@@ -3008,14 +3040,6 @@
    "src": "Yahoo Finance",
    "time": "2026-12-22T15:58:14Z",
    "url": "https://finance.yahoo.com/technology/article/elon-musk-just-answered-my-biggest-question-about-getting-free-spacex-stock-for-my-kids-155814076.html"
-  },
-  {
-   "id": "48eff45546",
-   "t": "UBER",
-   "title": "Lyft Is the Real Loser in Wells Fargo’s Tesla Robotaxi Math",
-   "src": "TIKR",
-   "time": "2026-12-22T14:38:07Z",
-   "url": "https://www.tikr.com/blog/lyft-is-the-real-loser-in-wells-fargos-tesla-robotaxi-math?ref=yahoofinance&tlnk=yf-261222-7m4pwf79"
   },
   {
    "id": "5a22d3165f",
@@ -3376,6 +3400,14 @@
    "src": "Trefis",
    "time": "2026-12-22T13:20:35Z",
    "url": "https://www.trefis.com/stock/xlu/articles/637334/hold-xlu-12-of-14-dips-like-this-since-2005-were-higher-a-year-later/2026-12-22"
+  },
+  {
+   "id": "f6b2392209",
+   "t": "SO",
+   "title": "How to Build $900 a Month in Tax-Free Dividend Income Inside a Roth IRA With 3 Utility Stocks",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-22T13:17:45Z",
+   "url": "https://247wallst.com/investing/2026/12/22/how-to-build-900-a-month-in-tax-free-dividend-income-inside-a-roth-ira-with-3-utility-stocks/"
   },
   {
    "id": "f3390e3c1b",
@@ -3946,20 +3978,20 @@
    "url": "https://wwd.com/sourcing-journal/logistics/ups-20-boeing-777-aircrafts-global-expansion-air-freight-1239508674/"
   },
   {
-   "id": "ad346cfe80",
-   "t": "UPS",
-   "title": "Steve Liesman Says Long-Term Investors Want FedEx Over UPS. UPS Pays Retirees 5.9% and Hasn’t Raised Since Early 2025",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T18:17:21Z",
-   "url": "https://247wallst.com/investing/2026/12/21/steve-liesman-says-long-term-investors-want-fedex-over-ups-ups-pays-retirees-5-9-and-hasnt-raised-since-early-2025/"
-  },
-  {
    "id": "55842a0612",
    "t": "BNY",
    "title": "3 Financial Stocks Where Higher Rates Could Reshape Cash Management Fees",
    "src": "Simply Wall St.",
    "time": "2026-12-19T05:13:24Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/3-financial-stocks-where-higher-051324027.html"
+  },
+  {
+   "id": "683cb8f35e",
+   "t": "CMCSA",
+   "title": "Comcast (CMCSA) Opens Epic Universe As Theme Park Growth Draws Fresh Focus",
+   "src": "Simply Wall St.",
+   "time": "2026-12-22T22:10:16Z",
+   "url": "https://finance.yahoo.com/media-advertising/articles/comcast-cmcsa-opens-epic-universe-221016874.html"
   },
   {
    "id": "9ba53c8ed4",
@@ -3984,14 +4016,6 @@
    "src": "Stocktwits",
    "time": "2026-12-22T06:38:46Z",
    "url": "https://stocktwits.com/news-articles/markets/equity/dis-nflx-tko-cmcsa-skyd-stocks-morgan-stanley-lists-ip-power-live-events-streaming-consolidation-as-themes-to-watch-in-2027/cNdh3HaRa45"
-  },
-  {
-   "id": "0d090b73f5",
-   "t": "CMCSA",
-   "title": "Disney Stock At $129: Parks Bet, Not Marvel?",
-   "src": "Trefis",
-   "time": "2026-12-21T20:50:04Z",
-   "url": "https://www.trefis.com/stock/dis/articles/637237/disney-stock-at-129-parks-bet-not-marvel/2026-12-21"
   },
   {
    "id": "c07b1d258f",
