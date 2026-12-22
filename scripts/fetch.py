@@ -260,7 +260,11 @@ def implied_vol(t, price, ed=None):
             return None, None
         today = dt.date.today()
         now = pd.Timestamp.now(tz="UTC")
-        exp = next((e for e in exps if (dt.date.fromisoformat(e) - today).days >= 25), exps[-1])
+        days = lambda e: (dt.date.fromisoformat(e) - today).days
+        monthly = lambda e: dt.date.fromisoformat(e).weekday() == 4 and 15 <= dt.date.fromisoformat(e).day <= 21
+        # 取引の多い月次（第3金曜）で、3〜7週間先のものを優先。なければ25日以上先の最初の満期
+        exp = next((e for e in exps if monthly(e) and 21 <= days(e) <= 50), None) \
+            or next((e for e in exps if days(e) >= 25), exps[-1])
         dte = (dt.date.fromisoformat(exp) - today).days
         if dte <= 0:
             return None, None
