@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:07:32+00:00",
+ "generated": "2026-12-22T07:12:36+00:00",
  "items": [
   {
    "id": "e6917b2559",
@@ -82,38 +82,6 @@
    "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html"
   },
   {
-   "id": "8faf3d0d78",
-   "t": "NVDA",
-   "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "src": "Reuters",
-   "time": "2026-12-22T06:45:09Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"
-  },
-  {
-   "id": "917e3e17b8",
-   "t": "NVDA",
-   "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-   "src": "Stocktwits",
-   "time": "2026-12-22T06:45:07Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d"
-  },
-  {
-   "id": "9ede7cead7",
-   "t": "NVDA",
-   "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
-   "src": "TIKR",
-   "time": "2026-12-22T06:43:04Z",
-   "url": "https://www.tikr.com/blog/chip-operating-margins-are-forecast-to-hit-60-next-year-double-the-previous-peak-podcast-says-can-nvidia-hold-them?ref=yahoofinance&tlnk=yf-261222-4wq3xcqq"
-  },
-  {
-   "id": "bbdaeaf55d",
-   "t": "NVDA",
-   "title": "Is Broadcom a Millionaire-Maker Stock?",
-   "src": "Motley Fool",
-   "time": "2026-12-22T06:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/"
-  },
-  {
    "id": "fd6f3709d2",
    "t": "MSFT",
    "title": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
@@ -152,6 +120,38 @@
    "src": "Motley Fool",
    "time": "2026-12-22T00:05:01Z",
    "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/"
+  },
+  {
+   "id": "8faf3d0d78",
+   "t": "NVDA",
+   "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "src": "Reuters",
+   "time": "2026-12-22T06:45:09Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"
+  },
+  {
+   "id": "917e3e17b8",
+   "t": "NVDA",
+   "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+   "src": "Stocktwits",
+   "time": "2026-12-22T06:45:07Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d"
+  },
+  {
+   "id": "9ede7cead7",
+   "t": "NVDA",
+   "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
+   "src": "TIKR",
+   "time": "2026-12-22T06:43:04Z",
+   "url": "https://www.tikr.com/blog/chip-operating-margins-are-forecast-to-hit-60-next-year-double-the-previous-peak-podcast-says-can-nvidia-hold-them?ref=yahoofinance&tlnk=yf-261222-4wq3xcqq"
+  },
+  {
+   "id": "bbdaeaf55d",
+   "t": "NVDA",
+   "title": "Is Broadcom a Millionaire-Maker Stock?",
+   "src": "Motley Fool",
+   "time": "2026-12-22T06:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/"
   },
   {
    "id": "117db3bcf7",
@@ -1282,38 +1282,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-procter-gamble-lead-170635877.html"
   },
   {
-   "id": "83dbd64ff0",
-   "t": "TXN",
-   "title": "Best Stocks to Buy Now",
-   "src": "Kiplinger",
-   "time": "2026-12-21T19:43:53Z",
-   "url": "https://www.kiplinger.com/investing/stocks/best-stocks-to-buy-now"
-  },
-  {
-   "id": "2573e99fad",
-   "t": "TXN",
-   "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
-   "src": "Zacks",
-   "time": "2026-12-21T13:13:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html"
-  },
-  {
-   "id": "846749f0df",
-   "t": "TXN",
-   "title": "Beat the Markets the Zacks Way: Lyell, Casey's, Disney in Focus",
-   "src": "Zacks",
-   "time": "2026-12-21T11:24:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/beat-markets-zacks-way-lyell-112400254.html"
-  },
-  {
-   "id": "ae4bf41532",
-   "t": "TXN",
-   "title": "What Could SEALSQ (LAES) Change With Its Post Quantum Chip Partnership?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-19T15:09:43Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/could-sealsq-laes-change-post-150943698.html"
-  },
-  {
    "id": "e7444115e9",
    "t": "RTX",
    "title": "When Congress Cut Defense, Lockheed Returned 92%",
@@ -1344,6 +1312,38 @@
    "src": "Simply Wall St.",
    "time": "2026-12-19T22:09:46Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-stock-2-defense-220946750.html"
+  },
+  {
+   "id": "83dbd64ff0",
+   "t": "TXN",
+   "title": "Best Stocks to Buy Now",
+   "src": "Kiplinger",
+   "time": "2026-12-21T19:43:53Z",
+   "url": "https://www.kiplinger.com/investing/stocks/best-stocks-to-buy-now"
+  },
+  {
+   "id": "2573e99fad",
+   "t": "TXN",
+   "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
+   "src": "Zacks",
+   "time": "2026-12-21T13:13:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html"
+  },
+  {
+   "id": "846749f0df",
+   "t": "TXN",
+   "title": "Beat the Markets the Zacks Way: Lyell, Casey's, Disney in Focus",
+   "src": "Zacks",
+   "time": "2026-12-21T11:24:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/beat-markets-zacks-way-lyell-112400254.html"
+  },
+  {
+   "id": "ae4bf41532",
+   "t": "TXN",
+   "title": "What Could SEALSQ (LAES) Change With Its Post Quantum Chip Partnership?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-19T15:09:43Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/could-sealsq-laes-change-post-150943698.html"
   },
   {
    "id": "679af1d65b",
@@ -1586,22 +1586,6 @@
    "url": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html"
   },
   {
-   "id": "d23be3de49",
-   "t": "LRCX",
-   "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
-   "src": "TIKR",
-   "time": "2026-12-21T16:50:44Z",
-   "url": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g"
-  },
-  {
-   "id": "1a075f3406",
-   "t": "LRCX",
-   "title": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
-   "src": "Investing.com",
-   "time": "2026-12-21T15:35:54Z",
-   "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
-  },
-  {
    "id": "ec1bfeeec8",
    "t": "NFLX",
    "title": "DIS, NFLX, TKO, CMCSA, SKYD Stocks In Focus — Morgan Stanley Lists IP Power, Live Events, Streaming Consolidation As Themes To Watch In 2027",
@@ -1624,6 +1608,22 @@
    "src": "Simply Wall St.",
    "time": "2026-12-22T01:09:33Z",
    "url": "https://finance.yahoo.com/media-advertising/articles/world-cup-rights-impact-netflix-010933899.html"
+  },
+  {
+   "id": "d23be3de49",
+   "t": "LRCX",
+   "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It “A Giant Stop Sign”",
+   "src": "TIKR",
+   "time": "2026-12-21T16:50:44Z",
+   "url": "https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261221-qhrcc37g"
+  },
+  {
+   "id": "1a075f3406",
+   "t": "LRCX",
+   "title": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
+   "src": "Investing.com",
+   "time": "2026-12-21T15:35:54Z",
+   "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
   },
   {
    "id": "33375ca9f5",
@@ -1746,6 +1746,38 @@
    "url": "https://247wallst.com/investing/2026/12/21/dell-could-be-entering-a-new-upgrade-cycle-that-extends-beyond-ai/"
   },
   {
+   "id": "65d7989cca",
+   "t": "GEV",
+   "title": "AI Power Stocks Are Roaring Back. GE Vernova Is Still 30% Off Its High",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-21T15:23:28Z",
+   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/"
+  },
+  {
+   "id": "151a96f8ea",
+   "t": "GEV",
+   "title": "Can SolarEdge's US-Made Optimizer Give It a Competitive Edge?",
+   "src": "Zacks",
+   "time": "2026-12-21T13:08:00Z",
+   "url": "https://finance.yahoo.com/energy/articles/solaredges-us-made-optimizer-competitive-130800370.html"
+  },
+  {
+   "id": "0e9613d512",
+   "t": "GEV",
+   "title": "Quanta Services Just Gained 18% in a Month. Take Profits, or Buy More?",
+   "src": "TIKR",
+   "time": "2026-12-20T22:08:08Z",
+   "url": "https://www.tikr.com/blog/quanta-services-just-gained-9-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261220-7f69wx72"
+  },
+  {
+   "id": "bba5f7e71f",
+   "t": "GEV",
+   "title": "3 US Stocks Tied To AI Data Center Power And Permitting চাপ",
+   "src": "Simply Wall St.",
+   "time": "2026-12-20T18:08:37Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-tied-ai-180837690.html"
+  },
+  {
    "id": "5af76fecc7",
    "t": "SHOP",
    "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
@@ -1784,38 +1816,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-21T12:09:47Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-us-software-120947550.html"
-  },
-  {
-   "id": "65d7989cca",
-   "t": "GEV",
-   "title": "AI Power Stocks Are Roaring Back. GE Vernova Is Still 30% Off Its High",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T15:23:28Z",
-   "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/"
-  },
-  {
-   "id": "151a96f8ea",
-   "t": "GEV",
-   "title": "Can SolarEdge's US-Made Optimizer Give It a Competitive Edge?",
-   "src": "Zacks",
-   "time": "2026-12-21T13:08:00Z",
-   "url": "https://finance.yahoo.com/energy/articles/solaredges-us-made-optimizer-competitive-130800370.html"
-  },
-  {
-   "id": "0e9613d512",
-   "t": "GEV",
-   "title": "Quanta Services Just Gained 18% in a Month. Take Profits, or Buy More?",
-   "src": "TIKR",
-   "time": "2026-12-20T22:08:08Z",
-   "url": "https://www.tikr.com/blog/quanta-services-just-gained-9-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261220-7f69wx72"
-  },
-  {
-   "id": "bba5f7e71f",
-   "t": "GEV",
-   "title": "3 US Stocks Tied To AI Data Center Power And Permitting চাপ",
-   "src": "Simply Wall St.",
-   "time": "2026-12-20T18:08:37Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-tied-ai-180837690.html"
   },
   {
    "id": "f7392288d4",
@@ -1930,6 +1930,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/amphenol-aph-stock-may-trade-161014599.html"
   },
   {
+   "id": "27d18636c5",
+   "t": "AXP",
+   "title": "12 credit card offers that could cut the cost of your holiday travel",
+   "src": "Yahoo Personal Finance",
+   "time": "2026-12-21T18:11:54Z",
+   "url": "https://finance.yahoo.com/personal-finance/credit-cards/article/12-credit-card-offers-that-could-cut-cost-of-holiday-travel-181154404.html"
+  },
+  {
+   "id": "ae60ddc668",
+   "t": "AXP",
+   "title": "Berkshire Buys More Delta Shares: What Makes the Airline Stand Out?",
+   "src": "Zacks",
+   "time": "2026-12-21T16:08:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-buys-more-delta-shares-160800385.html"
+  },
+  {
+   "id": "206414ffc1",
+   "t": "AXP",
+   "title": "Berkshire Hathaway Can’t Stop Buying Delta Stock. It Now Owns More Than 10%",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-21T15:57:18Z",
+   "url": "https://247wallst.com/investing/2026/12/21/berkshire-hathaway-cant-stop-buying-delta-stock-it-now-owns-more-than-10/"
+  },
+  {
+   "id": "fcf72b0809",
+   "t": "AXP",
+   "title": "Here's What $5,000 in American Express Stock Could Grow Into in 10 Years",
+   "src": "Motley Fool",
+   "time": "2026-12-19T22:43:02Z",
+   "url": "https://www.fool.com/investing/2026/12/19/here-s-what-usd5-000-in-american-express-stock-could-grow-into-in-10-years/"
+  },
+  {
    "id": "79b5c0a51e",
    "t": "GILD",
    "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
@@ -1968,38 +2000,6 @@
    "src": "TIKR",
    "time": "2026-12-20T13:08:16Z",
    "url": "https://www.tikr.com/blog/gilead-sciences-or-wells-fargo-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261220-74jwjx4c"
-  },
-  {
-   "id": "27d18636c5",
-   "t": "AXP",
-   "title": "12 credit card offers that could cut the cost of your holiday travel",
-   "src": "Yahoo Personal Finance",
-   "time": "2026-12-21T18:11:54Z",
-   "url": "https://finance.yahoo.com/personal-finance/credit-cards/article/12-credit-card-offers-that-could-cut-cost-of-holiday-travel-181154404.html"
-  },
-  {
-   "id": "ae60ddc668",
-   "t": "AXP",
-   "title": "Berkshire Buys More Delta Shares: What Makes the Airline Stand Out?",
-   "src": "Zacks",
-   "time": "2026-12-21T16:08:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-buys-more-delta-shares-160800385.html"
-  },
-  {
-   "id": "206414ffc1",
-   "t": "AXP",
-   "title": "Berkshire Hathaway Can’t Stop Buying Delta Stock. It Now Owns More Than 10%",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T15:57:18Z",
-   "url": "https://247wallst.com/investing/2026/12/21/berkshire-hathaway-cant-stop-buying-delta-stock-it-now-owns-more-than-10/"
-  },
-  {
-   "id": "fcf72b0809",
-   "t": "AXP",
-   "title": "Here's What $5,000 in American Express Stock Could Grow Into in 10 Years",
-   "src": "Motley Fool",
-   "time": "2026-12-19T22:43:02Z",
-   "url": "https://www.fool.com/investing/2026/12/19/here-s-what-usd5-000-in-american-express-stock-could-grow-into-in-10-years/"
   },
   {
    "id": "13189ead0d",
@@ -2410,6 +2410,30 @@
    "url": "https://canadianmarkets.news/marvel-biosciences-corp-tsxvmrvl-establishes-australian-subsidiary-to-advance-mb-204-into-phase-i-clinical-testing/"
   },
   {
+   "id": "7179378377",
+   "t": "COP",
+   "title": "Cenovus vs. ConocoPhillips: Which Energy Stock is the Better Buy?",
+   "src": "Zacks",
+   "time": "2026-12-21T15:30:00Z",
+   "url": "https://finance.yahoo.com/energy/articles/cenovus-vs-conocophillips-energy-stock-153000290.html"
+  },
+  {
+   "id": "f371475430",
+   "t": "COP",
+   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-21T14:25:10Z",
+   "url": "https://247wallst.com/investing/2026/12/21/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-4/"
+  },
+  {
+   "id": "fd0597b4c4",
+   "t": "COP",
+   "title": "Tanker Attacks Made Oil Pricier But These 3 Funds Split The Theme",
+   "src": "Simply Wall St.",
+   "time": "2026-12-18T13:08:50Z",
+   "url": "https://finance.yahoo.com/energy/articles/tanker-attacks-made-oil-pricier-130850710.html"
+  },
+  {
    "id": "80c82b5d9e",
    "t": "SCHW",
    "title": "Charles Schwab Says Thinkorswim Issues Fixed After Platform Faces Second Reported Disruption In A Week — Retail Traders Are Talking About Switching Brokers",
@@ -2448,30 +2472,6 @@
    "src": "Simply Wall St.",
    "time": "2026-12-19T18:09:54Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/higher-rates-reshaping-charles-schwab-180954674.html"
-  },
-  {
-   "id": "7179378377",
-   "t": "COP",
-   "title": "Cenovus vs. ConocoPhillips: Which Energy Stock is the Better Buy?",
-   "src": "Zacks",
-   "time": "2026-12-21T15:30:00Z",
-   "url": "https://finance.yahoo.com/energy/articles/cenovus-vs-conocophillips-energy-stock-153000290.html"
-  },
-  {
-   "id": "f371475430",
-   "t": "COP",
-   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T14:25:10Z",
-   "url": "https://247wallst.com/investing/2026/12/21/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-4/"
-  },
-  {
-   "id": "fd0597b4c4",
-   "t": "COP",
-   "title": "Tanker Attacks Made Oil Pricier But These 3 Funds Split The Theme",
-   "src": "Simply Wall St.",
-   "time": "2026-12-18T13:08:50Z",
-   "url": "https://finance.yahoo.com/energy/articles/tanker-attacks-made-oil-pricier-130850710.html"
   },
   {
    "id": "6517627984",
@@ -2546,6 +2546,38 @@
    "url": "https://finance.yahoo.com/healthcare/articles/gt-biopharma-upping-dose-2027-024959980.html"
   },
   {
+   "id": "c3497aba00",
+   "t": "FTNT",
+   "title": "3 Cybersecurity Stocks Investors Are Watching For Post Quantum Bank Security",
+   "src": "Simply Wall St.",
+   "time": "2026-12-21T21:10:49Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-watching-211049827.html"
+  },
+  {
+   "id": "d2e5eb0370",
+   "t": "FTNT",
+   "title": "What Sent Rubrik Stock Higher On Friday?",
+   "src": "Trefis",
+   "time": "2026-12-21T15:40:05Z",
+   "url": "https://www.trefis.com/stock/rbrk/articles/637129/what-sent-rubrik-stock-higher-on-friday/2026-12-21"
+  },
+  {
+   "id": "5594d3c99d",
+   "t": "FTNT",
+   "title": "Did You Miss Palo Alto Networks Stock's Run?",
+   "src": "Trefis",
+   "time": "2026-12-21T15:30:06Z",
+   "url": "https://www.trefis.com/stock/panw/articles/637120/did-you-miss-palo-alto-networks-stock-s-run/2026-12-21"
+  },
+  {
+   "id": "c732b2bc47",
+   "t": "FTNT",
+   "title": "Okta vs. Fortinet: Two Security Stocks Up Over 140% in 2026, but Only One Is Still Cheap",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-21T13:57:43Z",
+   "url": "https://247wallst.com/investing/2026/12/21/okta-vs-fortinet-two-security-stocks-up-over-140-in-2026-but-only-one-is-still-cheap/"
+  },
+  {
    "id": "327d331294",
    "t": "ISRG",
    "title": "ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?",
@@ -2608,38 +2640,6 @@
    "src": "TIKR",
    "time": "2026-12-19T15:51:22Z",
    "url": "https://www.tikr.com/blog/revenue-will-well-exceed-what-microns-contracts-lock-in-says-its-cfo-the-floors-are-the-worst-case?ref=yahoofinance&tlnk=yf-261219-64xx8j4j"
-  },
-  {
-   "id": "c3497aba00",
-   "t": "FTNT",
-   "title": "3 Cybersecurity Stocks Investors Are Watching For Post Quantum Bank Security",
-   "src": "Simply Wall St.",
-   "time": "2026-12-21T21:10:49Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-watching-211049827.html"
-  },
-  {
-   "id": "d2e5eb0370",
-   "t": "FTNT",
-   "title": "What Sent Rubrik Stock Higher On Friday?",
-   "src": "Trefis",
-   "time": "2026-12-21T15:40:05Z",
-   "url": "https://www.trefis.com/stock/rbrk/articles/637129/what-sent-rubrik-stock-higher-on-friday/2026-12-21"
-  },
-  {
-   "id": "5594d3c99d",
-   "t": "FTNT",
-   "title": "Did You Miss Palo Alto Networks Stock's Run?",
-   "src": "Trefis",
-   "time": "2026-12-21T15:30:06Z",
-   "url": "https://www.trefis.com/stock/panw/articles/637120/did-you-miss-palo-alto-networks-stock-s-run/2026-12-21"
-  },
-  {
-   "id": "c732b2bc47",
-   "t": "FTNT",
-   "title": "Okta vs. Fortinet: Two Security Stocks Up Over 140% in 2026, but Only One Is Still Cheap",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T13:57:43Z",
-   "url": "https://247wallst.com/investing/2026/12/21/okta-vs-fortinet-two-security-stocks-up-over-140-in-2026-but-only-one-is-still-cheap/"
   },
   {
    "id": "4bbe43ccf6",
@@ -2714,22 +2714,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/prudential-financial-stock-2-insurers-060929224.html"
   },
   {
-   "id": "f56040dccc",
-   "t": "BX",
-   "title": "Higher Rates Keep Cash Attractive for Federated Hermes, Raymond James and Blackstone",
-   "src": "Simply Wall St.",
-   "time": "2026-12-18T23:14:30Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/higher-rates-keep-cash-attractive-231430297.html"
-  },
-  {
-   "id": "6614029c56",
-   "t": "BX",
-   "title": "What Explains The Move In Apollo Stock?",
-   "src": "Trefis",
-   "time": "2026-12-18T15:43:52Z",
-   "url": "https://www.trefis.com/stock/apo/articles/636789/what-explains-the-move-in-apollo-stock/2026-12-18"
-  },
-  {
    "id": "e5b80cafa0",
    "t": "SPGI",
    "title": "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today",
@@ -2768,6 +2752,22 @@
    "src": "Simply Wall St.",
    "time": "2026-12-20T11:08:35Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/does-snowflake-snow-gain-private-110835923.html"
+  },
+  {
+   "id": "f56040dccc",
+   "t": "BX",
+   "title": "Higher Rates Keep Cash Attractive for Federated Hermes, Raymond James and Blackstone",
+   "src": "Simply Wall St.",
+   "time": "2026-12-18T23:14:30Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/higher-rates-keep-cash-attractive-231430297.html"
+  },
+  {
+   "id": "6614029c56",
+   "t": "BX",
+   "title": "What Explains The Move In Apollo Stock?",
+   "src": "Trefis",
+   "time": "2026-12-18T15:43:52Z",
+   "url": "https://www.trefis.com/stock/apo/articles/636789/what-explains-the-move-in-apollo-stock/2026-12-18"
   },
   {
    "id": "f9e8ace04c",
@@ -2882,6 +2882,14 @@
    "url": "https://247wallst.com/investing/2026/12/19/retirees-who-own-allstate-have-watched-the-dividend-triple-in-10-years-now-its-buying-back-5-billion-of-stock/"
   },
   {
+   "id": "dfa6014d11",
+   "t": "BA",
+   "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-21T14:08:54Z",
+   "url": "https://247wallst.com/investing/etf/2026/12/21/2-signals-that-will-determine-whether-pffs-income-holds-up-in-2027/"
+  },
+  {
    "id": "0205d74cd8",
    "t": "MO",
    "title": "A 67-Year-Old With $350,000 in Altria, National Health Investors and Edison International Collects $1,712 a Month in Dividends. How Safe Is Each Check?",
@@ -2970,14 +2978,6 @@
    "url": "https://www.tikr.com/blog/anthropic-sinks-10-on-nasdaq-100-debut-as-index-buying-fades-yann-lecun-says-time-to-declaude-per-unusual-whales?ref=yahoofinance&tlnk=yf-261221-h55v26wv"
   },
   {
-   "id": "dfa6014d11",
-   "t": "BA",
-   "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T14:08:54Z",
-   "url": "https://247wallst.com/investing/etf/2026/12/21/2-signals-that-will-determine-whether-pffs-income-holds-up-in-2027/"
-  },
-  {
    "id": "181e15db61",
    "t": "SCHD",
    "title": "Why Verizon’s Risks Could Look Smaller Inside 3 ETFs",
@@ -3034,38 +3034,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/could-uber-uber-change-exclusive-200535532.html"
   },
   {
-   "id": "11b0a5895f",
-   "t": "ADP",
-   "title": "Forget the Magnificent Seven. These 3 Boring Stocks Could Be Magnificent Investments in 2027.",
-   "src": "Motley Fool",
-   "time": "2026-12-21T18:39:01Z",
-   "url": "https://www.fool.com/investing/2026/12/21/forget-the-magnificent-seven-these-3-boring-stocks-could-be-magnificent-investments-in-2027/"
-  },
-  {
-   "id": "ec00f22e8e",
-   "t": "ADP",
-   "title": "Down 58%, Is It Time to Buy the Intuit Stock Dip?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-21T17:27:52Z",
-   "url": "https://247wallst.com/investing/2026/12/21/down-58-is-it-time-to-buy-the-intuit-stock-dip/"
-  },
-  {
-   "id": "0b07a1e24a",
-   "t": "ADP",
-   "title": "Has Buying ADP Stock At A High Paid Off?",
-   "src": "Trefis",
-   "time": "2026-12-18T15:45:58Z",
-   "url": "https://www.trefis.com/stock/adp/articles/636790/has-buying-adp-stock-at-a-high-paid-off-2/2026-12-18"
-  },
-  {
-   "id": "9ab835edee",
-   "t": "ADP",
-   "title": "Toast Expands Restaurant Footprint With Vertex to Drive Growth",
-   "src": "Zacks",
-   "time": "2026-12-18T14:24:00Z",
-   "url": "https://finance.yahoo.com/small-business/articles/toast-expands-restaurant-footprint-vertex-142400749.html"
-  },
-  {
    "id": "548647565c",
    "t": "ETN",
    "title": "Can Powell Sustain Margin Momentum Amid Cost Pressures?",
@@ -3106,6 +3074,38 @@
    "url": "https://www.trefis.com/stock/mdln/articles/637092/could-you-catch-the-next-medline-stock-run/2026-12-21"
   },
   {
+   "id": "11b0a5895f",
+   "t": "ADP",
+   "title": "Forget the Magnificent Seven. These 3 Boring Stocks Could Be Magnificent Investments in 2027.",
+   "src": "Motley Fool",
+   "time": "2026-12-21T18:39:01Z",
+   "url": "https://www.fool.com/investing/2026/12/21/forget-the-magnificent-seven-these-3-boring-stocks-could-be-magnificent-investments-in-2027/"
+  },
+  {
+   "id": "ec00f22e8e",
+   "t": "ADP",
+   "title": "Down 58%, Is It Time to Buy the Intuit Stock Dip?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-21T17:27:52Z",
+   "url": "https://247wallst.com/investing/2026/12/21/down-58-is-it-time-to-buy-the-intuit-stock-dip/"
+  },
+  {
+   "id": "0b07a1e24a",
+   "t": "ADP",
+   "title": "Has Buying ADP Stock At A High Paid Off?",
+   "src": "Trefis",
+   "time": "2026-12-18T15:45:58Z",
+   "url": "https://www.trefis.com/stock/adp/articles/636790/has-buying-adp-stock-at-a-high-paid-off-2/2026-12-18"
+  },
+  {
+   "id": "9ab835edee",
+   "t": "ADP",
+   "title": "Toast Expands Restaurant Footprint With Vertex to Drive Growth",
+   "src": "Zacks",
+   "time": "2026-12-18T14:24:00Z",
+   "url": "https://finance.yahoo.com/small-business/articles/toast-expands-restaurant-footprint-vertex-142400749.html"
+  },
+  {
    "id": "4038481af0",
    "t": "LOW",
    "title": "If I Were in My 40s, I'd Balance My Portfolio With These 3 Consumer Stocks",
@@ -3130,6 +3130,22 @@
    "url": "https://www.tikr.com/blog/mortgages-are-never-going-back-to-three-percent-says-bofas-savita-subramanian-that-could-unlock-home-depot?ref=yahoofinance&tlnk=yf-261219-j3j7m7j3"
   },
   {
+   "id": "5660360fb1",
+   "t": "PH",
+   "title": "Dividend Aristocrats With the Most Room to Raise in 2027",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-18T13:39:53Z",
+   "url": "https://247wallst.com/investing/2026/12/18/dividend-aristocrats-with-the-most-room-to-raise-in-2027/"
+  },
+  {
+   "id": "fd34c1728c",
+   "t": "PH",
+   "title": "Plug Power Secures Hydrogen Liquefier Order in Industrial Gas Sector",
+   "src": "Zacks",
+   "time": "2026-12-18T12:57:00Z",
+   "url": "https://finance.yahoo.com/energy/articles/plug-power-secures-hydrogen-liquefier-125700087.html"
+  },
+  {
    "id": "b6f7531d7b",
    "t": "SBUX",
    "title": "Macy's adds Asian cafe chain, threatening Starbucks partnership",
@@ -3152,22 +3168,6 @@
    "src": "Restaurant Dive",
    "time": "2026-12-21T13:01:00Z",
    "url": "https://www.restaurantdive.com/news/restaurant-merchandise-building-customer-loyalty/876871/"
-  },
-  {
-   "id": "5660360fb1",
-   "t": "PH",
-   "title": "Dividend Aristocrats With the Most Room to Raise in 2027",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T13:39:53Z",
-   "url": "https://247wallst.com/investing/2026/12/18/dividend-aristocrats-with-the-most-room-to-raise-in-2027/"
-  },
-  {
-   "id": "fd34c1728c",
-   "t": "PH",
-   "title": "Plug Power Secures Hydrogen Liquefier Order in Industrial Gas Sector",
-   "src": "Zacks",
-   "time": "2026-12-18T12:57:00Z",
-   "url": "https://finance.yahoo.com/energy/articles/plug-power-secures-hydrogen-liquefier-125700087.html"
   },
   {
    "id": "9a820dae29",
@@ -3530,6 +3530,30 @@
    "url": "https://finance.yahoo.com/healthcare/articles/newly-uninsured-patients-cost-hca-133000480.html"
   },
   {
+   "id": "1815780238",
+   "t": "GD",
+   "title": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
+   "src": "Stocktwits",
+   "time": "2026-12-19T12:00:00Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ondas-lands-500-m-deal-rtx-bags-nato-contract-but-defense-stocks-face-selling-pressure-this-week/cNdIMGxRadE"
+  },
+  {
+   "id": "5ede4cb2d6",
+   "t": "GD",
+   "title": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-18T22:00:53Z",
+   "url": "https://247wallst.com/investing/2026/12/18/if-a-bear-market-comes-these-defense-dividend-stocks-are-the-safe-place-to-be/"
+  },
+  {
+   "id": "09d543671e",
+   "t": "GD",
+   "title": "General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-18T18:17:58Z",
+   "url": "https://247wallst.com/investing/2026/12/18/general-dynamics-just-suffered-a-double-downgrade-while-lockheed-martin-extends-its-24-year-dividend-growth-streak/"
+  },
+  {
    "id": "2c1cda0e97",
    "t": "CVS",
    "title": "Nike or CVS: Only One Gets My Dividend Dollars for the Next 20 Years",
@@ -3586,30 +3610,6 @@
    "url": "https://247wallst.com/investing/2026/12/18/quanta-services-has-a-record-63-7-billion-backlog-and-these-3-infrastructure-stocks-grow-their-dividends/"
   },
   {
-   "id": "1815780238",
-   "t": "GD",
-   "title": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week",
-   "src": "Stocktwits",
-   "time": "2026-12-19T12:00:00Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ondas-lands-500-m-deal-rtx-bags-nato-contract-but-defense-stocks-face-selling-pressure-this-week/cNdIMGxRadE"
-  },
-  {
-   "id": "5ede4cb2d6",
-   "t": "GD",
-   "title": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T22:00:53Z",
-   "url": "https://247wallst.com/investing/2026/12/18/if-a-bear-market-comes-these-defense-dividend-stocks-are-the-safe-place-to-be/"
-  },
-  {
-   "id": "09d543671e",
-   "t": "GD",
-   "title": "General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-18T18:17:58Z",
-   "url": "https://247wallst.com/investing/2026/12/18/general-dynamics-just-suffered-a-double-downgrade-while-lockheed-martin-extends-its-24-year-dividend-growth-streak/"
-  },
-  {
    "id": "445acdb7bf",
    "t": "ICE",
    "title": "3 U.S. Financial Stocks Built for Interest Rate Volatility",
@@ -3640,6 +3640,38 @@
    "src": "Simply Wall St.",
    "time": "2026-12-19T02:17:39Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchanges-ai-mortgage-connectors-021739452.html"
+  },
+  {
+   "id": "b2105bb619",
+   "t": "CEG",
+   "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+   "src": "Yahoo Finance",
+   "time": "2026-12-21T21:16:24Z",
+   "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
+  },
+  {
+   "id": "5863c369db",
+   "t": "CEG",
+   "title": "Could Vistra Actually Climb 47%? Or Is Bank of America Totally Wrong?",
+   "src": "TIKR",
+   "time": "2026-12-21T18:06:33Z",
+   "url": "https://www.tikr.com/blog/could-vistra-actually-climb-47-or-is-bank-of-america-totally-wrong?ref=yahoofinance&tlnk=yf-261221-27x9pvm4"
+  },
+  {
+   "id": "6a50a01adb",
+   "t": "CEG",
+   "title": "What Would A Short Seller Say About NRG Energy?",
+   "src": "Trefis",
+   "time": "2026-12-21T18:00:19Z",
+   "url": "https://www.trefis.com/stock/nrg/articles/637151/what-would-a-short-seller-say-about-nrg-energy/2026-12-21"
+  },
+  {
+   "id": "5377f0a9ac",
+   "t": "CEG",
+   "title": "36% Upside for Constellation Energy? BofA Thinks So, and Here’s How",
+   "src": "TIKR",
+   "time": "2026-12-21T17:51:31Z",
+   "url": "https://www.tikr.com/blog/36-upside-for-constellation-energy-bofa-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261221-4rv5f6mv"
   },
   {
    "id": "5061c012f8",
@@ -3704,38 +3736,6 @@
    "src": "TIKR",
    "time": "2026-12-21T10:42:08Z",
    "url": "https://www.tikr.com/blog/healthcare-will-be-completely-upended-by-ai-says-tempus-ais-ceo-its-up-11-in-2026-time-to-buy?ref=yahoofinance&tlnk=yf-261221-9prfcggm"
-  },
-  {
-   "id": "b2105bb619",
-   "t": "CEG",
-   "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-   "src": "Yahoo Finance",
-   "time": "2026-12-21T21:16:24Z",
-   "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
-  },
-  {
-   "id": "5863c369db",
-   "t": "CEG",
-   "title": "Could Vistra Actually Climb 47%? Or Is Bank of America Totally Wrong?",
-   "src": "TIKR",
-   "time": "2026-12-21T18:06:33Z",
-   "url": "https://www.tikr.com/blog/could-vistra-actually-climb-47-or-is-bank-of-america-totally-wrong?ref=yahoofinance&tlnk=yf-261221-27x9pvm4"
-  },
-  {
-   "id": "6a50a01adb",
-   "t": "CEG",
-   "title": "What Would A Short Seller Say About NRG Energy?",
-   "src": "Trefis",
-   "time": "2026-12-21T18:00:19Z",
-   "url": "https://www.trefis.com/stock/nrg/articles/637151/what-would-a-short-seller-say-about-nrg-energy/2026-12-21"
-  },
-  {
-   "id": "5377f0a9ac",
-   "t": "CEG",
-   "title": "36% Upside for Constellation Energy? BofA Thinks So, and Here’s How",
-   "src": "TIKR",
-   "time": "2026-12-21T17:51:31Z",
-   "url": "https://www.tikr.com/blog/36-upside-for-constellation-energy-bofa-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261221-4rv5f6mv"
   },
   {
    "id": "a37164bd55",
