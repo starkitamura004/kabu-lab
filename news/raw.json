@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-22T22:55:03+00:00",
+ "generated": "2026-12-23T00:05:30+00:00",
  "asof": "2026-12-22",
  "items": [
+  {
+   "t": "COHR",
+   "title": "Bank of America flips bullish on a fallen tech stock for 2027",
+   "src": "TheStreet",
+   "time": "2026-12-22T23:07:00Z",
+   "url": "https://www.thestreet.com/investing/bank-of-america-coherent-upgrade",
+   "sum": "Coherent’s record revenue and nearly full order book changed the outlook."
+  },
+  {
+   "t": "VRT",
+   "title": "Vertiv Holdings Co. (VRT) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "src": "Zacks",
+   "time": "2026-12-22T21:45:04Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-holdings-co-vrt-falls-214504476.html",
+   "sum": "The latest trading day saw Vertiv Holdings Co. (VRT) settling at $180.73, representing a -7.36% change from its previous close."
+  },
   {
    "t": "LITE",
    "title": "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
@@ -9,6 +25,14 @@
    "time": "2026-12-22T21:18:00Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html",
    "sum": "Marvell Technology (MRVL) is growing fast, but investors still have concerns about its artificial intelligence (AI) spending and the company’s plan to acquire Lumentum (LITE). On its Fiscal Q3 2027 earnings call, Marvell reported record revenue of $3.155 billion, with data center making up 84% of the total Q3 revenue. Management raised its FY2028 revenue outlook to more than $22 billion, up from its $20 billion October Investor Day target. Management also expects data center revenue to double in"
+  },
+  {
+   "t": "MRVL",
+   "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+   "src": "Kiplinger",
+   "time": "2026-12-22T21:10:59Z",
+   "url": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today",
+   "sum": "We were never going to jingle all the way into 2027 on an extended Santa Claus rally. Perhaps today's price action is a refreshing pause."
   },
   {
    "t": "SNDK",
@@ -169,30 +193,6 @@
    "time": "2026-12-22T17:36:22Z",
    "url": "https://www.tikr.com/blog/axt-is-down-73-from-its-may-high-even-though-demand-is-outpacing-supply-time-to-buy?ref=yahoofinance&tlnk=yf-261222-hrc58w2p",
    "sum": "Key TakeawaysAXT stock is down 76% from its May 26 high as AI optical stocks such as Applied Optoelectronics, Lumentum and Coherent sold off. AXT’s business went the other way, with third-quarter revenue up 162% to a record $73."
-  },
-  {
-   "t": "CDNS",
-   "title": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: “Critical Milestone”",
-   "src": "TIKR",
-   "time": "2026-12-22T17:35:11Z",
-   "url": "https://www.tikr.com/blog/nebius-sinks-7-as-chip-export-curbs-overshadow-778-million-israel-deal-critical-milestone?ref=yahoofinance&tlnk=yf-261222-29g2j3mq",
-   "sum": "Key TakeawaysNebius fell 7% today as AI stocks sold off on new China chip export curbs. The drop overshadowed its six-year, $778 million AI compute deal with Israel’s government."
-  },
-  {
-   "t": "SNDK",
-   "title": "Ray Dalio’s Old Fund Added 24% More Western Digital. The Stock Has Doubled This Year and the Bull Case Says $625",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-22T17:33:00Z",
-   "url": "https://247wallst.com/investing/2026/12/22/ray-dalios-old-fund-added-24-more-western-digital-the-stock-has-doubled-this-year-and-the-bull-case-says-625/",
-   "sum": "Western Digital has already doubled this year, and the stock has traded far above today's price before. What would it take for the hard drive maker to climb again in 2027, and what could derail it?"
-  },
-  {
-   "t": "COHR",
-   "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall",
-   "src": "Stocktwits",
-   "time": "2026-12-22T17:19:44Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/cohr-stock-plunges-as-chip-export-curbs-rattle-ai-infrastructure-trade-lite-axti-aaoi-also-fall/cNdhNzMRaI3",
-   "sum": "Optical-networking and AI infrastructure stocks sold off after Congress approved legislation tightening U.S. semiconductor export controls."
   }
  ]
 }
