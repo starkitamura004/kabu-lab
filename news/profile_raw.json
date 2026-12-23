@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-23T00:56:21+00:00",
+ "generated": "2026-12-23T22:12:12+00:00",
  "items": [
+  {
+   "t": "LNG",
+   "name": "Cheniere Energy",
+   "sector": "エネルギー",
+   "ind": "Oil & Gas Midstream",
+   "sum": "Cheniere Energy, Inc., an energy infrastructure company, primarily engages in the liquefied natural gas (LNG) related businesses in the United States. The company owns and operates the Sabine Pass LNG terminal in Cameron Parish, Louisiana; and the Corpus Christi LNG terminal near Corpus Christi, Texas. It also owns and operates the Creole Trail pipeline, a 94-mile natural gas supply pipeline that interconnects the Sabine Pass LNG Terminal with several large interstate and intrastate pipelines; and the Corpus Christi pipeline, a 21-mile natural gas supply pipeline that interconnects the Corpus Christi LNG terminal with interstate and intrastate natural gas pipelines. In addition, the company "
+  },
+  {
+   "t": "ROIV",
+   "name": "Roivant Sciences",
+   "sector": "ヘルスケア",
+   "ind": "Biotechnology",
+   "sum": "Roivant Sciences Ltd., a clinical-stage biopharmaceutical company, focuses on the discovery, development, and commercialization of medicines and technologies. Its clinical product candidates include IMVT-1402, a fully human monoclonal antibody targeting FcRn in development across several IgG-mediated autoimmune indications; mosliciguat, an inhaled sGC activator in development for pulmonary hypertension associated with interstitial lung disease; neonatal fragment crystallizable receptor for the treatment of graves' disease, difficult-to-treat rheumatoid arthritis, sjögren's disease, myasthenia gravis, chronic inflammatory demyelinating polyneuropathy, and cutaneous lupus erythematosus indicat"
+  },
   {
    "t": "SNDK",
    "name": "Sandisk",
