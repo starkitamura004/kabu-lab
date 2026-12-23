@@ -1,7 +1,63 @@
 {
- "generated": "2026-12-23T00:05:30+00:00",
+ "generated": "2026-12-23T00:44:19+00:00",
  "asof": "2026-12-22",
  "items": [
+  {
+   "t": "",
+   "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+   "src": "Stocktwits",
+   "time": "2026-12-23T00:30:20Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi",
+   "sum": "S&P downgraded Nvidia’s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years."
+  },
+  {
+   "t": "VRT",
+   "title": "How the First 12 Monthly Purchases of Vertiv (VRT) Beat the Next 48 Combined",
+   "src": "Insider Monkey",
+   "time": "2026-12-23T00:23:11Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/first-12-monthly-purchases-vertiv-002311088.html",
+   "sum": "Vertiv Holdings Co (NYSE:VRT) takes ninth place in 10 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years. A $100 investment in Vertiv on December 16, 2021, grew to about $758 over five years. The same amount invested a year later grew to $1,385, even though those shares had one less year […]"
+  },
+  {
+   "t": "LITE",
+   "title": "How $100 a Month in Lumentum (LITE) Grew to Nearly $48,000 in Five Years",
+   "src": "Insider Monkey",
+   "time": "2026-12-23T00:20:43Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/100-month-lumentum-lite-grew-002043982.html",
+   "sum": "Lumentum Holdings Inc. (NASDAQ:LITE) comes in sixth on our list of 10 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years. For six of the ten stocks on our list, the most valuable $100 purchase came in December 2022. Lumentum investors who kept buying through the following year got an even better […]"
+  },
+  {
+   "t": "VRT",
+   "title": "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years",
+   "src": "Insider Monkey",
+   "time": "2026-12-23T00:17:18Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-non-tech-stocks-beat-001718928.html",
+   "sum": "A $10,000 investment in the AI chipmaker grew to $46,891 over the five years ended November 30, 2026, with dividends reinvested. A maker of jet engine parts turned the same $10,000 into $79,814 and still finished second. Did November’s selloff make the difference? The chipmaker lost a quarter of its value that month despite a […]"
+  },
+  {
+   "t": "COHR",
+   "title": "Coherent Stock Is Down 12.6% Has The Bull Case Changed?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-23T00:13:37Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-stock-down-12-6-001337209.html",
+   "sum": "Coherent reported first quarter fiscal 2027 revenue of US$2,370.3m, with Datacenter & Communications contributing 82% of sales and strong demand from AI infrastructure customers supporting the optical networking business. Despite sector pressure from new U.S. chip export curbs to China, Coherent’s lasers and transceivers are not directly covered, while long-term PhotonLink and Nvidia supply commitments underline how tightly its outlook is tied to AI datacenter buildouts. We will look at how..."
+  },
+  {
+   "t": "MRVL",
+   "title": "What Matters Now For Astera Labs Stock?",
+   "src": "Trefis",
+   "time": "2026-12-23T00:01:03Z",
+   "url": "https://www.trefis.com/stock/alab/articles/637688/what-matters-now-for-astera-labs-stock/2026-12-22",
+   "sum": "Astera Labs stock fell about 7% on Monday, December 21. The S&P 500 rose about 0.7% that day. The fall came a day after the Senate passed a bill to tighten limits on chip exports to China. The House passed it after the market closed on Monday, sending it to President Trump. The company itself reported no earnings and filed nothing with the SEC that day. What comes next is its October-to-December quarter, which the company is expected to report in February 2027, and whether revenue lands in the r"
+  },
+  {
+   "t": "SNDK",
+   "title": "Why Sandisk Stock Plunged Today",
+   "src": "Motley Fool",
+   "time": "2026-12-23T00:00:05Z",
+   "url": "https://www.fool.com/investing/2026/12/22/why-sandisk-stock-plunged-today/",
+   "sum": "A move by Congress to tighten export controls sent a broad cross-section of AI chip stocks down."
+  },
   {
    "t": "COHR",
    "title": "Bank of America flips bullish on a fallen tech stock for 2027",
@@ -107,14 +163,6 @@
    "sum": "If you own an S&P 500 index fund such as the SPDR S&P 500 ETF (SPY), you hold a bigger bet on AI spending than the fund's long list of companies suggests. At Monday's close, about $540 of every $10,000 in the fund sat in Nvidia alone, and about 23% of it sat in Nvidia plus five of the big cloud companies that buy its chips. Since early October, Nvidia by itself accounted for more than half of the index's fall. We think SPY can still be a sensible core holding, but you should know how much of it"
   },
   {
-   "t": "MRVL",
-   "title": "Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5%",
-   "src": "GuruFocus.com",
-   "time": "2026-12-22T19:43:26Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-forecasts-3-9-billion-194326582.html",
-   "sum": "Shares moved with other chipmakers after a U.S. vote on export rules; Marvell's forecast implies 24% growth in a single quarter."
-  },
-  {
    "t": "LITE",
    "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump",
    "src": "TIKR",
@@ -145,54 +193,6 @@
    "time": "2026-12-22T19:11:29Z",
    "url": "https://www.tikr.com/blog/coherent-sinks-13-astera-labs-down-7-as-house-unanimously-passes-chip-export-curbs?ref=yahoofinance&tlnk=yf-261222-chwf6vcw",
    "sum": "Key TakeawaysCoherent fell 13% today after the House voted 331-0 to send chip-export curbs to President Trump, and Astera Labs and Applied Optoelectronics fell with it. The bill covers the most powerful AI chips and chipmaking tools."
-  },
-  {
-   "t": "",
-   "title": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
-   "src": "Benzinga",
-   "time": "2026-12-22T19:00:06Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/move-over-qqq-why-nasdaq-190006139.html",
-   "sum": "Quick Read Investors are increasingly choosing Invesco’s QQQM over its larger sibling QQQ, with QQQM attracting $35.6 billion in inflows in 2026 compared with more than $26 billion for QQQ. The appeal is largely lower fees: QQQM charges a 0.15%..."
-  },
-  {
-   "t": "COHR",
-   "title": "CFO Stefan Murry Sold About $147,000 of Applied Optoelectronics Stock This Month. Today It’s Sinking 10% as China Chip Curbs Hit Optical Stocks",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-22T18:53:27Z",
-   "url": "https://247wallst.com/investing/2026/12/22/cfo-stefan-murry-sold-about-147000-of-applied-optoelectronics-stock-this-month-today-its-sinking-10-as-china-chip-curbs-hit-optical-stocks/",
-   "sum": "A modest insider sale now looks awkward as new export legislation jolts the AI optics trade. With plants in China and rivals still sitting on big gains, one optical name faces a test the others may dodge."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-22T18:10:21Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded Inv"
-  },
-  {
-   "t": "SNDK",
-   "title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-22T18:02:55Z",
-   "url": "https://247wallst.com/investing/2026/12/22/the-best-stock-in-the-sp-500-this-year-is-up-733-and-it-isnt-an-ai-stock/",
-   "sum": "While AI hardware names grabbed the headlines, a money-losing vaccine maker quietly outran them all on the strength of one cancer trial. Wall Street analysts still refuse to believe it, and the numbers show why."
-  },
-  {
-   "t": "SNDK",
-   "title": "Sandisk Sinks 7% on Chip Export Bill: Mast Calls It “The Most Comprehensive Package”",
-   "src": "TIKR",
-   "time": "2026-12-22T17:55:33Z",
-   "url": "https://www.tikr.com/blog/sandisk-sinks-7-on-chip-export-bill-mast-calls-it-the-most-comprehensive-package?ref=yahoofinance&tlnk=yf-261222-3p2gvhpc",
-   "sum": "Key TakeawaysSandisk shares fell 7% after the House passed a sweeping chip export-control bill 331-0 and sent it to President Trump. The bill targets AI chips, rented computing power and chipmaking tools, so it reaches Sandisk mostly through Chinese demand."
-  },
-  {
-   "t": "COHR",
-   "title": "AXT Is Down 76% From Its May High, Even Though Demand Is “Outpacing Supply.” Time to Buy?",
-   "src": "TIKR",
-   "time": "2026-12-22T17:36:22Z",
-   "url": "https://www.tikr.com/blog/axt-is-down-73-from-its-may-high-even-though-demand-is-outpacing-supply-time-to-buy?ref=yahoofinance&tlnk=yf-261222-hrc58w2p",
-   "sum": "Key TakeawaysAXT stock is down 76% from its May 26 high as AI optical stocks such as Applied Optoelectronics, Lumentum and Coherent sold off. AXT’s business went the other way, with third-quarter revenue up 162% to a record $73."
   }
  ]
 }
