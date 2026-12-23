@@ -1,202 +1,197 @@
 {
- "generated": "2026-12-22T22:45:11+00:00",
- "basis": "2026-12-22T22:00:28+00:00",
+ "generated": "2026-12-23T22:44:59+00:00",
+ "basis": "2026-12-23T22:12:47+00:00",
  "digest": [
   {
-   "text": "下院が対中チップ輸出規制法案を331対0で可決、半導体株が大きく下落",
+   "text": "米下院が対中半導体の輸出規制を可決、半導体株が軒並み大きく下落",
    "s": "neg"
   },
   {
-   "text": "光通信・AIインフラ株も急落、コヒレント13%安・バーティブ7%安",
-   "s": "neg"
+   "text": "根強いインフレ指標とFRBの声明を前に、ハイテク株に警戒感",
+   "s": "mix"
   },
   {
-   "text": "米株は昼過ぎに下落、主要ETFもそろって下げる",
-   "s": "neg"
+   "text": "米株は昼過ぎに上昇、資金はダウ構成銘柄へ移る動きとの見方",
+   "s": "pos"
   }
  ],
  "items": [
   {
    "t": "",
-   "src": "MT Newswires",
-   "time": "2026-12-22T18:10:21Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
-   "s": "neg",
-   "title": "米株が昼過ぎに下落、主要ETFもそろって下げる",
-   "lines": [
-    "IWMやIVVなど市場全体に連動するETFが下落した。",
-    "同じ日に下院が対中チップ輸出規制法案を可決し、半導体株が売られた。"
-   ]
-  },
-  {
-   "t": "COHR",
-   "src": "TIKR",
-   "time": "2026-12-22T19:11:29Z",
-   "url": "https://www.tikr.com/blog/coherent-sinks-13-astera-labs-down-7-as-house-unanimously-passes-chip-export-curbs?ref=yahoofinance&tlnk=yf-261222-chwf6vcw",
-   "s": "neg",
-   "title": "コヒレント13%安、下院がチップ輸出規制を全会一致で可決",
-   "lines": [
-    "下院が331対0でチップ輸出規制法案をトランプ大統領に送付。",
-    "アステラ・ラボ7%安、アプライド・オプトエレクトロニクスも下落。",
-    "法案は最先端のAIチップと半導体製造装置が対象。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "GuruFocus.com",
-   "time": "2026-12-22T19:43:26Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-forecasts-3-9-billion-194326582.html",
-   "s": "mix",
-   "title": "マーベル、四半期売上39億ドルを予想も株価8.5%安",
-   "lines": [
-    "輸出規制法案の採決を受け、他の半導体株とともに下落。",
-    "会社の予想は1四半期で24%の成長を意味する。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "GuruFocus.com",
-   "time": "2026-12-22T20:19:02Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-falls-7-china-201902182.html",
-   "s": "neg",
-   "title": "マーベル7%安、量子耐性の認証取得も法案が影",
-   "lines": [
-    "同じ日にセキュリティ製品が耐量子暗号の認証を取得した。",
-    "それでも対中チップ法案の影響で株価は下落した。"
-   ]
-  },
-  {
-   "t": "LITE",
-   "src": "TIKR",
-   "time": "2026-12-22T19:41:03Z",
-   "url": "https://www.tikr.com/blog/lumentum-sinks-8-with-marvell-as-congress-sends-chip-export-curbs-to-trump?ref=yahoofinance&tlnk=yf-261222-2778vqjm",
-   "s": "neg",
-   "title": "ルメンタム8%安、買収元マーベルとともに下落",
-   "lines": [
-    "下院の331対0の可決を受けて下落。ASMLなども下げた。",
-    "別の記事では9.01%安とされ、買収条件は1株につきマーベル株4.5株。",
-    "株価はマーベルの提示額より13%低い水準との指摘。"
-   ]
-  },
-  {
-   "t": "SNDK",
-   "src": "TIKR",
-   "time": "2026-12-22T17:55:33Z",
-   "url": "https://www.tikr.com/blog/sandisk-sinks-7-on-chip-export-bill-mast-calls-it-the-most-comprehensive-package?ref=yahoofinance&tlnk=yf-261222-3p2gvhpc",
-   "s": "neg",
-   "title": "サンディスク7%安、チップ輸出法案が重荷",
-   "lines": [
-    "法案はAIチップ、計算能力の貸し出し、製造装置が対象。",
-    "サンディスクへの影響は主に中国の需要を通じてとの見方。",
-    "889億ドルの受注残は時価総額の91%に当たるが、12カ月内に売上になるのは約5分の1との指摘。"
-   ]
-  },
-  {
-   "t": "VRT",
-   "src": "TIKR",
-   "time": "2026-12-22T20:01:28Z",
-   "url": "https://www.tikr.com/blog/bloom-energy-falls-3-vertiv-down-7-as-chip-export-curbs-hit-ai-infrastructure-stocks?ref=yahoofinance&tlnk=yf-261222-wg9529g4",
-   "s": "neg",
-   "title": "チップ規制でAIインフラ株も安い、バーティブ7%安",
-   "lines": [
-    "ブルーム・エナジー3%安、GEベルノバも半導体株とともに下落。",
-    "ブルームには独自の材料はなく、第3四半期売上の97%は米国。"
-   ]
-  },
-  {
-   "t": "NBIS",
-   "src": "TIKR",
-   "time": "2026-12-22T17:35:11Z",
-   "url": "https://www.tikr.com/blog/nebius-sinks-7-as-chip-export-curbs-overshadow-778-million-israel-deal-critical-milestone?ref=yahoofinance&tlnk=yf-261222-29g2j3mq",
-   "s": "mix",
-   "title": "ネビウス7%安、イスラエルとの7.78億ドル契約も規制が影",
-   "lines": [
-    "対中チップ輸出規制でAI株が売られ、7%下落した。",
-    "イスラエル政府と6年・7.78億ドルのAI計算契約を結んだばかり。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "TipRanks",
-   "time": "2026-12-22T21:18:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html",
-   "s": "mix",
-   "title": "マーベルは急成長も、AI投資とルメンタム買収に懸念",
-   "lines": [
-    "第3四半期の売上は過去最高の31.55億ドル、84%がデータセンター。",
-    "2028年度の売上見通しを200億ドルから220億ドル超に引き上げた。",
-    "一方でAI投資やルメンタム買収計画への懸念が残るとの見方。"
-   ]
-  },
-  {
-   "t": "NVDA",
-   "src": "Trefis",
-   "time": "2026-12-22T19:50:05Z",
-   "url": "https://www.trefis.com/stock/nvda/articles/637560/your-spy-holds-about-540-per-10-000-in-nvidia/2026-12-22",
-   "s": "neu",
-   "title": "S&P500連動のSPY、1万ドルあたり約540ドルがエヌビディア",
-   "lines": [
-    "SPYの約23%はエヌビディアと大手クラウド5社に集中。",
-    "10月初め以降の指数の下げの半分超はエヌビディアによるもの。"
-   ]
-  },
-  {
-   "t": "SNDK",
-   "src": "TipRanks",
-   "time": "2026-12-22T20:53:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-sndk-looks-too-205300560.html",
-   "s": "pos",
-   "title": "サンディスク株はNAND不安でも割安すぎるとの見方",
-   "lines": [
-    "筆者は予想利益の約3.25倍で割安すぎると指摘。",
-    "会社によると、大口顧客は確保済み以上のストレージを求めている。"
-   ]
-  },
-  {
-   "t": "LITE",
-   "src": "Simply Wall St.",
-   "time": "2026-12-22T20:07:30Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-marvell-deal-200730107.html",
-   "s": "mix",
-   "title": "ルメンタム、マーベルの買収話で割安との見方",
-   "lines": [
-    "株価は688.78ドル、7日で19.78%高、30日で49.56%高。",
-    "ただし90日では27.16%下落しており、マーベル株の動きに左右される。"
-   ]
-  },
-  {
-   "t": "AXTI",
-   "src": "TIKR",
-   "time": "2026-12-22T17:36:22Z",
-   "url": "https://www.tikr.com/blog/axt-is-down-73-from-its-may-high-even-though-demand-is-outpacing-supply-time-to-buy?ref=yahoofinance&tlnk=yf-261222-hrc58w2p",
-   "s": "mix",
-   "title": "AXT株は5月高値から76%安、事業は好調",
-   "lines": [
-    "光通信株の売りでAXT株は5月26日の高値から76%下落。",
-    "一方、第3四半期の売上は162%増で過去最高だった。"
-   ]
-  },
-  {
-   "t": "AAOI",
    "src": "24/7 Wall St.",
-   "time": "2026-12-22T18:53:27Z",
-   "url": "https://247wallst.com/investing/2026/12/22/cfo-stefan-murry-sold-about-147000-of-applied-optoelectronics-stock-this-month-today-its-sinking-10-as-china-chip-curbs-hit-optical-stocks/",
-   "s": "neg",
-   "title": "アプライド・オプトエレクトロニクス10%安、CFOは今月株を売却",
+   "time": "2026-12-23T15:02:01Z",
+   "url": "https://247wallst.com/investing/2026/12/23/stock-market-today-dow-sp-500-and-nasdaq-in-focus-in-morning-trading-2/",
+   "s": "mix",
+   "title": "下院が半導体輸出規制を全会一致で可決、インフレも重荷",
    "lines": [
-    "対中チップ規制で光通信株が下落した。",
-    "CFOは今月約14.7万ドル分の自社株を売却していた。"
+    "下院がAI半導体の輸出規制を全会一致で可決し、根強いインフレ指標とあわせてハイテク株を両側から圧迫。",
+    "トレーダーはダウ構成銘柄へ資金を移しているとの見方。中国の次の一手にも注目。"
    ]
   },
   {
    "t": "",
-   "src": "Benzinga",
-   "time": "2026-12-22T20:30:05Z",
-   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-could-20-203005268.html",
-   "s": "neu",
-   "title": "トランプ氏、3%利下げなら10年で20兆ドルの効果と主張",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-23T15:07:42Z",
+   "url": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
+   "s": "mix",
+   "title": "VIXは落ち着くも、インフレとFRB声明で急変の恐れ",
    "lines": [
-    "FRBが3%利下げすれば借入費用が減り政府の節約になると主張。"
+    "恐怖指数（VIX）は数日で低下し、市場の不安は和らいだ。",
+    "一方で高いインフレ指標、午後2時のFRB声明、不安定な大手半導体株が状況を変えうるとの指摘。"
+   ]
+  },
+  {
+   "t": "",
+   "src": "MT Newswires",
+   "time": "2026-12-23T18:11:30Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181130720.html",
+   "s": "pos",
+   "title": "米株は昼過ぎに上昇、主要ETFも高い",
+   "lines": [
+    "米国株が昼過ぎに上昇し、幅広い市場に連動するETFのIWMとIVVも上がった。"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "src": "Trefis",
+   "time": "2026-12-23T19:10:04Z",
+   "url": "https://www.trefis.com/stock/amat/articles/638082/why-did-applied-materials-stock-fall-2/2026-12-23",
+   "s": "neg",
+   "title": "アプライド・マテリアルズ5.6%安、装置株が軒並み下落",
+   "lines": [
+    "12月22日に5.6%下落（S&P500は0.4%安）。会社固有の発表は無かった。",
+    "時価総額20億ドル以上の半導体装置・材料株15社もすべて下落した。"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "src": "Trefis",
+   "time": "2026-12-23T18:10:04Z",
+   "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23",
+   "s": "neg",
+   "title": "マーベル7.6%安、対中チップ法案の可決で半導体株安",
+   "lines": [
+    "12月22日に7.6%下落（S&P500は0.4%安）。会社の決算や開示は無かった。",
+    "議会が対中規制を強める法案を可決し、半導体株が全般に下げた。"
+   ]
+  },
+  {
+   "t": "CBRS",
+   "src": "Trefis",
+   "time": "2026-12-23T18:40:08Z",
+   "url": "https://www.trefis.com/stock/cbrs/articles/638070/what-is-driving-cerebras-stock/2026-12-23",
+   "s": "neg",
+   "title": "セレブラス9.5%安、半導体株は32社中31社が下落",
+   "lines": [
+    "12月22日に9.5%下落。会社固有の材料は無かった。",
+    "時価総額20億ドル以上の他の半導体32社のうち31社も下落した。"
+   ]
+  },
+  {
+   "t": "COHR",
+   "src": "Trefis",
+   "time": "2026-12-23T17:40:04Z",
+   "url": "https://www.trefis.com/stock/cohr/articles/637990/is-coherent-stock-safer-or-riskier-than-a-year-ago/2026-12-23",
+   "s": "neg",
+   "title": "コヒレント株が12.6%急落、リスクを改めて点検",
+   "lines": [
+    "AIデータセンター向け光部品のコヒレント株は12月22日に12.6%下落。",
+    "1年前と比べて保有リスクが高まったかを検証する記事。"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "src": "GuruFocus.com",
+   "time": "2026-12-23T20:34:52Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html",
+   "s": "neg",
+   "title": "ラムリサーチ1.39%安、法案前から中国売上の減少を想定",
+   "lines": [
+    "チップ輸出法案が議会を通過した翌日の水曜朝、株価は1.39%安の177.57ドル。",
+    "同社は法案可決前から中国での売上減少を計画に織り込んでいた。"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "src": "TIKR",
+   "time": "2026-12-23T20:08:51Z",
+   "url": "https://www.tikr.com/blog/mizuho-cut-its-lam-research-target-to-275-from-360-it-still-sees-53-upside?ref=yahoofinance&tlnk=yf-261223-qm4rg67g",
+   "s": "mix",
+   "title": "みずほ、ラムリサーチの目標株価を360→275ドルに引き下げ",
+   "lines": [
+    "12月22日に目標株価を引き下げたが、「アウトパフォーム」評価は維持。",
+    "それでも53%の上昇余地があるとの見方。"
+   ]
+  },
+  {
+   "t": "MU",
+   "src": "TIKR",
+   "time": "2026-12-23T19:06:40Z",
+   "url": "https://www.tikr.com/blog/the-china-chip-bill-could-make-micron-a-major-beneficiary-slower-chinese-fabs-weaken-the-memory-bears-best-argument?ref=yahoofinance&tlnk=yf-261223-rq836f48",
+   "s": "mix",
+   "title": "対中チップ法案でマイクロンは「大きな受益者」との見方",
+   "lines": [
+    "議会は12月21日に輸出管理近代化法をトランプ大統領に送付し、マイクロンなどメモリー株は売られた。",
+    "中国の工場の伸びが鈍ればメモリー弱気派の論拠が弱まるとの見方。"
+   ]
+  },
+  {
+   "t": "CDNS",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-23T15:23:53Z",
+   "url": "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/",
+   "s": "mix",
+   "title": "ケイデンス、2008年12月以来最悪の1日",
+   "lines": [
+    "政策への懸念とAIによる半導体設計のデモで、1日で数十億ドルの時価総額が消えた。",
+    "一方で同社はつい最近、3回目の業績見通し引き上げをしたばかり。"
+   ]
+  },
+  {
+   "t": "LITE",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-23T16:55:09Z",
+   "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/",
+   "s": "mix",
+   "title": "ルメンタム年初来71%高も、マーベルの買収は中国審査待ち",
+   "lines": [
+    "AI向け光部品の好調で大きく上昇した。",
+    "一方、マーベルによる1150億ドルの買収は中国当局の判断待ちで、行方が不透明。"
+   ]
+  },
+  {
+   "t": "ANT",
+   "src": "MarketBeat",
+   "time": "2026-12-23T18:25:00Z",
+   "url": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "s": "mix",
+   "title": "ナスダック100入り後に売られたアンソロピック株、2つの追い風",
+   "lines": [
+    "ナスダック100への採用と、エヌビディア製チップの170億ドルの資金調達案が追い風との見方。",
+    "一方、9009億ドルの支出約束が財務面の懸念を呼んでいる。"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "src": "Simply Wall St.",
+   "time": "2026-12-23T16:08:11Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-receives-nist-160811660.html",
+   "s": "pos",
+   "title": "マーベル、ポスト量子暗号でNIST認証を取得",
+   "lines": [
+    "ハードウェアセキュリティモジュール「LiquidSecurity 2」が、ポスト量子暗号アルゴリズムでNIST認証を取得。",
+    "AIデータセンター顧客は既存設備を替えずに量子耐性のある署名を使える。"
+   ]
+  },
+  {
+   "t": "KBH",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-23T19:17:54Z",
+   "url": "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/",
+   "s": "neg",
+   "title": "KBホーム株、決算後に2023年の水準まで下落",
+   "lines": [
+    "株価は純資産の約6割の水準だが、経営陣は次の四半期はほとんど利益が出ないかもしれないと警告。"
    ]
   }
  ]
