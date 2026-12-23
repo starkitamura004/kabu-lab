@@ -302,11 +302,13 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
       <label for="pfT">ティッカー</label><input id="pfT" list="tks" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="例：NVDA" required>
       <div class="g2"><div><label for="pfPx">買値（ドル）</label><input id="pfPx" type="number" inputmode="decimal" step="any" min="0" required></div><div><label for="pfQ">株数</label><input id="pfQ" type="number" inputmode="decimal" step="any" min="0" required></div></div>
       <label for="pfD">買った日</label><input id="pfD" type="date">
-      <div id="pfTradeOnly"><div class="g2"><div><label for="pfStop">損切りライン（ドル）</label><input id="pfStop" type="number" inputmode="decimal" step="any" min="0"></div><div><label for="pfTq">目標①で売る量</label><select id="pfTq"><option value="0.5">半分</option><option value="0.3333">1/3</option><option value="0.6667">2/3</option></select></div></div>
+      <div id="pfTradeOnly"><div class="g2"><div><label for="pfStop">損切りライン（ドル）</label><input id="pfStop" type="number" inputmode="decimal" step="any" min="0"></div><div><label for="pfStopP">損切り（買値から−%）</label><input id="pfStopP" type="number" inputmode="decimal" step="any" min="0" placeholder="例：8"></div></div>
+      <div class="pchips" data-for="pfStopP"></div>
       <div class="g2"><div><label for="pfTg">利確の目標①（ドル）</label><input id="pfTg" type="number" inputmode="decimal" step="any" min="0"></div><div><label for="pfTgP">目標①（買値から+%）</label><input id="pfTgP" type="number" inputmode="decimal" step="any" placeholder="例：12"></div></div>
       <div class="pchips" data-for="pfTgP"></div>
       <div class="g2"><div><label for="pfTg2">利確の目標②（ドル）</label><input id="pfTg2" type="number" inputmode="decimal" step="any" min="0"></div><div><label for="pfTg2P">目標②（+%）</label><input id="pfTg2P" type="number" inputmode="decimal" step="any" placeholder="例：24"></div></div>
       <div class="pchips" data-for="pfTg2P"></div>
+      <label for="pfTq">目標①で売る量</label><select id="pfTq"><option value="0.5">半分</option><option value="0.3333">1/3</option><option value="0.6667">2/3</option></select>
       <div class="rrbox" id="pfRR"></div>
       <p class="hint" id="pfHint">損切りは「直近の支持線の少し下」か「買値の−8%」が目安。空欄なら買値の−8%にするよ。目標は直近の高値や抵抗線、アナリストの目標株価を参考に。目標②を空欄にすると、目標①で全部売る計画になるよ。</p></div>
       <div id="pfSemiOnly" hidden><label for="pfExit">出口のルール</label><select id="pfExit"><option value="200">終値が200日線を3%以上下回ったら</option><option value="low">終値が直近60日の安値を割ったら</option><option value="px">自分で決めた価格を割ったら</option></select>
@@ -1153,10 +1155,13 @@ $('#pfExit').addEventListener('change',()=>{$('#pfExitPxW').hidden=$('#pfExit').
 $('#pfK').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b){pfKind(b.dataset.k);pfRR()}});
 const pfPct=(d,pc)=>{const p0=+$('#pfPx').value,v=+$('#'+d).value;$('#'+pc).value=p0>0&&v>0?+((v/p0-1)*100).toFixed(1):''};
 const pfFromPct=(pc,d)=>{const p0=+$('#pfPx').value,v=$('#'+pc).value;if(p0>0&&v!==''){$('#'+d).value=+(p0*(1+ +v/100)).toFixed(2)}else if(v==='')$('#'+d).value='';pfRR()};
-function pfPctAll(){pfPct('pfTg','pfTgP');pfPct('pfTg2','pfTg2P')}
+const pfStopPct=()=>{const p0=+$('#pfPx').value,v=+$('#pfStop').value;$('#pfStopP').value=p0>0&&v>0&&v<p0?+((1-v/p0)*100).toFixed(1):''};
+const pfStopFrom=()=>{const p0=+$('#pfPx').value,v=$('#pfStopP').value;if(p0>0&&v!=='')$('#pfStop').value=+(p0*(1-Math.abs(+v)/100)).toFixed(2);else if(v==='')$('#pfStop').value='';pfRR()};
+$('#pfStop').addEventListener('input',pfStopPct);$('#pfStopP').addEventListener('input',pfStopFrom);$('#pfPx').addEventListener('input',()=>{if($('#pfStopP').value!=='')pfStopFrom()});
+function pfPctAll(){pfStopPct();pfPct('pfTg','pfTgP');pfPct('pfTg2','pfTg2P')}
 $('#pfTg').addEventListener('input',()=>pfPct('pfTg','pfTgP'));$('#pfTg2').addEventListener('input',()=>pfPct('pfTg2','pfTg2P'));$('#pfPx').addEventListener('input',()=>{if($('#pfTgP').value!=='')pfFromPct('pfTgP','pfTg');if($('#pfTg2P').value!=='')pfFromPct('pfTg2P','pfTg2')});
 $('#pfTgP').addEventListener('input',()=>pfFromPct('pfTgP','pfTg'));$('#pfTg2P').addEventListener('input',()=>pfFromPct('pfTg2P','pfTg2'));
-document.querySelectorAll('.pchips').forEach(el=>{const L=el.dataset.for==='pfTgP'?[8,10,12,15,20]:[20,25,30,40];el.innerHTML=L.map(v=>`<button type="button" data-v="${v}">+${v}%</button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(!(+$('#pfPx').value>0)){$('#pfPx').focus();return}const pc=el.dataset.for;$('#'+pc).value=b.dataset.v;pfFromPct(pc,pc==='pfTgP'?'pfTg':'pfTg2')})});
+document.querySelectorAll('.pchips').forEach(el=>{const st=el.dataset.for==='pfStopP',L=st?[5,6,8,10,12]:el.dataset.for==='pfTgP'?[8,10,12,15,20]:[20,25,30,40];el.innerHTML=L.map(v=>`<button type="button" data-v="${v}">${st?'−':'+'}${v}%</button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(!(+$('#pfPx').value>0)){$('#pfPx').focus();return}const pc=el.dataset.for;$('#'+pc).value=b.dataset.v;if(st)pfStopFrom();else pfFromPct(pc,pc==='pfTgP'?'pfTg':'pfTg2')})});
 ['pfPx','pfStop','pfTg','pfTg2','pfTq'].forEach(i=>{$('#'+i).addEventListener('input',pfRR);$('#'+i).addEventListener('change',pfRR)});
 $('#pfCancel').addEventListener('click',()=>{pfReset();$('#pfBox').open=false});
 $('#pfDel').addEventListener('click',()=>{const id=$('#pfId').value;if(!id||!confirm('この保有を削除する？（売却の記録には残りません）'))return;const P=pLoad();P.open=P.open.filter(x=>x.id!==id);if(pSave(P)){pfReset();$('#pfBox').open=false;renderHold()}});
