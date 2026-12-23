@@ -57,7 +57,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 株価・業績を取得
         env:
-          REUSE_STOCK_NEWS: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '要約（Claude）') && '1' || '0' }}
+          # push（翻訳やサイトの修正）のときは銘柄ニュースを取り直さない。取り直すと、訳した見出しとずれて未翻訳が出るため
+          REUSE_STOCK_NEWS: ${{ github.event_name == 'push' && '1' || '0' }}
           DEEPL_KEY: ${{ secrets.DEEPL_KEY }} # 任意：ニュース見出しの和訳用（Settings → Secrets に登録）
         run: python scripts/fetch.py
       - name: 部門別の売上を取得（SEC の決算書類。新しい書類がある会社だけ読む）
