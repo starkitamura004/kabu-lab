@@ -1,7 +1,47 @@
 {
- "generated": "2026-12-24T18:50:05+00:00",
+ "generated": "2026-12-24T21:47:41+00:00",
  "asof": "2026-12-24",
  "items": [
+  {
+   "t": "HPE",
+   "title": "Did Hewlett Packard Enterprise's 110% Run Pass You By? What The Bulls Got Right",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T21:09:59Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-hewlett-packard-enterprises-110-210959208.html",
+   "sum": "If you had backed Hewlett Packard Enterprise when AI hype met real uncertainty about tariffs, the DOJ lawsuit, and Juniper integration risk, the outcome would look very different on your screen today. Holding Hewlett Packard Enterprise from the start of the year would have returned 109.9%, including dividends. If you were weighing those bullish AI and cloud forecasts against bearish worries over margins and leverage back on 2026-01-01, which side of that debate would you trust now? A..."
+  },
+  {
+   "t": "TMUS",
+   "title": "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
+   "src": "TIKR",
+   "time": "2026-12-24T20:36:27Z",
+   "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
+   "sum": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile’s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner."
+  },
+  {
+   "t": "DELL",
+   "title": "Dell Stock Rises With $132 Billion in AI Orders. How Fast Can It Ship?",
+   "src": "GuruFocus.com",
+   "time": "2026-12-24T19:12:31Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/dell-stock-rises-132-billion-191231347.html",
+   "sum": "Dell gained 2.89% Thursday as Investing.com linked the move to its place in a mega-cap index."
+  },
+  {
+   "t": "MRVL",
+   "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
+   "src": "Zacks",
+   "time": "2026-12-24T19:00:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html",
+   "sum": "Could Marvell outperform Nvidia in 2027? Explore its AI-driven growth, bullish earnings outlook, and strategic Lumentum acquisition."
+  },
+  {
+   "t": "MRVL",
+   "title": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
+   "src": "Zacks",
+   "time": "2026-12-24T18:31:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nextera-energy-183100154.html",
+   "sum": "NextEra Energy, Union Pacific and Lockheed Martin benefit from rising power demand, railroad efficiencies and robust defense orders despite execution risks."
+  },
   {
    "t": "MRVL",
    "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
@@ -35,6 +75,14 @@
    "sum": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe’s AI push to real..."
   },
   {
+   "t": "DELL",
+   "title": "Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan",
+   "src": "TIKR",
+   "time": "2026-12-24T18:06:23Z",
+   "url": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-riding-on-spacexs-250-billion-chip-plan?ref=yahoofinance&tlnk=yf-261224-qjj4cm72",
+   "sum": "Key TakeawaysOne unnamed customer took 44% of Super Micro’s $19. 9 billion of sales in the quarter ended Sept."
+  },
+  {
    "t": "MRVL",
    "title": "US Equity Indexes End Higher After US Trade Truce With China",
    "src": "MT Newswires",
@@ -57,14 +105,6 @@
    "time": "2026-12-24T17:47:39Z",
    "url": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/",
    "sum": "Cisco's share price has soared while its payout crawls forward, leaving income investors with a puzzle. Can a Dow networking giant with a sliver of yield still earn a place in a retirement portfolio, and what are the risks hiding behind the AI boom?"
-  },
-  {
-   "t": "MRVL",
-   "title": "Marvell's $6.1 Billion Data Center Business Fuels AI Growth",
-   "src": "GuruFocus.com",
-   "time": "2026-12-24T17:37:27Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html",
-   "sum": "The chipmaker is becoming increasingly reliant on AI infrastructure demand."
   },
   {
    "t": "",
@@ -153,46 +193,6 @@
    "time": "2026-12-24T16:20:25Z",
    "url": "https://www.trefis.com/stock/t/articles/638417/what-is-at-t-stock-s-biggest-opportunity-now/2026-12-24",
    "sum": "If you own AT&T, or are thinking about buying it, the thing most likely to lift the stock from here is not yet fully in its yearly results. It is something the company is still building, and the figures from the quarter that ended in September suggest it has started to work. So what is AT&T building, and how far along is it."
-  },
-  {
-   "t": "NOW",
-   "title": "ServiceNow Lost Half Its Value, Not Its Customers",
-   "src": "Trefis",
-   "time": "2026-12-24T16:15:06Z",
-   "url": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24",
-   "sum": "ServiceNow is the kind of stock people own for its steady subscriptions. Big companies pay for its software by the seat, and its renewal rate was 98% in the quarter that ended in September. The risk worth watching is that those companies could pay differently once AI does more of their work. Sales are still growing about as fast as a year earlier, yet the stock has lost about half its value over the past year."
-  },
-  {
-   "t": "HPE",
-   "title": "Why Hewlett Packard Enterprise (HPE) Shares Moved After Its Latest Update",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T16:07:27Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-hewlett-packard-enterprise-hpe-160727524.html",
-   "sum": "Hewlett Packard Enterprise (HPE) just delivered Q4 results that leaned heavily on demand for AI systems and servers, paired with a higher 2027 outlook, a richer dividend, and a larger share buyback. Hewlett Packard Enterprise’s latest results dropped into a backdrop of strong momentum, with the share price up 12.6% over the past week and 106.7% year to date, while the 1 year total shareholder return of 107.6% and 5 year total shareholder return of 254.5% point to a story where recent weakness..."
-  },
-  {
-   "t": "MRVL",
-   "title": "Dow jumps 400 points, Wall Street posts winning week as investors bet on Santa rally",
-   "src": "NY Post",
-   "time": "2026-12-24T16:04:24Z",
-   "url": "https://nypost.com/2026/12/24/business/dow-jumps-400-points-wall-street-on-track-for-winning-week-as-investors-bet-on-santa-rally/",
-   "sum": "Megacap stocks and an extension of Trump's trade truce with China boosted sentiment."
-  },
-  {
-   "t": "DELL",
-   "title": "What Matters Now For Super Micro Stock?",
-   "src": "Trefis",
-   "time": "2026-12-24T15:45:05Z",
-   "url": "https://www.trefis.com/stock/smci/articles/638321/what-matters-now-for-super-micro-stock/2026-12-24",
-   "sum": "Super Micro Computer stock rose 5.5% on Wednesday, December 23. The S&P 500 gained 0.8% that day. The earnings calendar and S&P index releases from December 20 to December 23 showed nothing for the company, and it filed nothing with the SEC on December 22 or 23. One day's gain tells you less about the stock than its gross margin will in the results it is expected to report in February 2027."
-  },
-  {
-   "t": "",
-   "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-24T15:44:33Z",
-   "url": "https://247wallst.com/investing/2026/12/24/down-in-2026-this-dividend-king-has-the-setup-to-beat-the-market-in-2027/",
-   "sum": "Hormel just extended a 61-year dividend streak while its stock sank and the S&P 500 pulled ahead. A weak guidance reset, a $1.1 billion chicken bet, and one upcoming earnings report may decide whether income investors get rewarded for waiting."
   }
  ]
 }
