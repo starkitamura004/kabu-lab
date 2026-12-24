@@ -1,46 +1,78 @@
 {
- "generated": "2026-12-24T11:54:45+00:00",
+ "generated": "2026-12-24T12:46:48+00:00",
  "asof": "2026-12-23",
  "items": [
   {
    "t": "NVDA",
-   "title": "Good News For Nvidia Stock Investors",
-   "src": "GuruFocus.com",
-   "time": "2026-12-24T11:39:56Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/good-news-nvidia-stock-investors-113956022.html",
-   "sum": "Nvidia Scores Legal Victory Over China Chip Sales as Court Finds No Credible Evidence of Misconduct"
-  },
-  {
-   "t": "NVDA",
-   "title": "SoundHound AI Stock Is Down 88% From Its Peak Heading Into 2027. Buy the Dip, or Run for the Hills?",
+   "title": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You.",
    "src": "Motley Fool",
-   "time": "2026-12-24T11:35:02Z",
-   "url": "https://www.fool.com/investing/2026/12/24/soundhound-ai-stock-down-88-from-peak-heading-into-2027-buy-dip-run-hills/",
-   "sum": "SoundHound AI stock is the cheapest it has ever been as the new year approaches."
+   "time": "2026-12-24T12:35:02Z",
+   "url": "https://www.fool.com/investing/2026/12/24/should-you-buy-ether-ethereum-down-70-answer-surprise-you/",
+   "sum": "Ethereum is evolving, but there is no guarantee it will lead to significant upside."
   },
   {
    "t": "NVDA",
-   "title": "Breakfast News: 4 Stocks That Surprised Us in 2026",
+   "title": "Campbell's Just Reaffirmed Its Outlook. Is Its Reset Dividend Safe?",
    "src": "Motley Fool",
-   "time": "2026-12-24T11:35:02Z",
-   "url": "https://www.fool.com/investing/breakfast-news/2026/12/24/breakfast-news/",
-   "sum": "The stocks that caught our analysts off guard in 2026, and what each one taught them."
+   "time": "2026-12-24T12:35:02Z",
+   "url": "https://www.fool.com/investing/2026/12/24/campbells-just-reaffirmed-its-outlook-is-its-reset-dividend-safe/",
+   "sum": "Campbell’s is a recent dividend offender, but that’s not a full guarantee against future cuts."
   },
   {
    "t": "NVDA",
-   "title": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
-   "src": "GuruFocus.com",
-   "time": "2026-12-24T11:27:10Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bullish-message-broadcom-112710780.html",
-   "sum": "Michael Burry Sees Hidden Hypergrowth Power in Broadcom Stock"
+   "title": "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-24T12:32:42Z",
+   "url": "https://247wallst.com/investing/2026/12/24/anthropic-adds-trumps-super-intelligence-to-its-ipo-filing-after-an-sec-letter/",
+   "sum": "Anthropic swapped a single phrase in its prospectus without a fight, but SEC staff asked for something far more consequential in the same letter. Shareholders may care more about that second request than the buzzword."
   },
   {
    "t": "NVDA",
-   "title": "2 AI Chip Stocks That Could Help Make You a Fortune in 2027",
-   "src": "Motley Fool",
-   "time": "2026-12-24T11:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/24/2-ai-chip-stocks-that-could-help-make-you-a-fortune-in-2027/",
-   "sum": "These AI chipmakers can help investors compound their wealth in 2027."
+   "title": "The S&P 500’s Best Stock Rarely Repeats. Here’s What History Says About Moderna in 2027.",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-24T12:22:50Z",
+   "url": "https://247wallst.com/investing/2026/12/24/the-sp-500s-best-stock-rarely-repeats-heres-what-history-says-about-moderna-in-2027/",
+   "sum": "Moderna just posted the best run in the S&P 500, powered by a cancer vaccine that finally delivered. But the last time this stock soared, the boom unraveled fast, and one former champion still sits far below its peak."
+  },
+  {
+   "t": "",
+   "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-24T12:13:47Z",
+   "url": "https://247wallst.com/investing/2026/12/24/trump-says-the-feds-rate-hikes-are-a-bigger-problem-than-china/",
+   "sum": "Trump just extended a trade truce with Beijing and named a different adversary, the central bank. For anyone holding the S&P 500, the numbers behind that pivot reveal which corners of the market are already feeling the squeeze."
+  },
+  {
+   "t": "DELL",
+   "title": "What Is Driving Dell Stock's Wild Year?",
+   "src": "Trefis",
+   "time": "2026-12-24T12:10:28Z",
+   "url": "https://www.trefis.com/stock/dell/articles/638249/what-is-driving-dell-stock-s-wild-year/2026-12-24",
+   "sum": "Dell Technologies stock rose about 186% in the year to Wednesday, December 23, while the S&P 500 gained about 8% over the same dates. If you own the shares, or nearly bought them, the question is how much of the company you thought you knew is still there."
+  },
+  {
+   "t": "VRT",
+   "title": "Is Vertiv Stock Fairly Priced Against Its Peers?",
+   "src": "Trefis",
+   "time": "2026-12-24T12:00:10Z",
+   "url": "https://www.trefis.com/stock/vrt/articles/638235/is-vertiv-stock-fairly-priced-against-its-peers/2026-12-24",
+   "sum": "Vertiv has the highest price on its earnings among four makers of electrical equipment, even though it is only second on sales growth and second on profit margin. Its shares have also fallen hard since late June. If you own the stock or are thinking about it, the question is whether you are paying more than Vertiv's business has earned."
+  },
+  {
+   "t": "NVDA",
+   "title": "The 10 biggest AI moments of 2026, ranked",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-24T12:00:00Z",
+   "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html",
+   "sum": "In 2026, AI did things that looked impossible a year ago. Host Ejaaz Ahamadeen counts down the year's top 10 moments, from personal AI agents and record-breaking robots to blockbuster IPOs, Jensen Huang's 11 days away from Nvidia, the worst 48 hours in internet history, Google's comeback and a machine-verified math breakthrough, and what it all means for 2027."
+  },
+  {
+   "t": "VRT",
+   "title": "Best Growth Stocks to Buy for December 24th",
+   "src": "Zacks",
+   "time": "2026-12-24T11:27:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-112700798.html",
+   "sum": "VRT, JBL and WWW made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 24, 2026."
   },
   {
    "t": "NVDA",
@@ -161,38 +193,6 @@
    "time": "2026-12-23T21:50:02Z",
    "url": "https://www.fool.com/coverage/better-buy/2026/12/23/caterpillar-vs-vertiv-which-industrial-stock-is-a-better-buy-for-2027/",
    "sum": "Caterpillar's revenue reached almost $78 billion over the 12 months ended Sept. 30, while Vertiv's was more than $13 billion."
-  },
-  {
-   "t": "HPE",
-   "title": "What Does HPE Stock's Record Sales Growth Really Show?",
-   "src": "Trefis",
-   "time": "2026-12-23T21:32:33Z",
-   "url": "https://www.trefis.com/stock/hpe/articles/638001/what-does-hpe-stock-s-record-sales-growth-really-show/2026-12-23",
-   "sum": "One large technology company just sold about 50% more in a quarter than it did in the same quarter a year earlier. That company is Hewlett Packard Enterprise, and its sales growth in the quarter to October is the fastest it has posted in ten years. If you own HPE, you'll want to know how unusual that really is. So what would you guess a normal quarter looks like for HPE."
-  },
-  {
-   "t": "DELL",
-   "title": "Dell Technologies (DELL) is Crushing Wall Street With a 186% YTD Rally",
-   "src": "Insider Monkey",
-   "time": "2026-12-23T21:27:36Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-crushing-wall-212736179.html",
-   "sum": "Dell Technologies Inc. (NYSE:DELL) is one of the 10 Stocks With Jaw-Dropping 100-700% Gains This Year. Shares of Dell Technologies have surged by 186 percent year-to-date—albeit just a fraction of its highest climb of 373 percent this year—thanks to its increasingly important role in the artificial intelligence boom. Dell Technologies Inc. (NYSE:DELL) supplies servers and […]"
-  },
-  {
-   "t": "BE",
-   "title": "Bloom Energy (BE) Racks Up Massive 150% Gain So Far This Year",
-   "src": "Insider Monkey",
-   "time": "2026-12-23T21:08:10Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-racks-massive-150-210810422.html",
-   "sum": "Bloom Energy Corp. (NYSE:BE) is one of the 10 Stocks With Jaw-Dropping 100-700% Gains This Year. Bloom Energy saw its share price climb by 150 percent year-to-date, driven primarily by rosy growth prospects from rapid AI development. The stock has climbed to a 52-week high of $351.28, marking a jump of as much as 304 […]"
-  },
-  {
-   "t": "",
-   "title": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
-   "src": "Trefis",
-   "time": "2026-12-23T20:50:04Z",
-   "url": "https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23",
-   "sum": "You have stopped working, or soon will, and your savings sit in up to three places: a brokerage account, a traditional IRA or workplace plan, and perhaps a Roth IRA. Each year you decide which one pays the bills. That choice matters because each account is taxed differently, and your income also sets what you pay for Medicare. An extra IRA withdrawal or a Roth conversion counts on this year's return only if done by December 31. A Roth conversion means moving IRA money into a Roth IRA and paying"
   }
  ]
 }
