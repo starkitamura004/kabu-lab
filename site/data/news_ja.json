@@ -1,197 +1,196 @@
 {
- "generated": "2026-12-23T22:44:59+00:00",
- "basis": "2026-12-23T22:12:47+00:00",
+ "generated": "2026-12-24T22:41:34+00:00",
+ "basis": "2026-12-24T22:16:33+00:00",
  "digest": [
   {
-   "text": "米下院が対中半導体の輸出規制を可決、半導体株が軒並み大きく下落",
-   "s": "neg"
+   "text": "米中の貿易休戦延長とAI期待で、米国株はクリスマスイブも上昇",
+   "s": "pos"
   },
   {
-   "text": "根強いインフレ指標とFRBの声明を前に、ハイテク株に警戒感",
-   "s": "mix"
+   "text": "主要指数は週間でも上昇、サンタラリーが続く",
+   "s": "pos"
   },
   {
-   "text": "米株は昼過ぎに上昇、資金はダウ構成銘柄へ移る動きとの見方",
+   "text": "デルやSMCIなどAIサーバー株が貿易休戦を好感して上昇",
    "s": "pos"
   }
  ],
  "items": [
   {
    "t": "",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T15:02:01Z",
-   "url": "https://247wallst.com/investing/2026/12/23/stock-market-today-dow-sp-500-and-nasdaq-in-focus-in-morning-trading-2/",
-   "s": "mix",
-   "title": "下院が半導体輸出規制を全会一致で可決、インフレも重荷",
+   "src": "Reuters",
+   "time": "2026-12-24T18:26:07Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+   "s": "pos",
+   "title": "米国株、クリスマスイブに上昇 貿易期待と大型株高",
    "lines": [
-    "下院がAI半導体の輸出規制を全会一致で可決し、根強いインフレ指標とあわせてハイテク株を両側から圧迫。",
-    "トレーダーはダウ構成銘柄へ資金を移しているとの見方。中国の次の一手にも注目。"
+    "短縮取引のクリスマスイブ、主要指数はそろって上昇。",
+    "主要指数は週間でも上昇となった。"
    ]
   },
   {
    "t": "",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T15:07:42Z",
-   "url": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
-   "s": "mix",
-   "title": "VIXは落ち着くも、インフレとFRB声明で急変の恐れ",
+   "src": "Motley Fool",
+   "time": "2026-12-24T21:57:02Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "s": "pos",
+   "title": "米中の緊張緩和とAI期待でサンタラリー続く",
    "lines": [
-    "恐怖指数（VIX）は数日で低下し、市場の不安は和らいだ。",
-    "一方で高いインフレ指標、午後2時のFRB声明、不安定な大手半導体株が状況を変えうるとの指摘。"
+    "米中の貿易摩擦の緩和とAIへの期待の再燃で主要指数が上昇。"
    ]
   },
   {
    "t": "",
    "src": "MT Newswires",
-   "time": "2026-12-23T18:11:30Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181130720.html",
+   "time": "2026-12-24T18:02:24Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html",
    "s": "pos",
-   "title": "米株は昼過ぎに上昇、主要ETFも高い",
+   "title": "米中の貿易休戦を受け株価指数が上昇して引け",
    "lines": [
-    "米国株が昼過ぎに上昇し、幅広い市場に連動するETFのIWMとIVVも上がった。"
+    "トランプ大統領の発言を受け、米国の株価指数は上昇して取引を終えた。"
    ]
   },
   {
-   "t": "AMAT",
-   "src": "Trefis",
-   "time": "2026-12-23T19:10:04Z",
-   "url": "https://www.trefis.com/stock/amat/articles/638082/why-did-applied-materials-stock-fall-2/2026-12-23",
-   "s": "neg",
-   "title": "アプライド・マテリアルズ5.6%安、装置株が軒並み下落",
+   "t": "DELL",
+   "src": "TIKR",
+   "time": "2026-12-24T16:50:31Z",
+   "url": "https://www.tikr.com/blog/super-micro-rises-1-dell-up-2-as-u-s-and-china-extend-trade-truce-six-months?ref=yahoofinance&tlnk=yf-261224-v8r64qr7",
+   "s": "pos",
+   "title": "米中が貿易休戦を6カ月延長、デルやSMCIが上昇",
    "lines": [
-    "12月22日に5.6%下落（S&P500は0.4%安）。会社固有の発表は無かった。",
-    "時価総額20億ドル以上の半導体装置・材料株15社もすべて下落した。"
+    "米中の貿易休戦の6カ月延長を受け、スーパー・マイクロが1%、デルが2%上昇。",
+    "ヒューレット・パッカード・エンタープライズも上昇した。"
    ]
   },
   {
-   "t": "MRVL",
-   "src": "Trefis",
-   "time": "2026-12-23T18:10:04Z",
-   "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23",
-   "s": "neg",
-   "title": "マーベル7.6%安、対中チップ法案の可決で半導体株安",
-   "lines": [
-    "12月22日に7.6%下落（S&P500は0.4%安）。会社の決算や開示は無かった。",
-    "議会が対中規制を強める法案を可決し、半導体株が全般に下げた。"
-   ]
-  },
-  {
-   "t": "CBRS",
-   "src": "Trefis",
-   "time": "2026-12-23T18:40:08Z",
-   "url": "https://www.trefis.com/stock/cbrs/articles/638070/what-is-driving-cerebras-stock/2026-12-23",
-   "s": "neg",
-   "title": "セレブラス9.5%安、半導体株は32社中31社が下落",
-   "lines": [
-    "12月22日に9.5%下落。会社固有の材料は無かった。",
-    "時価総額20億ドル以上の他の半導体32社のうち31社も下落した。"
-   ]
-  },
-  {
-   "t": "COHR",
-   "src": "Trefis",
-   "time": "2026-12-23T17:40:04Z",
-   "url": "https://www.trefis.com/stock/cohr/articles/637990/is-coherent-stock-safer-or-riskier-than-a-year-ago/2026-12-23",
-   "s": "neg",
-   "title": "コヒレント株が12.6%急落、リスクを改めて点検",
-   "lines": [
-    "AIデータセンター向け光部品のコヒレント株は12月22日に12.6%下落。",
-    "1年前と比べて保有リスクが高まったかを検証する記事。"
-   ]
-  },
-  {
-   "t": "LRCX",
+   "t": "DELL",
    "src": "GuruFocus.com",
-   "time": "2026-12-23T20:34:52Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html",
+   "time": "2026-12-24T19:12:31Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/dell-stock-rises-132-billion-191231347.html",
+   "s": "pos",
+   "title": "デル株が2.89%高、AI受注は1320億ドル",
+   "lines": [
+    "デルは木曜に2.89%上昇。",
+    "Investing.comは大型株指数への組み入れと関連づけた。"
+   ]
+  },
+  {
+   "t": "ASTS",
+   "src": "TIKR",
+   "time": "2026-12-24T20:36:27Z",
+   "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
    "s": "neg",
-   "title": "ラムリサーチ1.39%安、法案前から中国売上の減少を想定",
+   "title": "スターリンク次世代携帯衛星、ASTスペースモバイルに脅威",
    "lines": [
-    "チップ輸出法案が議会を通過した翌日の水曜朝、株価は1.39%安の177.57ドル。",
-    "同社は法案可決前から中国での売上減少を計画に織り込んでいた。"
+    "スペースXがソフトバンクと次世代Starlink V2の携帯網で契約。",
+    "V1の100倍のデータ密度で、通話や動画にも対応するとしている。",
+    "AT&T・ベライゾン・T-モバイルの合弁がASTと提携合意した直後で、競合になるとの見方。"
    ]
   },
   {
-   "t": "LRCX",
-   "src": "TIKR",
-   "time": "2026-12-23T20:08:51Z",
-   "url": "https://www.tikr.com/blog/mizuho-cut-its-lam-research-target-to-275-from-360-it-still-sees-53-upside?ref=yahoofinance&tlnk=yf-261223-qm4rg67g",
-   "s": "mix",
-   "title": "みずほ、ラムリサーチの目標株価を360→275ドルに引き下げ",
+   "t": "BE",
+   "src": "Stocktwits",
+   "time": "2026-12-24T17:57:28Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn",
+   "s": "pos",
+   "title": "スペースXが2027年の電力株の追い風に、とジェフリーズ",
    "lines": [
-    "12月22日に目標株価を引き下げたが、「アウトパフォーム」評価は維持。",
-    "それでも53%の上昇余地があるとの見方。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "TIKR",
-   "time": "2026-12-23T19:06:40Z",
-   "url": "https://www.tikr.com/blog/the-china-chip-bill-could-make-micron-a-major-beneficiary-slower-chinese-fabs-weaken-the-memory-bears-best-argument?ref=yahoofinance&tlnk=yf-261223-rq836f48",
-   "s": "mix",
-   "title": "対中チップ法案でマイクロンは「大きな受益者」との見方",
-   "lines": [
-    "議会は12月21日に輸出管理近代化法をトランプ大統領に送付し、マイクロンなどメモリー株は売られた。",
-    "中国の工場の伸びが鈍ればメモリー弱気派の論拠が弱まるとの見方。"
-   ]
-  },
-  {
-   "t": "CDNS",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T15:23:53Z",
-   "url": "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/",
-   "s": "mix",
-   "title": "ケイデンス、2008年12月以来最悪の1日",
-   "lines": [
-    "政策への懸念とAIによる半導体設計のデモで、1日で数十億ドルの時価総額が消えた。",
-    "一方で同社はつい最近、3回目の業績見通し引き上げをしたばかり。"
-   ]
-  },
-  {
-   "t": "LITE",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T16:55:09Z",
-   "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/",
-   "s": "mix",
-   "title": "ルメンタム年初来71%高も、マーベルの買収は中国審査待ち",
-   "lines": [
-    "AI向け光部品の好調で大きく上昇した。",
-    "一方、マーベルによる1150億ドルの買収は中国当局の判断待ちで、行方が不透明。"
-   ]
-  },
-  {
-   "t": "ANT",
-   "src": "MarketBeat",
-   "time": "2026-12-23T18:25:00Z",
-   "url": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "s": "mix",
-   "title": "ナスダック100入り後に売られたアンソロピック株、2つの追い風",
-   "lines": [
-    "ナスダック100への採用と、エヌビディア製チップの170億ドルの資金調達案が追い風との見方。",
-    "一方、9009億ドルの支出約束が財務面の懸念を呼んでいる。"
+    "ジェフリーズは、スペースXが2027年に10GWの計算能力を加える動きが電力株の再評価につながり得るとの見方。",
+    "AI関連への熱を再び高める可能性も指摘。"
    ]
   },
   {
    "t": "MRVL",
    "src": "Simply Wall St.",
-   "time": "2026-12-23T16:08:11Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-receives-nist-160811660.html",
+   "time": "2026-12-24T18:10:52Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/post-quantum-security-approval-might-181052117.html",
    "s": "pos",
-   "title": "マーベル、ポスト量子暗号でNIST認証を取得",
+   "title": "マーベル、耐量子暗号でNIST認証を取得",
    "lines": [
-    "ハードウェアセキュリティモジュール「LiquidSecurity 2」が、ポスト量子暗号アルゴリズムでNIST認証を取得。",
-    "AIデータセンター顧客は既存設備を替えずに量子耐性のある署名を使える。"
+    "LiquidSecurity 2が、NISTの耐量子暗号2方式（ML-KEM、ML-DSA）で認証を受けた。",
+    "AIやクラウドのデータセンターですぐ使えるようになり、製品面の強みになるとの見方。"
    ]
   },
   {
-   "t": "KBH",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T19:17:54Z",
-   "url": "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/",
-   "s": "neg",
-   "title": "KBホーム株、決算後に2023年の水準まで下落",
+   "t": "MRVL",
+   "src": "Zacks",
+   "time": "2026-12-24T19:00:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html",
+   "s": "pos",
+   "title": "マーベル株は2027年に大きく上がり得る、とZacks",
    "lines": [
-    "株価は純資産の約6割の水準だが、経営陣は次の四半期はほとんど利益が出ないかもしれないと警告。"
+    "ZacksはAIによる成長、強気の業績見通し、ルメンタム買収を理由に挙げている。"
+   ]
+  },
+  {
+   "t": "LITE",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T18:09:18Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html",
+   "s": "mix",
+   "title": "ルメンタム株は35%割安の可能性、買収案には審査の目",
+   "lines": [
+    "ルメンタムは大型の株式交換による買収提案の中心にある。",
+    "過去3年の総リターンは約11倍。現在の株価がキャッシュフローに見合うかが焦点との見方。"
+   ]
+  },
+  {
+   "t": "SMCI",
+   "src": "TIKR",
+   "time": "2026-12-24T18:06:23Z",
+   "url": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-riding-on-spacexs-250-billion-chip-plan?ref=yahoofinance&tlnk=yf-261224-qjj4cm72",
+   "s": "mix",
+   "title": "SMCI、スペースXの巨大チップ計画への依存度が大きい",
+   "lines": [
+    "9月までの四半期の売上199億ドルのうち44%を、名前非公表の1社が占めた。"
+   ]
+  },
+  {
+   "t": "ADBE",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T18:09:11Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+   "s": "pos",
+   "title": "アドビ、AIエージェント向けの販売支援ツールを投入",
+   "lines": [
+    "Adobe CX Enterpriseに、個人のAIエージェントを認識し購買意図をつかむ新ツールを追加。",
+    "発見から購入後までのエージェント主導の取引を効率化する狙い。"
+   ]
+  },
+  {
+   "t": "NOW",
+   "src": "Insider Monkey",
+   "time": "2026-12-24T16:37:35Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-outperformed-ai-contract-163735543.html",
+   "s": "pos",
+   "title": "サービスナウ、AI関連の契約額が10億ドルを突破",
+   "lines": [
+    "クリアブリッジの第3四半期の運用報告で、サービスナウが好成績の銘柄として取り上げられた。"
+   ]
+  },
+  {
+   "t": "TMUS",
+   "src": "Trefis",
+   "time": "2026-12-24T16:25:24Z",
+   "url": "https://www.trefis.com/stock/tmus/articles/638245/can-cash-rich-t-mobile-stock-jump-30/2026-12-24",
+   "s": "mix",
+   "title": "T-モバイル株、高いキャッシュ利回りは割安サインか警告か",
+   "lines": [
+    "株価は169.48ドルで、過去2年の最高値から約38%低い。",
+    "フリーキャッシュフローは時価総額の約10%で、S&P500中央値4.3%の2倍超。",
+    "多額の債務を考えると約6%との指摘。"
+   ]
+  },
+  {
+   "t": "CRM",
+   "src": "Trefis",
+   "time": "2026-12-24T16:50:12Z",
+   "url": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
+   "s": "mix",
+   "title": "セールスフォース株、高値から4割超下落 保有継続は？",
+   "lines": [
+    "株価は水曜に約154ドルで、過去1年の最高値から40%以上低い。",
+    "Trefisは事業は健全で保有する価値はあり得るとの見方。"
    ]
   }
  ]
