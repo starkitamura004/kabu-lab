@@ -71,6 +71,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news/raw.json news/stock_raw.json news/profile_raw.json
           [ -f site/data/segments.json ] && git add site/data/segments.json
+          [ -f site/data/sectors.json ] && git add -f site/data/sectors.json  # グローバルマクロと共有するため保存
           if ! git diff --cached --quiet; then
             git commit -m "ニュースを更新 $(date -u +%F)"
             git pull --rebase origin main && git push || echo "ニュースの保存に失敗（次回に再試行）"
