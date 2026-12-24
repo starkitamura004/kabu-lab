@@ -424,6 +424,48 @@ def ivrank(h):
     return {"r": round((v[-1] - lo) / (hi - lo) * 100) if hi > lo else 50, "n": len(v)}
 
 
+PERIODS = [("d1", "前日比", 1), ("w1", "1週間", 5), ("m1", "1か月", 21), ("m3", "3か月", 63), ("ytd", "年初来", None)]
+
+
+def sector_perf(market, dates):
+    """セクター別の騰落率（時価総額加重）。前日比・1週間・1か月・3か月・年初来。
+    S&P500 と NASDAQ100 のそれぞれで計算し、全体（加重平均）も付ける。"""
+    ds = [d.strftime("%Y-%m-%d") for d in dates]
+    nd = len(ds)
+    last_y = ds[-1][:4]
+    ytd_i = max((i for i, d in enumerate(ds) if d[:4] < last_y), default=None)  # 前年の最終営業日
+
+    def ret(m, key, n):
+        c = m["c"]
+        off = nd - len(c)
+        j = (nd - 1 - n) if n else ytd_i
+        if j is None or j - off < 0 or not c[j - off] or not c[-1]:
+            return None
+        return c[-1] / c[j - off] - 1
+
+    out = {}
+    for ix, label in (("s", "S&P500"), ("n", "NASDAQ100")):
+        M = [m for m in market if not m.get("etf") and ix in (m.get("ix") or "") and m.get("cap") and len(m["c"]) > 1]
+        rows = []
+        for sec in sorted({m["sector"] for m in M}):
+            g = [m for m in M if m["sector"] == sec]
+            row = {"sector": sec, "n": len(g), "cap": round(sum(m["cap"] for m in g) / 1e9, 1)}
+            for key, _, n in PERIODS:
+                v = [(ret(m, key, n), m["cap"]) for m in g]
+                v = [(a, w) for a, w in v if a is not None]
+                row[key] = round(sum(a * w for a, w in v) / sum(w for _, w in v) * 100, 2) if v else None
+            rows.append(row)
+        tot = {"sector": "全体", "n": len(M), "cap": round(sum(m["cap"] for m in M) / 1e9, 1)}
+        for key, _, n in PERIODS:
+            v = [(ret(m, key, n), m["cap"]) for m in M]
+            v = [(a, w) for a, w in v if a is not None]
+            tot[key] = round(sum(a * w for a, w in v) / sum(w for _, w in v) * 100, 2) if v else None
+        out[ix] = {"label": label, "total": tot, "rows": sorted(rows, key=lambda r: -r["cap"])}
+    return {"asof": ds[-1], "ytd_base": ds[ytd_i] if ytd_i is not None else None,
+            "method": "構成銘柄の騰落率を時価総額で加重平均（セクターはマイ株ラボの分類）",
+            "periods": [{"key": k, "label": l, "days": n} for k, l, n in PERIODS], **out}
+
+
 def need_refresh(t, old, today):
     """決算データを取り直すか：初めて／8日以上前／決算発表の2日前から発表後2週間／曜日の割り当て日。"""
     if not old or not old.get("f"):
@@ -713,6 +755,11 @@ def main():
     for x in data["news"]:
         x.pop("sum", None)  # 画面用のデータには要約文を入れない（軽くするため）
     (OUT / "market.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # セクター別の騰落率（グローバルマクロとも共有する小さなファイル）
+    try:
+        (OUT / "sectors.json").write_text(json.dumps(sector_perf(market, dates), ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception as e:
+        print("セクター別の騰落率は作れませんでした:", e, flush=True)
     print(f"IV {sum(1 for m in market if m.get('iv'))} 銘柄・スプレッドの目安 {sum(1 for m in market if m.get('sp'))} 銘柄", flush=True)
     (OUT / "ivhist.json").write_text(json.dumps(ivh, separators=(",", ":")), encoding="utf-8")
     (OUT / "fund.json").write_text(json.dumps(fund, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
