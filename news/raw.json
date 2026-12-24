@@ -1,14 +1,142 @@
 {
- "generated": "2026-12-24T00:07:46+00:00",
+ "generated": "2026-12-24T11:54:45+00:00",
  "asof": "2026-12-23",
  "items": [
   {
-   "t": "LRCX",
-   "title": "How One $43 Lam Research (LRCX) Dividend Grew to $673",
+   "t": "NVDA",
+   "title": "Good News For Nvidia Stock Investors",
+   "src": "GuruFocus.com",
+   "time": "2026-12-24T11:39:56Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/good-news-nvidia-stock-investors-113956022.html",
+   "sum": "Nvidia Scores Legal Victory Over China Chip Sales as Court Finds No Credible Evidence of Misconduct"
+  },
+  {
+   "t": "NVDA",
+   "title": "SoundHound AI Stock Is Down 88% From Its Peak Heading Into 2027. Buy the Dip, or Run for the Hills?",
+   "src": "Motley Fool",
+   "time": "2026-12-24T11:35:02Z",
+   "url": "https://www.fool.com/investing/2026/12/24/soundhound-ai-stock-down-88-from-peak-heading-into-2027-buy-dip-run-hills/",
+   "sum": "SoundHound AI stock is the cheapest it has ever been as the new year approaches."
+  },
+  {
+   "t": "NVDA",
+   "title": "Breakfast News: 4 Stocks That Surprised Us in 2026",
+   "src": "Motley Fool",
+   "time": "2026-12-24T11:35:02Z",
+   "url": "https://www.fool.com/investing/breakfast-news/2026/12/24/breakfast-news/",
+   "sum": "The stocks that caught our analysts off guard in 2026, and what each one taught them."
+  },
+  {
+   "t": "NVDA",
+   "title": "Michael Burry Has a Bullish Message for Broadcom Stock Fans",
+   "src": "GuruFocus.com",
+   "time": "2026-12-24T11:27:10Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bullish-message-broadcom-112710780.html",
+   "sum": "Michael Burry Sees Hidden Hypergrowth Power in Broadcom Stock"
+  },
+  {
+   "t": "NVDA",
+   "title": "2 AI Chip Stocks That Could Help Make You a Fortune in 2027",
+   "src": "Motley Fool",
+   "time": "2026-12-24T11:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/24/2-ai-chip-stocks-that-could-help-make-you-a-fortune-in-2027/",
+   "sum": "These AI chipmakers can help investors compound their wealth in 2027."
+  },
+  {
+   "t": "NVDA",
+   "title": "Former CFTC Chair: Nothing you do with money is private anymore",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-24T11:00:00Z",
+   "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
+   "sum": "Former CFTC Chairman J. Christopher Giancarlo breaks down to Yahoo Finance Executive Editor Brian Sozzi why the Binance hack doesn't scare him, how the Jensen Huang saga will become a political football for both parties, and why lawmakers trading stocks is \"outrageous.\""
+  },
+  {
+   "t": "",
+   "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
+   "src": "Motley Fool",
+   "time": "2026-12-24T10:05:01Z",
+   "url": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/",
+   "sum": "Tech ETFs are off their highs and underperforming the market right now."
+  },
+  {
+   "t": "WDC",
+   "title": "Sandisk Is Up 194% in 2026, but 70% Below Its June High. Take Profits, or Buy More?",
+   "src": "TIKR",
+   "time": "2026-12-24T09:50:18Z",
+   "url": "https://www.tikr.com/blog/sandisk-is-up-194-in-2026-but-70-below-its-june-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261224-ff3m2cj6",
+   "sum": "Key TakeawaysSandisk stock is up 194% in 2026 but sits 70% below its June high, as investors decided flash prices are near their peak. Micron said on Dec."
+  },
+  {
+   "t": "DELL",
+   "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+   "src": "Stocktwits",
+   "time": "2026-12-24T06:19:38Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z",
+   "sum": "The trio’s net worth increased about 50% each in 2026, according to Bloomberg."
+  },
+  {
+   "t": "BE",
+   "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-24T02:35:01Z",
+   "url": "https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/",
+   "sum": "One is expensive, the other cheap, but there's a reason why investors are paying up for one and not the other."
+  },
+  {
+   "t": "COHR",
+   "title": "24% Upside for Coherent After the Chip-Curb Selloff? Bank of America Thinks So, and Here’s How",
+   "src": "TIKR",
+   "time": "2026-12-24T01:50:23Z",
+   "url": "https://www.tikr.com/blog/24-upside-for-coherent-after-the-chip-curb-selloff-bank-of-america-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261224-g8w7wv3m",
+   "sum": "Key TakeawaysCoherent fell 13% on Dec. 22 after Congress passed a chip-export bill."
+  },
+  {
+   "t": "BE",
+   "title": "Bloom Energy (BE) Stock Could Trade At A Discount To Fair Value",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T00:14:27Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-could-trade-001427381.html",
+   "sum": "Bloom Energy has turned into one of the stronger performers in the clean power and AI infrastructure theme, and the sharp move in the stock now puts the spotlight on a simple question for you as an investor. Is the current share price at US$217.51 still grounded in the cash flows the business can realistically produce, or has sentiment started to run ahead of the underlying economics? The stock has delivered a very large 3 year return of about 13x, which raises the stakes for whether today’s..."
+  },
+  {
+   "t": "BE",
+   "title": "SpaceX’s $50 Billion Arizona Supercomputer Will Use “No Temporary Turbines or On-Site Power Plants.” Is Bloom Energy Shut Out?",
+   "src": "TIKR",
+   "time": "2026-12-23T23:51:20Z",
+   "url": "https://www.tikr.com/blog/spacexs-50-billion-arizona-supercomputer-will-use-no-temporary-turbines-or-on-site-power-plants-is-bloom-energy-shut-out?ref=yahoofinance&tlnk=yf-261223-7qq47mwr",
+   "sum": "Key TakeawaysSpaceX says its $50 billion Arizona supercomputer will rely on $3. 6 billion of grid upgrades that SpaceX pays for, with no temporary turbines or power plants on the site."
+  },
+  {
+   "t": "DELL",
+   "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
+   "src": "InvestorsHub",
+   "time": "2026-12-23T23:40:45Z",
+   "url": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group",
+   "sum": "Key TakeawaysU. S. stocks closed higher on Wednesday as stronger consumer spending offset a three-year high in core inflation, with the Nasdaq Composite up 1."
+  },
+  {
+   "t": "STX",
+   "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
    "src": "Insider Monkey",
-   "time": "2026-12-23T23:37:07Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/one-43-lam-research-lrcx-233707224.html",
-   "sum": "Lam Research Corporation (NASDAQ:LRCX) holds seventh place on our list of 10 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment. In 2017, Lam Research kept its dividend at 45 cents a share for the first three quarters. Someone who put $10,000 into the company on December 16, 2016, could still have seen […]"
+   "time": "2026-12-23T23:35:27Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html",
+   "sum": "Over a decade, reinvesting dividends added more than $15,000 to each of these five $10,000 investments. The winner paid 63 cents a share for 12 straight quarters. How did your dividend income rise 11 times in a row? On December 16, 2016, $10,000 bought just under 256 shares of a hard drive maker. Your first […]"
+  },
+  {
+   "t": "BE",
+   "title": "This AI Power Stock Could Be Your Ticket to Millionaire Status",
+   "src": "Motley Fool",
+   "time": "2026-12-23T23:34:01Z",
+   "url": "https://www.fool.com/investing/2026/12/23/this-ai-power-stock-could-be-your-ticket-to-millionaire-status/",
+   "sum": "Bloom Energy could be a great stock to buy, hold, and forget."
+  },
+  {
+   "t": "STX",
+   "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+   "src": "Insider Monkey",
+   "time": "2026-12-23T23:21:20Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+   "sum": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks […]"
   },
   {
    "t": "COHR",
@@ -19,12 +147,44 @@
    "sum": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp. (NYSE:COHR) ranked 7th on this list. Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time […]"
   },
   {
-   "t": "LRCX",
-   "title": "How Far Can Lam Research Stock Crash In The Next 12 Months?",
+   "t": "BE",
+   "title": "What Needs To Be True To Buy Bloom Energy Stock?",
    "src": "Trefis",
-   "time": "2026-12-23T21:53:46Z",
-   "url": "https://www.trefis.com/stock/lrcx/articles/637938/how-far-can-lam-research-stock-crash-by-2027/2026-12-23",
-   "sum": "Lam Research said on October 21 that it expects chipmakers to spend more than $200 billion on factory equipment in 2027. It also warned that short supply of clean-room space and some parts would keep limiting what the industry can deliver. Lam sells the etch and deposition machines bought with that money, so any delay makes the next year harder to call for its stock. If you own the shares, how much could that cost you over the next year."
+   "time": "2026-12-23T22:00:56Z",
+   "url": "https://www.trefis.com/stock/be/articles/637912/what-needs-to-be-true-to-buy-bloom-energy-stock/2026-12-23",
+   "sum": "Bloom Energy has gone from a loss two years ago to a solid profit, and its sales more than doubled over the past year. That's what makes it hard to call a smart buy, because the price you pay today already assumes much more of the same. What you're really deciding is how long that growth has to last, and whether the cash keeps up with it."
+  },
+  {
+   "t": "VRT",
+   "title": "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-23T21:50:02Z",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/23/caterpillar-vs-vertiv-which-industrial-stock-is-a-better-buy-for-2027/",
+   "sum": "Caterpillar's revenue reached almost $78 billion over the 12 months ended Sept. 30, while Vertiv's was more than $13 billion."
+  },
+  {
+   "t": "HPE",
+   "title": "What Does HPE Stock's Record Sales Growth Really Show?",
+   "src": "Trefis",
+   "time": "2026-12-23T21:32:33Z",
+   "url": "https://www.trefis.com/stock/hpe/articles/638001/what-does-hpe-stock-s-record-sales-growth-really-show/2026-12-23",
+   "sum": "One large technology company just sold about 50% more in a quarter than it did in the same quarter a year earlier. That company is Hewlett Packard Enterprise, and its sales growth in the quarter to October is the fastest it has posted in ten years. If you own HPE, you'll want to know how unusual that really is. So what would you guess a normal quarter looks like for HPE."
+  },
+  {
+   "t": "DELL",
+   "title": "Dell Technologies (DELL) is Crushing Wall Street With a 186% YTD Rally",
+   "src": "Insider Monkey",
+   "time": "2026-12-23T21:27:36Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-crushing-wall-212736179.html",
+   "sum": "Dell Technologies Inc. (NYSE:DELL) is one of the 10 Stocks With Jaw-Dropping 100-700% Gains This Year. Shares of Dell Technologies have surged by 186 percent year-to-date—albeit just a fraction of its highest climb of 373 percent this year—thanks to its increasingly important role in the artificial intelligence boom. Dell Technologies Inc. (NYSE:DELL) supplies servers and […]"
+  },
+  {
+   "t": "BE",
+   "title": "Bloom Energy (BE) Racks Up Massive 150% Gain So Far This Year",
+   "src": "Insider Monkey",
+   "time": "2026-12-23T21:08:10Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-racks-massive-150-210810422.html",
+   "sum": "Bloom Energy Corp. (NYSE:BE) is one of the 10 Stocks With Jaw-Dropping 100-700% Gains This Year. Bloom Energy saw its share price climb by 150 percent year-to-date, driven primarily by rosy growth prospects from rapid AI development. The stock has climbed to a 52-week high of $351.28, marking a jump of as much as 304 […]"
   },
   {
    "t": "",
@@ -33,166 +193,6 @@
    "time": "2026-12-23T20:50:04Z",
    "url": "https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23",
    "sum": "You have stopped working, or soon will, and your savings sit in up to three places: a brokerage account, a traditional IRA or workplace plan, and perhaps a Roth IRA. Each year you decide which one pays the bills. That choice matters because each account is taxed differently, and your income also sets what you pay for Medicare. An extra IRA withdrawal or a Roth conversion counts on this year's return only if done by December 31. A Roth conversion means moving IRA money into a Roth IRA and paying"
-  },
-  {
-   "t": "LRCX",
-   "title": "Lam Research Planned for Lower Sales in China Before the Export Bill Passed",
-   "src": "GuruFocus.com",
-   "time": "2026-12-23T20:34:52Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html",
-   "sum": "Lam Research shares fell 1.39% to $177.57 on Wednesday morning, a day after the chip export bill cleared Congress."
-  },
-  {
-   "t": "SNPS",
-   "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
-   "src": "Motley Fool",
-   "time": "2026-12-23T20:20:01Z",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/23/docusign-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/",
-   "sum": "Docusign generated about $3.4 billion in revenue over the 12 months ended Oct. 31, while Synopsys reported about $9.8 billion over the same period."
-  },
-  {
-   "t": "LRCX",
-   "title": "Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside",
-   "src": "TIKR",
-   "time": "2026-12-23T20:08:51Z",
-   "url": "https://www.tikr.com/blog/mizuho-cut-its-lam-research-target-to-275-from-360-it-still-sees-53-upside?ref=yahoofinance&tlnk=yf-261223-qm4rg67g",
-   "sum": "Key TakeawaysMizuho cut its Lam Research price target to $275 from $360 on Dec. 22 and kept its Outperform rating, which still leaves 53% upside."
-  },
-  {
-   "t": "SNPS",
-   "title": "Synopsys (SNPS) Launches Sentaurus II For Semiconductor R And D",
-   "src": "Simply Wall St.",
-   "time": "2026-12-23T20:06:08Z",
-   "url": "https://finance.yahoo.com/technology/articles/synopsys-snps-launches-sentaurus-ii-200608027.html",
-   "sum": "Synopsys (NasdaqGS:SNPS) has released Sentaurus II, a new TCAD platform for semiconductor R&D teams, integrating tools from the Ansys acquisition. The system combines GPU-accelerated simulation, agentic workflows, and AI-driven multiphysics analysis across the device to package design flow. Sentaurus II targets bottlenecks in complex chip design and manufacturing by supporting faster, larger scale virtual experiments for process engineers and device modelers. There is more to Synopsys than..."
-  },
-  {
-   "t": "",
-   "title": "KB Home Stock Is Back at 2023 Prices After Earnings. Is It Time to Buy the Dip?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T19:17:54Z",
-   "url": "https://247wallst.com/investing/2026/12/23/kb-home-stock-is-back-at-2023-prices-after-earnings-is-it-time-to-buy-the-dip/",
-   "sum": "KB Home trades at roughly 60 cents on the dollar of book value, yet management just warned the next quarter may barely turn a profit. Why a bargain on paper might not be one, and which rival is holding up better."
-  },
-  {
-   "t": "LRCX",
-   "title": "Why Did Applied Materials Stock Fall?",
-   "src": "Trefis",
-   "time": "2026-12-23T19:10:04Z",
-   "url": "https://www.trefis.com/stock/amat/articles/638082/why-did-applied-materials-stock-fall-2/2026-12-23",
-   "sum": "Applied Materials stock fell 5.6% on Tuesday, December 22, a day the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to December 22, and it filed nothing with the SEC on December 21 or 22. The drop came with its whole group: all 15 other semiconductor equipment and materials companies with a market value of $2 billion or more fell that day."
-  },
-  {
-   "t": "LRCX",
-   "title": "The China Chip Bill Could Make Micron a “Major Beneficiary.” Slower Chinese Fabs Weaken the Memory Bears’ Best Argument",
-   "src": "TIKR",
-   "time": "2026-12-23T19:06:40Z",
-   "url": "https://www.tikr.com/blog/the-china-chip-bill-could-make-micron-a-major-beneficiary-slower-chinese-fabs-weaken-the-memory-bears-best-argument?ref=yahoofinance&tlnk=yf-261223-rq836f48",
-   "sum": "Key TakeawaysCongress sent President Trump the Export Controls Modernization Act on Dec. 21, and memory stocks sold off, Micron among them."
-  },
-  {
-   "t": "MRVL",
-   "title": "What Is Driving Cerebras Stock?",
-   "src": "Trefis",
-   "time": "2026-12-23T18:40:08Z",
-   "url": "https://www.trefis.com/stock/cbrs/articles/638070/what-is-driving-cerebras-stock/2026-12-23",
-   "sum": "Cerebras Systems stock fell 9.5% on Tuesday, December 22, 2026, a session when the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to December 22, and it filed nothing with the SEC on December 21 or 22. The drop came on a day when 31 of the 32 other semiconductor companies with a market value of $2 billion or more also fell."
-  },
-  {
-   "t": "",
-   "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-   "src": "MarketBeat",
-   "time": "2026-12-23T18:25:00Z",
-   "url": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "sum": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-23T18:11:30Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181130720.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
-  },
-  {
-   "t": "MRVL",
-   "title": "Why Did Marvell Stock Fall On Tuesday?",
-   "src": "Trefis",
-   "time": "2026-12-23T18:10:04Z",
-   "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23",
-   "sum": "Marvell Technology stock fell 7.6% on Tuesday, December 22, while the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases from December 19 to December 22, and SEC filings on December 21 and 22, showed nothing for the company. Chip stocks fell that day after Congress passed a China chip bill tightening controls. Of the 32 other semiconductor companies with a market value of $2 billion or more, 31 ended lower."
-  },
-  {
-   "t": "",
-   "title": "This Paint Company Turned a $1,000 Investment Into More Than $21,000 in 20 Years",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T17:47:52Z",
-   "url": "https://247wallst.com/investing/2026/12/23/this-paint-company-turned-a-1000-investment-into-more-than-21000-in-20-years/",
-   "sum": "Sherwin-Williams rewarded patient shareholders for two decades, yet the last five years tell a very different story. With housing sputtering and the stock priced for a rebound, can its company-owned stores keep the streak alive?"
-  },
-  {
-   "t": "COHR",
-   "title": "Is Coherent Stock Safer Or Riskier Than A Year Ago?",
-   "src": "Trefis",
-   "time": "2026-12-23T17:40:04Z",
-   "url": "https://www.trefis.com/stock/cohr/articles/637990/is-coherent-stock-safer-or-riskier-than-a-year-ago/2026-12-23",
-   "sum": "If you own Coherent, you probably bought a fast-growing maker of the optical parts that link AI data centers. The shares fell 12.6% on Tuesday, December 22, weeks after results for the three months to September, so it is a fair moment to look again. Is Coherent riskier to hold now than it was a year ago."
-  },
-  {
-   "t": "COHR",
-   "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T16:55:09Z",
-   "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/",
-   "sum": "Lumentum has ridden the AI optical boom to a blockbuster year, yet a $115 billion Marvell deal now hinges on regulators in Beijing and a obscure chip material. Can the rally survive a long wait on China's verdict?"
-  },
-  {
-   "t": "",
-   "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T16:33:45Z",
-   "url": "https://247wallst.com/investing/etf/2026/12/23/the-best-etf-for-retirees-who-own-too-much-spy-vxus-holds-8986-stocks-outside-the-u-s-and-yields-2-77/",
-   "sum": "Your retirement checks depend on one economy, one currency and a handful of tech giants. A fund that trails the S&P 500 in most windows may still earn a spot, but its payout pattern could surprise anyone counting on steady income."
-  },
-  {
-   "t": "MRVL",
-   "title": "Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security",
-   "src": "Simply Wall St.",
-   "time": "2026-12-23T16:08:11Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-receives-nist-160811660.html",
-   "sum": "Marvell Technology (NasdaqGS:MRVL) reported NIST certification for its LiquidSecurity 2 hardware security module on post-quantum cryptography algorithms. The certification allows immediate use of NIST-approved quantum-safe software signing for AI data center infrastructure clients. Enterprise customers using LiquidSecurity 2 can now deploy quantum-resilient code signing without replacing existing AI data center hardware. NIST approval for LiquidSecurity 2 shifts Marvell's role in..."
-  },
-  {
-   "t": "MPWR",
-   "title": "Could You Have Seen Monolithic Power Stock's Run Coming?",
-   "src": "Trefis",
-   "time": "2026-12-23T15:30:04Z",
-   "url": "https://www.trefis.com/stock/mpwr/articles/637952/could-you-have-seen-monolithic-power-stock-s-run-coming/2026-12-23",
-   "sum": "Shares of Monolithic Power Systems returned about 52% between December 19, 2025 and December 22, 2026, against about 8% for the S&P 500. The company sells chips and modules that manage power in data centers, cars and robots, and the run came as its sales growth sped up on demand from data center customers. If you missed it, the useful question is whether that was visible before the shares moved, and whether it still is."
-  },
-  {
-   "t": "CDNS",
-   "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T15:23:53Z",
-   "url": "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/",
-   "sum": "A policy scare and an AI chip-design demo wiped billions off Cadence in a single session, yet the company just raised guidance for the third time. Is Wall Street punishing a real threat or a phantom one?"
-  },
-  {
-   "t": "",
-   "title": "Earned Interest: Gen Z Knows What Its Time Is Worth",
-   "src": "etf.com",
-   "time": "2026-12-23T15:12:40Z",
-   "url": "https://www.etf.com/sections/podcasts/earned-interest-gen-z-knows-what-its-time-worth?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
-   "sum": "Don't underestimate your younger investors as Gen Z may be more money-savvy and transparent than their predecessors, according to Cliff Cornell on the latest episode of Earned Interest."
-  },
-  {
-   "t": "",
-   "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors Today",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-23T15:07:42Z",
-   "url": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/",
-   "sum": "Fear drained out of the market in a matter of days, but a hot inflation print, a Fed statement at 2 p.m., and a shaky chip giant could change that fast. Why does a calm VIX deserve suspicion right now?"
   }
  ]
 }
