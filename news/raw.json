@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T01:39:49+00:00",
- "asof": "2026-12-23",
+ "generated": "2026-12-25T06:24:39+00:00",
+ "asof": "2026-12-24",
  "items": [
   {
    "t": "",
@@ -11,7 +11,7 @@
    "sum": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation."
   },
   {
-   "t": "BE",
+   "t": "MRVL",
    "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
    "src": "Stocktwits",
    "time": "2026-12-24T22:36:22Z",
@@ -75,6 +75,22 @@
    "sum": "If you had backed Hewlett Packard Enterprise when AI hype met real uncertainty about tariffs, the DOJ lawsuit, and Juniper integration risk, the outcome would look very different on your screen today. Holding Hewlett Packard Enterprise from the start of the year would have returned 109.9%, including dividends. If you were weighing those bullish AI and cloud forecasts against bearish worries over margins and leverage back on 2026-01-01, which side of that debate would you trust now? A..."
   },
   {
+   "t": "TMUS",
+   "title": "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
+   "src": "TIKR",
+   "time": "2026-12-24T20:36:27Z",
+   "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
+   "sum": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile’s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner."
+  },
+  {
+   "t": "ANT",
+   "title": "TeraWulf (WULF) Stock Could Be Overvalued As $5.25B AI Bond Deal Lands",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T20:17:32Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-stock-could-overvalued-201732471.html",
+   "sum": "TeraWulf has been through a sharp rerating over the past few years, and the stock now trades against a very different business mix that is increasingly tied to AI data centers rather than only bitcoin mining. With that backdrop, the live question for investors is whether the current share price is adequately supported by the company's sales. Over the past three years the share price has gained about 263.9%, which puts a lot of weight on whether the revenue base can justify where the..."
+  },
+  {
    "t": "DELL",
    "title": "Dell Stock Rises With $132 Billion in AI Orders. How Fast Can It Ship?",
    "src": "GuruFocus.com",
@@ -83,52 +99,52 @@
    "sum": "Dell gained 2.89% Thursday as Investing.com linked the move to its place in a mega-cap index."
   },
   {
-   "t": "STX",
-   "title": "Seagate's Record Margin Could Be A Warning Sign",
-   "src": "Trefis",
-   "time": "2026-12-24T19:05:05Z",
-   "url": "https://www.trefis.com/stock/stx/articles/638350/seagate-s-record-margin-could-be-a-warning-sign/2026-12-24",
-   "sum": "If you own Seagate Technology or are thinking of buying it, the hard drive maker has never been more profitable. It kept about 49% of its sales as operating profit in the quarter that ended in early October, far above its best quarter before this boom, about 27% in early 2012. That matters because Seagate's own history shows how hard a high margin can be to hold on to. In the last cycle, after the margin peaked in late 2021, the stock was about 40% lower a year later. The stock closed at about $"
+   "t": "MRVL",
+   "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
+   "src": "Zacks",
+   "time": "2026-12-24T19:00:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html",
+   "sum": "Could Marvell outperform Nvidia in 2027? Explore its AI-driven growth, bullish earnings outlook, and strategic Lumentum acquisition."
   },
   {
-   "t": "WDC",
-   "title": "Is Western Digital Stock Really Expensive?",
-   "src": "Trefis",
-   "time": "2026-12-24T18:40:05Z",
-   "url": "https://www.trefis.com/stock/wdc/articles/638290/is-western-digital-stock-really-expensive/2026-12-24",
-   "sum": "Western Digital stock costs about 25 times its underlying profit over the past twelve months, which leaves out one-time items and adds back stock-based pay after tax. That looks like a lot after the shares more than doubled over the past year, but the price you pay today is for the profit still to come. So how does it look against the profit expected over the next two years."
+   "t": "MRVL",
+   "title": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
+   "src": "Zacks",
+   "time": "2026-12-24T18:31:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nextera-energy-183100154.html",
+   "sum": "NextEra Energy, Union Pacific and Lockheed Martin benefit from rising power demand, railroad efficiencies and robust defense orders despite execution risks."
   },
   {
-   "t": "NVDA",
-   "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-24T18:37:27Z",
-   "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
-   "sum": "Yahoo Finance Executive Editor Brian Sozzi warns investors to stop falling for celebrity CEOs - pointing to Nvidia (NVDA) CEO Jensen Huang and American Express (AXP) CEO Stephen Squeri's lawsuit as cautionary examples - and to focus on business fundamentals instead."
+   "t": "MRVL",
+   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "src": "Reuters",
+   "time": "2026-12-24T18:26:07Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+   "sum": "By Saeed Azhar, Avinash P and Anjana Jayakrishnan Nair NEW YORK, Dec 24 (Reuters) - Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve"
   },
   {
-   "t": "NVDA",
-   "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-24T18:35:40Z",
-   "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
-   "sum": "Constellation Research founder and principal analyst R \"Ray\" Wang sits down with Yahoo Finance Executive Editor Brian Sozzi to look ahead to 2027 and whether Nvidia (NVDA) will maintain its growth narrative in the new year despite the recent scandals surrounding CEO Jensen Huang."
+   "t": "MRVL",
+   "title": "Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T18:10:52Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/post-quantum-security-approval-might-181052117.html",
+   "sum": "Marvell Technology reported that its LiquidSecurity 2 hardware security module previously received FIPS 140-3 Level 3 approval and has now been certified by NIST for two post-quantum cryptography algorithms, ML-KEM and ML-DSA, enabling immediate use of NIST-approved quantum resistant signing for AI and cloud data center workloads. This certification gives Marvell a concrete product advantage in quantum safe security for large cloud and AI infrastructures, where customers can upgrade to new..."
   },
   {
-   "t": "NVDA",
-   "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-   "src": "Yahoo Finance",
-   "time": "2026-12-24T18:33:42Z",
-   "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
-   "sum": "Trump signaled that he'll sign the sweeping AI chips export bill."
+   "t": "MRVL",
+   "title": "Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T18:09:18Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html",
+   "sum": "Lumentum Holdings has delivered an extremely strong share price run in recent years and is now at the center of a large all stock acquisition proposal, which naturally raises the question of whether the current market value lines up with the cash flows the business can generate. Over the past 3 years the stock has produced a very large total return of about 11x, so a lot now depends on whether the underlying cash flows can support that kind of move. The planned all stock sale to Marvell,..."
   },
   {
-   "t": "NVDA",
-   "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-24T18:29:18Z",
-   "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
-   "sum": "President Trump told NBC News that he plans to sign a bill tightening export controls on advanced AI chips. \n\nGeorge Seay, Annandale Capital founder and chairman, joins Yahoo Finance Executive Editor Brian Sozzi to discuss how limits on chip shipments to China are bullish for the market and for tech stocks, even if they hurt near-term revenue and profits and could expose more Nvidia-style problems (NVDA)."
+   "t": "ADBE",
+   "title": "AI Commerce Tools Could Be A Game Changer For Adobe (ADBE)",
+   "src": "Simply Wall St.",
+   "time": "2026-12-24T18:09:11Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
+   "sum": "Adobe recently rolled out new AI tools inside Adobe CX Enterprise that let brands recognize personal AI agents, understand shopping intent and streamline agent-led transactions across discovery, checkout and post-purchase journeys. The new Personal Agent Optimization, Experience Manager Sites Optimizer and Commerce Business Agent tools target a growing blind spot where AI agents generate high-intent traffic but often hit errors that block purchases, directly tying Adobe’s AI push to real..."
   },
   {
    "t": "DELL",
@@ -145,22 +161,6 @@
    "time": "2026-12-24T17:57:28Z",
    "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn",
    "sum": "Jefferies believes SpaceX's progress toward adding 10 GW of computing capacity in 2027 could help re-rate power stocks and revive enthusiasm for the AI trade, according to The Fly."
-  },
-  {
-   "t": "COHR",
-   "title": "What Next For Coherent Stock After The Jump?",
-   "src": "Trefis",
-   "time": "2026-12-24T17:55:03Z",
-   "url": "https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24",
-   "sum": "Coherent stock rose 5.3% on Wednesday, December 23. The S&P 500 gained 0.8% that day, and other electronic components makers rose much less. The earnings calendar and S&P index announcements showed nothing for the company from December 20 to 23, and it filed nothing with the SEC on December 22 or 23. The bigger test is the company's next report, expected in February 2027, and whether revenue lands inside the range Coherent gave for the three months to December."
-  },
-  {
-   "t": "COHR",
-   "title": "Can Coherent's Manufacturing Expansion Unlock Its Next Growth Phase?",
-   "src": "Zacks",
-   "time": "2026-12-24T17:50:00Z",
-   "url": "https://finance.yahoo.com/technology/articles/coherents-manufacturing-expansion-unlock-next-175000760.html",
-   "sum": "COHR scales manufacturing to meet rising optical connectivity demand, with a major long-term agreement adding visibility to its growth prospects."
   },
   {
    "t": "HPE",
