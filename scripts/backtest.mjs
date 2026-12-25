@@ -79,10 +79,10 @@ const base = ruleStat["（全銘柄の平均）"];
 const rules = Object.entries(ruleStat).filter(([k]) => k !== "（全銘柄の平均）").map(([lab, r]) => ({
   rule: lab, n: r.n,
   ex: H.map((_, k) => pct(r.s[k] / r.n)), // その条件を満たした銘柄の、SPYに対する平均の超過リターン（%）
-  edge: H.map((_, k) => pct(r.s[k] / r.n - base.s[k] / base.n)), // 全銘柄の平均との差（%）
+  edge: H.map((_, k) => (ruleDay[lab]?.[k]?.length ? pct(mean(ruleDay[lab][k])) : null)), // 全銘柄の平均との差（%、テスト日ごとの差の平均。t値と同じ物差し）
   win: H.map((_, k) => Math.round((r.w[k] / r.n) * 100)), // SPYを上回った割合（%）
   t: H.map((h, k) => tstat(ruleDay[lab]?.[k] || [], h)), // テスト日ごとの差のt値（期間の重なりを補正）
-})).sort((a, b) => b.edge[2] - a.edge[2]);
+})).sort((a, b) => (b.edge[2] ?? -99) - (a.edge[2] ?? -99));
 const out = {
   generated: new Date().toISOString(), period: [top[0]?.d, top[top.length - 1]?.d], tests: top.length, step: STEP, horizons: H, universe: tick.length,
   top10: {
