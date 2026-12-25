@@ -176,7 +176,7 @@ def prices(tickers, young_ok=()):
     for i in range(0, len(tickers), 100):
         chunk = tickers[i:i + 100]
         df = yf.download([ysym(t) for t in chunk] + [INDEX], period="3y", interval="1d", auto_adjust=True,
-                         group_by="ticker", threads=True, progress=False)
+                         actions=True, group_by="ticker", threads=True, progress=False)  # 配当・株式分割も一緒に取る
         if dates is None:
             ix = df[INDEX].dropna(subset=["Close"])
             dates, idx = ix.index, [r(v) for v in ix["Close"]]
@@ -193,12 +193,21 @@ def prices(tickers, young_ok=()):
             continue
         ipo = int(valid.values.argmax())  # 上場が3年より最近の銘柄は、最初の取引日の位置
         last = int(len(valid) - 1 - valid.values[::-1].argmax())  # 最後に株価が取れた日の位置（その後は前日の値で埋めている）
+        d0 = d  # 埋める前（配当・分割はその日だけの値なので、埋めた後のものは使わない）
         d = d.ffill().bfill()
         out[t] = {k: [r(v) for v in d[c]] for k, c in (("o", "Open"), ("h", "High"), ("l", "Low"), ("c", "Close"))}
         vol = [r(v / 1e6, 2) for v in d["Volume"].fillna(0)]  # 百万株
         out[t]["v"] = [0 if i < ipo else v for i, v in enumerate(vol)]
         out[t]["ipo"] = ipo
         out[t]["last"] = last
+        # 株式分割（[日付, 比率]。2なら1株→2株）と配当（[権利落ち日, 1株あたり]。分割調整後の値）
+        try:
+            sp = d0["Stock Splits"] if "Stock Splits" in d0 else None
+            out[t]["spl"] = [[dates[i].strftime("%Y-%m-%d"), r(float(v), 4)] for i, v in enumerate(sp.fillna(0)) if v and v > 0] if sp is not None else []
+            dv = d0["Dividends"] if "Dividends" in d0 else None
+            out[t]["div"] = [[dates[i].strftime("%Y-%m-%d"), r(float(v), 4)] for i, v in enumerate(dv.fillna(0)) if v and v > 0] if dv is not None else []
+        except Exception:
+            out[t]["spl"], out[t]["div"] = [], []
     return dates, idx, out
 
 
@@ -791,12 +800,14 @@ def main():
                 market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap, "young": 1,
                                "c": p["c"][p["ipo"]:][-MKT_DAYS:], "h": p["h"][p["ipo"]:][-MKT_DAYS:], "l": p["l"][p["ipo"]:][-MKT_DAYS:],
                                "v": p["v"][p["ipo"]:][-MKT_DAYS:], "ed": f.get("ed"),
+                               **({"spl": p["spl"]} if p.get("spl") else {}), **({"div": p["div"]} if p.get("div") else {}),
                                **({"etf": 1} if etf else {})})
             continue
         market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap,
                        "c": p["c"][-MKT_DAYS:], "h": p["h"][-MKT_DAYS:], "l": p["l"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:],
                        "iv": iv, **({"ivd": ivd} if iv else {}), "ed": f.get("ed"),
                        **({"stale": dates[p["last"]].strftime("%Y-%m-%d")} if p.get("last", n - 1) < n - 1 else {}),  # 最新日の株価が取れていない
+                       **({"spl": p["spl"]} if p.get("spl") else {}), **({"div": [x for x in p["div"] if x[0] >= dates[-MKT_DAYS].strftime("%Y-%m-%d")]} if p.get("div") else {}),
                        **({"ivr": ivrank(ivh.get(t))} if iv and ivrank(ivh.get(t)) is not None else {}),
                        **({"sp": sp} if sp else {}),
                        "lf": light(f, price, cap), **({"etf": 1} if etf else {})})
