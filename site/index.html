@@ -73,6 +73,7 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(
 .pvh{display:flex;gap:14px;flex-wrap:wrap;align-items:baseline;margin:8px 0 4px}.pvh b{font:700 22px 'Space Grotesk',sans-serif}.pvh span{font-size:13px;color:var(--mute)}.pvw{position:relative}#pvSvg{touch-action:pan-y;display:block}.pvtip{position:absolute;top:-6px;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 9px;font-size:12px;line-height:1.45;box-shadow:0 4px 14px #0002;pointer-events:none;display:flex;flex-direction:column;white-space:nowrap}.pvtip[hidden]{display:none}.pvtip b{font-weight:700}.pvnd{margin-top:6px}.pvnd summary{font-size:12.5px;color:var(--mute);cursor:pointer;min-height:32px;display:flex;align-items:center}.pvleg{display:flex;gap:12px;font-size:12px;color:var(--mute);margin-top:2px}.pvleg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:3px;margin-right:4px}
 #pvSeg,#pvMode{display:flex;gap:6px;flex-wrap:wrap}#pvMode button{font:600 13px Inter,sans-serif;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:34px}#pvMode button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}#pvSeg button{font:600 13px Inter,sans-serif;padding:6px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:34px}#pvSeg button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 .addbox{background:color-mix(in srgb,var(--acc) 10%,transparent)!important}
+.pmsg.warnmsg{background:color-mix(in srgb,var(--dn) 12%,transparent);color:var(--dn);font-weight:600}
 .swarn{margin:8px 0 0;padding:0;list-style:none}.swarn li{font-size:13.5px;line-height:1.5;padding:6px 10px;border-radius:9px;margin:4px 0;background:color-mix(in srgb,#e0a000 14%,transparent)}.swarn li.dn{background:color-mix(in srgb,var(--dn) 12%,transparent);color:var(--dn);font-weight:600}.sgz{margin:8px 0 2px}.sgz .gzb{height:12px}.sgz .be{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mute)}.sgl{display:flex;justify-content:space-between;font-size:11.5px;color:var(--mute);margin-top:4px}
 .tkc{display:inline-flex;gap:4px;align-items:baseline;padding:3px 9px;border-radius:99px;background:color-mix(in srgb,var(--b1) 12%,transparent);color:var(--ink);font-weight:700;font-size:13.5px;text-decoration:none}.tkc small{font-weight:600;font-size:11.5px;color:var(--mute)}.prow .none{font-size:14px;color:var(--mute)}
 .cnt{display:flex;flex-wrap:wrap;gap:5px}.cnt span{font-size:13px;padding:3px 9px;border-radius:8px;background:var(--bg)}.cnt b{font-family:"Space Grotesk",Inter,sans-serif;margin-left:3px}
@@ -578,7 +579,7 @@ function renderIdx(){if(!IXS.length){$('#ixg').innerHTML='<p class="note">指数
     const lo=Math.min(...c,base),hi=Math.max(...c,base),n=c.length,up=c[n-1]>=base,X=j=>j/(n-1)*W,Y=v=>3+(hi-v)/((hi-lo)||1)*(H-6),d=c.map((v,j)=>(j?'L':'M')+X(j).toFixed(1)+','+Y(v).toFixed(1)).join('');
     return(useI?`<line x1="0" x2="${W}" y1="${Y(base)}" y2="${Y(base)}" stroke="var(--mute)" stroke-dasharray="3 3"/>`:'')+`<path d="${d}L${W},${H}L0,${H}Z" fill="var(--${up?'up':'dn'})" opacity=".12"/><path d="${d}" fill="none" stroke="var(--${up?'up':'dn'})" stroke-width="1.6"/>`})});
   const last=IXS.map(x=>x.d[x.d.length-1]).sort().pop();
-  $('#ixNote').textContent=`${LIVE?'':'サンプル。'}各市場の最終取引日の終値（最新 ${last}）。${day?'1日のチャートは最後の取引時間の5分足で、点線は前日の終値。時刻はこの端末の時刻。':''}米10年金利の変化はポイント差。メモリ株指数は、DRAMの値段の代わりに大手3社の株価を1年前＝100にして平均したもの。`}
+  $('#ixNote').textContent=`${LIVE?'':'サンプル。'}各市場の最終取引日の終値（最新 ${last}）。${day?'1日のチャートは最後の取引時間の5分足で、点線は前日の終値。時刻はこの端末の時刻。':''}米10年金利の変化はポイント差。メモリ株指数は、DRAMの値段の代わりに大手3社の株価を1年前＝100にして平均したもの。${IXS.some(x=>x.note)?'Yahooの日足の反映が指数と個別株でずれた日は、個別株と同じ日にそろえて表示しているよ。':''}`}
 const SENT={pos:['▲ 好材料','pos'],neg:['▼ 悪材料','neg'],mix:['◆ 強弱まちまち','mix'],neu:['● 中立','']};
 const sk=x=>SENT[x&&x.s]?x.s:'neu';
 function newsSum(items){const c={pos:0,neg:0,mix:0,neu:0};items.forEach(x=>c[sk(x)]++);$('#nsum').innerHTML=items.some(x=>x.s)?`<span class="up">▲ 好材料 ${c.pos}</span><span class="dn">▼ 悪材料 ${c.neg}</span>${c.mix?`<span style="color:var(--s3)">◆ まちまち ${c.mix}</span>`:''}${c.neu?`<span style="color:var(--mute)">● 中立 ${c.neu}</span>`:''}`:''}
@@ -753,7 +754,7 @@ function demoF(o){const F=fund(o),Q=F.Q,ytdRev=sum(Q.slice(12,15).map(q=>q.rev))
     g:F.g,perT:F.perT,fwd:F.fwd,fwdLab:'予想PER（27年）',psrNow:F.psrNow,revTTM:F.revTTM,perD:F.perD,fwdD:F.fwdD,
     peHist:[2021,2022,2023,2024,2025].map(y=>({lab:y+'年末',v:F.fper[y]})),peLab:'予想PER',psrHist:[2021,2022,2023,2024,2025].map(y=>({lab:y+'年末',v:F.psr[y]})),
     an:F.an,dip:F.dip>=7&&F.dip<15?ql(Q[F.dip]).replace('|',' '):null}}
-const qlab=d=>`${String(d.getFullYear()).slice(2)}年|${['1-3','4-6','7-9','10-12'][Math.floor(d.getMonth()/3)]}月`;
+const qlab=d=>{const e=new Date(d);if(e.getDate()<=7)e.setDate(0);const m=e.getMonth()+1,s=(m+9)%12+1;return`${String(e.getFullYear()).slice(2)}年|${s}-${m}月`};
 const dt=s=>new Date(s+'T00:00:00');
 function priceAt(o,d){let i=-1;for(let k=0;k<ND;k++){if(o.d[k]<=d)i=k;else break}return i>=(o.ipo||0)+20?o.c[i]:null}
 function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
@@ -1048,7 +1049,7 @@ function nextPlanDate(pl){const n=new Date();n.setHours(0,0,0,0);const st=new Da
   if(pl.freq==='w'){t=new Date(Math.max(n,st));while(t.getDay()!==+pl.wd)t.setDate(t.getDate()+1)}else{t=new Date(Math.max(n,st));const d=Math.min(+pl.day,28);if(t.getDate()>d)t=new Date(t.getFullYear(),t.getMonth()+1,d);else t=new Date(t.getFullYear(),t.getMonth(),d)}
   return`${t.getMonth()+1}/${t.getDate()}（${WD[t.getDay()]}）`}
 let PMSG='';
-function applyPlans(){const P=pLoad();let ch=false;const done=[];
+function applyPlans(){if(!LIVE)return;/* 実データが読めないとき（サンプル表示）は積立を記録しない */const P=pLoad();let ch=false;const done=[];
   for(const p of P.open){const pl=p.plan;if(p.kind!=='core'||!pl||!(pl.amt>0))continue;const o=byT(p.t);if(!o)continue;
     for(const i of planDates(pl,o)){const ds=ymd(o.d[i]);if(pl.last&&ds<=pl.last)continue;const px_=o.c[i];if(!(px_>0))continue;
       const hi=Math.max(...o.c.slice(Math.max(0,i-251),i+1)),dip=px_/hi-1<=-.10,amt=pl.amt*(dip&&pl.boost>1?pl.boost:1),q=+(amt/px_).toFixed(6);
@@ -1117,7 +1118,7 @@ function renderHold(){applyPlans();const P=pLoad();let val=0,cost=0,day=0;
   const rows=P.open.map(p=>{const r=pEval(p);if(r.last!=null){val+=r.last*p.qty;cost+=p.px*p.qty;day+=r.last*p.qty*(r.o.chg/100)/(1+r.o.chg/100)}else{val+=p.px*p.qty;cost+=p.px*p.qty}return[p,r]});
   rows.sort((a,b)=>(b[1].w.some(x=>x[1]==='neg')-a[1].w.some(x=>x[1]==='neg'))||((a[1].pl??0)-(b[1].pl??0)));
   const tp=cost?(val/cost-1)*100:0;
-  {const m=$('#pmsg');m.hidden=!PMSG;m.textContent=PMSG;}
+  {const m=$('#pmsg');if(!LIVE){m.hidden=false;m.className='pmsg warnmsg';m.textContent='⚠ 株価データを読み込めなかったので、いまはサンプルの値動きで表示しているよ。損益や知らせは正しくないので判断に使わないでね。積立の自動記録も止めてある。時間をおいて開き直してみて。'}else{m.className='pmsg';m.hidden=!PMSG;m.textContent=PMSG}}
   $('#psum').innerHTML=P.open.length?`<div><span>評価額</span><b>${usd(val)}</b><small>${P.open.length}銘柄</small></div><div><span>含み損益</span><b class="${cls(val-cost)}">${usd(val-cost).replace(/^\$/,'+$')}</b><small class="${cls(tp)}">${sgn(tp)}</small></div><div><span>今日の損益</span><b class="${cls(day)}">${usd(day).replace(/^\$/,'+$')}</b><small>前日比</small></div>`:'';
   const item=([p,r])=>{const o=r.o,L=r.last;
     let bar='';if(L!=null&&!r.core&&r.stop&&L<=r.stop){bar=`<div class="gz"><div class="gzt"><span class="dn">${r.LB||'損切り'}ラインを割っている</span><span class="dn"><b>${pct((L/r.stop-1)*100)}</b></span></div><p class="memo" style="margin:0">${r.LB||'損切り'} ${px(r.stop)} ／ 今 ${px(L)}</p></div>`}else if(L!=null&&!r.core&&r.stop){const t1n=p.kind==='trade'&&(p.tpDone||0)>=1&&p.target2>p.target,tg=(t1n?p.target2:p.target)||null,tgL=p.target2>p.target?(t1n?'目標②':'目標①'):'目標',hi=Math.max(tg||0,p.kind==='trade'&&p.target2>p.target?p.target2:0)||Math.max(p.px*1.2,L*1.05),lo=r.stop,span=hi-lo,X=v=>Math.max(0,Math.min(100,(v-lo)/span*100)).toFixed(1),ds=(L/r.stop-1)*100,dt=tg?(tg/L-1)*100:null;
@@ -1168,7 +1169,7 @@ function pvSeries(){const P=pLoad(),units=[];
     if(u.to&&sh!=null){let si=ds.findIndex(d=>d>=u.to);if(si<0)si=ND-1;const b=sp(si)||sp(lastI);if(b)for(let i=si;i<ND;i++)breal[i]+=sh*b-u.q*u.px}});
   const real=new Array(ND).fill(0);P.closed.forEach(c=>{if(!c.sellDate)return;for(let i=0;i<ND;i++)if(ds[i]>=c.sellDate)real[i]+=(c.sellPx-c.px)*c.qty});
   return{ds,val,cost,has,real,bval,breal,spy:!!(spy&&spy.c),miss:[...miss],n:units.length}}
-function renderPV(){const card=$('#pvCard'),P=pLoad();if(!P.open.length&&!P.closed.length){card.hidden=true;return}card.hidden=false;
+function renderPV(){const card=$('#pvCard'),P=pLoad();if(!LIVE||(!P.open.length&&!P.closed.length)){card.hidden=true;return}card.hidden=false;
   const R=pvSeries();let first=R.has.findIndex(x=>x);if(first<0){$('#pvChart').innerHTML='<p class="note">株価データのある保有がないよ。</p>';$('#pvHead').innerHTML='';return}
   let st=PVD===999?first:PVD===0?Math.max(first,R.ds.findIndex(d=>d.slice(0,4)===R.ds[ND-1].slice(0,4))):Math.max(first,ND-1-PVD);
   const I=[];for(let i=st;i<ND;i++)I.push(i);

@@ -404,9 +404,19 @@ def log_estimates(f, elog):
     elog = dict(elog or {})
     q = f.get("q") or []
     rev0q = (f.get("est") or {}).get("rev0q")
-    if q and rev0q:
+    led = f.get("led")
+    # 決算発表のあと、Yahoo の「今の四半期の予想」は次の四半期に切り替わるのに、四半期の実績表はしばらく古いまま。
+    # その間に記録すると、次の四半期の予想を発表済みの四半期に付けてしまうので、実績表が追いつくまで記録しない。
+    lag = bool(q and led and (pd.Timestamp(led) - pd.Timestamp(q[-1]["d"])).days > 75)
+    if q and rev0q and not lag:
         elog[month_key(pd.Timestamp(q[-1]["d"]) + pd.offsets.MonthEnd(3))] = rev0q
+    # 過去にその誤りで上書きされた記録（隣の四半期とまったく同じ値）は消す
+    ks = sorted(elog)
+    for a, b in zip(ks, ks[1:]):
+        if elog.get(a) is not None and elog.get(a) == elog.get(b):
+            elog.pop(a, None)
     for x in q:
+        x.pop("rest", None)
         d = pd.Timestamp(x["d"])
         for k in (month_key(d), month_key(d + pd.offsets.MonthEnd(1)), month_key(d - pd.offsets.MonthEnd(1))):
             if k in elog:
@@ -658,6 +668,12 @@ def main():
         else:
             fund[t] = old
     print(f"決算を取り直した銘柄 {refreshed}", flush=True)
+    for t, v in fund.items():  # 取り直さなかった銘柄も、売上予想の記録の誤りをここで直す
+        try:
+            if v and v.get("f") and v["f"].get("q") and v["f"].get("elog") is not None:
+                log_estimates(v["f"], v["f"]["elog"])
+        except Exception:
+            traceback.print_exc()
 
     n = len(dates)
     (OUT / "t").mkdir(parents=True, exist_ok=True)
@@ -751,7 +767,18 @@ def main():
         sys.exit(f"取得できた銘柄が {len(market)} 件しかないので中止します")
     big = [m for m in market if not m.get("etf") and (m["cap"] or 0) > 50e9 and len(m["c"]) > 1]
     movers = [m["t"] for m in sorted(big, key=lambda m: -abs(m["c"][-1] / m["c"][-2] - 1))[:8]]
-    data = {"asof": dates[-1].strftime("%Y-%m-%d"), "indices": indices(), "news": news(movers),
+    asof = dates[-1].strftime("%Y-%m-%d")
+    old_asof = ((get_json(base + "market.json") if base else None) or {}).get("asof")
+    if old_asof and asof < old_asof:
+        sys.exit(f"取得した株価（{asof}）が公開中のデータ（{old_asof}）より古いので、公開しません")
+    idxs = indices()
+    for it in idxs:  # 指数も個別株と同じ取引日にそろえる（Yahoo の日足の反映が銘柄によってずれることがあるため）
+        if it.get("d") and it["d"][-1] > asof:
+            k = sum(1 for d in it["d"] if d <= asof)
+            it["d"], it["c"] = it["d"][:k], it["c"][:k]
+            it.pop("i", None)
+            it["note"] = f"個別株のデータ（{asof}）にそろえて表示"
+    data = {"asof": asof, "indices": idxs, "news": news(movers),
             "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "dates": [d.strftime("%Y-%m-%d") for d in dates], "idx": idx, "stocks": market}
     # Claude が毎朝読んで日本語にまとめるための、ニュースの元データ（リポジトリに保存する）
