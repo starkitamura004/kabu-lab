@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-25T06:24:39+00:00",
+ "generated": "2026-12-25T08:51:59+00:00",
  "asof": "2026-12-24",
  "items": [
+  {
+   "t": "ANT",
+   "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+   "src": "Investing.com",
+   "time": "2026-12-25T08:03:18Z",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html",
+   "sum": "Investing.com-- Bitcoin rose on Friday, extending a rebound from earlier this week as broader gains in risk-driven assets helped spur gains in cryptocurrencies."
+  },
+  {
+   "t": "ANT",
+   "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
+   "src": "BeInCrypto",
+   "time": "2026-12-25T07:59:17Z",
+   "url": "https://beincrypto.com/bitcoin-price-santa-rally-50000/?utm_source=yahoo&utm_medium=syndication",
+   "sum": "Bitcoin surged above $50,000 on Christmas Eve, gaining as much as 6% and reviving hopes for a Santa Claus rally."
+  },
   {
    "t": "",
    "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
@@ -81,14 +97,6 @@
    "time": "2026-12-24T20:36:27Z",
    "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
    "sum": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile’s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner."
-  },
-  {
-   "t": "ANT",
-   "title": "TeraWulf (WULF) Stock Could Be Overvalued As $5.25B AI Bond Deal Lands",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T20:17:32Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-stock-could-overvalued-201732471.html",
-   "sum": "TeraWulf has been through a sharp rerating over the past few years, and the stock now trades against a very different business mix that is increasingly tied to AI data centers rather than only bitcoin mining. With that backdrop, the live question for investors is whether the current share price is adequately supported by the company's sales. Over the past three years the share price has gained about 263.9%, which puts a lot of weight on whether the revenue base can justify where the..."
   },
   {
    "t": "DELL",
@@ -185,14 +193,6 @@
    "time": "2026-12-24T17:12:08Z",
    "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
    "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
-  },
-  {
-   "t": "HPE",
-   "title": "Hewlett Packard Enterprise (HPE) Stock May Trade At A Discount Following Its 254% Run",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T17:09:28Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-stock-170928062.html",
-   "sum": "Hewlett Packard Enterprise has seen its stock climb sharply in recent years, and the question now is whether that price reflects what the company’s actual cash flows can support. With investors focused on AI infrastructure and cloud tooling, the key issue is how much of that story is already embedded in Hewlett Packard Enterprise’s valuation. Over the past 5 years, Hewlett Packard Enterprise has delivered a total return of about 254.5%, which puts a lot of weight on whether the current..."
   }
  ]
 }
