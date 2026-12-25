@@ -1,7 +1,55 @@
 {
- "generated": "2026-12-25T08:51:59+00:00",
+ "generated": "2026-12-25T11:11:41+00:00",
  "asof": "2026-12-24",
  "items": [
+  {
+   "t": "ANT",
+   "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+   "src": "Motley Fool",
+   "time": "2026-12-25T11:03:01Z",
+   "url": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/",
+   "sum": "Two trillion-dollar IPOs, one choice. Here's which stock looks like the better buy."
+  },
+  {
+   "t": "ANT",
+   "title": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
+   "src": "TIKR",
+   "time": "2026-12-25T09:50:45Z",
+   "url": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj",
+   "sum": "Key TakeawaysAnthropic hit a record high on Dec. 24 at about $2."
+  },
+  {
+   "t": "MRVL",
+   "title": "Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval",
+   "src": "TIKR",
+   "time": "2026-12-25T09:49:25Z",
+   "url": "https://www.tikr.com/blog/trump-will-sign-the-chip-bill-lumentums-115-billion-marvell-deal-still-needs-beijings-approval?ref=yahoofinance&tlnk=yf-261225-68w39447",
+   "sum": "Key TakeawaysPresident Trump said he will sign the chip export bill. Congress passed it amid allegations that Nvidia chips reached China illegally, and China has threatened retaliation."
+  },
+  {
+   "t": "ANT",
+   "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
+   "src": "TIKR",
+   "time": "2026-12-25T09:48:19Z",
+   "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
+   "sum": "Key TakeawaysAnthropic closed at a record high on Dec. 24 and is now worth about $2."
+  },
+  {
+   "t": "ANT",
+   "title": "3 Winning AI Stocks to Double Up On for 2027",
+   "src": "Motley Fool",
+   "time": "2026-12-25T09:43:01Z",
+   "url": "https://www.fool.com/investing/2026/12/25/3-winning-ai-stocks-to-double-up-on-for-2027-anthropic-marvell-amazon/",
+   "sum": "With the new year approaching, Anthropic, Marvell, and Amazon are AI stocks investors should consider adding to their portfolios. Here's why."
+  },
+  {
+   "t": "MRVL",
+   "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
+   "src": "Simply Wall St.",
+   "time": "2026-12-25T09:11:30Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html",
+   "sum": "Fresh limits on China’s access to elite U.S. AI chips have jolted the market’s view of where future computing power gets built and who supplies it. Money can shift quickly when one of the world’s biggest buyers faces new restrictions, and that can reward investors who understand the ripple effects. This article walks through three stocks exposed to this news and how the story around each has changed. The three companies below are just a sample of the potential beneficiaries, and the full..."
+  },
   {
    "t": "ANT",
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
@@ -9,6 +57,14 @@
    "time": "2026-12-25T08:03:18Z",
    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-crypto-extends-080318114.html",
    "sum": "Investing.com-- Bitcoin rose on Friday, extending a rebound from earlier this week as broader gains in risk-driven assets helped spur gains in cryptocurrencies."
+  },
+  {
+   "t": "MRVL",
+   "title": "Bull of the Day: Marvell Technology (MRVL)",
+   "src": "Zacks",
+   "time": "2026-12-25T08:00:00Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html",
+   "sum": "With analysts continuing to raise their earnings expectations, Marvell stock deserves a closer look as a potential AI infrastructure rebound candidate."
   },
   {
    "t": "ANT",
@@ -35,30 +91,6 @@
    "sum": "Mizuho Securities’ analyst Jordan Klein is betting on Bloom Energy for 2027's biggest upside while urging caution on major AI chipmakers amid volatile markets."
   },
   {
-   "t": "ANT",
-   "title": "If AI Creates the Threat, Is More AI the Answer?",
-   "src": "Unchained",
-   "time": "2026-12-24T22:15:00Z",
-   "url": "https://unchainedcrypto.com/if-ai-creates-the-threat-is-more-ai-the-answer/",
-   "sum": "Zero Knowledge Group founder Austin Campbell asks if halting AI development would let rivals hack the US. Lumida CEO Ram Ahluwalia says China trails by months, and Head of Franklin Crypto Chris Perkins wants to accelerate. From Unchained, the no-hype resource for all things crypto."
-  },
-  {
-   "t": "ANT",
-   "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
-   "src": "TipRanks",
-   "time": "2026-12-24T22:10:06Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
-   "sum": "According to ARK Invest’s daily trade disclosures, Cathie Wood’s firm added about $9 million worth of Taiwan Semiconductor Manufacturing (TSM) shares on Wednesday. The fund also reduced its holdings in Anthropic (ANT). ARK Invest Adds to Its TSMC Bet ARK Invest purchased 16,557 TSMC shares through the ARK Innovation ETF (ARKK) and another 9,176 shares through the ARK Next Generation Internet ETF (ARKW). The combined purchase totaled 25,733 shares, worth approximately $9 million based on the clos"
-  },
-  {
-   "t": "ANT",
-   "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-   "src": "Motley Fool",
-   "time": "2026-12-24T22:08:42Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
-   "sum": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation."
-  },
-  {
    "t": "BE",
    "title": "Bloom Energy (BE) Stock Dips While Market Gains: Key Facts",
    "src": "Zacks",
@@ -73,14 +105,6 @@
    "time": "2026-12-24T21:57:02Z",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
    "sum": "Wall Street kept climbing as easing U.S.-China trade tensions and renewed optimism over artificial intelligence lifted major indexes during a shortened Christmas Eve session."
-  },
-  {
-   "t": "ANT",
-   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-   "src": "Motley Fool",
-   "time": "2026-12-24T21:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
-   "sum": "All the leading players work with this powerhouse tech stock."
   },
   {
    "t": "HPE",
@@ -121,30 +145,6 @@
    "time": "2026-12-24T18:31:00Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nextera-energy-183100154.html",
    "sum": "NextEra Energy, Union Pacific and Lockheed Martin benefit from rising power demand, railroad efficiencies and robust defense orders despite execution risks."
-  },
-  {
-   "t": "MRVL",
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "src": "Reuters",
-   "time": "2026-12-24T18:26:07Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-   "sum": "By Saeed Azhar, Avinash P and Anjana Jayakrishnan Nair NEW YORK, Dec 24 (Reuters) - Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve"
-  },
-  {
-   "t": "MRVL",
-   "title": "Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T18:10:52Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/post-quantum-security-approval-might-181052117.html",
-   "sum": "Marvell Technology reported that its LiquidSecurity 2 hardware security module previously received FIPS 140-3 Level 3 approval and has now been certified by NIST for two post-quantum cryptography algorithms, ML-KEM and ML-DSA, enabling immediate use of NIST-approved quantum resistant signing for AI and cloud data center workloads. This certification gives Marvell a concrete product advantage in quantum safe security for large cloud and AI infrastructures, where customers can upgrade to new..."
-  },
-  {
-   "t": "MRVL",
-   "title": "Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T18:09:18Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html",
-   "sum": "Lumentum Holdings has delivered an extremely strong share price run in recent years and is now at the center of a large all stock acquisition proposal, which naturally raises the question of whether the current market value lines up with the cash flows the business can generate. Over the past 3 years the stock has produced a very large total return of about 11x, so a lot now depends on whether the underlying cash flows can support that kind of move. The planned all stock sale to Marvell,..."
   },
   {
    "t": "ADBE",
