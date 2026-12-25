@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:32:54+00:00",
+ "generated": "2026-12-25T00:37:56+00:00",
  "asof": "2026-12-24",
  "items": [
   {
@@ -19,6 +19,30 @@
    "sum": "Mizuho Securities’ analyst Jordan Klein is betting on Bloom Energy for 2027's biggest upside while urging caution on major AI chipmakers amid volatile markets."
   },
   {
+   "t": "ANT",
+   "title": "If AI Creates the Threat, Is More AI the Answer?",
+   "src": "Unchained",
+   "time": "2026-12-24T22:15:00Z",
+   "url": "https://unchainedcrypto.com/if-ai-creates-the-threat-is-more-ai-the-answer/",
+   "sum": "Zero Knowledge Group founder Austin Campbell asks if halting AI development would let rivals hack the US. Lumida CEO Ram Ahluwalia says China trails by months, and Head of Franklin Crypto Chris Perkins wants to accelerate. From Unchained, the no-hype resource for all things crypto."
+  },
+  {
+   "t": "ANT",
+   "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+   "src": "TipRanks",
+   "time": "2026-12-24T22:10:06Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
+   "sum": "According to ARK Invest’s daily trade disclosures, Cathie Wood’s firm added about $9 million worth of Taiwan Semiconductor Manufacturing (TSM) shares on Wednesday. The fund also reduced its holdings in Anthropic (ANT). ARK Invest Adds to Its TSMC Bet ARK Invest purchased 16,557 TSMC shares through the ARK Innovation ETF (ARKK) and another 9,176 shares through the ARK Next Generation Internet ETF (ARKW). The combined purchase totaled 25,733 shares, worth approximately $9 million based on the clos"
+  },
+  {
+   "t": "ANT",
+   "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+   "src": "Motley Fool",
+   "time": "2026-12-24T22:08:42Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+   "sum": "Anthropic's remarkable run on Wall Street continued Thursday, with shares reaching fresh highs as investors weighed the company's rapid rise and extraordinary valuation."
+  },
+  {
    "t": "BE",
    "title": "Bloom Energy (BE) Stock Dips While Market Gains: Key Facts",
    "src": "Zacks",
@@ -33,6 +57,14 @@
    "time": "2026-12-24T21:57:02Z",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
    "sum": "Wall Street kept climbing as easing U.S.-China trade tensions and renewed optimism over artificial intelligence lifted major indexes during a shortened Christmas Eve session."
+  },
+  {
+   "t": "ANT",
+   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+   "src": "Motley Fool",
+   "time": "2026-12-24T21:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
+   "sum": "All the leading players work with this powerhouse tech stock."
   },
   {
    "t": "HPE",
@@ -161,38 +193,6 @@
    "time": "2026-12-24T16:55:24Z",
    "url": "https://www.trefis.com/stock/spy/articles/638383/when-do-i-have-to-start-taking-ira-withdrawals/2026-12-24",
    "sum": "If you're in your late fifties to early seventies and much of your savings sits in a traditional IRA, the tax rules will one day make you take some out each year. That day is close for some of you and years off for others. Unless you have already started, this December is for planning when your withdrawals begin, what a missed one costs and how you could take them."
-  },
-  {
-   "t": "TMUS",
-   "title": "Starlink Mobile V2 Promises SoftBank Users “Native Calls, High-Speed Apps, Streaming.” Will Verizon and AT&T Have to Sign Up Too?",
-   "src": "TIKR",
-   "time": "2026-12-24T16:51:54Z",
-   "url": "https://www.tikr.com/blog/starlink-mobile-v2-promises-softbank-users-native-calls-high-speed-apps-streaming-will-verizon-and-att-have-to-sign-up-too?ref=yahoofinance&tlnk=yf-261224-7mmh6875",
-   "sum": "Key TakeawaysSoftBank Corp. signed a contract on Dec."
-  },
-  {
-   "t": "DELL",
-   "title": "Super Micro Rises 1%, Dell Up 2% as U.S. and China Extend Trade Truce Six Months",
-   "src": "TIKR",
-   "time": "2026-12-24T16:50:31Z",
-   "url": "https://www.tikr.com/blog/super-micro-rises-1-dell-up-2-as-u-s-and-china-extend-trade-truce-six-months?ref=yahoofinance&tlnk=yf-261224-v8r64qr7",
-   "sum": "Key TakeawaysSuper Micro rose 1% today, with Dell and Hewlett Packard Enterprise, after the U. S."
-  },
-  {
-   "t": "",
-   "title": "Can You Retire On The Nasdaq-100 Fund QQQ Alone?",
-   "src": "Trefis",
-   "time": "2026-12-24T16:50:12Z",
-   "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24",
-   "sum": "You may be in your sixties, or close, with much of your savings in the Nasdaq-100 fund, QQQ. It holds the largest companies listed on the Nasdaq stock exchange. Once the paychecks stop, the question is whether it can pay your bills, and whether one fund should carry your whole retirement."
-  },
-  {
-   "t": "ADBE",
-   "title": "Is Salesforce Stock Still Worth Holding?",
-   "src": "Trefis",
-   "time": "2026-12-24T16:50:12Z",
-   "url": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
-   "sum": "You may have held Salesforce for many years, and sticking with it has been hard lately. The stock closed at about $154 on Wednesday, more than 40% below its best close of the past year in late December 2025. We think the business is still sound, so the stock can be worth holding. The harder question is how much of your money it should be once you live on it."
   }
  ]
 }
