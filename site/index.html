@@ -480,7 +480,7 @@ function fund(o){const P=SEC[o.sector],r=rng(o.t+'f'),segs=P.segs;
   return{segs,g,shares,rev,Q,epsY,fper,psr,perT,epsTTM,revTTM,perD,fwdD,dip,fwd:o.last/epsY[2027],psrNow:o.cap/revTTM,
     an:{n:12+((r()*48)|0),mean,med:mean*(.97+r()*.05),lo:o.last*(.65+r()*.3),hi:mean*(1.25+r()*.7),rt:1.6+r()*1.8}}}
 
-let ETFS=[];const byT=t=>S.find(o=>o.t===t)||ETFS.find(o=>o.t===t);
+let ETFS=[],YOUNG=[];const byT=t=>S.find(o=>o.t===t)||ETFS.find(o=>o.t===t)||YOUNG.find(o=>o.t===t);
 let BOTH=new Set(),LISTS={},QL=null;
 const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return Array.isArray(v)?v.filter(x=>typeof x==='string'):d}catch(e){return d}},lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const QLAB={both:'★両方',top:'Top10',gc:'ゴールデンクロス',fav:'お気に入り',hist:'最近見た',win:'値上がり',lose:'値下がり',cap:'時価総額順'};
@@ -1339,6 +1339,9 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
   S=j.stocks.filter(x=>Array.isArray(x.c)&&x.c.length>=260&&x.c.length<=ND&&x.c.every(v=>v!=null&&v>0)).map(x=>{const ed=x.ed?dt(x.ed):null,c=x.c,lf=x.lf||{};
     return{t:String(x.t),name:String(x.name),sector:SEC[x.sector]?x.sector:'資本財',ix:String(x.ix||''),cap:Math.max((x.cap||0)/1e9,.5),off:ND-c.length,d:DATES.slice(ND-c.length),o:c,h:c,l:c,c,v:x.v.map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:typeof x.iv==='number'?x.iv:null,etf:x.etf===1,sp:spOk(x.sp),ivr:x.ivr&&typeof x.ivr.r==='number'?x.ivr:null,
       F:{fwd:lf.fwd,psrNow:lf.psr,revTTM:lf.rev,g:lf.g,perT:lf.pe}}});
+  // 上場して1年未満のウォッチリスト銘柄：保有の評価用（ヒートマップ・スクリーニングには入れない）
+  YOUNG=j.stocks.filter(x=>x.young===1&&Array.isArray(x.c)&&x.c.length>=2&&x.c.length<=ND&&x.c.every(v=>v!=null&&v>0)).map(x=>{const c=x.c,ed=x.ed?dt(x.ed):null,o={t:String(x.t),name:String(x.name),sector:SEC[x.sector]?x.sector:'資本財',ix:String(x.ix||''),cap:Math.max((x.cap||0)/1e9,.5),off:ND-c.length,d:DATES.slice(ND-c.length),o:c,h:c,l:c,c,v:(x.v||[]).map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:null,etf:x.etf===1,sp:null,ivr:null,young:true,F:{}};
+    try{analyze(o)}catch(e){const n=c.length;o.last=c[n-1];o.chg=n>1?(c[n-1]/c[n-2]-1)*100:0;o.hits=o.hits||[];o.score=o.score||0}return o});
   S.forEach(o=>analyze(o));ETFS=S.filter(o=>o.etf);S=S.filter(o=>!o.etf);if(S.length<20)throw new Error('few');IXS=(j.indices||[]).filter(x=>Array.isArray(x.c)&&x.c.length>21&&x.c.every(v=>typeof v==='number'));NEWS=Array.isArray(j.news)?j.news:[];LIVE=true}
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
   try{const r=await fetch('data/segments.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&j.items)SEG=j.items}}catch(e){}

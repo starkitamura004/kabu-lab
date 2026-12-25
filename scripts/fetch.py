@@ -170,7 +170,7 @@ def build_universe():
     return uni
 
 
-def prices(tickers):
+def prices(tickers, young_ok=()):
     """3年分の日足。指数ETFの取引日にそろえる。"""
     frames, dates, idx = {}, None, None
     for i in range(0, len(tickers), 100):
@@ -188,7 +188,7 @@ def prices(tickers):
     out = {}
     for t, d in frames.items():
         valid = d["Close"].notna()
-        if valid.sum() < 300:  # 指標の計算に1年以上の日足が必要
+        if valid.sum() < (5 if t in young_ok else 300):  # 指標の計算に1年以上の日足が必要（ウォッチリストの新規上場株は5日から）
             print(f"skip {t}: データが足りない（{int(valid.sum())}日）", file=sys.stderr)
             continue
         ipo = int(valid.values.argmax())  # 上場が3年より最近の銘柄は、最初の取引日の位置
@@ -638,7 +638,7 @@ def main():
     cache = (get_json(base + "fund.json") if base else None) or {}
     print(f"前回の決算データ {len(cache)} 銘柄", flush=True)
 
-    dates, idx, px = prices(sorted(uni))
+    dates, idx, px = prices(sorted(uni), {t for t, v in uni.items() if 'w' in v['ix']})
     caps = {t: ((cache.get(t) or {}).get("f") or {}).get("cap") or 0 for t in px}
     iv_set = set(sorted(px, key=lambda t: -caps[t])[:IV_TOP]) | {t for t in px if "w" in uni[t]["ix"]}
 
@@ -734,7 +734,13 @@ def main():
              **({"news": snews[t]} if snews.get(t) else {})},
             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         if p["ipo"] > n - MKT_DAYS:
-            continue  # 1年分そろわない銘柄は、市場一覧から外す（銘柄ページは見られる）
+            # 1年分そろわない銘柄は市場一覧から外す（銘柄ページは見られる）。
+            # ただしウォッチリストの銘柄は、保有の評価に使えるよう上場後の終値だけ載せる（ヒートマップ等には出さない）
+            if "w" in u["ix"] and n - p["ipo"] >= 2:
+                market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap, "young": 1,
+                               "c": p["c"][p["ipo"]:][-MKT_DAYS:], "v": p["v"][p["ipo"]:][-MKT_DAYS:], "ed": f.get("ed"),
+                               **({"etf": 1} if etf else {})})
+            continue
         market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap,
                        "c": p["c"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:], "iv": iv, "ed": f.get("ed"),
                        **({"ivr": ivrank(ivh.get(t))} if iv and ivrank(ivh.get(t)) is not None else {}),
