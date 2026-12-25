@@ -1,0 +1,11 @@
+{
+ "_note": "Yahoo Finance のデータで欠けている四半期の数字を、会社の公式決算発表から補う（十億ドル）。期末日は Yahoo の表記（月末）に合わせ、±15日以内の期に当てはめる。",
+ "NVDA": {
+  "2026-10-31": {
+   "gp": 86.651,
+   "fcf": 43.777,
+   "src": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/",
+   "memo": "FY2027 Q3（2026/10/25終了）。売上115.844×GAAP粗利率74.8%、フリーCF $43,777M"
+  }
+ }
+}

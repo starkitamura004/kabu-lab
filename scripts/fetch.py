@@ -416,19 +416,25 @@ def log_estimates(f, elog):
     # 決算発表のあと、Yahoo の「今の四半期の予想」は次の四半期に切り替わるのに、四半期の実績表はしばらく古いまま。
     # その間に記録すると、次の四半期の予想を発表済みの四半期に付けてしまうので、実績表が追いつくまで記録しない。
     lag = bool(q and led and (pd.Timestamp(led) - pd.Timestamp(q[-1]["d"])).days > 75)
+    val = lambda e: e.get("v") if isinstance(e, dict) else e
     if q and rev0q and not lag:
-        elog[month_key(pd.Timestamp(q[-1]["d"]) + pd.offsets.MonthEnd(3))] = rev0q
+        k = month_key(pd.Timestamp(q[-1]["d"]) + pd.offsets.MonthEnd(3))  # 予想の対象期（期末の月）
+        if val(elog.get(k)) != rev0q or not isinstance(elog.get(k), dict):
+            elog[k] = {"v": rev0q, "at": dt.date.today().isoformat()}  # 値と、発表前に取得した日
     # 過去にその誤りで上書きされた記録（隣の四半期とまったく同じ値）は消す
     ks = sorted(elog)
     for a, b in zip(ks, ks[1:]):
-        if elog.get(a) is not None and elog.get(a) == elog.get(b):
+        if val(elog.get(a)) is not None and val(elog.get(a)) == val(elog.get(b)):
             elog.pop(a, None)
     for x in q:
         x.pop("rest", None)
+        x.pop("rat", None)
         d = pd.Timestamp(x["d"])
         for k in (month_key(d), month_key(d + pd.offsets.MonthEnd(1)), month_key(d - pd.offsets.MonthEnd(1))):
             if k in elog:
-                x["rest"] = elog[k]  # 発表前に記録した売上予想（十億ドル）
+                x["rest"] = val(elog[k])  # 発表前に記録した売上予想（十億ドル）
+                if isinstance(elog[k], dict) and elog[k].get("at"):
+                    x["rat"] = elog[k]["at"]  # その予想を取得した日
                 break
     f["elog"] = dict(sorted(elog.items())[-12:])
 
@@ -494,6 +500,9 @@ def need_refresh(t, old, today):
         return True
     if (today - ts).days >= 8:
         return True
+    q = old["f"].get("q") or []
+    if q and (q[-1].get("gp") is None or q[-1].get("fcf") is None) and (today - ts).days >= 3:
+        return True  # 直近の粗利・フリーCFが欠けている銘柄は3日ごとに取り直す
     ed = old["f"].get("ed")
     if ed and dt.date.fromisoformat(ed) <= today + dt.timedelta(days=2) and ts < today:
         return True
@@ -676,6 +685,20 @@ def main():
         else:
             fund[t] = old
     print(f"決算を取り直した銘柄 {refreshed}", flush=True)
+    try:  # 公式決算発表から補う数字（fund_fix.json）
+        fix = json.loads((ROOT / "fund_fix.json").read_text(encoding="utf-8"))
+    except Exception:
+        fix = {}
+    for t, items in fix.items():
+        if t.startswith("_") or not (fund.get(t) or {}).get("f"):
+            continue
+        for x in fund[t]["f"].get("q") or []:
+            for d, fx in items.items():
+                if abs((pd.Timestamp(x["d"]) - pd.Timestamp(d)).days) <= 15:
+                    for k in ("gp", "fcf", "eps", "rev"):
+                        if x.get(k) is None and isinstance(fx.get(k), (int, float)):
+                            x[k] = fx[k]
+                            x.setdefault("fix", []).append(k)  # 公式発表から補った項目
     for t, v in fund.items():  # 取り直さなかった銘柄も、売上予想の記録の誤りをここで直す
         try:
             if v and v.get("f") and v["f"].get("q") and v["f"].get("elog") is not None:

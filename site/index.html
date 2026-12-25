@@ -478,7 +478,7 @@ function fund(o){const P=SEC[o.sector],r=rng(o.t+'f'),segs=P.segs;
   const fper={},psr={};for(const y of[2021,2022,2023,2024,2025]){const p=pYE(y);fper[y]=p?p/epsY[y+1]:P.per*(.55+r()*.8);psr[y]=p?shares*p/rev[y]:P.psr*(.5+r()*.8)}
   const qEnd=q=>{const d=new Date(q.y,3*q.k+3,0);d.setDate(d.getDate()+35);return d};
   const perD=[],fwdD=[],L=o.c.length-1;for(let i=L-251;i<=L;i++){const d=o.d[i],rep=Q.slice(0,15).filter(q=>qEnd(q)<=d).slice(-4);perD.push(rep.length===4?o.c[i]/sum(rep.map(q=>q.eps)):null);
-    const y=d.getFullYear(),fr=(d-new Date(y,0,1))/(365*864e5);fwdD.push(o.c[i]/(epsY[y]*(1-fr)+epsY[y+1]*fr))}
+    const y=d.getFullYear(),fr=(d-new Date(y,0,1))/(365*864e5);fwdD.push(null)}
   const mean=o.last*(1.02+r()*.3+Math.max(g,0)*.3);
   return{segs,g,shares,rev,Q,epsY,fper,psr,perT,epsTTM,revTTM,perD,fwdD,dip,fwd:o.last/epsY[2027],psrNow:o.cap/revTTM,
     an:{n:12+((r()*48)|0),mean,med:mean*(.97+r()*.05),lo:o.last*(.65+r()*.3),hi:mean*(1.25+r()*.7),rt:1.6+r()*1.8}}}
@@ -760,7 +760,7 @@ const qlab=d=>{const e=new Date(d);if(e.getDate()<=7)e.setDate(0);const m=e.getM
 const dt=s=>new Date(s+'T00:00:00');
 function priceAt(o,d){let i=-1;for(let k=0;k<ND;k++){if(o.d[k]<=d)i=k;else break}return i>=(o.ipo||0)+20?o.c[i]:null}
 function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
-  const q=(R.q||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>{const d=dt(x.d);return{d,y:d.getFullYear(),lab:qlab(d),rev:x.rev,gm:x.gp!=null?x.gp/x.rev:null,eps:x.adj!=null?x.adj:x.eps,eest:x.eest!=null?x.eest:null,rest:x.rest!=null?x.rest:null,gaap:x.eps,fcf:x.fcf,seg:null,rd:x.rd?dt(x.rd):null}});
+  const q=(R.q||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>{const d=dt(x.d);return{d,y:d.getFullYear(),lab:qlab(d),rev:x.rev,gm:x.gp!=null?x.gp/x.rev:null,eps:x.adj!=null?x.adj:x.eps,eest:x.eest!=null?x.eest:null,rest:x.rest!=null?x.rest:null,rat:typeof x.rat==='string'?x.rat:null,fix:Array.isArray(x.fix)?x.fix:null,gaap:x.eps,fcf:x.fcf,seg:null,rd:x.rd?dt(x.rd):null}});
   const n=q.length,l4=q.slice(-4),revTTM=n>=4?sum(l4.map(x=>x.rev)):null,epsTTM=n>=4&&l4.every(x=>x.gaap!=null)?sum(l4.map(x=>x.gaap)):null;
   const sh=R.shares?R.shares/1e9:o.cap/o.last;
   const yr=(R.a||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>({lab:'FY'+x.d.slice(0,4),y:+x.d.slice(0,4),d:dt(x.d),rev:x.rev,eps:x.eps,kind:'a'}));
@@ -770,7 +770,7 @@ function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
   const ya=yr.filter(x=>x.kind==='a');
   const g=n>=8?revTTM/sum(q.slice(-8,-4).map(x=>x.rev))-1:ya.length>=2?ya[ya.length-1].rev/ya[ya.length-2].rev-1:E.rev0y&&ya.length?E.rev0y/ya[ya.length-1].rev-1:null;
   const rep=x=>x.rd||new Date(x.d.getTime()+35*864e5),perD=[],fwdD=[],e1=E['eps+1y'];
-  for(let i=L-251;i<=L;i++){const day=o.d[i],r4=q.filter(x=>rep(x)<=day&&x.gaap!=null).slice(-4),s=r4.length===4?sum(r4.map(x=>x.gaap)):0;perD.push(s>0?o.c[i]/s:null);fwdD.push(e1>0?o.c[i]/e1:null)}
+  for(let i=L-251;i<=L;i++){const day=o.d[i],r4=q.filter(x=>rep(x)<=day&&x.gaap!=null).slice(-4),s=r4.length===4?sum(r4.map(x=>x.gaap)):0;perD.push(s>0?o.c[i]/s:null);fwdD.push(null)}/* 過去の予想EPSは記録がないので、予想PERの推移は描かない（今の予想EPSで過去を割るとずれるため） */
   const peHist=[],psrHist=[];for(const a of ya){const p=priceAt(o,a.d);if(!p)continue;if(a.eps>0)peHist.push({lab:a.lab,v:p/a.eps});psrHist.push({lab:a.lab,v:p*sh/a.rev})}
   const A=R.an||{},an=A.mean?{n:A.n||0,mean:A.mean,med:A.med||A.mean,lo:A.lo||A.mean,hi:A.hi||A.mean,rt:A.rt||3}:null;
   let qNext=null;if(n&&E.rev0q){const d=new Date(q[n-1].d);d.setMonth(d.getMonth()+3);qNext={lab:qlab(d),rev:E.rev0q}}
@@ -811,7 +811,8 @@ function beatCard(o){const F=o.F,q=F.q,n=q.length;if(!n)return'';const q8=q.slic
   const gmY=last.gm!=null&&ya&&ya.gm!=null?(last.gm-ya.gm)*100:null,gmQ=last.gm!=null&&pv&&pv.gm!=null?(last.gm-pv.gm)*100:null,pt=v=>v==null?'—':(v>0?'+':'')+v.toFixed(1)+'pt';
   const lines=[];
   lines.push(es!=null?`EPS（1株利益）は $${last.eps.toFixed(2)} で、${word(es)}（予想 $${last.eest.toFixed(2)}）。${streak>=2?`${streak}四半期連続で予想超え。`:''}`:'EPSの予想データはありません。');
-  lines.push(rs!=null?`売上は ${oku(last.rev)} で、${word(rs)}（予想 ${oku(last.rest)}）。`:`売上の予想比は、記録が貯まる次の決算から表示されます。`);
+  lines.push(rs!=null?`売上は ${oku(last.rev)} で、${word(rs)}（予想 ${oku(last.rest)}${last.rat?`、${last.rat.slice(5).replace('-','/')}に記録した発表前の予想`:''}）。`:`売上の予想比は、記録が貯まる次の決算から表示されます。`);
+  if(last.fix&&last.fix.length)lines.push(`${last.fix.map(k=>({gp:'粗利',fcf:'フリーCF',eps:'EPS',rev:'売上'}[k]||k)).join('・')}は、Yahooのデータに無かったので会社の公式決算発表から補っているよ。`);
   if(last.gm!=null)lines.push(`売上総利益率は ${Math.round(last.gm*100)}%。前年同期比 <b class="${cls(gmY)}">${pt(gmY)}</b>、前の四半期比 <b class="${cls(gmQ)}">${pt(gmQ)}</b>。`);
   const td=(v,f,c)=>`<td class="r ${c||''}">${v==null||!isFinite(v)?'—':f(v)}</td>`,sg=(a,e)=>{const s=surp(a,e);return td(s,v=>pct(v),cls(s))};
   return`<div class="card"><h2>決算は予想に対してどうだったか</h2><p class="lead" style="margin-bottom:6px">${last.lab.replace('|','')}期の結果</p>
@@ -872,7 +873,7 @@ function renderVal(o){const F=o.F,L=ND-1,A=F.an,ph=F.peHist,ps=F.psrHist,ap=ph.l
   const ticks=[];o.d.slice(L-251).forEach((d,i,a)=>{if(i&&d.getMonth()!==a[i-1].getMonth())ticks.push(i)});
   let h=`<div class="card"><h2>バリュエーション</h2><p class="lead">予想PERは<b>${xf(F.fwd)}</b>${word}。PSR（売上の倍率）は<b>${xf(F.psrNow)}</b>${aps&&F.psrNow?`で、過去平均${aps.toFixed(1)}倍の約${(F.psrNow/aps).toFixed(1)}倍`:''}。</p>`;
   if(ph.length&&F.fwd)h+=`<h3>${F.peLab}の推移と現在の予想PER（破線は平均）</h3><div class="fig" style="min-height:210px"><svg id="vp"></svg></div>`;
-  if(F.perD.some(v=>v!=null)||F.fwdD.some(v=>v!=null))h+=`<h3>PERの推移（1年・日次）</h3><div class="fig" style="min-height:210px"><svg id="vd"></svg></div><div class="legend"><span><i style="background:var(--b1);height:3px"></i>実績PER（株価÷直近4四半期EPS）</span><span><i style="background:var(--up);height:3px"></i>予想PER（来期予想EPSで計算）</span></div>`;
+  if(F.perD.some(v=>v!=null)||F.fwdD.some(v=>v!=null))h+=`<h3>PERの推移（1年・日次）</h3><div class="fig" style="min-height:210px"><svg id="vd"></svg></div><div class="legend"><span><i style="background:var(--b1);height:3px"></i>実績PER（株価÷直近4四半期EPS）</span>${F.fwd>0?`<span>予想PER（今）：<b>${F.fwd.toFixed(1)}倍</b>。過去の予想EPSは記録がないので推移は出していないよ</span>`:''}</div>`;
   const pl=[...ps,...(F.psrNow?[{lab:'現在',v:F.psrNow}]:[])],pm=Math.max(...pl.map(x=>x.v),1);
   if(pl.length)h+=`<h3>PSR（時価総額÷売上）</h3>`+pl.map((x,i)=>`<div class="bar" style="grid-template-columns:5.6em minmax(0,1fr) 3.6em"><span>${esc(x.lab)}</span><span class="t"><i style="left:0;width:${x.v/pm*100}%;background:var(--${x.lab==='現在'?'acc':'b1'});opacity:${x.lab==='現在'?1:.55}"></i></span><b class="r">${x.v.toFixed(1)}倍</b></div>`).join('');
   h+=`</div>`;
@@ -1074,10 +1075,10 @@ function sDte(x){const d=dt(x),n=new Date();n.setHours(0,0,0,0);return Math.roun
 function sEval(p){const o=byT(p.t),S=o?o.last:null,w=p.k2-p.k1,dte=sDte(p.x),mx=w-p.db,W=[];
   if(S==null)return{o,S,w,dte,mx,v:null,W:[['株価データなし','g']]};
   const sig=((o.iv??o.hv)||30)/100,T=Math.max(0,dte)/365+(dte>=0?.5/365:0);
-  let v,Sx=null;if(dte<0){/* 満期後は満期日の終値で計算（最新株価は使わない） */let k=-1;for(let i=0;i<o.c.length;i++){const d=DATES[i+o.off];if(d&&ymd(d)<=p.x)k=i;else break}Sx=k>=0?o.c[k]:null;v=Sx!=null?Math.min(w,Math.max(0,Sx-p.k1)):null}else{v=bsCall(S,p.k1,T,sig)-bsCall(S,p.k2,T,sig);v=Math.min(w,Math.max(0,v))}
-  if(v==null)return{o,S,w,dte,mx,v:null,W:[['満期日の株価が見つからない。決済の記録をしてね','neg']]};
+  let v,Sx=null;if(dte<0){/* 満期後は満期日の終値で計算。満期日の終値がまだ無ければ評価を保留（直前の終値では計算しない） */let k=-1,ex=false;for(let i=0;i<o.c.length;i++){const d=DATES[i+o.off];if(!d)continue;const ds=ymd(d);if(ds<=p.x){k=i;ex=ds===p.x}else{if(!ex&&k>=0)ex=true;break}}/* 満期日が休場で、その後の取引日のデータがあるときだけ直前の取引日を使う */Sx=k>=0&&ex?o.c[k]:null;var Sd=k>=0?ymd(DATES[k+o.off]):null;v=Sx!=null?Math.min(w,Math.max(0,Sx-p.k1)):null}else{v=bsCall(S,p.k1,T,sig)-bsCall(S,p.k2,T,sig);v=Math.min(w,Math.max(0,v))}
+  if(v==null)return{o,S,w,dte,mx,v:null,pend:true,be:p.k1+p.db,prog:null,pl:null,W:[['評価保留：満期日の終値がまだ取れていないよ。データが更新されるか、実際の決済・権利行使の結果で記録してね','neg']]};
   const pl=(v-p.db)*100*p.qty,prog=(v-p.db)/mx,loss=(p.db-v)/p.db,be=p.k1+p.db;
-  if(dte<0)W.push([`満期を過ぎた。満期日（${md(dt(p.x))}）の終値${px(Sx)}で計算すると、価値は1株$${v.toFixed(2)}。実際の決済・権利行使の結果で記録してね`,'neg']);
+  if(dte<0)W.push([`満期を過ぎた。${Sd===p.x?`満期日（${md(dt(p.x))}）`:`満期日（${md(dt(p.x))}）は休場なので直前の取引日（${md(dt(Sd))}）`}の終値${px(Sx)}で計算すると、価値は1株$${v.toFixed(2)}。実際の決済・権利行使の結果で記録してね`,'neg']);
   else{
     if(prog>=.5)W.push([`💰 最大利益の${Math.round(prog*100)}%に到達。半分以上取れたら決済を考える目安`,'tp']);
     if(loss>=.5)W.push([`支払い額の${Math.round(loss*100)}%を失っている（推定）。見直しの目安`,'neg']);
@@ -1321,16 +1322,17 @@ function cdsCard(o,mkh){const liq=cdsLiq;const p=o.sp,w=p.k2-p.k1,mx=w-p.db,be=p
     <div class="lg"><div><span>買い／売り</span><b>$${p.k1}／$${p.k2}</b></div><div><span>支払い（1枚）</span><b>約$${Math.round(p.db*100)}</b></div><div><span>最大利益</span><b class="up">約$${Math.round(mx*100)}</b></div></div>
     <div class="ft"><span>損益分岐 $${be.toFixed(2)}（${pct((be/o.last-1)*100,1)}）</span><span>最大利益は満期に$${p.k2}以上（${pct((p.k2/o.last-1)*100,1)}）</span><span>利益÷損失 ${(mx/p.db).toFixed(1)}倍</span></div>
     <div class="ft" style="margin-top:4px"><span>IV <span class="tag ${lv[1]}">${lv[0]}</span> ${ivTxt(o)}</span><span>取引の多さ <span class="tag ${lq[1]}">${lq[0]}</span> 建玉${p.oi}${p.ba!=null?`・売買差${p.ba}%`:''}</span><span>${ivWhen(o)}・値段は${p.ba!=null?'売値と買値の中間':'最後の約定値'}</span>${pos1?`<span>材料：${esc(pos1)}</span>`:''}</div></div>`}
-document.addEventListener('click',e=>{if(!e.target.closest('#sprAdd'))return;const o=byT(CUR);if(!o||!o.sp)return;location.hash='#hold';setTimeout(()=>{sfOpen({t:o.t,k1:o.sp.k1,k2:o.sp.k2,x:o.sp.x,qty:1,db:o.sp.db});$('#sfErr').textContent='支払いは目安の値を入れてあるよ。実際に約定した値段に直してね。'},80)});
+document.addEventListener('click',e=>{if(!e.target.closest('#sprAdd'))return;const o=byT(CUR);if(!o||!o.sp||!ivFresh(o))return;location.hash='#hold';setTimeout(()=>{sfOpen({t:o.t,k1:o.sp.k1,k2:o.sp.k2,x:o.sp.x,qty:1,db:o.sp.db});$('#sfErr').textContent='支払いは目安の値を入れてあるよ。実際に約定した値段に直してね。'},80)});
 function renderOptBox(t){const el=$('#optBox'),o=byT(t);if(!el)return;
   if(!o||o.iv==null||!(o.hv>0)){el.innerHTML=`<h2>オプションから見た値動き</h2><p class="note">${LIVE?'この銘柄はオプションのデータがないよ（時価総額の上位200銘柄とウォッチリストが対象）。':'サンプル表示ではオプションのデータはありません。'}</p>`;return}
   const e=emPct(o),lv=ivLv(o),ern=o.ed&&o.earn!=null&&o.earn>=0&&o.earn<=30;
   let h=`<h2>オプションから見た値動き</h2><div class="emr" style="border:0"><span>1か月の予想幅</span><span>${ern?`<span class="tag w">決算込み ${md(o.ed)}</span>`:''}</span><span class="em">±${e.toFixed(1)}%</span><small>約±$${(o.last*e/100).toFixed(o.last<20?2:0)}（$${o.last.toFixed(2)}基準）・IV ${o.iv.toFixed(0)}% <span class="tag ${lv[1]}">${lv[0]}</span> ${ivTxt(o)}${o.ivd?`・${ivWhen(o)}${ivFresh(o)?'':'<span class="tag w">古い値</span>'}`:''}</small></div>
   <p class="note" style="margin:2px 0 10px">約7割の確率で1か月後の株価が $${(o.last*(1-e/100)).toFixed(2)}〜$${(o.last*(1+e/100)).toFixed(2)} に収まる、と市場は見ている。損切り幅がこれより狭いと、ふつうの揺れで引っかかりやすいよ。</p>`;
-  if(o.sp){const w=[];if(!o.up)w.push(o.down?'下降トレンド中。コールを買う戦略には向かない局面':'上昇トレンドではない（終値・50日線が200日線より上になっていない）');if(o.sp.ex)w.push(`満期（${md(dt(o.sp.x))}）までに決算${o.ed?`（${md(o.ed)}）`:''}がある。決算で一晩で大きく動くことがある`);if(lv[0]==='割高')w.push('IVが割高。払う側のデビットは不利になりやすい');if(cdsLiq(o)[0]==='×')w.push('オプションの取引が少なく、思った値段で売買しにくい');
+  if(o.sp&&!ivFresh(o))h+=`<p class="note" style="margin:8px 0 0">オプションの値が古い（${esc(ivWhen(o))}）ので、スプレッドの目安は出していないよ。</p>`;
+  if(o.sp&&ivFresh(o)){const w=[];if(!o.up)w.push(o.down?'下降トレンド中。コールを買う戦略には向かない局面':'上昇トレンドではない（終値・50日線が200日線より上になっていない）');if(o.sp.ex)w.push(`満期（${md(dt(o.sp.x))}）までに決算${o.ed?`（${md(o.ed)}）`:''}がある。決算で一晩で大きく動くことがある`);if(lv[0]==='割高')w.push('IVが割高。払う側のデビットは不利になりやすい');if(cdsLiq(o)[0]==='×')w.push('オプションの取引が少なく、思った値段で売買しにくい');
     h+=`<h3 class="emh">コール・デビット・スプレッドの目安 ${w.length?'<span class="tag w">注意点あり</span>':'<span class="tag g">条件クリア</span>'}</h3>`+cdsCard(o,'')+(w.length?`<ul class="note" style="margin:6px 0 0;padding-left:18px">${w.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+`<button class="btn2 sm" type="button" id="sprAdd" style="margin-top:8px">このスプレッドを保有に記録</button><p class="note" style="margin:6px 0 0">値段は前日時点の目安。最大損失＝支払い額。発注前にmoomooの板で確認してね。投資助言ではありません。</p>`}
   el.innerHTML=h}
-const ivFresh=o=>!o.ivd||o.ivd===ymd(DATES[ND-1]);/* IVが今のデータと同じ取引日に観測されたか */
+const ivFresh=o=>!!o.ivd&&o.ivd!=='不明'&&o.ivd===ymd(DATES[ND-1]);/* IVが今のデータと同じ取引日に観測されたか */
 const ivWhen=o=>o.ivd?(o.ivd==='不明'?'観測日不明':`${o.ivd.slice(5).replace('-','/')}観測`):'';
 function emPct(o){return o.iv*Math.sqrt(30/365)}
 function ivLv(o){if(o.ivr)return o.ivr.r<=30?['割安','g']:o.ivr.r>=70?['割高','w']:['普通',''];const k=o.iv/o.hv;return k<=1.1?['割安','g']:k>=1.5?['割高','w']:['普通','']}
