@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:55:19+00:00",
+ "generated": "2026-12-25T18:58:52+00:00",
  "asof": "2026-12-24",
  "items": [
   {
@@ -99,6 +99,14 @@
    "sum": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture’s first satellite partner."
   },
   {
+   "t": "NOW",
+   "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T15:03:41Z",
+   "url": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/",
+   "sum": "Salesforce posted the biggest quarter in its history, then watched investors flee. Behind the selloff sit a debt-funded buyback, a softer forecast, and a survey of CIOs eyeing their software budgets. Is the market right, or is this a bargain?"
+  },
+  {
    "t": "ANT",
    "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
    "src": "TIKR",
@@ -185,14 +193,6 @@
    "time": "2026-12-25T11:11:20Z",
    "url": "https://www.tikr.com/blog/dell-is-up-25-in-a-month-and-super-micro-is-up-22-take-profits-or-hold-on?ref=yahoofinance&tlnk=yf-261225-j7jr47v5",
    "sum": "Key TakeawaysDell stock is up 25% in the past month alongside Super Micro and other AI server makers, even though it fell on the day it reported a record third quarter. Most of the gain came with the group, as Jabil’s AI outlook and the Commerce Secretary’s defense of Nvidia lifted server makers after two December scares."
-  },
-  {
-   "t": "",
-   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-   "src": "International Business Times",
-   "time": "2026-12-25T11:11:01Z",
-   "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-   "sum": "Apple was the best-performing asset examined, while Ethereum produced the largest loss."
   }
  ]
 }
