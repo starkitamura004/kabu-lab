@@ -1,196 +1,184 @@
 {
- "generated": "2026-12-24T22:41:34+00:00",
- "basis": "2026-12-24T22:16:33+00:00",
+ "generated": "2026-12-25T22:43:45+00:00",
+ "basis": "2026-12-25T22:07:47+00:00",
  "digest": [
   {
-   "text": "米中の貿易休戦延長とAI期待で、米国株はクリスマスイブも上昇",
+   "text": "S&P500は7日で急伸、ただ15%下落を警告する声も",
+   "s": "mix"
+  },
+  {
+   "text": "AIサーバー・半導体関連が好調、デルやブロードコムに注目",
    "s": "pos"
   },
   {
-   "text": "主要指数は週間でも上昇、サンタラリーが続く",
-   "s": "pos"
-  },
-  {
-   "text": "デルやSMCIなどAIサーバー株が貿易休戦を好感して上昇",
-   "s": "pos"
+   "text": "セールスフォースは史上最悪の12月、ソフト株に不安",
+   "s": "neg"
   }
  ],
  "items": [
   {
    "t": "",
-   "src": "Reuters",
-   "time": "2026-12-24T18:26:07Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-   "s": "pos",
-   "title": "米国株、クリスマスイブに上昇 貿易期待と大型株高",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T18:32:33Z",
+   "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+   "s": "neg",
+   "title": "S&P500、3月の安値まで15%下落もあり得るとの警告",
    "lines": [
-    "短縮取引のクリスマスイブ、主要指数はそろって上昇。",
-    "主要指数は週間でも上昇となった。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "Motley Fool",
-   "time": "2026-12-24T21:57:02Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
-   "s": "pos",
-   "title": "米中の緊張緩和とAI期待でサンタラリー続く",
-   "lines": [
-    "米中の貿易摩擦の緩和とAIへの期待の再燃で主要指数が上昇。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "MT Newswires",
-   "time": "2026-12-24T18:02:24Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html",
-   "s": "pos",
-   "title": "米中の貿易休戦を受け株価指数が上昇して引け",
-   "lines": [
-    "トランプ大統領の発言を受け、米国の株価指数は上昇して取引を終えた。"
+    "指数は7営業日で急伸したが、ベテランのストラテジストはわなが形成されつつあると指摘。",
+    "金利上昇、経済の失速、2つの半導体企業に頼る企業利益を理由に挙げている。"
    ]
   },
   {
    "t": "DELL",
    "src": "TIKR",
-   "time": "2026-12-24T16:50:31Z",
-   "url": "https://www.tikr.com/blog/super-micro-rises-1-dell-up-2-as-u-s-and-china-extend-trade-truce-six-months?ref=yahoofinance&tlnk=yf-261224-v8r64qr7",
+   "time": "2026-12-25T18:20:32Z",
+   "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5",
    "s": "pos",
-   "title": "米中が貿易休戦を6カ月延長、デルやSMCIが上昇",
+   "title": "スペースXの2500億ドルのエヌビディア発注、本当の勝者はデルとの見方",
    "lines": [
-    "米中の貿易休戦の6カ月延長を受け、スーパー・マイクロが1%、デルが2%上昇。",
-    "ヒューレット・パッカード・エンタープライズも上昇した。"
+    "スペースXが2027年に約2500億ドル分のエヌビディア製半導体を買う見込みと報じられた。",
+    "デルはスーパーマイクロとともにスペースXのColossus 1向けサーバーを作った実績がある。"
    ]
   },
   {
    "t": "DELL",
-   "src": "GuruFocus.com",
-   "time": "2026-12-24T19:12:31Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/dell-stock-rises-132-billion-191231347.html",
-   "s": "pos",
-   "title": "デル株が2.89%高、AI受注は1320億ドル",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T18:17:22Z",
+   "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+   "s": "mix",
+   "title": "2026年はAIサーバー販売が勝ち　HPE・デル・シスコがエヌビディアを大きく上回る",
    "lines": [
-    "デルは木曜に2.89%上昇。",
-    "Investing.comは大型株指数への組み入れと関連づけた。"
+    "半導体を組み立て・接続する3社の株が、今年はエヌビディアを大きく上回った。",
+    "うち1社はまだ割安に見える一方、そのCFOは利益率の圧迫を警告した。"
+   ]
+  },
+  {
+   "t": "AVGO",
+   "src": "TIKR",
+   "time": "2026-12-25T16:21:06Z",
+   "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9",
+   "s": "pos",
+   "title": "ブロードコム株、この1か月で32%上昇",
+   "lines": [
+    "ブロードコム株は過去1か月で32%上がり、11月の安値から反発した。"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "src": "TIKR",
+   "time": "2026-12-25T14:06:54Z",
+   "url": "https://www.tikr.com/blog/marvell-is-up-89-in-2026-yet-half-off-its-high-jim-cramer-says-buy-half-a-position-right-here?ref=yahoofinance&tlnk=yf-261225-gx7f924p",
+   "s": "mix",
+   "title": "マーベル、2026年は89%高も高値の半分　キーバンクは120%上昇を予想",
+   "lines": [
+    "6月の高値から約半分の水準。第3四半期の売上は52%増で過去最高だった。",
+    "ジム・クレイマー氏は「今ここで半分買え」と発言。キーバンクのアナリストは12か月で120%上昇を予想。",
+    "一方、見通しを上げても株価は下がり、アナリストは目標株価を引き下げてきた。"
+   ]
+  },
+  {
+   "t": "RMBS",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T16:33:31Z",
+   "url": "https://247wallst.com/investing/2026/12/25/the-ai-memory-bottleneck-could-create-a-bigger-opportunity-for-rambus/",
+   "s": "pos",
+   "title": "AIのメモリ不足、ラムバスにより大きな好機との見方",
+   "lines": [
+    "AI推論でサーバーのメモリ帯域が逼迫し、処理装置とメモリの間に立つラムバスに注目。",
+    "過去最高の四半期と月間の急反発の後も、株価は高値を下回る。供給リスクには注意。"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T13:36:04Z",
+   "url": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/",
+   "s": "mix",
+   "title": "ラムリサーチ、高値から59%安で予想PER15倍　押し目買いか",
+   "lines": [
+    "6月の高値から大きく下落。過去最高の四半期を記録した一方、中国向け装置リストの問題がある。",
+    "サービス売上をめぐる疑問もあり、割安かどうかの判断は複雑との見方。"
+   ]
+  },
+  {
+   "t": "BE",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T17:05:18Z",
+   "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+   "s": "pos",
+   "title": "ブルーム・エナジー、年初来144%上昇　ジェフリーズはスペースXを重要な材料と指摘",
+   "lines": [
+    "スペースXからの電力受注のうわさで、AI関連の注目株に。燃料電池の競合株は下落している。",
+    "一方で割高な評価や大きな値動きも指摘されている。"
+   ]
+  },
+  {
+   "t": "ANT",
+   "src": "TIKR",
+   "time": "2026-12-25T14:37:19Z",
+   "url": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
+   "s": "pos",
+   "title": "アンソロピックの時価総額が2.1兆ドルに　アルファベットが13.3%保有",
+   "lines": [
+    "アンソロピック（ANT）の株価は12月に1株161.87ドルの最高値をつけた。"
+   ]
+  },
+  {
+   "t": "ANT",
+   "src": "Motley Fool",
+   "time": "2026-12-25T15:42:01Z",
+   "url": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
+   "s": "mix",
+   "title": "アンソロピック、9か月で売上1200%増　一方で損失も1040億ドル",
+   "lines": [
+    "売上の急拡大と巨額の損失という両面の数字が示された。2027年に買うべきかを検討する記事。"
+   ]
+  },
+  {
+   "t": "MSFT",
+   "src": "TIKR",
+   "time": "2026-12-25T15:50:30Z",
+   "url": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm",
+   "s": "neg",
+   "title": "オープンAIが能力向上を「大幅に減速」　マイクロソフトには問題との見方",
+   "lines": [
+    "アルトマンCEOは安全性を重視して能力向上を大きく減速したと発言し、連邦機関による監督を求めた。",
+    "オープンAIは2025年末時点でマイクロソフトの商業向け受注残の約45%を占めていた。"
+   ]
+  },
+  {
+   "t": "GOOGL",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T14:22:52Z",
+   "url": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
+   "s": "mix",
+   "title": "アルファベット株にはスペースXとアンソロピックの3640億ドル分の保有が含まれる",
+   "lines": [
+    "2社の上場で、アルファベットの株には大きな持ち分が入っている。",
+    "この保有は利益をゆがめ、相手の株価が反転すれば急に縮む可能性があるとの指摘。"
+   ]
+  },
+  {
+   "t": "CRM",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T15:03:41Z",
+   "url": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/",
+   "s": "mix",
+   "title": "セールスフォース、過去最高の売上の数週間後に史上最悪の12月",
+   "lines": [
+    "借入による自社株買い、弱めの見通し、CIOのソフト予算見直し調査が売りの背景。",
+    "1か月で15%下落し5年ぶりの安値。グッゲンハイムは12か月で90%のリターンを予想。"
    ]
   },
   {
    "t": "ASTS",
    "src": "TIKR",
-   "time": "2026-12-24T20:36:27Z",
-   "url": "https://www.tikr.com/blog/starlinks-next-gen-phone-satellites-promise-100x-the-data-density-thats-a-big-problem-for-ast-spacemobile?ref=yahoofinance&tlnk=yf-261224-9979fh28",
-   "s": "neg",
-   "title": "スターリンク次世代携帯衛星、ASTスペースモバイルに脅威",
-   "lines": [
-    "スペースXがソフトバンクと次世代Starlink V2の携帯網で契約。",
-    "V1の100倍のデータ密度で、通話や動画にも対応するとしている。",
-    "AT&T・ベライゾン・T-モバイルの合弁がASTと提携合意した直後で、競合になるとの見方。"
-   ]
-  },
-  {
-   "t": "BE",
-   "src": "Stocktwits",
-   "time": "2026-12-24T17:57:28Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn",
+   "time": "2026-12-25T15:36:37Z",
+   "url": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
    "s": "pos",
-   "title": "スペースXが2027年の電力株の追い風に、とジェフリーズ",
+   "title": "ASTスペースモバイル、1か月で18%上昇",
    "lines": [
-    "ジェフリーズは、スペースXが2027年に10GWの計算能力を加える動きが電力株の再評価につながり得るとの見方。",
-    "AI関連への熱を再び高める可能性も指摘。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T18:10:52Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/post-quantum-security-approval-might-181052117.html",
-   "s": "pos",
-   "title": "マーベル、耐量子暗号でNIST認証を取得",
-   "lines": [
-    "LiquidSecurity 2が、NISTの耐量子暗号2方式（ML-KEM、ML-DSA）で認証を受けた。",
-    "AIやクラウドのデータセンターですぐ使えるようになり、製品面の強みになるとの見方。"
-   ]
-  },
-  {
-   "t": "MRVL",
-   "src": "Zacks",
-   "time": "2026-12-24T19:00:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-3-reasons-marvell-190000229.html",
-   "s": "pos",
-   "title": "マーベル株は2027年に大きく上がり得る、とZacks",
-   "lines": [
-    "ZacksはAIによる成長、強気の業績見通し、ルメンタム買収を理由に挙げている。"
-   ]
-  },
-  {
-   "t": "LITE",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T18:09:18Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html",
-   "s": "mix",
-   "title": "ルメンタム株は35%割安の可能性、買収案には審査の目",
-   "lines": [
-    "ルメンタムは大型の株式交換による買収提案の中心にある。",
-    "過去3年の総リターンは約11倍。現在の株価がキャッシュフローに見合うかが焦点との見方。"
-   ]
-  },
-  {
-   "t": "SMCI",
-   "src": "TIKR",
-   "time": "2026-12-24T18:06:23Z",
-   "url": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-riding-on-spacexs-250-billion-chip-plan?ref=yahoofinance&tlnk=yf-261224-qjj4cm72",
-   "s": "mix",
-   "title": "SMCI、スペースXの巨大チップ計画への依存度が大きい",
-   "lines": [
-    "9月までの四半期の売上199億ドルのうち44%を、名前非公表の1社が占めた。"
-   ]
-  },
-  {
-   "t": "ADBE",
-   "src": "Simply Wall St.",
-   "time": "2026-12-24T18:09:11Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ai-commerce-tools-could-game-180911231.html",
-   "s": "pos",
-   "title": "アドビ、AIエージェント向けの販売支援ツールを投入",
-   "lines": [
-    "Adobe CX Enterpriseに、個人のAIエージェントを認識し購買意図をつかむ新ツールを追加。",
-    "発見から購入後までのエージェント主導の取引を効率化する狙い。"
-   ]
-  },
-  {
-   "t": "NOW",
-   "src": "Insider Monkey",
-   "time": "2026-12-24T16:37:35Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-outperformed-ai-contract-163735543.html",
-   "s": "pos",
-   "title": "サービスナウ、AI関連の契約額が10億ドルを突破",
-   "lines": [
-    "クリアブリッジの第3四半期の運用報告で、サービスナウが好成績の銘柄として取り上げられた。"
-   ]
-  },
-  {
-   "t": "TMUS",
-   "src": "Trefis",
-   "time": "2026-12-24T16:25:24Z",
-   "url": "https://www.trefis.com/stock/tmus/articles/638245/can-cash-rich-t-mobile-stock-jump-30/2026-12-24",
-   "s": "mix",
-   "title": "T-モバイル株、高いキャッシュ利回りは割安サインか警告か",
-   "lines": [
-    "株価は169.48ドルで、過去2年の最高値から約38%低い。",
-    "フリーキャッシュフローは時価総額の約10%で、S&P500中央値4.3%の2倍超。",
-    "多額の債務を考えると約6%との指摘。"
-   ]
-  },
-  {
-   "t": "CRM",
-   "src": "Trefis",
-   "time": "2026-12-24T16:50:12Z",
-   "url": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
-   "s": "mix",
-   "title": "セールスフォース株、高値から4割超下落 保有継続は？",
-   "lines": [
-    "株価は水曜に約154ドルで、過去1年の最高値から40%以上低い。",
-    "Trefisは事業は健全で保有する価値はあり得るとの見方。"
+    "AT&T・Tモバイル・ベライゾンの合弁会社が、同社を最初の衛星パートナーにすることで基本合意した。"
    ]
   }
  ]
