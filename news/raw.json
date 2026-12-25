@@ -1,7 +1,31 @@
 {
- "generated": "2026-12-24T22:43:35+00:00",
+ "generated": "2026-12-25T00:26:14+00:00",
  "asof": "2026-12-24",
  "items": [
+  {
+   "t": "",
+   "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+   "src": "Stocktwits",
+   "time": "2026-12-24T23:48:01Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+   "sum": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation."
+  },
+  {
+   "t": "MRVL",
+   "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+   "src": "Stocktwits",
+   "time": "2026-12-24T22:36:22Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt",
+   "sum": "Mizuho Securities’ analyst Jordan Klein is betting on Bloom Energy for 2027's biggest upside while urging caution on major AI chipmakers amid volatile markets."
+  },
+  {
+   "t": "BE",
+   "title": "Bloom Energy (BE) Stock Dips While Market Gains: Key Facts",
+   "src": "Zacks",
+   "time": "2026-12-24T22:00:02Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-dips-while-220002243.html",
+   "sum": "In the latest trading session, Bloom Energy (BE) closed at $212.42, marking a -2.34% move from the previous day."
+  },
   {
    "t": "DELL",
    "title": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
@@ -91,14 +115,6 @@
    "sum": "Key TakeawaysOne unnamed customer took 44% of Super Micro’s $19. 9 billion of sales in the quarter ended Sept."
   },
   {
-   "t": "MRVL",
-   "title": "US Equity Indexes End Higher After US Trade Truce With China",
-   "src": "MT Newswires",
-   "time": "2026-12-24T18:02:24Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html",
-   "sum": "US equity indexes ended higher Thursday after President Trump said the US plans to \"avoid further es"
-  },
-  {
    "t": "BE",
    "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
    "src": "Stocktwits",
@@ -177,22 +193,6 @@
    "time": "2026-12-24T16:50:12Z",
    "url": "https://www.trefis.com/stock/crm/articles/638394/is-salesforce-stock-still-worth-holding/2026-12-24",
    "sum": "You may have held Salesforce for many years, and sticking with it has been hard lately. The stock closed at about $154 on Wednesday, more than 40% below its best close of the past year in late December 2025. We think the business is still sound, so the stock can be worth holding. The harder question is how much of your money it should be once you live on it."
-  },
-  {
-   "t": "NOW",
-   "title": "ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold",
-   "src": "Insider Monkey",
-   "time": "2026-12-24T16:37:35Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-outperformed-ai-contract-163735543.html",
-   "sum": "ClearBridge Investments, a global equity manager, recently published third-quarter 2026 commentary for its “Select Strategy”. The letter can be downloaded here. The Strategy underperformed due to weaknesses in AI supply-chain holdings and stock selection in specific sectors, despite gains in software and health care. Portfolio adjustments expanded AI exposure and focused on businesses poised to […]"
-  },
-  {
-   "t": "TMUS",
-   "title": "Is T-Mobile Stock's 10% Cash Yield A Value Signal Or A Warning?",
-   "src": "Trefis",
-   "time": "2026-12-24T16:25:24Z",
-   "url": "https://www.trefis.com/stock/tmus/articles/638245/can-cash-rich-t-mobile-stock-jump-30/2026-12-24",
-   "sum": "T-Mobile US stock closed at $169.48 on Wednesday, about 38% below its highest close of the past two years, set in March 2025. Yet its free cash flow, the cash left after running and building the business, came to nearly 10% of its market value over the twelve months to September. That is more than twice the 4.3% of the median S&P 500 company, and still about 6% once you count its large debt."
   }
  ]
 }
