@@ -192,11 +192,13 @@ def prices(tickers, young_ok=()):
             print(f"skip {t}: データが足りない（{int(valid.sum())}日）", file=sys.stderr)
             continue
         ipo = int(valid.values.argmax())  # 上場が3年より最近の銘柄は、最初の取引日の位置
+        last = int(len(valid) - 1 - valid.values[::-1].argmax())  # 最後に株価が取れた日の位置（その後は前日の値で埋めている）
         d = d.ffill().bfill()
         out[t] = {k: [r(v) for v in d[c]] for k, c in (("o", "Open"), ("h", "High"), ("l", "Low"), ("c", "Close"))}
         vol = [r(v / 1e6, 2) for v in d["Volume"].fillna(0)]  # 百万株
         out[t]["v"] = [0 if i < ipo else v for i, v in enumerate(vol)]
         out[t]["ipo"] = ipo
+        out[t]["last"] = last
     return dates, idx, out
 
 
@@ -794,6 +796,7 @@ def main():
         market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap,
                        "c": p["c"][-MKT_DAYS:], "h": p["h"][-MKT_DAYS:], "l": p["l"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:],
                        "iv": iv, **({"ivd": ivd} if iv else {}), "ed": f.get("ed"),
+                       **({"stale": dates[p["last"]].strftime("%Y-%m-%d")} if p.get("last", n - 1) < n - 1 else {}),  # 最新日の株価が取れていない
                        **({"ivr": ivrank(ivh.get(t))} if iv and ivrank(ivh.get(t)) is not None else {}),
                        **({"sp": sp} if sp else {}),
                        "lf": light(f, price, cap), **({"etf": 1} if etf else {})})
