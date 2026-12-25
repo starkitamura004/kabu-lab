@@ -1,7 +1,39 @@
 {
- "generated": "2026-12-25T18:41:55+00:00",
+ "generated": "2026-12-25T18:55:19+00:00",
  "asof": "2026-12-24",
  "items": [
+  {
+   "t": "",
+   "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T18:32:33Z",
+   "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+   "sum": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her case has a surprising twist for 2027."
+  },
+  {
+   "t": "DELL",
+   "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T18:17:22Z",
+   "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+   "sum": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze."
+  },
+  {
+   "t": "BE",
+   "title": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T17:05:18Z",
+   "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+   "sum": "A rumored SpaceX power order has turned Bloom Energy into the AI trade's loudest bet while fuel-cell rivals sink. Behind the rally sit a punishing valuation, wild volatility, and one milestone that could decide whether 2027 delivers or disappoints."
+  },
+  {
+   "t": "",
+   "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T16:48:04Z",
+   "url": "https://247wallst.com/personal-finance/2026/12/25/they-quit-work-at-38-in-1991-with-500000-thirty-years-of-retirement-later-they-still-had-about-1-million/",
+   "sum": "Billy and Akaisha Kaderli walked away from their jobs with a modest nest egg and a simple formula. Their habits mattered, but one piece of luck may have mattered more, and it is one you cannot copy."
+  },
   {
    "t": "MRVL",
    "title": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus",
@@ -65,14 +97,6 @@
    "time": "2026-12-25T15:36:37Z",
    "url": "https://www.tikr.com/blog/ast-spacemobile-is-up-18-in-a-month-is-att-t-mobile-and-verizons-satellite-pick-really-that-good?ref=yahoofinance&tlnk=yf-261225-w946r67m",
    "sum": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture’s first satellite partner."
-  },
-  {
-   "t": "NOW",
-   "title": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-25T15:03:41Z",
-   "url": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/",
-   "sum": "Salesforce posted the biggest quarter in its history, then watched investors flee. Behind the selloff sit a debt-funded buyback, a softer forecast, and a survey of CIOs eyeing their software budgets. Is the market right, or is this a bargain?"
   },
   {
    "t": "ANT",
@@ -169,30 +193,6 @@
    "time": "2026-12-25T11:11:01Z",
    "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
    "sum": "Apple was the best-performing asset examined, while Ethereum produced the largest loss."
-  },
-  {
-   "t": "MRVL",
-   "title": "Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval",
-   "src": "TIKR",
-   "time": "2026-12-25T09:49:25Z",
-   "url": "https://www.tikr.com/blog/trump-will-sign-the-chip-bill-lumentums-115-billion-marvell-deal-still-needs-beijings-approval?ref=yahoofinance&tlnk=yf-261225-68w39447",
-   "sum": "Key TakeawaysPresident Trump said he will sign the chip export bill. Congress passed it amid allegations that Nvidia chips reached China illegally, and China has threatened retaliation."
-  },
-  {
-   "t": "MRVL",
-   "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
-   "src": "Simply Wall St.",
-   "time": "2026-12-25T09:11:30Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html",
-   "sum": "Fresh limits on China’s access to elite U.S. AI chips have jolted the market’s view of where future computing power gets built and who supplies it. Money can shift quickly when one of the world’s biggest buyers faces new restrictions, and that can reward investors who understand the ripple effects. This article walks through three stocks exposed to this news and how the story around each has changed. The three companies below are just a sample of the potential beneficiaries, and the full..."
-  },
-  {
-   "t": "MRVL",
-   "title": "Bull of the Day: Marvell Technology (MRVL)",
-   "src": "Zacks",
-   "time": "2026-12-25T08:00:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html",
-   "sum": "With analysts continuing to raise their earnings expectations, Marvell stock deserves a closer look as a potential AI infrastructure rebound candidate."
   }
  ]
 }
