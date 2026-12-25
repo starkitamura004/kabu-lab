@@ -1,12 +1,4 @@
 {
- "generated": "2026-12-25T22:06:53+00:00",
- "items": [
-  {
-   "t": "ANT",
-   "name": "Anthropic",
-   "sector": "ソフトウェア",
-   "ind": "Software - Application",
-   "sum": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a work agent that has computer-use capability and enables it to work with professionals on end-to-end business tasks; Claude.ai, a conversational product for enterprises, teams, and individuals; Claude Security, a defensive cybersecurity product; Claude Duet, a proactive agent that monitors connected"
-  }
- ]
+ "generated": "2026-12-25T22:45:17+00:00",
+ "items": []
 }
