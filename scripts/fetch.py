@@ -328,8 +328,16 @@ def fundamentals(t):
         qi, qc = tk.quarterly_income_stmt, tk.quarterly_cashflow
         rev = row(qi, "Total Revenue", "Operating Revenue")
         gp = row(qi, "Gross Profit")
+        cor = row(qi, "Cost Of Revenue", "Reconciled Cost Of Revenue")
+        if rev is not None and cor is not None:  # 粗利の行が欠けている期は「売上 − 売上原価」で補う
+            alt = rev - cor
+            gp = alt if gp is None else gp.combine_first(alt)
         eps = row(qi, "Diluted EPS", "Basic EPS")
         fcf = row(qc, "Free Cash Flow")
+        ocf, capex = row(qc, "Operating Cash Flow", "Cash Flow From Continuing Operating Activities"), row(qc, "Capital Expenditure")
+        if ocf is not None and capex is not None:  # フリーCFの行が欠けている期は「営業CF − 設備投資」で補う
+            alt = ocf - capex.abs()
+            fcf = alt if fcf is None else fcf.combine_first(alt)
         if rev is not None:
             for col in sorted(rev.index):
                 if pd.isna(rev[col]):
@@ -735,8 +743,10 @@ def main():
         p, f = px[t], fund[t]["f"]
         price = p["c"][-1]
         iv, sp = implied_vol(t, price, f.get("ed")) if t in iv_set else (None, None)
+        ivd = data_day  # IVを観測した取引日
         if t in iv_set and not iv and prev.get(t, {}).get("iv"):
-            iv, sp = prev[t]["iv"], prev[t].get("sp")  # 市場が閉まっていて取れないときは前回の値を使う
+            iv, sp = prev[t]["iv"], prev[t].get("sp")  # 取れないときは前回の値を使う（観測日はそのまま残す）
+            ivd = prev[t].get("ivd") or "不明"
         elif iv:
             h = [x for x in ivh.get(t, []) if x[0] != data_day][-259:]
             ivh[t] = h + [[data_day, iv]]
@@ -754,11 +764,13 @@ def main():
             # ただしウォッチリストの銘柄は、保有の評価に使えるよう上場後の終値だけ載せる（ヒートマップ等には出さない）
             if "w" in u["ix"] and n - p["ipo"] >= 2:
                 market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap, "young": 1,
-                               "c": p["c"][p["ipo"]:][-MKT_DAYS:], "v": p["v"][p["ipo"]:][-MKT_DAYS:], "ed": f.get("ed"),
+                               "c": p["c"][p["ipo"]:][-MKT_DAYS:], "h": p["h"][p["ipo"]:][-MKT_DAYS:], "l": p["l"][p["ipo"]:][-MKT_DAYS:],
+                               "v": p["v"][p["ipo"]:][-MKT_DAYS:], "ed": f.get("ed"),
                                **({"etf": 1} if etf else {})})
             continue
         market.append({"t": t, "name": name, "sector": sector, "ix": u["ix"], "cap": cap,
-                       "c": p["c"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:], "iv": iv, "ed": f.get("ed"),
+                       "c": p["c"][-MKT_DAYS:], "h": p["h"][-MKT_DAYS:], "l": p["l"][-MKT_DAYS:], "v": p["v"][-MKT_DAYS:],
+                       "iv": iv, **({"ivd": ivd} if iv else {}), "ed": f.get("ed"),
                        **({"ivr": ivrank(ivh.get(t))} if iv and ivrank(ivh.get(t)) is not None else {}),
                        **({"sp": sp} if sp else {}),
                        "lf": light(f, price, cap), **({"etf": 1} if etf else {})})
