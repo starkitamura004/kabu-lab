@@ -61,6 +61,10 @@ jobs:
           REUSE_STOCK_NEWS: ${{ github.event_name == 'push' && '1' || '0' }}
           DEEPL_KEY: ${{ secrets.DEEPL_KEY }} # 任意：ニュース見出しの和訳用（Settings → Secrets に登録）
         run: python scripts/fetch.py
+      - name: 朝レポのスコアをバックテスト（過去時点のデータだけで検証）
+        continue-on-error: true
+        timeout-minutes: 10
+        run: node scripts/backtest.mjs
       - name: 部門別の売上を取得（SEC の決算書類。新しい書類がある会社だけ読む）
         continue-on-error: true
         timeout-minutes: 20
@@ -71,7 +75,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news/raw.json news/stock_raw.json news/profile_raw.json
           [ -f site/data/segments.json ] && git add site/data/segments.json
-          [ -f site/data/sectors.json ] && git add -f site/data/sectors.json  # グローバルマクロと共有するため保存
+          [ -f site/data/sectors.json ] && git add -f site/data/sectors.json
+          [ -f site/data/backtest.json ] && git add -f site/data/backtest.json  # 検証結果を保存
           if ! git diff --cached --quiet; then
             git commit -m "ニュースを更新 $(date -u +%F)"
             git pull --rebase origin main && git push || echo "ニュースの保存に失敗（次回に再試行）"

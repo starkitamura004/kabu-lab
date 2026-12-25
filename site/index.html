@@ -245,6 +245,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
     <details class="howto"><summary>スコアの加点・減点ルール</summary><ul class="note" id="rules"></ul></details>
     <p class="legend"><span><span class="chip" style="margin:0;font-size:11px;padding:1px 6px">緑</span> 加点の材料</span><span><span class="chip neg" style="margin:0;font-size:11px;padding:1px 6px">赤</span> 減点の材料</span><span><span class="chip both" style="margin:0;font-size:11px;padding:1px 6px">★両方</span> ゴールデンクロスにも登場</span><span>タップで銘柄分析へ</span></p>
     <ol class="rk" id="top"></ol></div>
+  <div class="card" id="btCard" hidden><h2>スコアの検証（バックテスト）</h2><div id="bt"></div></div>
   <div class="card"><h2>MACDゴールデンクロス</h2><p class="note" style="margin:0 0 6px">MACDがシグナル線を上抜けた銘柄（3日以内）。新しい順。<b class="up">加速型</b>＝ゼロより上で再加速、<b class="dn">反転型</b>＝ゼロより下からの切り返し。グラフは直近30日のMACDヒストグラム（▼がクロスした日）。</p><details class="howto"><summary>使い方</summary>
       <p>株価の勢いが、下向きから上向きに変わった銘柄のリスト。</p>
       <ul><li><b class="up">加速型</b>：上昇トレンド中の一休みが終わったサイン。比較的素直に上がりやすい。</li>
@@ -390,7 +391,7 @@ const RAW=`半導体|NVDA NVIDIA 5000 200,AVGO Broadcom 1600 340,TSM TSMC 1500 4
 不動産|PLD Prologis 110 115,WELL Welltower 110 165,AMT American_Tower 90 190,EQIX Equinix 85 870`;
 const U=RAW.split('\n').flatMap(l=>{const[s,r]=l.split('|');return r.split(',').map(x=>{const[t,n,c,p]=x.split(' ');return{t,name:n.replace(/_/g,' '),sector:s,cap:+c,price:+p}})});
 /* ---------- 計算の道具 ---------- */
-let CDS=[],SHORT0={'RSIが過熱でも売られ過ぎでもない':'RSI適温','MACDゴールデンクロス':'MACD GC','トレンドライン上抜け':'TL上抜け'},ND=760,TODAY=new Date(2026,10,30),DATES=[],IDX=[],S=[],secs=[],LIVE=false,PROF={},DET={},CO=null,HX='s',RSEQ=0;
+let BT=null,CDS=[],SHORT0={'RSIが過熱でも売られ過ぎでもない':'RSI適温','MACDゴールデンクロス':'MACD GC','トレンドライン上抜け':'TL上抜け'},ND=760,TODAY=new Date(2026,10,30),DATES=[],IDX=[],S=[],secs=[],LIVE=false,PROF={},DET={},CO=null,HX='s',RSEQ=0;
 const rng=seed=>{let a=7;for(const ch of seed)a=(a*31+ch.charCodeAt(0))|0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
 const gauss=r=>{let u=0;for(let i=0;i<6;i++)u+=r();return(u-3)/Math.sqrt(.5)};
 const sma=(a,n)=>{let s=0;return a.map((v,i)=>{s+=v;if(i>=n)s-=a[i-n];return i>=n-1?s/n:null})};
@@ -645,8 +646,22 @@ function renderMacro(m){MACJ=m;const card=$('#macroCard'),line=$('#macroLine');c
   line.innerHTML=`<b>${esc(m.stance)}</b><span>${md_}時点のマクロ環境。${esc(S_('act'))}${age>3?`（${age}日前）`:''}</span>`}
 /* ---------- 朝レポ ---------- */
 const RULES=[['+2','上昇トレンド（終値と50日線が200日線より上）'],['+3','押し目候補（上昇中に20日線を割り50日線付近）'],['+3','トレンドライン上抜け（高値を結んだ線を5日以内に終値で突破）'],['+2','MACDゴールデンクロス（3日以内）'],['+1','200日線タッチ（±3%）'],['+1','RSIが40〜65'],['−1','RSI 70超／決算7日以内／IVが実績の1.5倍超'],['−2','下降トレンド']];
+function renderBT(){const c=$('#btCard');if(!BT||!LIVE){c.hidden=true;return}c.hidden=false;const T=BT.top10,H=BT.horizons||[5,10,20],sg=v=>v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%',tl=t=>t==null?'':Math.abs(t)>=2?'<span class="tag g">偶然とは言いにくい</span>':'<span class="tag">誤差の範囲</span>';
+  const verdict=(T.t||[]).some(t=>t!=null&&t>=2)?'上位10銘柄は、全銘柄の平均より強い傾向が統計的にも見られた':(T.vsUni||[]).every(v=>v<=0)?'上位10銘柄は、全銘柄の平均と比べて強いとは言えなかった':'上位10銘柄は、全銘柄の平均を少し上回ったけど、誤差の範囲だった';
+  $('#bt').innerHTML=`<p class="note" style="margin:0 0 8px">今のTop10の選び方を、${esc(BT.period[0])}〜${esc(BT.period[1])}の${BT.tests}回（5営業日ごと）で試した結果。毎回その日までのデータだけで点数を付けて、その後の値動きを見たよ。</p>
+   <p style="margin:0 0 8px;font-weight:700">${verdict}</p>
+   <div class="scroll"><table class="sect" style="min-width:300px"><thead><tr><th></th>${H.map(h=>`<th>${h}営業日後</th>`).join('')}</tr></thead><tbody>
+    <tr><td>Top10の平均</td>${T.fwd.map(v=>`<td>${sg(v)}</td>`).join('')}</tr><tr><td>S&P500（SPY）</td>${T.spy.map(v=>`<td>${sg(v)}</td>`).join('')}</tr>
+    <tr><td>SPYとの差</td>${T.ex.map(v=>`<td class="${cls(v)}">${sg(v)}</td>`).join('')}</tr><tr><td>SPYに勝った回</td>${T.beat.map(v=>`<td>${v}%</td>`).join('')}</tr>
+    <tr><td>全銘柄の平均との差</td>${T.vsUni.map((v,k)=>`<td class="${cls(v)}">${sg(v)}</td>`).join('')}</tr></tbody></table></div>
+   <p class="note" style="margin:6px 0 0">20営業日のうちの最大下落率は平均${T.dd.toFixed(1)}%（最悪の銘柄で${T.worst.toFixed(1)}%）。20日後の差の判定：${tl((T.t||[])[2])}</p>
+   <details style="margin-top:8px"><summary style="min-height:40px;display:flex;align-items:center;font-weight:600;cursor:pointer">加点ルールごとの効き目</summary>
+   <p class="note" style="margin:4px 0 6px">その条件を満たした銘柄が、全銘柄の平均よりどれだけ強かったか（20営業日後）。t値が±2以上なら偶然とは言いにくい。</p>
+   <div class="scroll"><table class="sect" style="min-width:330px"><thead><tr><th>条件</th><th>件数</th><th>差</th><th>勝率</th><th>判定</th></tr></thead><tbody>
+   ${BT.rules.map(r=>`<tr><td>${esc(r.rule)}</td><td>${r.n}</td><td class="${cls(r.edge[2])}">${sg(r.edge[2])}</td><td>${r.win[2]}%</td><td>${tl(r.t[2])}</td></tr>`).join('')}</tbody></table></div></details>
+   <details style="margin-top:4px"><summary style="min-height:36px;display:flex;align-items:center;font-size:13px;color:var(--mute);cursor:pointer">検証の注意</summary><ul class="note">${(BT.notes||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details>`}
 const RANK=()=>[...S].sort((a,b)=>b.score-a.score||b.chg-a.chg);
-function renderMorning(){const rank=RANK();
+function renderMorning(){const rank=RANK();renderBT();
   $('#rTitle').textContent=`今朝の1位は${rank[0].t}、材料${rank[0].hits.filter(h=>h[0]>0).length}つが重なる`;
   const pull=S.filter(o=>o.pull),tl=S.filter(o=>o.tl&&o.tl.brk),gc=S.filter(o=>o.gc>=0),touch=S.filter(o=>o.touch),both=pull.filter(o=>o.gc>=0),fl=S.filter(o=>o.flag);
   const ivr=S.filter(o=>o.iv!=null&&o.hv>0).sort((a,b)=>b.iv-a.iv),near=S.filter(o=>o.earn>=0&&o.earn<=4).sort((a,b)=>a.earn-b.earn||b.cap-a.cap);const list=a=>a.length?a.map(o=>tk(o.t)).join('・'):'なし';
@@ -1378,6 +1393,7 @@ function buildLive(j){const D=j.dates.map(dt);if(D.length<300)throw new Error('s
     try{analyze(o)}catch(e){const n=c.length;o.last=c[n-1];o.chg=n>1?(c[n-1]/c[n-2]-1)*100:0;o.hits=o.hits||[];o.score=o.score||0}return o});
   S.forEach(o=>analyze(o));ETFS=S.filter(o=>o.etf);S=S.filter(o=>!o.etf);if(S.length<20)throw new Error('few');IXS=(j.indices||[]).filter(x=>Array.isArray(x.c)&&x.c.length>21&&x.c.every(v=>typeof v==='number'));NEWS=Array.isArray(j.news)?j.news:[];LIVE=true}
 async function start(){try{const r=await fetch('data/profiles.json');if(r.ok)PROF=await r.json()}catch(e){PROF={}}
+  try{const r=await fetch('data/backtest.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&j.top10&&Array.isArray(j.rules))BT=j}}catch(e){}
   try{const r=await fetch('data/segments.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&j.items)SEG=j.items}}catch(e){}
   try{const r=await fetch('data/segnames_ja.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&typeof j==='object')SEGJA=j}}catch(e){}
   try{const r=await fetch('data/profiles_auto.json',{cache:'no-cache'});if(r.ok){const a=await r.json();if(a&&typeof a==='object')for(const k in a)if(!PROF[k]&&a[k]&&typeof a[k].s==='string')PROF[k]=a[k]}}catch(e){}
