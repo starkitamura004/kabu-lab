@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:45:49+00:00",
+ "generated": "2026-12-26T00:25:07+00:00",
  "asof": "2026-12-24",
  "items": [
   {
@@ -9,6 +9,14 @@
    "time": "2026-12-25T20:59:03Z",
    "url": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/",
    "sum": "He had the formulas that won him a Nobel Prize, yet when his own retirement money was on the line, he reached for something far simpler. His reason had nothing to do with math, and it may explain why your portfolio looks different than you planned."
+  },
+  {
+   "t": "",
+   "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-25T20:32:44Z",
+   "url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
+   "sum": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms."
   },
   {
    "t": "",
@@ -33,6 +41,14 @@
    "time": "2026-12-25T18:17:22Z",
    "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
    "sum": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze."
+  },
+  {
+   "t": "ANT",
+   "title": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
+   "src": "Barchart",
+   "time": "2026-12-25T18:00:04Z",
+   "url": "https://www.barchart.com/story/news/9439164/why-2027-could-be-a-game-changing-year-for-anthropic-stock",
+   "sum": "Self-improving artificial intelligence could unlock billions of dollars in new business opportunities, but Anthropic faces a growing challenge in balancing explosive innovation with AI safety."
   },
   {
    "t": "BE",
@@ -147,14 +163,6 @@
    "sum": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes."
   },
   {
-   "t": "ANT",
-   "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-25T14:22:52Z",
-   "url": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/",
-   "sum": "Most investors buy Alphabet for Search and Cloud, yet two blockbuster IPOs now sit quietly inside every share. Those stakes distort earnings, tie Google to a key customer, and could shrink fast if one stock reverses."
-  },
-  {
    "t": "MRVL",
    "title": "Marvell Is Up 89% in 2026 Yet Half Off Its High. Jim Cramer Says “Buy Half a Position Right Here”",
    "src": "TIKR",
@@ -185,14 +193,6 @@
    "time": "2026-12-25T13:00:03Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-inc-now-trending-stock-130003999.html",
    "sum": "Recently, Zacks.com users have been paying close attention to ServiceNow (NOW). This makes it worthwhile to examine what the stock has in store."
-  },
-  {
-   "t": "MRVL",
-   "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-25T12:37:30Z",
-   "url": "https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/",
-   "sum": "Marvell keeps raising its outlook while its stock keeps sinking, and analysts have cut price targets even as their earnings estimates climb. What does the market see that the Street does not, and which risks could prove it right?"
   }
  ]
 }
