@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-26T01:17:17+00:00",
+ "generated": "2026-12-26T07:36:55+00:00",
  "asof": "2026-12-24",
  "items": [
+  {
+   "t": "MRVL",
+   "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+   "src": "Benzinga",
+   "time": "2026-12-26T02:30:07Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
+   "sum": "Quick Read Elon Musk’s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk’s fortune is tied to..."
+  },
   {
    "t": "ANT",
    "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
@@ -9,6 +17,14 @@
    "time": "2026-12-26T00:00:05Z",
    "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-alex-karp-says-americans-000005610.html",
    "sum": "Quick Read Alex Karp says the distribution of wealth created by artificial intelligence is one of the biggest issues facing the technology industry. Karp believes Americans would be more willing to accept the risks associated with AI if they were..."
+  },
+  {
+   "t": "ANT",
+   "title": "Why This Cryptographer Says Claude’s 222 Notes ‘Throw Things at the Wall’",
+   "src": "Unchained",
+   "time": "2026-12-25T22:15:00Z",
+   "url": "https://unchainedcrypto.com/why-this-cryptographer-says-claudes-222-notes-throw-things-at-the-wall/",
+   "sum": "Nadim Kobeissi, Director of Symbolic Software, audited Anthropic’s AI-written cryptography notes. He says one security proof relies on a step slower than breaking the scheme it covers. From Unchained, the no-hype resource for all things crypto."
   },
   {
    "t": "",
@@ -123,14 +139,6 @@
    "sum": "Key TakeawaysBroadcom stock is up 32% in the past month. It bounced off its Nov."
   },
   {
-   "t": "ANT",
-   "title": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
-   "src": "TIKR",
-   "time": "2026-12-25T15:50:30Z",
-   "url": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm",
-   "sum": "Key TakeawaysOpenAI CEO Sam Altman said OpenAI has “substantially slowed” its capability improvement to focus on safety, and he wants a federal agency to oversee frontier AI. That’s a problem for Microsoft (MSFT:NASDAQ), since OpenAI already trails Anthropic (ANT:NASDAQ) and made up about 45% of Microsoft’s commercial backlog at the end of 2025."
-  },
-  {
    "t": "HPE",
    "title": "HPE vs. AMD: Which Stock Is the Better Value Option?",
    "src": "Zacks",
@@ -185,14 +193,6 @@
    "time": "2026-12-25T13:36:04Z",
    "url": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/",
    "sum": "Lam Research has tumbled from its June peak, yet the damage looks very different depending on where you start counting. A record quarter, a looming China tool list, and one unanswered question about service revenue complicate the bargain case."
-  },
-  {
-   "t": "NOW",
-   "title": "ServiceNow, Inc. (NOW) Is a Trending Stock: Facts to Know Before Betting on It",
-   "src": "Zacks",
-   "time": "2026-12-25T13:00:03Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/servicenow-inc-now-trending-stock-130003999.html",
-   "sum": "Recently, Zacks.com users have been paying close attention to ServiceNow (NOW). This makes it worthwhile to examine what the stock has in store."
   }
  ]
 }
