@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-26T00:25:07+00:00",
+ "generated": "2026-12-26T01:17:17+00:00",
  "asof": "2026-12-24",
  "items": [
+  {
+   "t": "ANT",
+   "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
+   "src": "Benzinga",
+   "time": "2026-12-26T00:00:05Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-alex-karp-says-americans-000005610.html",
+   "sum": "Quick Read Alex Karp says the distribution of wealth created by artificial intelligence is one of the biggest issues facing the technology industry. Karp believes Americans would be more willing to accept the risks associated with AI if they were..."
+  },
   {
    "t": "",
    "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
@@ -9,6 +17,14 @@
    "time": "2026-12-25T20:59:03Z",
    "url": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/",
    "sum": "He had the formulas that won him a Nobel Prize, yet when his own retirement money was on the line, he reached for something far simpler. His reason had nothing to do with math, and it may explain why your portfolio looks different than you planned."
+  },
+  {
+   "t": "ANT",
+   "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
+   "src": "Motley Fool",
+   "time": "2026-12-25T20:59:02Z",
+   "url": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
+   "sum": "CoreWeave's growth falls well short of Anthropic's."
   },
   {
    "t": "",
@@ -67,6 +83,14 @@
    "sum": "Billy and Akaisha Kaderli walked away from their jobs with a modest nest egg and a simple formula. Their habits mattered, but one piece of luck may have mattered more, and it is one you cannot copy."
   },
   {
+   "t": "ANT",
+   "title": "Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
+   "src": "TIKR",
+   "time": "2026-12-25T16:36:25Z",
+   "url": "https://www.tikr.com/blog/investor-sandisk-is-now-his-top-pick-and-largest-position-after-selling-anthropic-its-88-9-billion-of-contracts-explain-why?ref=yahoofinance&tlnk=yf-261225-45pw395m",
+   "sum": "Key TakeawaysOn Christmas Eve, investor Gurgavin Chandhoke named Sandisk his top pick and largest position after selling Anthropic. Sandisk had $88."
+  },
+  {
    "t": "MRVL",
    "title": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus",
    "src": "24/7 Wall St.",
@@ -107,14 +131,6 @@
    "sum": "Key TakeawaysOpenAI CEO Sam Altman said OpenAI has “substantially slowed” its capability improvement to focus on safety, and he wants a federal agency to oversee frontier AI. That’s a problem for Microsoft (MSFT:NASDAQ), since OpenAI already trails Anthropic (ANT:NASDAQ) and made up about 45% of Microsoft’s commercial backlog at the end of 2025."
   },
   {
-   "t": "ANT",
-   "title": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
-   "src": "Motley Fool",
-   "time": "2026-12-25T15:42:01Z",
-   "url": "https://www.fool.com/investing/2026/12/25/anthropic-s-revenue-grew-1-200-in-nine-months-but-so-did-a-usd104-billion-loss-is-its-stock-worth-buying-for-2027/",
-   "sum": "Understanding the company's eye-opening top- and bottom-line figures provides the necessary context to make an informed investment decision."
-  },
-  {
    "t": "HPE",
    "title": "HPE vs. AMD: Which Stock Is the Better Value Option?",
    "src": "Zacks",
@@ -139,28 +155,12 @@
    "sum": "Salesforce posted the biggest quarter in its history, then watched investors flee. Behind the selloff sit a debt-funded buyback, a softer forecast, and a survey of CIOs eyeing their software budgets. Is the market right, or is this a bargain?"
   },
   {
-   "t": "ANT",
-   "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-   "src": "TIKR",
-   "time": "2026-12-25T14:37:19Z",
-   "url": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it?ref=yahoofinance&tlnk=yf-261225-g322cfc7",
-   "sum": "Key TakeawaysAnthropic (ANT) reached a record $161. 87 a share on Dec."
-  },
-  {
    "t": "",
    "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
    "src": "Motley Fool",
    "time": "2026-12-25T14:36:02Z",
    "url": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/",
    "sum": "How much investors make on the fund over the next five years may depend in part on how well chipmakers hold on to their extraordinary profits."
-  },
-  {
-   "t": "ANT",
-   "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
-   "src": "International Business Times",
-   "time": "2026-12-25T14:34:01Z",
-   "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076",
-   "sum": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes."
   },
   {
    "t": "MRVL",
