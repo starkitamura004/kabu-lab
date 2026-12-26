@@ -837,6 +837,20 @@ def main():
     for x in data["news"]:
         x.pop("sum", None)  # 画面用のデータには要約文を入れない（軽くするため）
     (OUT / "market.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # Global Macro Terminal（claude.ai の別のダッシュボード）用：ETFの終値・IVだけの小さいファイルをリポジトリに保存する。
+    # GMT は Claude が手動で更新するため、git で読める場所に置く（Pages の market.json は大きく、外から読みにくい）
+    try:
+        gmt = ["SPY", "QQQ", "IWM", "TLT", "GLD", "USO", "XLE", "FXI", "EEM", "HYG", "SLV", "UUP"]
+        days = data["dates"][-MKT_DAYS:]
+        etf = {m["t"]: {"c": m["c"], **({"iv": m["iv"]} if m.get("iv") else {}), **({"ivr": m["ivr"]} if m.get("ivr") is not None else {}),
+                        **({"sp": m["sp"]} if m.get("sp") else {})} for m in market if m["t"] in gmt}
+        (ROOT / "export").mkdir(exist_ok=True)
+        (ROOT / "export" / "gmt_etf.json").write_text(json.dumps(
+            {"generated": data["generated"], "asof": data["asof"], "note": "終値は配当・分割調整済み（yfinance auto_adjust）。iv はおよそ1か月先の満期のATM付近のIV（年率%）、ivr はIVランク",
+             "dates": days, "missing": [t for t in gmt if t not in etf], "etf": etf},
+            ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    except Exception:
+        traceback.print_exc()
     # セクター別の騰落率（グローバルマクロとも共有する小さなファイル）
     try:
         (OUT / "sectors.json").write_text(json.dumps(sector_perf(market, dates), ensure_ascii=False, indent=1), encoding="utf-8")

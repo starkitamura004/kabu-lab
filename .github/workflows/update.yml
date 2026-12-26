@@ -75,6 +75,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news/raw.json news/stock_raw.json news/profile_raw.json
           [ -f site/data/segments.json ] && git add site/data/segments.json
+          [ -f export/gmt_etf.json ] && git add export/gmt_etf.json
           [ -f site/data/sectors.json ] && git add -f site/data/sectors.json
           [ -f site/data/backtest.json ] && git add -f site/data/backtest.json  # 検証結果を保存
           if ! git diff --cached --quiet; then

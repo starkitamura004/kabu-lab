@@ -12,3 +12,14 @@ ARTY
 GLDM
 SCHD
 SCHY
+# Global Macro Terminal（GMT）の方向判定・IV用のETF（2026-12-26 追加）
+IWM
+TLT
+GLD
+EEM
+FXI
+SLV
+HYG
+UUP
+USO
+XLE
