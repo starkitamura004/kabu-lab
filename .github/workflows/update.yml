@@ -11,7 +11,7 @@ on:
   workflow_dispatch: # Actions 画面の「Run workflow」で手動実行
   push:
     branches: [main]
-    paths: ["site/**", "scripts/**", ".github/workflows/update.yml", "requirements.txt"]
+    paths: ["site/**", "scripts/**", ".github/workflows/update.yml", "requirements.txt", "gmt_etfs.txt"]
 
 permissions:
   contents: write
@@ -69,6 +69,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         run: python scripts/segments.py
+      - name: GMT用のCOT（CFTCの建玉明細・5年分）を取得
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/gmt_cot.py
       - name: ニュースをリポジトリに保存（Claude が読んで要約する）
         run: |
           git config user.name "github-actions[bot]"
@@ -76,6 +80,7 @@ jobs:
           git add news/raw.json news/stock_raw.json news/profile_raw.json
           [ -f site/data/segments.json ] && git add site/data/segments.json
           [ -f export/gmt_etf.json ] && git add export/gmt_etf.json
+          [ -f export/gmt_cot.json ] && git add export/gmt_cot.json
           [ -f site/data/sectors.json ] && git add -f site/data/sectors.json
           [ -f site/data/backtest.json ] && git add -f site/data/backtest.json  # 検証結果を保存
           if ! git diff --cached --quiet; then

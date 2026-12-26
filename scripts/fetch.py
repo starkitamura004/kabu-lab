@@ -844,6 +844,28 @@ def main():
         days = data["dates"][-MKT_DAYS:]
         etf = {m["t"]: {"c": m["c"], **({"iv": m["iv"]} if m.get("iv") else {}), **({"ivr": m["ivr"]} if m.get("ivr") is not None else {}),
                         **({"sp": m["sp"]} if m.get("sp") else {})} for m in market if m["t"] in gmt}
+        # GMTのETF比較だけに使う追加の銘柄（gmt_etfs.txt）。終値だけを取り、マイ株ラボの画面（market.json）には入れない
+        extra = []
+        try:
+            for line in (ROOT / "gmt_etfs.txt").read_text(encoding="utf-8").splitlines():
+                line = line.split("#", 1)[0].strip()
+                extra += [t.upper() for t in line.split() if t.upper() not in gmt and t.upper() not in extra]
+        except FileNotFoundError:
+            pass
+        if extra:
+            ix = pd.to_datetime(days)
+            df = yf.download(extra, period="2y", interval="1d", auto_adjust=True, group_by="ticker", threads=True, progress=False)
+            for t in extra:
+                try:
+                    c = df[t]["Close"].reindex(ix)
+                    if c.notna().sum() < len(ix) * 0.9:  # 1割以上欠けている銘柄は入れない
+                        print(f"GMT用ETF {t}: 終値が足りない（{int(c.notna().sum())}日）", file=sys.stderr)
+                        continue
+                    etf[t] = {"c": [r(v) for v in c.ffill().bfill()]}  # 欠けた日は前の値で埋める（prices() と同じ）
+                except Exception:
+                    print(f"GMT用ETF {t}: 取得できない", file=sys.stderr)
+            print(f"GMT用ETF 追加 {sum(1 for t in extra if t in etf)}/{len(extra)} 銘柄", flush=True)
+        gmt = gmt + extra
         (ROOT / "export").mkdir(exist_ok=True)
         (ROOT / "export" / "gmt_etf.json").write_text(json.dumps(
             {"generated": data["generated"], "asof": data["asof"], "note": "終値は配当・分割調整済み（yfinance auto_adjust）。iv はおよそ1か月先の満期のATM付近のIV（年率%）、ivr はIVランク",

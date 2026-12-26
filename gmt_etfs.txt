@@ -1,0 +1,14 @@
+# Global Macro Terminal（GMT）のETF比較だけに使う銘柄。終値だけを取り、マイ株ラボの画面には出さない。
+# ウォッチリストの12銘柄（SPY QQQ IWM TLT GLD USO XLE FXI EEM HYG SLV UUP）は watchlist.txt 側にあるので、ここには書かない。
+# 米国株価指数
+DIA IJH IJR IWB IWV IVW IJK IJT IVE IJJ IJS DVY RSP
+# S&P500セクター
+XLY XLP XLF XLV XLI XLB XLK XLC XLU XLRE
+# テーマ
+SOXX GDX SIL
+# 国・地域
+EWA EWZ EWC MCHI EWQ EWG EWH INDA EWI EWJ EWW EWP EZA EWU KSA
+# コモディティ
+DBC DBE UNG DBB DBA
+# 債券
+SHY IEI AGG BND TIP LQD
