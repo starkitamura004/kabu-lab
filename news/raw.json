@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:10:59+00:00",
+ "generated": "2026-12-28T19:22:43+00:00",
  "asof": "2026-12-28",
  "items": [
   {
@@ -123,28 +123,12 @@
    "sum": "Key TakeawaysFormer Yahoo CEO Marissa Mayer said on the Money Rehab podcast that AI agents will probably handle the majority of transactions across the economy by 2028 or 2029. She expects that shift to make Google bigger."
   },
   {
-   "t": "ORCL",
-   "title": "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
-   "src": "TIKR",
-   "time": "2026-12-28T17:06:02Z",
-   "url": "https://www.tikr.com/blog/bad-news-for-oracle-openai-must-go-public-next-year-and-it-reportedly-just-missed-its-q4-target?ref=yahoofinance&tlnk=yf-261228-v2pjhpjq",
-   "sum": "Key TakeawaysOracle, CoreWeave and Nebius fell in premarket trading Monday after the Financial Times reported that OpenAI’s fourth-quarter results fell short of internal targets and that it burned $13. 5 billion of cash last quarter."
-  },
-  {
    "t": "HOOD",
    "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
    "src": "Yahoo Finance Video",
    "time": "2026-12-28T16:58:21Z",
    "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
    "sum": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears — putting the year-end Santa Claus rally at risk."
-  },
-  {
-   "t": "ORCL",
-   "title": "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T16:48:31Z",
-   "url": "https://247wallst.com/investing/2026/12/28/right-it-would-be-a-short-and-it-is-getting-close-says-michael-burry-about-anthropic-the-stock-has-soared-89-in-a-month/",
-   "sum": "The investor who bet against the housing bubble just told a subscriber where he stands on Anthropic. His answer hints at a line he is approaching, yet one detail about the company's backers complicates the bearish story."
   },
   {
    "t": "HOOD",
@@ -179,6 +163,14 @@
    "sum": "You may still think of Dell Technologies as a company riding the AI server boom, with huge orders but thin profit on each sale. Yet in the quarter that ended in October, Dell's sales of traditional servers and networking gear, the everyday machines most companies run on, rose 235%. AI demand is lifting that older business too, so the company is broader than an AI server bet."
   },
   {
+   "t": "LRCX",
+   "title": "Trump: China Chip Bill “Is Not Necessary,” but He Won’t Veto It. SK hynix’s China Fabs Get No Reprieve",
+   "src": "TIKR",
+   "time": "2026-12-28T16:21:25Z",
+   "url": "https://www.tikr.com/blog/trump-china-chip-bill-is-not-necessary-but-he-wont-veto-it-sk-hynixs-china-fabs-get-no-reprieve?ref=yahoofinance&tlnk=yf-261228-m82hpqgm",
+   "sum": "Key TakeawaysOn Dec. 27, President Trump said he won’t sign the China chip export bill, calling it not necessary, but he won’t veto it either."
+  },
+  {
    "t": "ASML",
    "title": "Sandisk Falls 2% as Trump Lets Chip Export Bill Become Law, Calling It a National Security Danger",
    "src": "TIKR",
@@ -193,6 +185,14 @@
    "time": "2026-12-28T16:20:06Z",
    "url": "https://www.trefis.com/stock/gld/articles/638359/gold-silver-or-copper-for-100-000-in-2027/2026-12-28",
    "sum": "Silver has lost almost two-thirds of its price since its January 2026 high. If you like a bargain, you may be asking which metal bounces first in 2027: silver, gold or copper."
+  },
+  {
+   "t": "TGT",
+   "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?",
+   "src": "Zacks",
+   "time": "2026-12-28T16:15:00Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html",
+   "sum": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?"
   }
  ]
 }
