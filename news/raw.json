@@ -1,7 +1,79 @@
 {
- "generated": "2026-12-28T19:22:43+00:00",
+ "generated": "2026-12-28T22:12:01+00:00",
  "asof": "2026-12-28",
  "items": [
+  {
+   "t": "TGT",
+   "title": "Target, Best Buy And Kohl’s Shorts Pocket $600M In December Through Christmas Eve, Says S3 Partners",
+   "src": "Stocktwits",
+   "time": "2026-12-28T21:51:48Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/target-best-buy-and-kohl-s-shorts-pocket-600-m-in-december-through-christmas-eve-says-s3-partners/cNdMCcHRaaL",
+   "sum": "Short sellers in Target, Best Buy and Kohl’s booked roughly $600 million in mark-to-market profits during December through Christmas Eve, according to S3 Partners."
+  },
+  {
+   "t": "HOOD",
+   "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+   "src": "Yahoo Finance",
+   "time": "2026-12-28T20:45:55Z",
+   "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
+   "sum": "Volatility has been the name of the game for chips stocks this year."
+  },
+  {
+   "t": "INTC",
+   "title": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
+   "src": "GuruFocus.com",
+   "time": "2026-12-28T20:37:27Z",
+   "url": "https://finance.yahoo.com/technology/articles/intels-data-center-sales-jumped-203727171.html",
+   "sum": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules."
+  },
+  {
+   "t": "TGT",
+   "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
+   "src": "Footwear News",
+   "time": "2026-12-28T20:34:12Z",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/",
+   "sum": "A proprietary AI platform was built to change the thinking behind wholesale volumes."
+  },
+  {
+   "t": "TGT",
+   "title": "Target Stock Is Beating Nvidia by 86% in 2026",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-28T20:32:43Z",
+   "url": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/",
+   "sum": "Nvidia's sales doubled while its stock was cut in half, and a discount retailer pulled off a historic run. One boost behind Target's surge will not come around again, and it changes how the rally looks."
+  },
+  {
+   "t": "DELL",
+   "title": "Why Dell Stock Took a Hit on Monday",
+   "src": "Motley Fool",
+   "time": "2026-12-28T20:16:25Z",
+   "url": "https://www.fool.com/investing/2026/12/28/why-dell-stock-took-a-hit-on-monday/",
+   "sum": "Pending legislation weighed on the computer and AI specialist."
+  },
+  {
+   "t": "",
+   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-28T20:06:22Z",
+   "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/",
+   "sum": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse."
+  },
+  {
+   "t": "DELL",
+   "title": "Mike George Returns to QVC Group, What’s His Mission?",
+   "src": "WWD",
+   "time": "2026-12-28T19:36:31Z",
+   "url": "https://wwd.com/business-news/retail/mike-george-qvc-group-turnaround-strategy-1239510142/",
+   "sum": "He's leading a turnaround that is concentrating on streaming, social commerce and proprietary brands to offset losses in sales tied to linear television."
+  },
+  {
+   "t": "DELL",
+   "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
+   "src": "TIKR",
+   "time": "2026-12-28T18:50:24Z",
+   "url": "https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&tlnk=yf-261228-79p8xjrp",
+   "sum": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return."
+  },
   {
    "t": "DELL",
    "title": "Retirees Need Roughly $311,000 in HP or $1.67 Million in Dell to Generate $1,000 a Month",
@@ -27,28 +99,20 @@
    "sum": "ARK Invest reshuffles its technology holdings heading into 2027."
   },
   {
+   "t": "INTC",
+   "title": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
+   "src": "TIKR",
+   "time": "2026-12-28T18:26:18Z",
+   "url": "https://www.tikr.com/blog/nvidia-out-earned-micron-and-broadcom-combined-in-free-cash-flow-memorys-boom-still-trails-nvidias?ref=yahoofinance&tlnk=yf-261228-xwx6jgqh",
+   "sum": "Key TakeawaysNvidia (NVDA) generated $148. 7 billion in trailing free cash flow, compared with $136."
+  },
+  {
    "t": "",
    "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
    "src": "MT Newswires",
    "time": "2026-12-28T18:10:17Z",
    "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html",
    "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
-  },
-  {
-   "t": "TSLA",
-   "title": "Musk: AI’s Limiting Factor Is “Fundamentally Electric Power.” That’s Good News for GE Vernova",
-   "src": "TIKR",
-   "time": "2026-12-28T18:06:27Z",
-   "url": "https://www.tikr.com/blog/musk-ais-limiting-factor-is-fundamentally-electric-power-thats-good-news-for-ge-vernova?ref=yahoofinance&tlnk=yf-261228-8cqcjq7h",
-   "sum": "Key TakeawaysSpaceX says its proposed Arizona supercomputer includes $3. 6 billion of grid improvements it will pay for, with no temporary turbines or on-site power plants."
-  },
-  {
-   "t": "TSLA",
-   "title": "Wall Street Is Divided on Tesla Stock. Here’s What Could Settle the Debate.",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T18:03:03Z",
-   "url": "https://247wallst.com/investing/2026/12/28/wall-street-is-divided-on-tesla-stock-heres-what-could-settle-the-debate/",
-   "sum": "A collapsed SpaceX merger, ballooning capex and a robotaxi bet that Tesla's own CFO says won't matter until 2027 have split analysts almost evenly. One number in the company's finances may explain which side is right."
   },
   {
    "t": "",
@@ -91,28 +155,20 @@
    "sum": "The United States bombed a military site in the Port of Havana early on Monday. If you own stocks, your first thought may be to sell. The record gives you no reason to rush. Stocks were higher a week later after 11 of 16 major U.S. strikes since 1983, not much more than you would see in any 16 weeks. None of them was on Cuba, so we also rank which ones are worth your attention."
   },
   {
-   "t": "TSLA",
-   "title": "Longtime Tesla Bear Whitney Tilson Recommends the Stock After a Cybercab Ride",
-   "src": "GuruFocus.com",
-   "time": "2026-12-28T17:39:42Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/longtime-tesla-bear-whitney-tilson-173942361.html",
-   "sum": "Shares fall 2.09% to $385.31 premarket even as a critic of more than a decade changes his mind."
-  },
-  {
-   "t": "TSLA",
-   "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027",
-   "src": "Motley Fool",
-   "time": "2026-12-28T17:35:01Z",
-   "url": "https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/",
-   "sum": "The seven megacaps have not been so magnificent lately, but these two should outperform in 2027."
-  },
-  {
    "t": "HOOD",
    "title": "Coinbase Cratered 57% From Above $250 And I Still Can’t Stop Buying the Wreck",
    "src": "24/7 Wall St.",
    "time": "2026-12-28T17:23:38Z",
    "url": "https://247wallst.com/investing/2026/12/28/coinbase-cratered-57-from-above-250-and-i-still-cant-stop-buying-the-wreck/",
    "sum": "Shares have lost more than half their value, analysts are downgrading, and profits lean on paper gains. So why does one investor keep hitting the buy button on every new low? The answer hides in a revenue stream that ignores crypto prices."
+  },
+  {
+   "t": "INTC",
+   "title": "Chip stocks are booming, but are they predictable?",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-28T17:08:20Z",
+   "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
+   "sum": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand."
   },
   {
    "t": "SHOP",
@@ -137,62 +193,6 @@
    "time": "2026-12-28T16:47:56Z",
    "url": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html",
    "sum": "Crypto investors are nursing heavy losses heading into 2027. But some of the biggest names on Wall Street and in the digital asset industry are still pressing ahead with plans to meld traditional finance with crypto."
-  },
-  {
-   "t": "ASML",
-   "title": "Here’s What Positions ASML Holding N.V. (ASML) for Multi-Year Returns",
-   "src": "Insider Monkey",
-   "time": "2026-12-28T16:42:43Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/positions-asml-holding-n-v-164243080.html",
-   "sum": "Generation Investment Management, an investment management firm, released its third-quarter 2026 investor letter for “Global Equity Strategy.” The letter can be downloaded here. The letter examined shifting market leadership and quality companies leveraging AI for lasting growth. The firm noted that its focus on quality businesses had weighed on performance as markets favored companies supplying […]"
-  },
-  {
-   "t": "",
-   "title": "This Strategy Beat the Market by Almost 2-to-1 in 2026. Here’s Why You Shouldn’t Use It.",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T16:30:38Z",
-   "url": "https://247wallst.com/investing/etf/2026/12/28/this-strategy-beat-the-market-by-almost-2-to-1-in-2026-heres-why-you-shouldnt-use-it/",
-   "sum": "Own the S&P 500 only while Wall Street sleeps, and a hypothetical portfolio left the index in the dust last year. Then taxes, trading costs, and a rule about wash sales enter the picture, and the math gets ugly fast."
-  },
-  {
-   "t": "DELL",
-   "title": "Dell Technologies Is More Than An AI Server Bet",
-   "src": "Trefis",
-   "time": "2026-12-28T16:30:04Z",
-   "url": "https://www.trefis.com/stock/dell/articles/639162/dell-technologies-is-more-than-an-ai-server-bet/2026-12-28",
-   "sum": "You may still think of Dell Technologies as a company riding the AI server boom, with huge orders but thin profit on each sale. Yet in the quarter that ended in October, Dell's sales of traditional servers and networking gear, the everyday machines most companies run on, rose 235%. AI demand is lifting that older business too, so the company is broader than an AI server bet."
-  },
-  {
-   "t": "LRCX",
-   "title": "Trump: China Chip Bill “Is Not Necessary,” but He Won’t Veto It. SK hynix’s China Fabs Get No Reprieve",
-   "src": "TIKR",
-   "time": "2026-12-28T16:21:25Z",
-   "url": "https://www.tikr.com/blog/trump-china-chip-bill-is-not-necessary-but-he-wont-veto-it-sk-hynixs-china-fabs-get-no-reprieve?ref=yahoofinance&tlnk=yf-261228-m82hpqgm",
-   "sum": "Key TakeawaysOn Dec. 27, President Trump said he won’t sign the China chip export bill, calling it not necessary, but he won’t veto it either."
-  },
-  {
-   "t": "ASML",
-   "title": "Sandisk Falls 2% as Trump Lets Chip Export Bill Become Law, Calling It a National Security Danger",
-   "src": "TIKR",
-   "time": "2026-12-28T16:20:38Z",
-   "url": "https://www.tikr.com/blog/sandisk-falls-2-as-trump-lets-chip-export-bill-become-law-calling-it-a-national-security-danger?ref=yahoofinance&tlnk=yf-261228-9f3qwjgm",
-   "sum": "Key TakeawaysSandisk shares fell 2% after President Trump said he’ll let a China chip export bill become law without his signature. The law targets AI chips and chipmaking tools, but China is about 22% of Sandisk’s revenue, and NAND demand was already soft."
-  },
-  {
-   "t": "",
-   "title": "Gold, Silver Or Copper For $100,000 In 2027?",
-   "src": "Trefis",
-   "time": "2026-12-28T16:20:06Z",
-   "url": "https://www.trefis.com/stock/gld/articles/638359/gold-silver-or-copper-for-100-000-in-2027/2026-12-28",
-   "sum": "Silver has lost almost two-thirds of its price since its January 2026 high. If you like a bargain, you may be asking which metal bounces first in 2027: silver, gold or copper."
-  },
-  {
-   "t": "TGT",
-   "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?",
-   "src": "Zacks",
-   "time": "2026-12-28T16:15:00Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html",
-   "sum": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?"
   }
  ]
 }
