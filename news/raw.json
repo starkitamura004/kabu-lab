@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-28T22:12:01+00:00",
+ "generated": "2026-12-28T22:45:53+00:00",
  "asof": "2026-12-28",
  "items": [
+  {
+   "t": "DELL",
+   "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as I",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-28T22:23:00Z",
+   "url": "https://247wallst.com/investing/2026/12/28/michael-dell-was-18-in-1983-when-his-parents-made-a-surprise-visit-to-his-dorm-to-make-him-quit-selling-computers-he-told-his-father-i-want-to-compete-with-ibm-dell-now-sells-3-times-as-much-as/",
+   "sum": "Michael Dell was 18 when his parents flew to Austin to make him stop selling computers from his dorm. The Economist just named him its CEO of the year. Here is the scene, the scoreboard 43 years later, and what a grandparent can take from it."
+  },
+  {
+   "t": "",
+   "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-28T21:55:07Z",
+   "url": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/",
+   "sum": "A decade ago, one home improvement giant looked like the clear leader while the other scrambled to keep pace. A CEO overhaul, aggressive buybacks, and a housing slump rewrote that story, and the scoreboard may surprise you."
+  },
   {
    "t": "TGT",
    "title": "Target, Best Buy And Kohl’s Shorts Pocket $600M In December Through Christmas Eve, Says S3 Partners",
@@ -177,22 +193,6 @@
    "time": "2026-12-28T17:06:10Z",
    "url": "https://www.tikr.com/blog/ai-agents-will-handle-the-majority-of-transactions-by-2029-predicts-marissa-mayer-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261228-4r7c7397",
    "sum": "Key TakeawaysFormer Yahoo CEO Marissa Mayer said on the Money Rehab podcast that AI agents will probably handle the majority of transactions across the economy by 2028 or 2029. She expects that shift to make Google bigger."
-  },
-  {
-   "t": "HOOD",
-   "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-28T16:58:21Z",
-   "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
-   "sum": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears — putting the year-end Santa Claus rally at risk."
-  },
-  {
-   "t": "HOOD",
-   "title": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
-   "src": "Yahoo Finance",
-   "time": "2026-12-28T16:47:56Z",
-   "url": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html",
-   "sum": "Crypto investors are nursing heavy losses heading into 2027. But some of the biggest names on Wall Street and in the digital asset industry are still pressing ahead with plans to meld traditional finance with crypto."
   }
  ]
 }
