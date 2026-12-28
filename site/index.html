@@ -180,7 +180,7 @@ nav.tabs a.on{color:var(--acc)}nav.tabs svg{width:22px;height:22px;fill:none;str
 ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin-bottom:10px}
 .view.on{animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(6px)}}
 /* タブレット以上の朝レポ：本日のポイント・ニュースは横長、Top10とMACDなどは2つ並べる */
-@media(min-width:768px){#v-morning.on{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;align-items:start}#v-morning.on>*{grid-column:1/-1}#v-morning.on>.mp{grid-column:auto}#v-morning.on>.card{margin-top:0}}
+@media(min-width:768px){#v-morning.on{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;align-items:start}#v-morning.on>*{grid-column:1/-1}#v-morning.on>.mp{grid-column:auto}#v-morning.on>.mcol>.card{margin-top:0}/* 左の列：Top10の下にバックテスト（半分の幅） */#v-morning.on>.card{margin-top:0}}
 @media(min-width:1024px){
 body{padding-bottom:28px;padding-left:216px}
 nav.tabs{top:0;bottom:0;right:auto;width:200px;display:flex!important;flex-direction:column;justify-content:flex-start;gap:4px;padding:84px 12px 12px;border-top:0;border-right:1px solid var(--line)}
@@ -233,7 +233,8 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
   <p class="lead">相場の要点と注目銘柄を、開始前に1ページで。</p>
   <div class="card"><h2>本日のポイント</h2><div id="pts"></div></div>
   <div class="card"><h2 id="newsH">主要ニュース</h2><p class="nsum" id="nsum"></p><ul class="nw" id="news"></ul><p class="note" id="newsNote"></p></div>
-  <div class="card mp"><h2>注目スクリーニング Top10</h2>
+  <div class="mcol mp">
+  <div class="card"><h2>注目スクリーニング Top10</h2>
     <p class="note" style="margin:0 0 6px">決めたルールで加点・減点した「材料が多く揃っている順」です。買うべき順位ではありません。</p>
     <details class="howto"><summary>使い方</summary>
       <p>買いの材料が多く重なっている順に並べた<b>「今日詳しく見る候補」</b>のリスト。買いサインではないよ。</p>
@@ -247,13 +248,14 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
     <details class="howto"><summary>スコアの加点・減点ルール</summary><ul class="note" id="rules"></ul></details>
     <p class="legend"><span><span class="chip" style="margin:0;font-size:11px;padding:1px 6px">緑</span> 加点の材料</span><span><span class="chip neg" style="margin:0;font-size:11px;padding:1px 6px">赤</span> 減点の材料</span><span><span class="chip both" style="margin:0;font-size:11px;padding:1px 6px">★両方</span> ゴールデンクロスにも登場</span><span>タップで銘柄分析へ</span></p>
     <ol class="rk" id="top"></ol></div>
+  <div class="card" id="btCard" hidden><h2>スコアの検証（バックテスト）</h2><div id="bt"></div></div>
+  </div>
   <div class="card mp"><h2>MACDゴールデンクロス</h2><p class="note" style="margin:0 0 6px">MACDがシグナル線を上抜けた銘柄（3日以内）。新しい順。<b class="up">加速型</b>＝ゼロより上で再加速、<b class="dn">反転型</b>＝ゼロより下からの切り返し。グラフは直近30日のMACDヒストグラム（▼がクロスした日）。</p><details class="howto"><summary>使い方</summary>
       <p>株価の勢いが、下向きから上向きに変わった銘柄のリスト。</p>
       <ul><li><b class="up">加速型</b>：上昇トレンド中の一休みが終わったサイン。比較的素直に上がりやすい。</li>
       <li><b class="dn">反転型</b>：下落からの切り返しのサイン。だましも多いから、「上昇トレンド」のタグがあるかも一緒に見る。</li>
       <li>グラフの棒が▼の日から伸びていれば勢いが続いている。すぐ縮んでいたら失速気味。</li></ul>
       <p>MACDは過去の値動きから計算するから、サインは少し遅れて出る。横ばいの相場ではクロスが何度も出て、だましが増えやすいよ。</p></details><ol class="rk" id="gc"></ol></div>
-  <div class="card" id="btCard" hidden><h2>スコアの検証（バックテスト）</h2><div id="bt"></div></div>
   <div class="card mp"><h2>値動きの予想（オプション市場から）</h2><p class="note" style="margin:0 0 8px">オプションの値段から逆算した「今後1か月で上下どれくらい動きそうか」（±1σ＝約7割の確率でこの幅に収まる目安）。買う量や損切り幅を決める物差しに。</p><div id="emMine"></div><h3 class="emh">いつもより荒れそうな銘柄</h3><p class="note" style="margin:0 0 6px">予想の値動き幅が、直近20日の実際の値動きより大きい順。市場が何かを警戒しているサインかも。ニュースを確認しよう。</p><div id="emHot"></div></div>
   <div class="card mp"><h2>コール・デビット・スプレッドの候補</h2><p class="note" style="margin:0 0 8px">上昇トレンドで、オプションが割高でなく、満期までに決算がない銘柄。<b>買い</b>＝今の株価付近のコール、<b>売り</b>＝予想幅の上限付近のコール、満期は約1か月先。</p><div id="cds"></div><p class="note" id="cdsNote" style="margin:8px 0 0"></p></div>
   <p class="note src"></p>
