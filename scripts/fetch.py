@@ -501,6 +501,27 @@ def sector_perf(market, dates):
             "periods": [{"key": k, "label": l, "days": n} for k, l, n in PERIODS], **out}
 
 
+def floor_levels(p, n):
+    """下値の目安：直近の移動平均・60日安値・52週安値と、過去1年の押し目の安値（支持線の候補）を今の株価の下から3つ。"""
+    c, l = p["c"], p["l"]
+    i0 = max(p.get("ipo", 0), n - 252)
+    last = c[-1]
+    ma = lambda k: r(sum(c[-k:]) / k, 2) if n - p.get("ipo", 0) >= k else None
+    lows = []
+    for i in range(i0 + 5, n - 5):  # 前後5日でいちばん安い日＝押し目の底
+        if l[i] == min(l[i - 5:i + 6]) and l[i] < last:
+            lows.append((l[i], i))
+    lv = []
+    for v, i in sorted(lows, reverse=True):  # 今の株価に近い順。2%以内は同じ帯としてまとめる
+        if all(abs(v / x["p"] - 1) > 0.02 for x in lv):
+            lv.append({"p": r(v, 2), "d": i})
+        if len(lv) >= 3:
+            break
+    return {"last": r(last, 2), "ma20": ma(20), "ma50": ma(50), "ma200": ma(200),
+            "low60": r(min(l[-60:]), 2), "low52": r(min(l[i0:]), 2), "hi52": r(max(p["h"][i0:]), 2),
+            "sup": [x["p"] for x in lv]}
+
+
 def need_refresh(t, old, today):
     """決算データを取り直すか：初めて／8日以上前／決算発表の2日前から発表後2週間／曜日の割り当て日。"""
     if not old or not old.get("f"):
@@ -873,6 +894,12 @@ def main():
             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     except Exception:
         traceback.print_exc()
+    # 全銘柄の下値の目安（保有銘柄に限らず全部。保有はこのファイルに入らない）
+    try:
+        fl = {t: floor_levels(px[t], n) for t in px if px[t]["c"][-1]}
+        (OUT / "floors.json").write_text(json.dumps({"asof": asof, "items": fl}, separators=(",", ":")), encoding="utf-8")
+    except Exception as e:
+        print("下値の目安は作れませんでした:", e, flush=True)
     # セクター別の騰落率（グローバルマクロとも共有する小さなファイル）
     try:
         (OUT / "sectors.json").write_text(json.dumps(sector_perf(market, dates), ensure_ascii=False, indent=1), encoding="utf-8")
