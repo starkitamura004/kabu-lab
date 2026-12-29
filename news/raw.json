@@ -1,198 +1,198 @@
 {
- "generated": "2026-12-28T22:45:53+00:00",
- "asof": "2026-12-28",
+ "generated": "2026-12-29T22:02:59+00:00",
+ "asof": "2026-12-29",
  "items": [
   {
-   "t": "DELL",
-   "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as I",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T22:23:00Z",
-   "url": "https://247wallst.com/investing/2026/12/28/michael-dell-was-18-in-1983-when-his-parents-made-a-surprise-visit-to-his-dorm-to-make-him-quit-selling-computers-he-told-his-father-i-want-to-compete-with-ibm-dell-now-sells-3-times-as-much-as/",
-   "sum": "Michael Dell was 18 when his parents flew to Austin to make him stop selling computers from his dorm. The Economist just named him its CEO of the year. Here is the scene, the scoreboard 43 years later, and what a grandparent can take from it."
+   "t": "MU",
+   "title": "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
+   "src": "GuruFocus.com",
+   "time": "2026-12-29T21:40:47Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/apollo-sees-us-ai-computing-214047932.html",
+   "sum": "America's expanding data center network could sustain demand for advanced AI chips."
+  },
+  {
+   "t": "MU",
+   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+   "src": "GuruFocus.com",
+   "time": "2026-12-29T21:39:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+   "sum": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List"
+  },
+  {
+   "t": "MU",
+   "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
+   "src": "GuruFocus.com",
+   "time": "2026-12-29T21:37:05Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sends-wake-call-nvidia-213705313.html",
+   "sum": "Mizuho favors an unexpected beneficiary of the AI spending boom."
+  },
+  {
+   "t": "MU",
+   "title": "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
+   "src": "GuruFocus.com",
+   "time": "2026-12-29T21:36:15Z",
+   "url": "https://finance.yahoo.com/technology/articles/bofa-sees-27-upside-nvidia-213615345.html",
+   "sum": "The investment bank remains bullish on several semiconductor stocks despite lowering expectations."
   },
   {
    "t": "",
-   "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+   "title": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
    "src": "24/7 Wall St.",
-   "time": "2026-12-28T21:55:07Z",
-   "url": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/",
-   "sum": "A decade ago, one home improvement giant looked like the clear leader while the other scrambled to keep pace. A CEO overhaul, aggressive buybacks, and a housing slump rewrote that story, and the scoreboard may surprise you."
+   "time": "2026-12-29T21:32:32Z",
+   "url": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/",
+   "sum": "Axiom is about to join the S&P 500, and the index keeps adding stocks right after their biggest runs. Does that timing quietly cost SPY owners, or is the real damage happening somewhere investors rarely look?"
   },
   {
-   "t": "TGT",
-   "title": "Target, Best Buy And Kohl’s Shorts Pocket $600M In December Through Christmas Eve, Says S3 Partners",
-   "src": "Stocktwits",
-   "time": "2026-12-28T21:51:48Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/target-best-buy-and-kohl-s-shorts-pocket-600-m-in-december-through-christmas-eve-says-s3-partners/cNdMCcHRaaL",
-   "sum": "Short sellers in Target, Best Buy and Kohl’s booked roughly $600 million in mark-to-market profits during December through Christmas Eve, according to S3 Partners."
-  },
-  {
-   "t": "HOOD",
-   "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-   "src": "Yahoo Finance",
-   "time": "2026-12-28T20:45:55Z",
-   "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
-   "sum": "Volatility has been the name of the game for chips stocks this year."
-  },
-  {
-   "t": "INTC",
-   "title": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
-   "src": "GuruFocus.com",
-   "time": "2026-12-28T20:37:27Z",
-   "url": "https://finance.yahoo.com/technology/articles/intels-data-center-sales-jumped-203727171.html",
-   "sum": "Shares fall 2.68% to $55.54 premarket as chip companies slip ahead of new U.S. export rules."
-  },
-  {
-   "t": "TGT",
-   "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
-   "src": "Footwear News",
-   "time": "2026-12-28T20:34:12Z",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/",
-   "sum": "A proprietary AI platform was built to change the thinking behind wholesale volumes."
-  },
-  {
-   "t": "TGT",
-   "title": "Target Stock Is Beating Nvidia by 86% in 2026",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T20:32:43Z",
-   "url": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/",
-   "sum": "Nvidia's sales doubled while its stock was cut in half, and a discount retailer pulled off a historic run. One boost behind Target's surge will not come around again, and it changes how the rally looks."
-  },
-  {
-   "t": "DELL",
-   "title": "Why Dell Stock Took a Hit on Monday",
-   "src": "Motley Fool",
-   "time": "2026-12-28T20:16:25Z",
-   "url": "https://www.fool.com/investing/2026/12/28/why-dell-stock-took-a-hit-on-monday/",
-   "sum": "Pending legislation weighed on the computer and AI specialist."
-  },
-  {
-   "t": "",
-   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T20:06:22Z",
-   "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/",
-   "sum": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse."
-  },
-  {
-   "t": "DELL",
-   "title": "Mike George Returns to QVC Group, What’s His Mission?",
-   "src": "WWD",
-   "time": "2026-12-28T19:36:31Z",
-   "url": "https://wwd.com/business-news/retail/mike-george-qvc-group-turnaround-strategy-1239510142/",
-   "sum": "He's leading a turnaround that is concentrating on streaming, social commerce and proprietary brands to offset losses in sales tied to linear television."
-  },
-  {
-   "t": "DELL",
-   "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-   "src": "TIKR",
-   "time": "2026-12-28T18:50:24Z",
-   "url": "https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&tlnk=yf-261228-79p8xjrp",
-   "sum": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return."
-  },
-  {
-   "t": "DELL",
-   "title": "Retirees Need Roughly $311,000 in HP or $1.67 Million in Dell to Generate $1,000 a Month",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T18:47:47Z",
-   "url": "https://247wallst.com/investing/2026/12/28/retirees-need-roughly-311000-in-hp-or-1-67-million-in-dell-to-generate-1000-a-month/",
-   "sum": "One PC maker hands you most of the cash today. Its rival pays pennies but raises the check far faster. Splitting a portfolio between them solves one problem and creates another, and the uneven deposits are only the start."
-  },
-  {
-   "t": "SHOP",
-   "title": "Cathie Wood Dumps $11.8 Million in Shopify Stock",
-   "src": "GuruFocus.com",
-   "time": "2026-12-28T18:36:55Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-11-8-183655225.html",
-   "sum": "Cathie Wood Trims Shopify Stock as ARK Funds Unload Nearly $12 Million in Shares"
-  },
-  {
-   "t": "SHOP",
-   "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-   "src": "GuruFocus.com",
-   "time": "2026-12-28T18:29:42Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html",
-   "sum": "ARK Invest reshuffles its technology holdings heading into 2027."
-  },
-  {
-   "t": "INTC",
-   "title": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
-   "src": "TIKR",
-   "time": "2026-12-28T18:26:18Z",
-   "url": "https://www.tikr.com/blog/nvidia-out-earned-micron-and-broadcom-combined-in-free-cash-flow-memorys-boom-still-trails-nvidias?ref=yahoofinance&tlnk=yf-261228-xwx6jgqh",
-   "sum": "Key TakeawaysNvidia (NVDA) generated $148. 7 billion in trailing free cash flow, compared with $136."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+   "t": "MRNA",
+   "title": "US Equity Indexes End Lower as Mega-Cap Chipmakers Decline Amid Thin Trading, Bond Yields Rise",
    "src": "MT Newswires",
-   "time": "2026-12-28T18:10:17Z",
-   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html",
+   "time": "2026-12-29T21:29:16Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212916008.html",
+   "sum": "US equity indexes ended lower Tuesday as mega-cap chipmakers declined amid thin trading volumes whil"
+  },
+  {
+   "t": "MRNA",
+   "title": "Sector Update: Healthcare Stocks Higher Late Afternoon",
+   "src": "MT Newswires",
+   "time": "2026-12-29T20:53:26Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-afternoon-205326911.html",
+   "sum": "Healthcare stocks edged up late Tuesday afternoon, with the NYSE Healthcare Index gaining 0.1% and t"
+  },
+  {
+   "t": "UBER",
+   "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
+   "src": "Motley Fool",
+   "time": "2026-12-29T19:56:51Z",
+   "url": "https://www.fool.com/investing/2026/12/29/prince-alwaleed-s-firm-sold-usd2-billion-in-stocks-including-meta-and-citi-should-you-follow/",
+   "sum": "Kingdom Holding trimmed its stakes in 12 global companies, and its reasons for selling may have little to do with the stocks themselves."
+  },
+  {
+   "t": "",
+   "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-29T19:28:18Z",
+   "url": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/",
+   "sum": "Harley-Davidson survived a credit crunch, tariff fights and a bankrupt electric spinoff, and its new CEO has the stock roaring. Yet two decades of patient holders still sit underwater while the S&P 500 soared. Can the next chapter finally close the gap?"
+  },
+  {
+   "t": "ARM",
+   "title": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
+   "src": "Motley Fool",
+   "time": "2026-12-29T18:55:21Z",
+   "url": "https://www.fool.com/coverage/charts/2026/12/29/arm-vs-western-digital-steady-revenue-expansion-against-hyper-growth-sales/",
+   "sum": "Western Digital's revenue topped ARM's in all of the last eight quarters, though the two companies serve very different markets."
+  },
+  {
+   "t": "BE",
+   "title": "FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-29T18:51:19Z",
+   "url": "https://247wallst.com/investing/2026/12/29/fuelcell-energy-is-down-26-in-a-month-after-an-earnings-miss-and-an-exxonmobil-patent-fight-what-will-it-take-to-get-fcel-stock-back-to-7-50/",
+   "sum": "A surprise demand letter from ExxonMobil's research arm landed days before FuelCell's earnings miss, and Wall Street has been rethinking the stock ever since. Three hurdles stand between the shares and a comeback, and one involves a patent family worth fighting over."
+  },
+  {
+   "t": "MRNA",
+   "title": "Sector Update: Healthcare Stocks Mixed in Afternoon Trading",
+   "src": "MT Newswires",
+   "time": "2026-12-29T18:50:54Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-mixed-afternoon-185054137.html",
+   "sum": "Healthcare stocks were mixed Tuesday afternoon, with the NYSE Healthcare Index decreasing 0.2% and t"
+  },
+  {
+   "t": "ARM",
+   "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
+   "src": "TIKR",
+   "time": "2026-12-29T18:50:28Z",
+   "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8",
+   "sum": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller’s claims about SoftBank Group’s role in Arm’s revenue added to the pressure."
+  },
+  {
+   "t": "",
+   "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-29T18:47:02Z",
+   "url": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/",
+   "sum": "Microsoft rebuilt itself around the cloud and AI, and long-term holders cashed in. Yet the past year has punished new buyers while a $170 billion spending plan raises a nagging question about who actually profits from it."
+  },
+  {
+   "t": "UBER",
+   "title": "Saudi Prince Alwaleed Sells $2 Billion in Global Stocks",
+   "src": "GuruFocus.com",
+   "time": "2026-12-29T18:44:14Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-alwaleed-sells-2-184414789.html",
+   "sum": "The billionaire's investment firm is shifting capital toward new opportunities, including investments in Saudi Arabia."
+  },
+  {
+   "t": "",
+   "title": "Southwest Airlines Has Gone Nowhere in a Decade. $1,000 Invested in 2016 Is Still Worth About $1,000",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-29T18:37:20Z",
+   "url": "https://247wallst.com/investing/2026/12/29/southwest-airlines-has-gone-nowhere-in-a-decade-1000-invested-in-2016-is-still-worth-about-1000/",
+   "sum": "Grounded jets, a pandemic, a holiday meltdown and an activist investor all hit Southwest, and now a bold new playbook is finally showing up in earnings. One thing could still undo it, and it burns at the pump."
+  },
+  {
+   "t": "MRNA",
+   "title": "Don't Judge Your Moderna Stock By One Bad Day",
+   "src": "Trefis",
+   "time": "2026-12-29T18:20:03Z",
+   "url": "https://www.trefis.com/stock/mrna/articles/639835/don-t-judge-your-moderna-stock-by-one-bad-day/2026-12-29",
+   "sum": "Moderna stock fell 6.4% on Monday, December 28, while the S&P 500 slipped 0.2%. If you own it, a one-day drop that size can feel like a warning. For this stock it's close to routine, because Moderna has moved at least that much, up or down, on 41 days over the past year. What deserves more of your attention is the price you're paying, which we think only makes sense if its newer medicines grow into a much bigger business."
+  },
+  {
+   "t": "",
+   "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
+   "src": "MT Newswires",
+   "time": "2026-12-29T18:08:40Z",
+   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-180840526.html",
    "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
   },
   {
-   "t": "",
-   "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
-   "src": "Trefis",
-   "time": "2026-12-28T18:00:05Z",
-   "url": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28",
-   "sum": "The U.S. bombed a shipyard in the Port of Havana on Monday. You probably want to know what stocks will do this week. There is a better question. What will your savings look like in five years."
+   "t": "MRNA",
+   "title": "Moderna Is Having the Best Year of Any S&P 500 Stock This Century",
+   "src": "Moby",
+   "time": "2026-12-29T17:51:14Z",
+   "url": "https://app.moby.co/home/news/news-moderna-is-having-the-best-year-of-any-sp-500-stock-this-century?utm_source=yahoo_finance&utm_medium=rss",
+   "sum": "Moderna shares surged more than 6% Tuesday after a federal appeals court handed the company a major legal win, putting its 750% annual rally back on record pace."
   },
   {
-   "t": "TGT",
-   "title": "Is It Too Late To Buy Costco Stock?",
-   "src": "Trefis",
-   "time": "2026-12-28T18:00:05Z",
-   "url": "https://www.trefis.com/stock/cost/articles/639248/is-it-too-late-to-buy-costco-stock/2026-12-28",
-   "sum": "Costco Wholesale shares have gained about 17% over the past three months, dividends included, while the S&P 500 slipped. They now sit only about 6% below their highest close of the past year, set in mid-November. If you have wanted to own Costco but not at any price, that run raises a fair worry: have you already missed the better moment to buy."
+   "t": "ARM",
+   "title": "Arm Holdings vs. Ingram Micro: Which Tech Stock Offers Greater Upside?",
+   "src": "Zacks",
+   "time": "2026-12-29T17:39:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-vs-ingram-micro-173900440.html",
+   "sum": "INGM's accelerating AI infrastructure demand, improving operating leverage, attractive valuation and favorable earnings estimate revisions give it an edge over ARM."
   },
   {
-   "t": "",
-   "title": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
-   "src": "Trefis",
-   "time": "2026-12-28T17:55:25Z",
-   "url": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28",
-   "sum": "You live on your savings, and the U.S. just bombed a military site in the Port of Havana. Should you worry? The strike alone is not much of a reason. We checked what $1 million in stocks and bonds did after the last seven major U.S. strikes on a foreign government. A month later, it was worth more in six of those seven cases."
-  },
-  {
-   "t": "",
-   "title": "US Attacks Cuba: 5 Things Investors Must Know",
-   "src": "Trefis",
-   "time": "2026-12-28T17:55:24Z",
-   "url": "https://www.trefis.com/stock/rcl/articles/638817/us-attacks-cuba-5-things-investors-must-know/2026-12-28",
-   "sum": "The United States bombed a military site in Havana early on Monday. Here are five things to know if you own stocks, or live on your savings. The short version is to stay calm and watch oil."
-  },
-  {
-   "t": "",
-   "title": "The US Struck Cuba. Stocks Rose In The Week After 11 Of 16 Past Strikes",
-   "src": "Trefis",
-   "time": "2026-12-28T17:50:05Z",
-   "url": "https://www.trefis.com/stock/spy/articles/639210/the-us-struck-cuba-stocks-rose-in-the-week-after-11-of-16-past-strikes/2026-12-28",
-   "sum": "The United States bombed a military site in the Port of Havana early on Monday. If you own stocks, your first thought may be to sell. The record gives you no reason to rush. Stocks were higher a week later after 11 of 16 major U.S. strikes since 1983, not much more than you would see in any 16 weeks. None of them was on Cuba, so we also rank which ones are worth your attention."
-  },
-  {
-   "t": "HOOD",
-   "title": "Coinbase Cratered 57% From Above $250 And I Still Can’t Stop Buying the Wreck",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-28T17:23:38Z",
-   "url": "https://247wallst.com/investing/2026/12/28/coinbase-cratered-57-from-above-250-and-i-still-cant-stop-buying-the-wreck/",
-   "sum": "Shares have lost more than half their value, analysts are downgrading, and profits lean on paper gains. So why does one investor keep hitting the buy button on every new low? The answer hides in a revenue stream that ignores crypto prices."
-  },
-  {
-   "t": "INTC",
-   "title": "Chip stocks are booming, but are they predictable?",
-   "src": "Yahoo Finance Video",
-   "time": "2026-12-28T17:08:20Z",
-   "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
-   "sum": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand."
-  },
-  {
-   "t": "SHOP",
-   "title": "AI Agents Will Handle “the Majority of Transactions” by 2029, Predicts Marissa Mayer. That’s Great News for Alphabet",
+   "t": "ARM",
+   "title": "Arm Is Up 63% in 2026 but Still 59% Below Its High: Take Profits, or Buy More?",
    "src": "TIKR",
-   "time": "2026-12-28T17:06:10Z",
-   "url": "https://www.tikr.com/blog/ai-agents-will-handle-the-majority-of-transactions-by-2029-predicts-marissa-mayer-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261228-4r7c7397",
-   "sum": "Key TakeawaysFormer Yahoo CEO Marissa Mayer said on the Money Rehab podcast that AI agents will probably handle the majority of transactions across the economy by 2028 or 2029. She expects that shift to make Google bigger."
+   "time": "2026-12-29T17:21:14Z",
+   "url": "https://www.tikr.com/blog/arm-is-up-63-in-2026-but-still-59-below-its-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261229-29wfg23x",
+   "sum": "Key TakeawaysArm is up 63. 1% in 2026 after a volatile December that brought a short seller’s attack and a new partnership with Anthropic."
+  },
+  {
+   "t": "ARM",
+   "title": "Arm (ARM) Stock Looks Fully Priced On Its AGI CPU Push",
+   "src": "Simply Wall St.",
+   "time": "2026-12-29T17:07:10Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-arm-stock-looks-fully-170710783.html",
+   "sum": "Arm Holdings has delivered a powerful share price run over the past few years, which now puts a spotlight on whether the current valuation can be squared with the revenue the business is actually generating. With the stock active around artificial intelligence, data centers and new chips, the core question for you as an investor is how much of its sales story is already built into today's price. Arm Holdings has returned 149.0% over the past 3 years, which raises the question of how much..."
+  },
+  {
+   "t": "",
+   "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-29T16:42:27Z",
+   "url": "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/",
+   "sum": "Elliott's push to dismantle Phillips 66 fell short, yet the stock soared anyway. Record refining margins now fuel huge buybacks, but a single geopolitical development could erase the windfall and test whether the integrated structure Elliott attacked was the smarter bet."
+  },
+  {
+   "t": "MPC",
+   "title": "4 Dividend Portfolio Stocks to Buy Now Before Their Next Payout Locks In",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-29T16:37:33Z",
+   "url": "https://247wallst.com/investing/2026/12/29/4-dividend-portfolio-stocks-to-buy-now-before-their-next-payout-locks-in/",
+   "sum": "Four income stocks, two REITs and two MLPs, can send cash to your account every month of the year. One of them carries a tax catch that could surprise anyone holding it in an IRA."
   }
  ]
 }
