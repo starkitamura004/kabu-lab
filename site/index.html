@@ -209,6 +209,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 @media(prefers-reduced-motion:reduce){.view.on{animation:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--mute)}.stack td:empty{display:none}.kpi b{font-size:15px}.two{grid-template-columns:minmax(0,1fr)}.donut{grid-template-columns:110px minmax(0,1fr)}}
 .jvals{margin-top:10px}.jvals>summary{min-height:40px;display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px;cursor:pointer;color:var(--acc);list-style:none}.jvals>summary::-webkit-details-marker{display:none}.jvals>summary::before{content:'▸';transition:transform .15s}.jvals[open]>summary::before{transform:rotate(90deg)}
+#v-stock{overflow-x:clip}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body>
@@ -1381,7 +1382,13 @@ $('#ixRng').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 $('#hmIx').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;HX=b.dataset.x;$('#hmIx').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderMarket()});
 WIDE.addEventListener('change',()=>{if(document.querySelector('#v-stock.on'))renderStock()});
 /* タブを切り替えたら、銘柄名（株価カード）が画面の上に来る位置まで戻す（それより上には戻さない） */
-async function goSub(k){if(!k||k===SUB)return;SUB=k;const y0=scrollY;await renderStock();
+async function goSub(k,dir){if(!k||k===SUB)return;const y0=scrollY;
+  if(dir){/* スワイプ：位置はそのまま、カードを横にめくって切り替える */
+    const rm=matchMedia('(prefers-reduced-motion: reduce)').matches,old=$('#s-'+SUB),w=innerWidth;
+    if(!rm&&old&&old.animate)await old.animate([{transform:'none',opacity:1},{transform:`translateX(${-dir*w*.35}px)`,opacity:0}],{duration:140,easing:'ease-in'}).finished.catch(()=>{});
+    SUB=k;await renderStock();window.scrollTo(0,y0);
+    const nw=$('#s-'+SUB);if(!rm&&nw&&nw.animate)nw.animate([{transform:`translateX(${dir*w*.35}px)`,opacity:0},{transform:'none',opacity:1}],{duration:200,easing:'ease-out'});return}
+  SUB=k;await renderStock();
   const y=Math.max(0,Math.round($('#sHead').getBoundingClientRect().top+scrollY-8));window.scrollTo(0,Math.min(y0,y))}
 $('#sub').addEventListener('click',e=>{const b=e.target.closest('button');if(b)goSub(b.dataset.s)});
 /* スマホ：左右にスワイプしてタブを切り替える（チャートや横スクロールする表の上は除く） */
@@ -1389,7 +1396,7 @@ $('#sub').addEventListener('click',e=>{const b=e.target.closest('button');if(b)g
   const skip=el=>{for(let e=el;e&&e!==v;e=e.parentElement){if(e.matches('.fig,svg,canvas,input,textarea,select,#qchips,#qtabs,.seg,.tgs,#sHead'))return true;const c=getComputedStyle(e);if(/(auto|scroll)/.test(c.overflowX)&&e.scrollWidth>e.clientWidth+2)return true}return false};
   v.addEventListener('touchstart',e=>{ok=!WIDE.matches&&e.touches.length===1&&!$('#sub').hidden&&!skip(e.target);if(ok){sx=e.touches[0].clientX;sy=e.touches[0].clientY}},{passive:true});
   v.addEventListener('touchend',e=>{if(!ok)return;ok=false;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.8)return;
-    const ks=[...document.querySelectorAll('#sub button')].filter(b=>!b.hidden).map(b=>b.dataset.s),i=ks.indexOf(SUB);goSub(ks[i+(dx<0?1:-1)])},{passive:true})}
+    const ks=[...document.querySelectorAll('#sub button')].filter(b=>!b.hidden).map(b=>b.dataset.s),i=ks.indexOf(SUB),d=dx<0?1:-1;goSub(ks[i+d],d)},{passive:true})}
 $('#rng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;RANGE=b.dataset.n==='W'?'W':+b.dataset.n;$('#rng').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderChart(CO)});
 $('#tog').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;TG[b.dataset.k]=!TG[b.dataset.k];b.setAttribute('aria-pressed',TG[b.dataset.k]);renderChart(CO)});
 $('#hmMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;HM=b.dataset.m;$('#hmMode').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('#hmNote').textContent=`面積＝時価総額、色＝${HMV[HM][2]}。タップで銘柄分析へ。`;mount($('#hm'),heatSVG)});
