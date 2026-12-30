@@ -1,198 +1,198 @@
 {
- "generated": "2026-12-29T22:41:15+00:00",
- "basis": "2026-12-29T22:36:33+00:00",
+ "generated": "2026-12-30T22:41:22+00:00",
+ "basis": "2026-12-30T20:07:10+00:00",
  "digest": [
   {
-   "text": "米株は下落。薄商いの中で大型半導体株が下げ、金利は上昇",
+   "text": "米国株は昼すぎから下落、年末ラリー期待はFOMC議事要旨を前に伸び悩み",
    "s": "neg"
   },
   {
-   "text": "半導体は見方が割れる。BofAは強気維持、みずほはNVDA・MUに慎重",
-   "s": "mix"
+   "text": "米10年債利回りが5%超え、モルガン・スタンレーは株への影響に警鐘",
+   "s": "neg"
   },
   {
-   "text": "モデルナは控訴裁の勝訴で6%超上昇、年初来750%高ペース",
-   "s": "pos"
+   "text": "AIサイバー攻撃への警戒でサイバー株が急伸、過熱感の指摘も",
+   "s": "mix"
   }
  ],
  "items": [
   {
    "t": "",
-   "src": "MT Newswires",
-   "time": "2026-12-29T21:29:16Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212916008.html",
-   "s": "neg",
-   "title": "米株指数は下落、大型半導体株安と金利上昇が重荷",
+   "src": "Stocktwits",
+   "time": "2026-12-30T16:08:08Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA",
+   "s": "mix",
+   "title": "年末ラリー期待はFOMC議事要旨を前に伸び悩み",
    "lines": [
-    "火曜の米株指数はそろって下落して終了。",
-    "薄商いの中で大型の半導体株が下げ、債券利回りは上昇した。"
+    "米国株の「サンタラリー」期待は、FOMC議事要旨の公表を前に勢いを欠いた。",
+    "ビットコインは5営業日ぶりに上昇、原油は在庫の大幅増で下落。",
+    "アルファベットがGemini AIモデルに関わる侵害を公表し、サイバー株が上昇。"
    ]
   },
   {
    "t": "",
    "src": "MT Newswires",
-   "time": "2026-12-29T18:08:40Z",
-   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-180840526.html",
+   "time": "2026-12-30T18:09:16Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-180916043.html",
    "s": "neg",
-   "title": "米国株が昼すぎから下げ、主要ETFも下落",
+   "title": "米国株は昼すぎから下落、主要ETFも安く",
    "lines": [
-    "IWMやIVVなど市場全体に連動するETFが下落した。"
-   ]
-  },
-  {
-   "t": "MRNA",
-   "src": "Moby",
-   "time": "2026-12-29T17:51:14Z",
-   "url": "https://app.moby.co/home/news/news-moderna-is-having-the-best-year-of-any-sp-500-stock-this-century?utm_source=yahoo_finance&utm_medium=rss",
-   "s": "pos",
-   "title": "モデルナ、控訴裁で大きな勝訴　株価6%超上昇",
-   "lines": [
-    "連邦控訴裁判所での法的勝利を受け、株価は火曜に6%超上昇。",
-    "年間で750%の上昇と、記録的なペースに戻ったという。"
-   ]
-  },
-  {
-   "t": "MRNA",
-   "src": "Trefis",
-   "time": "2026-12-29T18:20:03Z",
-   "url": "https://www.trefis.com/stock/mrna/articles/639835/don-t-judge-your-moderna-stock-by-one-bad-day/2026-12-29",
-   "s": "mix",
-   "title": "モデルナ、月曜は6.4%下落も「よくある値動き」",
-   "lines": [
-    "12月28日に6.4%下落（S&P500は0.2%安）。",
-    "過去1年で同程度の上下は41日あったという。",
-    "筆者は今の株価は新薬が大きく育つ前提との見方。"
-   ]
-  },
-  {
-   "t": "NVDA",
-   "src": "GuruFocus.com",
-   "time": "2026-12-29T21:36:15Z",
-   "url": "https://finance.yahoo.com/technology/articles/bofa-sees-27-upside-nvidia-213615345.html",
-   "s": "mix",
-   "title": "BofA、エヌビディアの目標株価を100ドル下げも27%上昇余地",
-   "lines": [
-    "BofAは目標株価を引き下げたが、なお27%の上昇余地を見込む。",
-    "複数の半導体株に強気の姿勢を維持しているという。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "GuruFocus.com",
-   "time": "2026-12-29T21:39:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-   "s": "neg",
-   "title": "みずほ、27年の本命はブルーム・エナジー　NVDA・MUは慎重",
-   "lines": [
-    "みずほは2027年のトップ銘柄にブルーム・エナジーを選んだ。",
-    "エヌビディアとマイクロンは「注意リスト」入りしたという。"
-   ]
-  },
-  {
-   "t": "MU",
-   "src": "GuruFocus.com",
-   "time": "2026-12-29T21:40:47Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/apollo-sees-us-ai-computing-214047932.html",
-   "s": "pos",
-   "title": "アポロ、米国のAI計算能力は2028年までに5倍超と予想",
-   "lines": [
-    "データセンター網の拡大で、先端AI半導体の需要が続く可能性があるとの見方。"
-   ]
-  },
-  {
-   "t": "ARM",
-   "src": "TIKR",
-   "time": "2026-12-29T18:50:28Z",
-   "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8",
-   "s": "mix",
-   "title": "アーム、6月の高値から59%下落　売上は27%増",
-   "lines": [
-    "AI半導体の売りでエヌビディアやクアルコムより大きく下げた。",
-    "9月期の売上は27%増だが、スマホ向けロイヤルティの弱さが重荷。",
-    "ソフトバンクグループの関与をめぐる空売り筋の主張も圧力に。"
-   ]
-  },
-  {
-   "t": "ARM",
-   "src": "TIKR",
-   "time": "2026-12-29T17:21:14Z",
-   "url": "https://www.tikr.com/blog/arm-is-up-63-in-2026-but-still-59-below-its-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261229-29wfg23x",
-   "s": "mix",
-   "title": "アーム、2026年は63%高も高値から59%下",
-   "lines": [
-    "12月は空売り筋の攻撃があり、値動きが荒かった。",
-    "一方でAnthropicとの新たな提携も発表された。"
-   ]
-  },
-  {
-   "t": "ARM",
-   "src": "Simply Wall St.",
-   "time": "2026-12-29T17:07:10Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-arm-stock-looks-fully-170710783.html",
-   "s": "mix",
-   "title": "アーム株は「AI向けCPU戦略を織り込み済み」との見方",
-   "lines": [
-    "過去3年で149.0%のリターン。",
-    "今の株価が実際の売上と見合うかが焦点との見方。"
-   ]
-  },
-  {
-   "t": "ARM",
-   "src": "Zacks",
-   "time": "2026-12-29T17:39:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-vs-ingram-micro-173900440.html",
-   "s": "neg",
-   "title": "Zacks、アームよりイングラム・マイクロに分があるとの見方",
-   "lines": [
-    "INGMはAIインフラ需要の加速や割安さなどで優位との指摘。"
-   ]
-  },
-  {
-   "t": "FCEL",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-29T18:51:19Z",
-   "url": "https://247wallst.com/investing/2026/12/29/fuelcell-energy-is-down-26-in-a-month-after-an-earnings-miss-and-an-exxonmobil-patent-fight-what-will-it-take-to-get-fcel-stock-back-to-7-50/",
-   "s": "neg",
-   "title": "フューエルセル、決算未達と特許争いで1カ月で26%下落",
-   "lines": [
-    "エクソンモービルの研究部門から通知書が届いた直後に決算が予想を下回った。",
-    "以来、ウォール街は同株の評価を見直しているという。"
-   ]
-  },
-  {
-   "t": "",
-   "src": "GuruFocus.com",
-   "time": "2026-12-29T18:44:14Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-prince-alwaleed-sells-2-184414789.html",
-   "s": "neu",
-   "title": "サウジのアルワリード王子の会社、世界の株を20億ドル売却",
-   "lines": [
-    "メタやシティなど12社の持ち分を減らした。",
-    "資金はサウジ国内などの新たな投資先へ移すという。"
-   ]
-  },
-  {
-   "t": "PSX",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-29T16:42:27Z",
-   "url": "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/",
-   "s": "pos",
-   "title": "フィリップス66、エリオットの分割要求後に株価2倍超",
-   "lines": [
-    "分割は実現しなかったが、記録的な精製マージンで大型の自社株買い。",
-    "地政学の動き次第で追い風が消える恐れもあるとの見方。"
+    "幅広い市場に連動するETFのIWMとIVVが下落した。"
    ]
   },
   {
    "t": "",
    "src": "24/7 Wall St.",
-   "time": "2026-12-29T21:32:32Z",
-   "url": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/",
-   "s": "neu",
-   "title": "S&P500の2026年新規採用銘柄、平均6%下落",
+   "time": "2026-12-30T18:17:39Z",
+   "url": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/",
+   "s": "neg",
+   "title": "米10年債利回りが5%超え、モルガン・スタンレーが警鐘",
    "lines": [
-    "アクシオムがまもなくS&P500に加わる予定。",
-    "大きく上がった直後に採用される傾向があるとの指摘。"
+    "株価は上昇を続ける一方、米国債の利回りがS&P500の益回りを上回っている。",
+    "モルガン・スタンレーのアンドリュー・シーツ氏は、この差が痛みを伴う株価の見直しにつながりうると指摘。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "Yahoo Finance",
+   "time": "2026-12-30T19:11:55Z",
+   "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html",
+   "s": "pos",
+   "title": "AI攻撃への警戒でクラウドストライクなどサイバー株が上昇",
+   "lines": [
+    "フランス首相は、AIで「産業規模」の攻撃が可能になったと警告。",
+    "クラウドストライクやオクタなどサイバーセキュリティ株が大きく上がった。"
+   ]
+  },
+  {
+   "t": "OKTA",
+   "src": "Motley Fool",
+   "time": "2026-12-30T19:51:49Z",
+   "url": "https://www.fool.com/investing/2026/12/30/why-okta-stock-rallied-on-wednesday/",
+   "s": "pos",
+   "title": "オクタ株が上昇、相次ぐサイバー攻撃が追い風",
+   "lines": [
+    "新たな大型のサイバー攻撃被害が出たことで、ID・アクセス管理を手がけるオクタの株価が上昇した。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "Investing.com",
+   "time": "2026-12-30T18:49:48Z",
+   "url": "https://finance.yahoo.com/markets/options/articles/cybersecurity-etf-alternatives-sector-trades-184948430.html",
+   "s": "mix",
+   "title": "サイバー株ETFは過熱圏、取引が混み合っているとの見方",
+   "lines": [
+    "主要なサイバーセキュリティETFの14日RSIはおよそ72〜76。",
+    "RSI70超えは一般に買われすぎとされ、Investing.comは取引が混雑していると指摘。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "TIKR",
+   "time": "2026-12-30T17:40:09Z",
+   "url": "https://www.tikr.com/blog/crowdstrike-is-up-128-7-in-2026-and-michael-burry-is-short-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-37cgxxcj",
+   "s": "mix",
+   "title": "クラウドストライクは年初来128.7%高、バーリ氏は空売り",
+   "lines": [
+    "クラウドストライク株は2026年に128.7%上昇し、パロアルトネットワークスの183%には及ばない。",
+    "マイケル・バーリ氏は同社株を空売りしている。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "TheStreet",
+   "time": "2026-12-30T18:07:00Z",
+   "url": "https://www.thestreet.com/investing/crowdstrike-warning-wyoming-cyberattack-machine-keys",
+   "s": "neu",
+   "title": "クラウドストライク、4州の非常事態の前に早期警告",
+   "lines": [
+    "同社のサイバー警告は12月初めにある州へ届いていた。",
+    "その後の展開で、被害がどこまで広がるか投資家の関心が集まっている。"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "src": "GuruFocus.com",
+   "time": "2026-12-30T18:02:40Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-warns-growing-ai-180240705.html",
+   "s": "neu",
+   "title": "アックマン氏、AIによるサイバー脅威の拡大に警鐘",
+   "lines": [
+    "著名投資家ビル・アックマン氏は、巧妙化する攻撃に対しセキュリティ担当幹部が協力するよう呼びかけた。"
+   ]
+  },
+  {
+   "t": "ABT",
+   "src": "Investing.com",
+   "time": "2026-12-30T18:16:31Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html",
+   "s": "pos",
+   "title": "アボット株が約4%高、Cologuard Plusの診療報酬26%増",
+   "lines": [
+    "米CMSが大腸がん検査Cologuard Plusの診療報酬を約26%引き上げると最終決定。",
+    "2027年のメディケア支払額は1件あたり約592ドルから約745ドルへ。",
+    "エバーコアISIのクマール氏は、同社の強気シナリオを上回ったと指摘。"
+   ]
+  },
+  {
+   "t": "KLAC",
+   "src": "TIKR",
+   "time": "2026-12-30T18:50:40Z",
+   "url": "https://www.tikr.com/blog/kla-is-down-54-from-its-june-high-what-will-it-take-to-get-back-to-300?ref=yahoofinance&tlnk=yf-261230-2g35q8rp",
+   "s": "neg",
+   "title": "KLAとテラダインは6月高値から5割超下落",
+   "lines": [
+    "KLAは6月30日の高値から54%、テラダインは55%下落。",
+    "AI投資への不安、FRBの利上げ、中国向け輸出規制法案を背景に、アプライド・マテリアルズやラムリサーチも下げた。"
+   ]
+  },
+  {
+   "t": "OKLO",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-30T18:53:32Z",
+   "url": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/",
+   "s": "neg",
+   "title": "オクロ株が本日5%安、年初来73%安で原子力株が軟調",
+   "lines": [
+    "ニュースケールなど原子力株も下落。",
+    "オクロはAuroraの計画遅れとアナリスト目標株価の半減で、信頼が揺らいでいる。"
+   ]
+  },
+  {
+   "t": "ETN",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-30T18:02:07Z",
+   "url": "https://247wallst.com/investing/2026/12/30/eaton-has-a-20-billion-backlog-and-its-worst-quarter-in-a-decade/",
+   "s": "mix",
+   "title": "イートン、受注残200億ドルでも株価は10年で最悪の四半期",
+   "lines": [
+    "売上は過去最高、見通しも引き上げ、受注は過去最速で積み上がっている。",
+    "それでも株価は下落が続き、政治的ショックと混み合ったAI銘柄の取引が重しとの見方。"
+   ]
+  },
+  {
+   "t": "LITE",
+   "src": "Motley Fool",
+   "time": "2026-12-30T19:42:00Z",
+   "url": "https://www.fool.com/investing/2026/12/30/this-ai-infrastructure-company-is-betting-on-light-to-solve-a-growing-data-center-problem/",
+   "s": "neu",
+   "title": "ルメンタム、光でAIデータセンターの課題解決に挑む",
+   "lines": [
+    "AIチップ間でデータを運ぶ技術が数十億ドル規模の事業になりうるとモトリーフールは指摘。",
+    "同社はマーベルの買収提案の前、第3四半期にヘッジファンドの保有先が11増えた。"
+   ]
+  },
+  {
+   "t": "ARM",
+   "src": "TIKR",
+   "time": "2026-12-30T19:07:41Z",
+   "url": "https://www.tikr.com/blog/navitas-semiconductor-is-down-18-in-2026-while-arm-is-up-56-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-ccxh46qh",
+   "s": "mix",
+   "title": "Armは年初来56%高、ナビタスは18%安",
+   "lines": [
+    "両社とも6月の高値を大きく下回っている。",
+    "Armの予想PERは73倍で過去3年平均より低い。ナビタスは利益がなく予想売上高の25倍。"
    ]
   }
  ]
