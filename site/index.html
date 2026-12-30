@@ -219,6 +219,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 #v-stock .sub::before{content:attr(data-label);display:block;font:700 13px Inter,sans-serif;color:var(--mute);letter-spacing:.08em;margin:14px 2px -4px}
 /* タブレット：判定は左に結論サマリー、右に朝レポのスコアとオプション。下にファンダとテクニカルを2列 */#v-stock.on>#s-judge{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;align-items:start}#v-stock.on>#s-judge::before{grid-column:1/-1}#v-stock.on>#s-judge>.card{margin-top:12px;grid-column:2}#v-stock.on>#s-judge>.card:first-of-type{grid-column:1;grid-row:2/span 9}#v-stock.on>#s-judge>.card:only-of-type{grid-column:1/-1}
 }
+@media(min-width:1024px) and (max-width:1399.98px){/* iPad横向きなど：3列は窮屈なので、右の列に結論・スコア・オプション、下はファンダ|テクニカルの2列 */#v-stock.on>#sRow3{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#v-stock.on>#s-judge>.card+.card{margin-top:12px}#v-stock.on>#s-chart{grid-column:1/span 7}#v-stock.on>#s-judge{grid-column:8/-1}#v-stock.on>#s-fund{grid-column:1/-1;grid-row:auto}#v-stock.on>#s-val{grid-column:1/span 6}#v-stock.on>#s-ai{grid-column:7/-1}/* 業績の表は横いっぱい、その下に割安度|AI */}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body>
@@ -991,7 +992,7 @@ async function getDetail(t){if(!LIVE)return byT(t)||null;if(DET[t])return DET[t]
   const m=byT(t)||{},f=x.f||{},ed=f.ed?dt(f.ed):null;
   const o={t,name:m.name||f.name||t,sector:m.sector||(SEC[f.sec]?f.sec:'資本財'),ix:m.ix||'',cap:Math.max((f.cap||0)/1e9,m.cap||.5),d:DATES,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v.map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:m.iv!=null?m.iv:null,ipo:Math.max(0,x.ipo|0),raw:f};
   analyze(o);o.F=liveF(o);o.rsr=m.rsr||50;o.news=Array.isArray(x.news)?x.news.filter(n=>n&&typeof n.url==='string'&&n.url.startsWith('https://')&&typeof n.title==='string').slice(0,5):[];return DET[t]=o}
-const SUBS=['chart','judge','fund','val','ai'];const WIDE=matchMedia('(min-width:768px)'),TAB=matchMedia('(min-width:768px) and (max-width:1023.98px)');/* タブレットからは全部のパネルを並べる */
+const SUBS=['chart','judge','fund','val','ai'];const WIDE=matchMedia('(min-width:768px)'),TAB=matchMedia('(min-width:768px) and (max-width:1399.98px)')/* タブレット（縦・横）：オプションを判定の列へ、下は2列 */;/* タブレットからは全部のパネルを並べる */
 async function renderStock(){const seq=++RSEQ,t=CUR;$('#q').value=t;$('#sTopR').innerHTML='';{const ob=$('#optBox');if(ob&&!$('#s-chart').contains(ob))$('#s-chart').appendChild(ob)}
   for(const k of SUBS)$('#s-'+k).hidden=k!==SUB;document.querySelectorAll('#sub button').forEach(b=>b.classList.toggle('on',b.dataset.s===SUB));$('#sub').hidden=false;
   if(!CO||CO.t!==t){$('#sHead').innerHTML=`<p class="lead">${esc(t)} を読み込み中…</p>`;let o=null;try{o=await getDetail(t)}catch(e){o=null}
