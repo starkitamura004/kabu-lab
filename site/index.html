@@ -210,7 +210,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--mute)}.stack td:empty{display:none}.kpi b{font-size:15px}.two{grid-template-columns:minmax(0,1fr)}.donut{grid-template-columns:110px minmax(0,1fr)}}
 .jvals{margin-top:10px}.jvals>summary{min-height:40px;display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px;cursor:pointer;color:var(--acc);list-style:none}.jvals>summary::-webkit-details-marker{display:none}.jvals>summary::before{content:'▸';transition:transform .15s}.jvals[open]>summary::before{transform:rotate(90deg)}
 #v-stock{overflow-x:clip}
-@media(min-width:768px) and (max-width:1023.98px){
+@media(min-width:768px) and (max-width:1399.98px){/* タブレット（縦・横）：チャートは横いっぱい */
 #v-stock.on{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:14px;align-items:start}#v-stock.on>*{grid-column:1/-1}#v-stock .qchips{flex-wrap:wrap;overflow:visible}
 #v-stock.on>#sHead{grid-column:1/span 6}#v-stock.on>#sTopR{grid-column:7/-1}#v-stock.on>#sTopR>.card{margin-top:0}#v-stock.on>#sTopR>.card+.card{margin-top:12px}#v-stock.on:has(#sTopR:empty)>#sHead{grid-column:1/-1}#v-stock.on>#sTopR:empty{display:none}
 #v-stock.on>#s-chart,#v-stock.on>#s-judge{grid-column:1/-1}#v-stock.on>#sTopR{align-self:stretch}#v-stock.on>#sHead{align-self:stretch;margin-top:0}
@@ -219,7 +219,6 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 #v-stock .sub::before{content:attr(data-label);display:block;font:700 13px Inter,sans-serif;color:var(--mute);letter-spacing:.08em;margin:14px 2px -4px}
 /* タブレット：判定は左に結論サマリー、右に朝レポのスコアとオプション。下にファンダとテクニカルを2列 */#v-stock.on>#s-judge{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;align-items:start}#v-stock.on>#s-judge::before{grid-column:1/-1}#v-stock.on>#s-judge>.card{margin-top:12px;grid-column:2}#v-stock.on>#s-judge>.card:first-of-type{grid-column:1;grid-row:2/span 9}#v-stock.on>#s-judge>.card:only-of-type{grid-column:1/-1}
 }
-@media(min-width:1024px) and (max-width:1399.98px){/* iPad横向きなど：3列は窮屈なので、右の列に結論・スコア・オプション、下はファンダ|テクニカルの2列 */#v-stock.on>#sRow3{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#v-stock.on>#s-judge>.card+.card{margin-top:12px}#v-stock.on>#s-chart{grid-column:1/span 7}#v-stock.on>#s-judge{grid-column:8/-1}#v-stock.on>#s-fund{grid-column:1/-1;grid-row:auto}#v-stock.on>#s-val{grid-column:1/span 6}#v-stock.on>#s-ai{grid-column:7/-1}/* 業績の表は横いっぱい、その下に割安度|AI */}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body>
