@@ -1383,10 +1383,10 @@ $('#hmIx').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 WIDE.addEventListener('change',()=>{if(document.querySelector('#v-stock.on'))renderStock()});
 /* タブを切り替えたら、銘柄名（株価カード）が画面の上に来る位置まで戻す（それより上には戻さない） */
 async function goSub(k,dir){if(!k||k===SUB)return;const y0=scrollY;
-  if(dir){/* スワイプ：位置はそのまま、カードを横にめくって切り替える */
+  if(dir){/* スワイプ：タブが画面の上に来る位置で、カードを横にめくって切り替える */
     const rm=matchMedia('(prefers-reduced-motion: reduce)').matches,old=$('#s-'+SUB),w=innerWidth;
     if(!rm&&old&&old.animate)await old.animate([{transform:'none',opacity:1},{transform:`translateX(${-dir*w*.35}px)`,opacity:0}],{duration:140,easing:'ease-in'}).finished.catch(()=>{});
-    SUB=k;await renderStock();window.scrollTo(0,y0);
+    SUB=k;await renderStock();window.scrollTo(0,Math.min(y0,Math.round($('#sTopR').getBoundingClientRect().top+scrollY)));/* #sTopRはスマホでは空で、タブのすぐ上 */
     const nw=$('#s-'+SUB);if(!rm&&nw&&nw.animate)nw.animate([{transform:`translateX(${dir*w*.35}px)`,opacity:0},{transform:'none',opacity:1}],{duration:200,easing:'ease-out'});return}
   SUB=k;await renderStock();
   const y=Math.max(0,Math.round($('#sHead').getBoundingClientRect().top+scrollY-8));window.scrollTo(0,Math.min(y0,y))}
