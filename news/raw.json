@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-30T19:51:07+00:00",
+ "generated": "2026-12-30T20:07:10+00:00",
  "asof": "2026-12-30",
  "items": [
+  {
+   "t": "NVDA",
+   "title": "Why Okta Stock Rallied on Wednesday",
+   "src": "Motley Fool",
+   "time": "2026-12-30T19:51:49Z",
+   "url": "https://www.fool.com/investing/2026/12/30/why-okta-stock-rallied-on-wednesday/",
+   "sum": "The ongoing wave of cyberattacks and intrusions claimed another high-profile victim, pushing the identity and access management specialist higher."
+  },
+  {
+   "t": "AMAT",
+   "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
+   "src": "Insider Monkey",
+   "time": "2026-12-30T19:47:38Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html",
+   "sum": "Philippe Laffont’s hedge fund tripled the number of shares it owned in Elon Musk’s electric carmaker in the third quarter of 2026. It also bought nearly 900,000 more shares of Musk’s rocket company. So how did the rocket company make hedge funds’ Top 30 while the carmaker fell out? Each fund counts once per stock. […]"
+  },
   {
    "t": "LRCX",
    "title": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer",
@@ -9,6 +25,22 @@
    "time": "2026-12-30T19:42:36Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html",
    "sum": "Lumentum Holdings Inc. (NASDAQ:LITE) ranks ninth on our list of 10 newcomers to hedge funds’ Top 30 heading into 2027. Ten stocks appeared in hedge funds’ September Top 30 after missing the list at the end of 2025. Only five of them gained hedge fund holders in the third quarter of 2026. The other five […]"
+  },
+  {
+   "t": "NVDA",
+   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-30T19:42:00Z",
+   "url": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/",
+   "sum": "AMD's growth is poised to accelerate in 2027, but will that be enough to outperform Nvidia?"
+  },
+  {
+   "t": "NVDA",
+   "title": "This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem",
+   "src": "Motley Fool",
+   "time": "2026-12-30T19:42:00Z",
+   "url": "https://www.fool.com/investing/2026/12/30/this-ai-infrastructure-company-is-betting-on-light-to-solve-a-growing-data-center-problem/",
+   "sum": "A better way to move data between AI chips could become a multibillion-dollar business for Lumentum."
   },
   {
    "t": "LRCX",
@@ -123,14 +155,6 @@
    "sum": "Record sales, a raised outlook and orders stacking up faster than ever, yet Eaton's stock keeps sliding. One political shock and a crowded AI trade are testing whether the backlog can protect a premium valuation."
   },
   {
-   "t": "DDOG",
-   "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
-   "src": "Zacks",
-   "time": "2026-12-30T17:50:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palantirs-contract-liabilities-reveal-future-175000693.html",
-   "sum": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?"
-  },
-  {
    "t": "ABT",
    "title": "Abbott’s Medicare Reimbursement Hike Surpasses Evercore’s Bull Case – ABT Stock Tracks Best Day In Nearly 2 Months",
    "src": "Stocktwits",
@@ -155,36 +179,12 @@
    "sum": "While the S&P 500 climbed, four packaged food giants lost double digits, and each one now carries a dated catalyst and a dividend under pressure. Only one has the clearest path back, and its stock fell the least of the group's strongest operators."
   },
   {
-   "t": "DDOG",
-   "title": "Snowflake Was Left for Dead. Now It’s Up 40% in 2026, and Our Model Sees 46% More",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T16:33:03Z",
-   "url": "https://247wallst.com/investing/2026/12/30/snowflake-was-left-for-dead-now-its-up-40-in-2026-and-our-model-sees-46-more/",
-   "sum": "Four straight quarters of accelerating growth pulled Snowflake out of the doghouse, yet a deep GAAP loss and a lofty valuation leave almost no room for error. Does the AI bet justify the price, or is the rally running ahead of reality?"
-  },
-  {
    "t": "",
    "title": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now",
    "src": "24/7 Wall St.",
    "time": "2026-12-30T16:30:42Z",
    "url": "https://247wallst.com/investing/2026/12/30/hormel-is-the-second-highest-yielding-dividend-aristocrat-heres-what-5000-invested-10-years-ago-is-worth-now/",
    "sum": "Sixty-one straight years of dividend hikes sound bulletproof, yet a decade of patient ownership left Hormel investors in a hole. Why a payout streak can hide a painful total return, and what might finally turn the story around."
-  },
-  {
-   "t": "MRNA",
-   "title": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
-   "src": "Pharmaceutical Technology",
-   "time": "2026-12-30T16:18:19Z",
-   "url": "https://www.pharmaceutical-technology.com/news/moderna-secures-1-3bn-reprieve-in-covid-vaccine-patent-dispute/",
-   "sum": "Arbutus and Genevant alleged in their lawsuit against Moderna that numerous patents related to LNP technology were infringed upon."
-  },
-  {
-   "t": "MRNA",
-   "title": "Moderna Rises 2% as BofA Calls Its $1.3 Billion Patent Win the “Cleanest Outcome”",
-   "src": "TIKR",
-   "time": "2026-12-30T16:13:47Z",
-   "url": "https://www.tikr.com/blog/moderna-rises-2-as-bofa-calls-its-1-3-billion-patent-win-the-cleanest-outcome?ref=yahoofinance&tlnk=yf-261230-9q8vp4rr",
-   "sum": "Key TakeawaysModerna shares rose 2% after BofA said Tuesday’s appeals ruling, which spares it up to $1. 3 billion, clears its last litigation overhang."
   },
   {
    "t": "",
