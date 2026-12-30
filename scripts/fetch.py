@@ -99,6 +99,29 @@ def get_json(url):
         return None
 
 
+def mirror_published(base, old_mkt):
+    """公開中の株価データ一式を site/data に置き直す（取得した株価が古いとき用）"""
+    from concurrent.futures import ThreadPoolExecutor
+    (OUT / "t").mkdir(parents=True, exist_ok=True)
+    for f in OUT.glob("t/*.json"):
+        f.unlink()
+    names = ["fund.json", "ivhist.json", "floors.json", "sectors.json"]
+    names += [f"t/{m['t']}.json" for m in old_mkt.get("stocks", []) if m.get("t")]
+
+    def one(n):
+        d = get_json(base + n)
+        if d is None:
+            return n
+        (OUT / n).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        return None
+
+    with ThreadPoolExecutor(8) as ex:
+        miss = [n for n in ex.map(one, names) if n]
+    (OUT / "market.json").write_text(json.dumps(old_mkt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"公開中のデータを置き直しました（読めなかったもの {len(miss)} 件）")
+    return len(miss) <= max(5, len(names) // 50)
+
+
 def site_base():
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     if "/" not in repo:
@@ -838,9 +861,14 @@ def main():
     big = [m for m in market if not m.get("etf") and (m["cap"] or 0) > 50e9 and len(m["c"]) > 1]
     movers = [m["t"] for m in sorted(big, key=lambda m: -abs(m["c"][-1] / m["c"][-2] - 1))[:8]]
     asof = dates[-1].strftime("%Y-%m-%d")
-    old_asof = ((get_json(base + "market.json") if base else None) or {}).get("asof")
+    old_mkt = (get_json(base + "market.json") if base else None) or {}
+    old_asof = old_mkt.get("asof")
     if old_asof and asof < old_asof:
-        sys.exit(f"取得した株価（{asof}）が公開中のデータ（{old_asof}）より古いので、公開しません")
+        # 古い株価では上書きしない。公開中のデータをそのまま置き直して、サイトの修正だけは反映できるようにする
+        print(f"取得した株価（{asof}）が公開中のデータ（{old_asof}）より古いので、公開中のデータを使います")
+        if not mirror_published(base, old_mkt):
+            sys.exit("公開中のデータを読み直せなかったので中止します")
+        return
     idxs = indices()
     for it in idxs:  # 指数も個別株と同じ取引日にそろえる（Yahoo の日足の反映が銘柄によってずれることがあるため）
         if it.get("d") and it["d"][-1] > asof:
