@@ -195,8 +195,9 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 #v-market .nextbtn{width:420px;justify-self:center}#hmWrap{aspect-ratio:16/9!important}
 
 #v-stock.on{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:18px;align-items:start}#v-stock.on>*{grid-column:1/-1}#v-stock .qchips{flex-wrap:wrap;overflow:visible}
-#v-stock.on>#sHead{grid-column:1/span 5}#v-stock.on>#sTopR{grid-column:6/-1}#v-stock.on>#sTopR>.card{margin-top:0}#v-stock.on>#sTopR>.card+.card{margin-top:12px}#v-stock.on:has(#sTopR:empty)>#sHead{grid-column:1/-1}#v-stock.on>#sTopR:empty{display:none}
-#v-stock.on>#s-chart{grid-column:1/span 8}#v-stock.on>#s-judge{grid-column:9/-1}/* チャートを広く、右に判定 */
+#v-stock.on>#sHead{grid-column:1/span 6}#v-stock.on>#sTopR{grid-column:7/-1}#v-stock.on>#sTopR>.card{margin-top:0}#v-stock.on>#sTopR>.card+.card{margin-top:12px}#v-stock.on:has(#sTopR:empty)>#sHead{grid-column:1/-1}#v-stock.on>#sTopR:empty{display:none}
+#v-stock.on>#s-chart{grid-column:1/span 8}#v-stock.on>#s-judge{grid-column:9/-1}#v-stock.on>#sTopR{align-self:stretch}#v-stock.on>#sHead{align-self:stretch;margin-top:0}
+#v-stock.on>#sRow3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}#v-stock.on>#sRow3>.card{margin:0}#v-stock.on>#sRow3:empty{display:none}/* チャートを広く、右に判定 */
 #v-stock.on>#s-fund{grid-column:1/span 6;grid-row:span 2}#v-stock.on>#s-val,#v-stock.on>#s-ai{grid-column:7/-1}#v-stock #sub{display:none!important}
 #v-stock .sub::before{content:attr(data-label);display:block;font:700 13px Inter,sans-serif;color:var(--mute);letter-spacing:.08em;margin:14px 2px -4px}
 #v-market .dk-mac{grid-column:1/-1!important}#v-market .dk-ix{grid-column:1/-1!important}
@@ -207,6 +208,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 }
 @media(prefers-reduced-motion:reduce){.view.on{animation:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--mute)}.stack td:empty{display:none}.kpi b{font-size:15px}.two{grid-template-columns:minmax(0,1fr)}.donut{grid-template-columns:110px minmax(0,1fr)}}
+.jvals{margin-top:10px}.jvals>summary{min-height:40px;display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px;cursor:pointer;color:var(--acc);list-style:none}.jvals>summary::-webkit-details-marker{display:none}.jvals>summary::before{content:'▸';transition:transform .15s}.jvals[open]>summary::before{transform:rotate(90deg)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head><body>
@@ -281,6 +283,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
     <div class="legend" id="lg"></div>
     <p class="note">チャートを横になぞると、その日の四本値が上に出ます。</p></div><div class="card" id="optBox"></div></div>
   <div class="sub" data-label="判定" id="s-judge" hidden></div>
+  <div id="sRow3"></div>
   <div class="sub" data-label="業績" id="s-fund" hidden></div>
   <div class="sub" data-label="割安度" id="s-val" hidden></div>
   <div class="sub" data-label="AI" id="s-ai" hidden><div class="card"><h2>Claudeに分析レポートを書いてもらう</h2>
@@ -748,7 +751,9 @@ function stance(o){const F=o.F,q=F.q,n=q.length,last=q[n-1],ya=n>=5?q[n-5]:null,
   let bad=last&&last.eest!=null&&last.eps<last.eest?`EPSが予想を ${pct(surp(last.eps,last.eest))} 下回った。`:last&&ya&&last.fcf!=null&&ya.fcf!=null&&ya.fcf>0&&last.fcf<ya.fcf*.85?`フリーCFが ${oku(last.fcf)} に減少（前年同期 ${oku(ya.fcf)}）。`:F.fwd&&pAvg&&F.fwd>pAvg*1.2?`予想PER ${F.fwd.toFixed(1)}倍は過去平均 ${pAvg.toFixed(1)}倍を ${Math.round((F.fwd/pAvg-1)*100)}% 上回る。`:yoy!=null&&yoy<3?`売上の伸びが ${pct(yoy)} と鈍い。`:`株価は52週高値から ${pct(o.offHi)}。`;
   if(o.ed&&o.earn>=0&&o.earn<=10)bad+=`決算発表が ${md(o.ed)} に控える。`;
   const px_=`52週高値から ${pct(o.offHi)}。20日線の${o.vs20>=0?'上':'下'}・50日線の${o.vs50>=0?'上':'下'}、200日線比 ${pct(o.vs200)}。ATR（値動きの目安）は株価の ${(o.atr/o.last*100).toFixed(1)}%。`;return{st,good,bad,px_,yoy}}
-function renderJudge(o){const s=stance(o),L=ND-1,w=o.w,wl=w.c.length-1,mx=o.macd[L],sg=o.sig[L];
+function renderJudge(o){try{renderJudge0(o)}finally{r3(o)}}
+function r3(){const ob=$('#optBox'),r=$('#sRow3');[...r.children].forEach(x=>x!==ob&&x.remove());if(!WIDE.matches){$('#s-chart').appendChild(ob);return}r.appendChild(ob);const c=[...$('#s-judge').children];if(c[1])r.appendChild(c[1]);if(c[2])r.appendChild(c[2])}
+function renderJudge0(o){const s=stance(o),L=ND-1,w=o.w,wl=w.c.length-1,mx=o.macd[L],sg=o.sig[L];
   $('#s-judge').innerHTML=`<div class="card"><h2>結論サマリー</h2><div class="stance">
    <div style="background:color-mix(in srgb,${s.st[1]} 12%,transparent)"><span style="background:${s.st[1]}">スタンス</span><b>${s.st[0]}</b></div>
    <div style="background:color-mix(in srgb,var(--up) 10%,transparent)"><span style="background:var(--up)">強み</span><span style="color:inherit;background:none;text-align:left;font-size:15px;font-weight:400">${s.good}</span></div>
@@ -760,7 +765,7 @@ function renderJudge(o){const s=stance(o),L=ND-1,w=o.w,wl=w.c.length-1,mx=o.macd
   <div class="card"><h2>テクニカル判定　${o.tech} / 100 <span class="chip ${o.techLab.startsWith('CAUTION')?'neg':o.tech>=65?'':'n'}" style="vertical-align:3px">${o.techLab}</span></h2>
    <p class="lead">${o.up?'長い時間軸の上昇は続く':'長い時間軸の上昇は崩れている'}。足元は${o.offHi<-10?`高値から ${pct(o.offHi)} 下げている。`:o.offHi>-3?'高値圏で推移。':`高値から ${pct(o.offHi)}。`}</p>
    <h3>6軸スコア</h3>${o.ax.map(([n,v,m])=>`<div class="ax6"><span>${n}（${m}）</span><span class="t"><i style="width:${v/m*100}%"></i></span><b class="r">${v} / ${m}</b></div>`).join('')}
-   <h3>判定に使った値</h3><table class="stack"><thead><tr><th>指標</th><th class="r">値</th><th>観察</th></tr></thead><tbody>
+   <details class="jvals"><summary>判定に使った値</summary><table class="stack"><thead><tr><th>指標</th><th class="r">値</th><th>観察</th></tr></thead><tbody>
    <tr><td>20日線</td><td class="r">${px(o.ma20[L])}</td><td>終値が ${Math.abs(o.vs20).toFixed(1)}% ${o.vs20>=0?'上':'下'}</td></tr>
    <tr><td>50日線</td><td class="r">${px(o.ma50[L])}</td><td>終値が ${Math.abs(o.vs50).toFixed(1)}% ${o.vs50>=0?'上':'下'}</td></tr>
    <tr><td>200日線</td><td class="r">${px(o.ma200[L])}</td><td>終値が ${pct(o.vs200)}。20日前は ${px(o.ma200[L-20])}</td></tr>
@@ -768,7 +773,7 @@ function renderJudge(o){const s=stance(o),L=ND-1,w=o.w,wl=w.c.length-1,mx=o.macd
    <tr><td>MACD</td><td class="r">${mx.toFixed(2)}</td><td>シグナル ${sg.toFixed(2)} を${mx>sg?'上回る':'下回る'}${o.gc>=0?`（${o.gc?o.gc+'日前':'当日'}にGC）`:''}</td></tr>
    <tr><td>出来高</td><td class="r">${o.v[L].toFixed(1)}M</td><td>20日平均の ${(o.v[L]/o.vma[L]).toFixed(2)}倍。上げ日／下げ日の出来高比 ${o.udr.toFixed(2)}</td></tr>
    <tr><td>週足</td><td class="r">${px(w.c[wl])}</td><td>10週線 ${px(w.ma10[wl])}・40週線 ${px(w.ma40[wl])} の${w.c[wl]>w.ma10[wl]?'上':'下'}</td></tr>
-   <tr><td>ATR(14)</td><td class="r">${px(o.atr)}</td><td>終値の ${(o.atr/o.last*100).toFixed(1)}%</td></tr></tbody></table></div>
+   <tr><td>ATR(14)</td><td class="r">${px(o.atr)}</td><td>終値の ${(o.atr/o.last*100).toFixed(1)}%</td></tr></tbody></table></details></div>
   <div class="card"><h2>朝レポのスコア　<span class="${cls(o.score)}">${o.score>0?'+':''}${o.score}</span> <span class="note">（${S.length}銘柄中${RANK().findIndex(x=>x.t===o.t)+1}位）</span></h2>
    <div>${o.hits.map(h=>`<span class="chip${h[0]<0?' neg':''}">${h[0]>0?'+':'−'}${Math.abs(h[0])} ${esc(h[1])}</span>`).join('')||'<span class="note">該当する材料なし</span>'}</div></div>`}
 
