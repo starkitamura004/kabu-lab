@@ -197,7 +197,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 #v-stock.on{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:18px;align-items:start}#v-stock.on>*{grid-column:1/-1}#v-stock .qchips{flex-wrap:wrap;overflow:visible}
 #v-stock.on>#sHead{grid-column:1/span 6}#v-stock.on>#sTopR{grid-column:7/-1}#v-stock.on>#sTopR>.card{margin-top:0}#v-stock.on>#sTopR>.card+.card{margin-top:12px}#v-stock.on:has(#sTopR:empty)>#sHead{grid-column:1/-1}#v-stock.on>#sTopR:empty{display:none}
 #v-stock.on>#s-chart{grid-column:1/span 8}#v-stock.on>#s-judge{grid-column:9/-1}#v-stock.on>#sTopR{align-self:stretch}#v-stock.on>#sHead{align-self:stretch;margin-top:0}
-#v-stock.on>#sRow3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}#v-stock.on>#sRow3>.card{margin:0}#v-stock.on>#sRow3:empty{display:none}/* チャートを広く、右に判定 */
+#v-stock.on>#sRow3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}#v-stock.on>#sRow3>.card{margin:0}#v-stock.on>#sRow3:empty{display:none}/* チャートを広く、右に判定 */
 #v-stock.on>#s-fund{grid-column:1/span 6;grid-row:span 2}#v-stock.on>#s-val,#v-stock.on>#s-ai{grid-column:7/-1}#v-stock #sub{display:none!important}
 #v-stock .sub::before{content:attr(data-label);display:block;font:700 13px Inter,sans-serif;color:var(--mute);letter-spacing:.08em;margin:14px 2px -4px}
 #v-market .dk-mac{grid-column:1/-1!important}#v-market .dk-ix{grid-column:1/-1!important}
@@ -1380,9 +1380,16 @@ $('#find').addEventListener('submit',e=>{e.preventDefault();const s=$('#q').valu
 $('#ixRng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;IXR=+b.dataset.n;$('#ixRng').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderIdx()});
 $('#hmIx').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;HX=b.dataset.x;$('#hmIx').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderMarket()});
 WIDE.addEventListener('change',()=>{if(document.querySelector('#v-stock.on'))renderStock()});
-$('#sub').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;SUB=b.dataset.s;const y0=scrollY;await renderStock();
-  /* タブを押したら、タブが画面の上に来る位置まで（それより上には戻さない） */
-  const y=Math.round($('#sTopR').getBoundingClientRect().top+scrollY);/* #sTopRはスマホでは空で、タブのすぐ上にある */window.scrollTo(0,Math.min(y0,y))});
+/* タブを切り替えたら、銘柄名（株価カード）が画面の上に来る位置まで戻す（それより上には戻さない） */
+async function goSub(k){if(!k||k===SUB)return;SUB=k;const y0=scrollY;await renderStock();
+  const y=Math.max(0,Math.round($('#sHead').getBoundingClientRect().top+scrollY-8));window.scrollTo(0,Math.min(y0,y))}
+$('#sub').addEventListener('click',e=>{const b=e.target.closest('button');if(b)goSub(b.dataset.s)});
+/* スマホ：左右にスワイプしてタブを切り替える（チャートや横スクロールする表の上は除く） */
+{let sx=0,sy=0,ok=false;const v=$('#v-stock');
+  const skip=el=>{for(let e=el;e&&e!==v;e=e.parentElement){if(e.matches('.fig,svg,canvas,input,textarea,select,#qchips,#qtabs,.seg,.tgs,#sHead'))return true;const c=getComputedStyle(e);if(/(auto|scroll)/.test(c.overflowX)&&e.scrollWidth>e.clientWidth+2)return true}return false};
+  v.addEventListener('touchstart',e=>{ok=!WIDE.matches&&e.touches.length===1&&!$('#sub').hidden&&!skip(e.target);if(ok){sx=e.touches[0].clientX;sy=e.touches[0].clientY}},{passive:true});
+  v.addEventListener('touchend',e=>{if(!ok)return;ok=false;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.8)return;
+    const ks=[...document.querySelectorAll('#sub button')].filter(b=>!b.hidden).map(b=>b.dataset.s),i=ks.indexOf(SUB);goSub(ks[i+(dx<0?1:-1)])},{passive:true})}
 $('#rng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;RANGE=b.dataset.n==='W'?'W':+b.dataset.n;$('#rng').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderChart(CO)});
 $('#tog').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;TG[b.dataset.k]=!TG[b.dataset.k];b.setAttribute('aria-pressed',TG[b.dataset.k]);renderChart(CO)});
 $('#hmMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;HM=b.dataset.m;$('#hmMode').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('#hmNote').textContent=`面積＝時価総額、色＝${HMV[HM][2]}。タップで銘柄分析へ。`;mount($('#hm'),heatSVG)});
