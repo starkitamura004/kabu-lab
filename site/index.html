@@ -194,8 +194,10 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
 #v-market:has(#macroCard[hidden]) .dk-ix{grid-column:1/-1}
 #v-market .nextbtn{width:420px;justify-self:center}#hmWrap{aspect-ratio:16/9!important}
 
-#v-stock.on{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;align-items:start}#v-stock.on>*{grid-column:1/-1}#v-stock .qchips{flex-wrap:wrap;overflow:visible}
-#v-stock.on>#s-judge,#v-stock.on>#s-val{grid-column:1}#v-stock.on>#s-fund,#v-stock.on>#s-ai{grid-column:2}#v-stock.on>#s-fund{grid-row:span 2}#v-stock #sub{display:none!important}
+#v-stock.on{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:18px;align-items:start}#v-stock.on>*{grid-column:1/-1}#v-stock .qchips{flex-wrap:wrap;overflow:visible}
+#v-stock.on>#sHead{grid-column:1/span 5}#v-stock.on>#sTopR{grid-column:6/-1}#v-stock.on>#sTopR>.card{margin-top:0}#v-stock.on>#sTopR>.card+.card{margin-top:12px}#v-stock.on:has(#sTopR:empty)>#sHead{grid-column:1/-1}#v-stock.on>#sTopR:empty{display:none}
+#v-stock.on>#s-chart{grid-column:1/span 8}#v-stock.on>#s-judge{grid-column:9/-1}/* チャートを広く、右に判定 */
+#v-stock.on>#s-fund{grid-column:1/span 6;grid-row:span 2}#v-stock.on>#s-val,#v-stock.on>#s-ai{grid-column:7/-1}#v-stock #sub{display:none!important}
 #v-stock .sub::before{content:attr(data-label);display:block;font:700 13px Inter,sans-serif;color:var(--mute);letter-spacing:.08em;margin:14px 2px -4px}
 #v-market .dk-mac{grid-column:1/-1!important}#v-market .dk-ix{grid-column:1/-1!important}
 .macro{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;align-items:start}.macro>.mh,.macro>.old,.macro>.go{grid-column:1/-1}.macro>.ms,.macro>.why,.macro>.act{grid-column:1}.macro>dl{grid-column:2;grid-row:2/span 3;margin-top:0}
@@ -268,6 +270,7 @@ header{max-width:1360px;padding:20px 24px 6px}main{max-width:1360px;padding:0 24
   <a class="mline" id="macroLine" target="_blank" rel="noopener" hidden></a>
   <div class="snav" id="snav" hidden></div>
   <div class="card" id="sHead"></div>
+  <div id="sTopR"></div>
   <div class="seg" id="sub"><button data-s="chart" class="on">チャート</button><button data-s="judge">判定</button><button data-s="fund">業績</button><button data-s="val">割安度</button><button data-s="ai">AI</button></div>
   <div class="sub" data-label="チャート" id="s-chart"><div class="card">
     <div class="seg" id="rng"><button data-n="63">3か月</button><button data-n="126" class="on">6か月</button><button data-n="252">1年</button><button data-n="W">3年週足</button></div>
@@ -851,9 +854,11 @@ function beatCard(o){const F=o.F,q=F.q,n=q.length;if(!n)return'';const q8=q.slic
 function donut(vals,cols,center,sub){const C=2*Math.PI*42,t=sum(vals);let off=0;return`<svg viewBox="0 0 110 110" style="width:100%;height:auto">`+vals.map((v,i)=>{const l=v/t*C,s=`<circle cx="55" cy="55" r="42" fill="none" stroke="${cols[i]}" stroke-width="16" stroke-dasharray="${l-1} ${C-l+1}" stroke-dashoffset="${-off}" transform="rotate(-90 55 55)"/>`;off+=l;return s}).join('')+
   `<text x="55" y="55" text-anchor="middle" style="font:600 15px 'Space Grotesk',sans-serif;fill:var(--ink)">${center}</text><text x="55" y="70" text-anchor="middle" class="ax" style="font-size:8px">${sub}</text></svg>`}
 function renderFund(o){const F=o.F,q=F.q,n=q.length,el=$('#s-fund');
-  if(!n){el.innerHTML=`<div class="card"><h2>業績</h2><p class="lead">この銘柄の決算データが取れませんでした。翌朝の更新で入ることがあります。</p></div>`;return}
+  if(!n){if(WIDE.matches)$('#sTopR').innerHTML=profileCard(o);el.innerHTML=(WIDE.matches?'':profileCard(o))+`<div class="card"><h2>業績</h2><p class="lead">この銘柄の決算データが取れませんでした。翌朝の更新で入ることがあります。</p></div>`;return}
   const q8=q.slice(-8),off=n-q8.length,last=q[n-1],ya=n>=5?q[n-5]:null,yoy=i=>i>=4&&q[i-4].rev?(q[i].rev/q[i-4].rev-1)*100:null,hasSeg=!!(F.segs&&last.seg&&ya&&ya.seg);
-  let h=profileCard(o)+segCard(o.t)+beatCard(o)+`<div class="card"><h2>四半期の売上の推移</h2>`;
+  /* パソコンでは事業概要と収益構造を、いちばん上の株価カードの右に出す */
+  const top=profileCard(o)+segCard(o.t);if(WIDE.matches){$('#sTopR').innerHTML=top}
+  let h=(WIDE.matches?'':top)+beatCard(o)+`<div class="card"><h2>四半期の売上の推移</h2>`;
   if(hasSeg){const s0=last.seg[0]/last.rev,s0y=ya.seg[0]/ya.rev;h+=`<p class="lead">${last.lab.replace('|','')}期は売上の<b>${Math.round(s0*100)}%</b>が${esc(F.segs[0])}。1年前の${Math.round(s0y*100)}%から${s0>s0y?'比率が上がった':'比率が下がった'}。</p>`}
   else h+=`<p class="lead">直近の${last.lab.replace('|','')}期の売上は<b>${oku(last.rev)}</b>${ya?`、前年同期比 <b class="${cls(yoy(n-1))}">${pct(yoy(n-1))}</b>`:''}。${F.demo?'':'部門別の売上は無料データでは取れないため、合計で表示しています。'}</p>`;
   h+=`<h3>四半期の${hasSeg?'部門別':''}売上${F.qNext?'と次の四半期の予想':''}（億ドル）</h3><div class="fig" style="min-height:250px"><svg id="fq"></svg></div><div class="legend">`+
@@ -972,7 +977,7 @@ async function getDetail(t){if(!LIVE)return byT(t)||null;if(DET[t])return DET[t]
   const o={t,name:m.name||f.name||t,sector:m.sector||(SEC[f.sec]?f.sec:'資本財'),ix:m.ix||'',cap:Math.max((f.cap||0)/1e9,m.cap||.5),d:DATES,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v.map(v=>v||0),ed,earn:ed?Math.round((ed-TODAY)/864e5):999,iv:m.iv!=null?m.iv:null,ipo:Math.max(0,x.ipo|0),raw:f};
   analyze(o);o.F=liveF(o);o.rsr=m.rsr||50;o.news=Array.isArray(x.news)?x.news.filter(n=>n&&typeof n.url==='string'&&n.url.startsWith('https://')&&typeof n.title==='string').slice(0,5):[];return DET[t]=o}
 const SUBS=['chart','judge','fund','val','ai'];const WIDE=matchMedia('(min-width:1024px)');
-async function renderStock(){const seq=++RSEQ,t=CUR;$('#q').value=t;
+async function renderStock(){const seq=++RSEQ,t=CUR;$('#q').value=t;$('#sTopR').innerHTML='';
   for(const k of SUBS)$('#s-'+k).hidden=k!==SUB;document.querySelectorAll('#sub button').forEach(b=>b.classList.toggle('on',b.dataset.s===SUB));$('#sub').hidden=false;
   if(!CO||CO.t!==t){$('#sHead').innerHTML=`<p class="lead">${esc(t)} を読み込み中…</p>`;let o=null;try{o=await getDetail(t)}catch(e){o=null}
     if(seq!==RSEQ)return;if(!o){$('#sHead').innerHTML=notFound(t);for(const k of SUBS)$('#s-'+k).hidden=true;$('#sub').hidden=true;return}CO=o}
