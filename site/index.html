@@ -505,7 +505,7 @@ function renderQuick(){if(!QL)QL=BOTH.size?'both':'top';buildLists();const L=LIS
   document.querySelectorAll('#qtabs button').forEach(b=>{b.classList.toggle('on',b.dataset.l===QL);if(b.dataset.l==='both')b.hidden=!BOTH.size});
   const sub=t=>{const o=byT(t);if(!o)return'';return QL==='win'||QL==='lose'?pct(o.chg,1):QL==='top'?(o.score>0?'+':'')+o.score:QL==='gc'?(o.gc?o.gc+'日前':'今日'):''};
   $('#qchips').innerHTML=L.length?L.map(t=>`<a class="tkc${t===CUR?' cur':''}" href="#stock" data-t="${esc(t)}" data-q="1">${BOTH.has(t)&&QL!=='both'?'★':''}${esc(t)}${sub(t)?`<small>${sub(t)}</small>`:''}</a>`).join(''):`<span class="none">${QL==='fav'?'まだありません。銘柄名の横の☆をタップすると追加できるよ':QL==='hist'?'まだありません':'該当なし'}</span>`;
-  const c=$('#qchips .cur');if(c)c.scrollIntoView({inline:'center',block:'nearest'});
+  const c=$('#qchips .cur');if(c){const pp=c.parentElement;pp.scrollLeft+=c.getBoundingClientRect().left-pp.getBoundingClientRect().left-(pp.clientWidth-c.offsetWidth)/2}/* 横だけ動かす（縦に飛ばない） */
   const i=L.indexOf(CUR),nav=$('#snav');if(i<0){nav.hidden=true;return}nav.hidden=false;
   nav.innerHTML=`<button data-step="-1" ${i===0?'disabled':''}>‹ 前</button><span>${QLAB[QL]}の ${i+1} / ${L.length}</span><button data-step="1" ${i===L.length-1?'disabled':''}>次 ›</button>`}
 
@@ -1380,7 +1380,9 @@ $('#find').addEventListener('submit',e=>{e.preventDefault();const s=$('#q').valu
 $('#ixRng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;IXR=+b.dataset.n;$('#ixRng').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderIdx()});
 $('#hmIx').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;HX=b.dataset.x;$('#hmIx').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderMarket()});
 WIDE.addEventListener('change',()=>{if(document.querySelector('#v-stock.on'))renderStock()});
-$('#sub').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;SUB=b.dataset.s;renderStock()});
+$('#sub').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;SUB=b.dataset.s;const y0=scrollY;await renderStock();
+  /* タブを押したら、タブが画面の上に来る位置まで（それより上には戻さない） */
+  const y=Math.round($('#sTopR').getBoundingClientRect().top+scrollY);/* #sTopRはスマホでは空で、タブのすぐ上にある */window.scrollTo(0,Math.min(y0,y))});
 $('#rng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;RANGE=b.dataset.n==='W'?'W':+b.dataset.n;$('#rng').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));renderChart(CO)});
 $('#tog').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;TG[b.dataset.k]=!TG[b.dataset.k];b.setAttribute('aria-pressed',TG[b.dataset.k]);renderChart(CO)});
 $('#hmMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;HM=b.dataset.m;$('#hmMode').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('#hmNote').textContent=`面積＝時価総額、色＝${HMV[HM][2]}。タップで銘柄分析へ。`;mount($('#hm'),heatSVG)});
