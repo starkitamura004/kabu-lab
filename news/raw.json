@@ -1,22 +1,174 @@
 {
- "generated": "2026-12-30T20:07:10+00:00",
+ "generated": "2026-12-30T23:47:59+00:00",
  "asof": "2026-12-30",
  "items": [
   {
-   "t": "NVDA",
-   "title": "Why Okta Stock Rallied on Wednesday",
-   "src": "Motley Fool",
-   "time": "2026-12-30T19:51:49Z",
-   "url": "https://www.fool.com/investing/2026/12/30/why-okta-stock-rallied-on-wednesday/",
-   "sum": "The ongoing wave of cyberattacks and intrusions claimed another high-profile victim, pushing the identity and access management specialist higher."
+   "t": "CRWD",
+   "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
+   "src": "Stocktwits",
+   "time": "2026-12-30T23:22:50Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc",
+   "sum": "Hedge funds have made roughly $6.7 billion in paper profits this December on long positions in ten cybersecurity stocks, including about $1.5 billion on Wednesday, S3 Partners said."
   },
   {
-   "t": "AMAT",
-   "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
-   "src": "Insider Monkey",
-   "time": "2026-12-30T19:47:38Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html",
-   "sum": "Philippe Laffont’s hedge fund tripled the number of shares it owned in Elon Musk’s electric carmaker in the third quarter of 2026. It also bought nearly 900,000 more shares of Musk’s rocket company. So how did the rocket company make hedge funds’ Top 30 while the carmaker fell out? Each fund counts once per stock. […]"
+   "t": "",
+   "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+   "src": "GuruFocus.com",
+   "time": "2026-12-30T23:13:25Z",
+   "url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html",
+   "sum": "Investors Are Betting Big on These 5 Tech Stocks for a 2027 Comeback"
+  },
+  {
+   "t": "FTNT",
+   "title": "Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations",
+   "src": "Simply Wall St.",
+   "time": "2026-12-30T23:12:32Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveiled-fortiagent-ai-231232024.html",
+   "sum": "Fortinet (NasdaqGS:FTNT) introduced FortiAgent, a new agentic AI workspace, as part of its AI-Native Security Fabric. FortiAgent is designed to unify network and security operations for customers within a single AI driven console. The new workspace targets automated security posture management and collaborative threat investigations across Fortinet deployments. FortiAgent is only one part of the wider shift in how Fortinet is using AI across its security platform today. Our analysis turns up..."
+  },
+  {
+   "t": "",
+   "title": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
+   "src": "Motley Fool",
+   "time": "2026-12-30T22:57:02Z",
+   "url": "https://www.fool.com/investing/2026/12/30/if-i-only-had-usd100-per-month-to-invest-here-s-the-etf-i-d-buy-without-a-second-thought/",
+   "sum": "Is your index fund as diversified as it looks? My pick holds the whole S&P 500 at about 0.2% per stock."
+  },
+  {
+   "t": "PANW",
+   "title": "Palo Alto Networks Stock Climbs to Record High Despite Rare StoneX Downgrade",
+   "src": "GuruFocus.com",
+   "time": "2026-12-30T22:55:56Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stock-climbs-225556264.html",
+   "sum": "StoneX Sounds Alarm on Palo Alto Stock as Shares Smash 52-Week High"
+  },
+  {
+   "t": "FTNT",
+   "title": "What Moved SentinelOne Stock On Tuesday?",
+   "src": "Trefis",
+   "time": "2026-12-30T22:37:14Z",
+   "url": "https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30",
+   "sum": "SentinelOne stock climbed 5% to close at a 52-week high of $36.58 on Tuesday, December 29, far outpacing the S&P 500’s 0.3% dip and a modest 0.6% median gain across software peers. With no company-specific earnings or SEC filings driving the move, the rally followed Google’s disclosure that a hacker copied code from two of its Gemini AI models, lifting cybersecurity names broadly. The jump extends SentinelOne’s 1-year gain to roughly 144%, leaving the shares trading at 11 times trailing revenue"
+  },
+  {
+   "t": "CRWD",
+   "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+   "src": "Motley Fool",
+   "time": "2026-12-30T22:35:28Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/",
+   "sum": "On Dec. 30, 2026, renewed fears of rate hikes pushed major indexes lower on thin holiday trading."
+  },
+  {
+   "t": "PANW",
+   "title": "StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target",
+   "src": "GuruFocus.com",
+   "time": "2026-12-30T22:15:24Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stonex-downgrades-palo-alto-networks-221524542.html",
+   "sum": "The firm moved to Hold over valuation, yet the shares rose 5.21% as security companies rallied for a second day."
+  },
+  {
+   "t": "CRWD",
+   "title": "CrowdStrike Already Guards 127 Wyoming Agencies. Attacks Are Lifting the Stock",
+   "src": "GuruFocus.com",
+   "time": "2026-12-30T22:14:11Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-already-guards-127-wyoming-221411105.html",
+   "sum": "Shares rose 6.47% as a state emergency and a Google code theft kept cybersecurity demand in focus."
+  },
+  {
+   "t": "PANW",
+   "title": "You Haven't Missed Cisco, But The Bar Is High",
+   "src": "Trefis",
+   "time": "2026-12-30T21:55:48Z",
+   "url": "https://www.trefis.com/stock/csco/articles/640297/you-haven-t-missed-cisco-but-the-bar-is-high/2026-12-30",
+   "sum": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late."
+  },
+  {
+   "t": "CRWD",
+   "title": "Why Zscaler Stock Now Moves Almost in Step With CrowdStrike",
+   "src": "GuruFocus.com",
+   "time": "2026-12-30T21:50:15Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-zscaler-stock-now-moves-215015648.html",
+   "sum": "Zscaler rose 6.57%, leaving it close to the roughly $318 a share its all-share deal is worth today."
+  },
+  {
+   "t": "LRCX",
+   "title": "Lam Research (LRCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "src": "Zacks",
+   "time": "2026-12-30T21:50:04Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-falls-more-215004601.html",
+   "sum": "In the closing of the recent trading day, Lam Research (LRCX) stood at $175.78, denoting a -3% move from the preceding trading day."
+  },
+  {
+   "t": "CEG",
+   "title": "Constellation Energy Corporation (CEG) Suffers a Larger Drop Than the General Market: Key Insights",
+   "src": "Zacks",
+   "time": "2026-12-30T21:45:03Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-suffers-214503252.html",
+   "sum": "In the latest trading session, Constellation Energy Corporation (CEG) closed at $270.99, marking a -2.81% move from the previous day."
+  },
+  {
+   "t": "PANW",
+   "title": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
+   "src": "CorpGov.com",
+   "time": "2026-12-30T21:42:09Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/6th-palm-beach-corpgov-forum-214209238.html",
+   "sum": "CorpGov is pleased to share full coverage of the sixth annual Palm Beach CorpGov Forum, which took place on Nov. 4-5, 2026, at the Palm Beach Lake Pavilion and The Cove Club, along with a reception at Cucina Palm Beach. The Forum featured a VC-focused keynote panel on Wednesday evening and a full day of panels on […]"
+  },
+  {
+   "t": "",
+   "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-30T21:32:35Z",
+   "url": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/",
+   "sum": "Baidu's balance sheet says the market is paying nothing for its search engine, cloud business, and robotaxis. So why does the stock keep sinking, and what could keep that cash out of shareholders' hands?"
+  },
+  {
+   "t": "FTNT",
+   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+   "src": "MT Newswires",
+   "time": "2026-12-30T20:58:56Z",
+   "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html",
+   "sum": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR"
+  },
+  {
+   "t": "FTNT",
+   "title": "EigenQ Soars 26% in Second Day After SPAC Merger as CEO Pitches Quantum-Safe Security on CNBC",
+   "src": "TIKR",
+   "time": "2026-12-30T20:43:41Z",
+   "url": "https://www.tikr.com/blog/eigenq-soars-26-in-second-day-after-spac-merger-as-ceo-pitches-quantum-safe-security-on-cnbc?ref=yahoofinance&tlnk=yf-261230-cqpj8qp3",
+   "sum": "Key TakeawaysEigenQ shares jumped 26% in their second day on Nasdaq after its CEO pitched quantum-safe security on CNBC. The company is still working toward its first commercial sales, so the move rests on the story."
+  },
+  {
+   "t": "",
+   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+   "src": "Trefis",
+   "time": "2026-12-30T20:35:03Z",
+   "url": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30",
+   "sum": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record."
+  },
+  {
+   "t": "",
+   "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+   "src": "24/7 Wall St.",
+   "time": "2026-12-30T20:32:27Z",
+   "url": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/",
+   "sum": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings."
+  },
+  {
+   "t": "",
+   "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+   "src": "Trefis",
+   "time": "2026-12-30T20:30:55Z",
+   "url": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30",
+   "sum": "When are people best with loans and credit cards? At about age 53, according to a large study. After that, costly mistakes slowly creep back up."
+  },
+  {
+   "t": "MRNA",
+   "title": "Moderna Stock (MRNA): Here’s Why BofA and UBS Remain Cautious",
+   "src": "TipRanks",
+   "time": "2026-12-30T20:19:14Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/moderna-stock-mrna-why-bofa-201914240.html",
+   "sum": "Banking giants Bank of America (BAC) and UBS (UBS) have continued to stay on the sidelines on U.S. biotech and pharma company Moderna (MRNA) in their latest research notes. BofA analyst Alec Stranahan notes that Moderna’s recent legal victory helps the company. However, investors continue to back MRNA stock due to the recent success of intismeran, the company’s personalized cancer-treatment vaccine. Four-star UBS analyst Michael Yee is also cautious because of Moderna’s delayed interim analysis,"
   },
   {
    "t": "LRCX",
@@ -25,22 +177,6 @@
    "time": "2026-12-30T19:42:36Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html",
    "sum": "Lumentum Holdings Inc. (NASDAQ:LITE) ranks ninth on our list of 10 newcomers to hedge funds’ Top 30 heading into 2027. Ten stocks appeared in hedge funds’ September Top 30 after missing the list at the end of 2025. Only five of them gained hedge fund holders in the third quarter of 2026. The other five […]"
-  },
-  {
-   "t": "NVDA",
-   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
-   "src": "Motley Fool",
-   "time": "2026-12-30T19:42:00Z",
-   "url": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/",
-   "sum": "AMD's growth is poised to accelerate in 2027, but will that be enough to outperform Nvidia?"
-  },
-  {
-   "t": "NVDA",
-   "title": "This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem",
-   "src": "Motley Fool",
-   "time": "2026-12-30T19:42:00Z",
-   "url": "https://www.fool.com/investing/2026/12/30/this-ai-infrastructure-company-is-betting-on-light-to-solve-a-growing-data-center-problem/",
-   "sum": "A better way to move data between AI chips could become a multibillion-dollar business for Lumentum."
   },
   {
    "t": "LRCX",
@@ -57,142 +193,6 @@
    "time": "2026-12-30T19:11:55Z",
    "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html",
    "sum": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping."
-  },
-  {
-   "t": "ARM",
-   "title": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
-   "src": "TIKR",
-   "time": "2026-12-30T19:07:41Z",
-   "url": "https://www.tikr.com/blog/navitas-semiconductor-is-down-18-in-2026-while-arm-is-up-56-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-ccxh46qh",
-   "sum": "Key TakeawaysNavitas Semiconductor is down 18% in 2026 while Arm is up 56%, and both trade far below their June highs. Arm trades at 73x forward earnings, below its three-year average, while Navitas has no earnings to price and trades at 25x forward sales."
-  },
-  {
-   "t": "LRCX",
-   "title": "Teradyne Is Down 55% From Its June High. What Will It Take to Get Back to $480?",
-   "src": "TIKR",
-   "time": "2026-12-30T19:06:43Z",
-   "url": "https://www.tikr.com/blog/teradyne-is-down-53-from-its-june-high-what-will-it-take-to-get-back-to-480?ref=yahoofinance&tlnk=yf-261230-vhw442r7",
-   "sum": "Key TakeawaysTeradyne stock is down 55% from its June 30 high, falling with AI chip-equipment stocks such as Applied Materials and Lam Research. Revenue has held near $1."
-  },
-  {
-   "t": "LRCX",
-   "title": "5 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027",
-   "src": "Insider Monkey",
-   "time": "2026-12-30T18:59:03Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/5-hedge-fund-favorites-most-185903261.html",
-   "sum": "Four of these five hedge fund favorites could double in 2027 from their December 22 closing prices and still fall short of their 2026 highs. One could triple and still leave investors who bought at the peak with a loss. All four peaked in June’s last seven trading days. Suppose you invested $10,000 in each […]"
-  },
-  {
-   "t": "CEG",
-   "title": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T18:53:32Z",
-   "url": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/",
-   "sum": "Oklo has shed most of its value this year, and a delayed Aurora timeline and a halved analyst target have shaken the believers. What would have to go right at the NRC and in customer contracts for the rebound to happen?"
-  },
-  {
-   "t": "LRCX",
-   "title": "KLA Is Down 54% From Its June High. What Will It Take to Get Back to $300?",
-   "src": "TIKR",
-   "time": "2026-12-30T18:50:40Z",
-   "url": "https://www.tikr.com/blog/kla-is-down-54-from-its-june-high-what-will-it-take-to-get-back-to-300?ref=yahoofinance&tlnk=yf-261230-2g35q8rp",
-   "sum": "Key TakeawaysKLA shares are down 54% from their June 30 high. Applied Materials and Lam Research fell too, as chip-equipment stocks sold off on fears about AI spending, a Fed rate hike and a China export bill."
-  },
-  {
-   "t": "CRWD",
-   "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
-   "src": "Investing.com",
-   "time": "2026-12-30T18:49:48Z",
-   "url": "https://finance.yahoo.com/markets/options/articles/cybersecurity-etf-alternatives-sector-trades-184948430.html",
-   "sum": "Investing.com -- The cyberattack thesis has real support, but the ETF screen shows the trade is crowded. Every major cybersecurity ETF has a 14-day RSI between roughly 72 and 76. RSI above 70 is conventionally read as overbought."
-  },
-  {
-   "t": "",
-   "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T18:17:39Z",
-   "url": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/",
-   "sum": "Stocks keep climbing while Treasurys pay more than the S&P 500 earns. Morgan Stanley's Andrew Sheets says that gap leaves one thing standing between investors and a painful repricing, and retirees holding both assets should know what it is."
-  },
-  {
-   "t": "ABT",
-   "title": "Abbott shares rise 4% after CMS hikes Cologuard Plus reimbursement by 26%",
-   "src": "Investing.com",
-   "time": "2026-12-30T18:16:31Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/abbott-shares-rise-4-cms-181631262.html",
-   "sum": "Investing.com -- Abbott Laboratories (NYSE:ABT) shares climbed almost 4% on Wednesday after the U.S. Centers for Medicare & Medicaid Services finalized a roughly 26% reimbursement increase for the Cologuard Plus colon cancer screening test. The agency’s final calendar year 2027 Clinical Laboratory Fee Schedule sets Medicare payment at approximately $745 per test, lifting it from $592."
-  },
-  {
-   "t": "",
-   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-30T18:09:16Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-180916043.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
-  },
-  {
-   "t": "CRWD",
-   "title": "CrowdStrike sent an early warning before four state emergencies",
-   "src": "TheStreet",
-   "time": "2026-12-30T18:07:00Z",
-   "url": "https://www.thestreet.com/investing/crowdstrike-warning-wyoming-cyberattack-machine-keys",
-   "sum": "The cyber alert reached one state in early December. What followed has CrowdStrike investors asking how far this could spread."
-  },
-  {
-   "t": "CRWD",
-   "title": "Bill Ackman Warns of Growing AI Cybersecurity Threat",
-   "src": "GuruFocus.com",
-   "time": "2026-12-30T18:02:40Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-warns-growing-ai-180240705.html",
-   "sum": "The billionaire investor wants security executives to work together against increasingly sophisticated cyberattacks."
-  },
-  {
-   "t": "",
-   "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T18:02:07Z",
-   "url": "https://247wallst.com/investing/2026/12/30/eaton-has-a-20-billion-backlog-and-its-worst-quarter-in-a-decade/",
-   "sum": "Record sales, a raised outlook and orders stacking up faster than ever, yet Eaton's stock keeps sliding. One political shock and a crowded AI trade are testing whether the backlog can protect a premium valuation."
-  },
-  {
-   "t": "ABT",
-   "title": "Abbott’s Medicare Reimbursement Hike Surpasses Evercore’s Bull Case – ABT Stock Tracks Best Day In Nearly 2 Months",
-   "src": "Stocktwits",
-   "time": "2026-12-30T17:40:14Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/abbott-medicare-reimbursement-hike-surpasses-evercore-s-bull-case-abt-stock-tracks-best-day-in-nearly-2-months/cNdz480RaQv",
-   "sum": "Evercore ISI analyst Vijay Kumar said CMS’ decision to raise the reimbursement rate for Cologuard Plus exceeded the brokerage’s bull-case expectations."
-  },
-  {
-   "t": "CRWD",
-   "title": "CrowdStrike Is Up 128.7% in 2026 and Michael Burry Is Short: Take Profits, or Buy More?",
-   "src": "TIKR",
-   "time": "2026-12-30T17:40:09Z",
-   "url": "https://www.tikr.com/blog/crowdstrike-is-up-128-7-in-2026-and-michael-burry-is-short-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-37cgxxcj",
-   "sum": "Key TakeawaysCrowdStrike is up 128. 7% in 2026, trailing Palo Alto Networks’ 183."
-  },
-  {
-   "t": "",
-   "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T16:56:49Z",
-   "url": "https://247wallst.com/investing/2026/12/30/4-sp-500-consumer-staples-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/",
-   "sum": "While the S&P 500 climbed, four packaged food giants lost double digits, and each one now carries a dated catalyst and a dividend under pressure. Only one has the clearest path back, and its stock fell the least of the group's strongest operators."
-  },
-  {
-   "t": "",
-   "title": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T16:30:42Z",
-   "url": "https://247wallst.com/investing/2026/12/30/hormel-is-the-second-highest-yielding-dividend-aristocrat-heres-what-5000-invested-10-years-ago-is-worth-now/",
-   "sum": "Sixty-one straight years of dividend hikes sound bulletproof, yet a decade of patient ownership left Hormel investors in a hole. Why a payout streak can hide a painful total return, and what might finally turn the story around."
-  },
-  {
-   "t": "",
-   "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
-   "src": "Stocktwits",
-   "time": "2026-12-30T16:08:08Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA",
-   "sum": "Cybersecurity stocks were among the top gainers on Wednesday after Alphabet disclosed a breach involving its Gemini AI models a day ago."
   }
  ]
 }
