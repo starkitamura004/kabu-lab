@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-31T00:05:40+00:00",
+ "generated": "2026-12-31T00:57:47+00:00",
  "asof": "2026-12-30",
  "items": [
+  {
+   "t": "CRWD",
+   "title": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
+   "src": "TIKR",
+   "time": "2026-12-31T00:31:46Z",
+   "url": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
+   "sum": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts."
+  },
+  {
+   "t": "FTNT",
+   "title": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock",
+   "src": "Simply Wall St.",
+   "time": "2026-12-31T00:09:56Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wyoming-cyberattack-attention-ai-launch-000956771.html",
+   "sum": "Fortinet recently launched FortiAgent, an AI workspace that ties together network and security operations across its AI-Native Security Fabric, while a cyberattack on Wyoming's government systems brought fresh attention to cybersecurity providers including Fortinet. The combination of FortiAgent's AI-driven operations tools and renewed focus on cyber risk from the Wyoming incident highlights how Fortinet's platform is positioned around complex, real world security failures rather than just..."
+  },
   {
    "t": "",
    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
@@ -91,14 +107,6 @@
    "sum": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late."
   },
   {
-   "t": "CRWD",
-   "title": "Why Zscaler Stock Now Moves Almost in Step With CrowdStrike",
-   "src": "GuruFocus.com",
-   "time": "2026-12-30T21:50:15Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-zscaler-stock-now-moves-215015648.html",
-   "sum": "Zscaler rose 6.57%, leaving it close to the roughly $318 a share its all-share deal is worth today."
-  },
-  {
    "t": "LRCX",
    "title": "Lam Research (LRCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
    "src": "Zacks",
@@ -137,14 +145,6 @@
    "time": "2026-12-30T20:58:56Z",
    "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html",
    "sum": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR"
-  },
-  {
-   "t": "FTNT",
-   "title": "EigenQ Soars 26% in Second Day After SPAC Merger as CEO Pitches Quantum-Safe Security on CNBC",
-   "src": "TIKR",
-   "time": "2026-12-30T20:43:41Z",
-   "url": "https://www.tikr.com/blog/eigenq-soars-26-in-second-day-after-spac-merger-as-ceo-pitches-quantum-safe-security-on-cnbc?ref=yahoofinance&tlnk=yf-261230-cqpj8qp3",
-   "sum": "Key TakeawaysEigenQ shares jumped 26% in their second day on Nasdaq after its CEO pitched quantum-safe security on CNBC. The company is still working toward its first commercial sales, so the move rests on the story."
   },
   {
    "t": "",
