@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-30T23:47:59+00:00",
+ "generated": "2026-12-31T00:05:40+00:00",
  "asof": "2026-12-30",
  "items": [
+  {
+   "t": "",
+   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+   "src": "Stocktwits",
+   "time": "2026-12-30T23:51:20Z",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
+   "sum": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027."
+  },
   {
    "t": "CRWD",
    "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
@@ -185,14 +193,6 @@
    "time": "2026-12-30T19:40:51Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-made-hedge-194051867.html",
    "sum": "Lam Research Corporation (NASDAQ:LRCX) ranks seventh among the 10 newcomers to hedge funds’ Top 30 heading into 2027. Philippe Laffont’s hedge fund tripled the number of shares it held in Elon Musk’s electric carmaker in the third quarter of 2026. It also added almost 900,000 shares of his rocket company. Neither purchase added a hedge […]"
-  },
-  {
-   "t": "CRWD",
-   "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
-   "src": "Yahoo Finance",
-   "time": "2026-12-30T19:11:55Z",
-   "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html",
-   "sum": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping."
   }
  ]
 }
