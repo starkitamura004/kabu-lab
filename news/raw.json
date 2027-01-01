@@ -1,41 +1,57 @@
 {
- "generated": "2027-01-01T01:35:00+00:00",
- "asof": "2026-12-30",
+ "generated": "2027-01-01T04:05:00+00:00",
+ "asof": "2026-12-31",
  "items": [
   {
-   "t": "CRWD",
-   "title": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”",
-   "src": "TIKR",
-   "time": "2027-01-01T01:13:12Z",
-   "url": "https://www.tikr.com/blog/anthropic-sinks-6-as-musk-ships-grok-5-beta-and-amodei-makes-security-its-top-priority?ref=yahoofinance&tlnk=yf-261231-xxcrh2gg",
-   "sum": "Key TakeawaysAnthropic shares fell 6% after CEO Dario Amodei made security its top priority for the new year, as a rival opened the beta of a new model. Moving top capabilities staff to security could slow model releases, giving rivals time to catch up."
-  },
-  {
-   "t": "PANW",
-   "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
-   "src": "TIKR",
-   "time": "2026-12-31T22:59:46Z",
-   "url": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c",
-   "sum": "Key TakeawaysPalo Alto Networks (PANW) closed at $514. 17 on December 31 after Bill Ackman warned that AI is intensifying cybersecurity threats."
-  },
-  {
-   "t": "ABT",
-   "title": "Should Higher Medicare Test Payment Require Action From Abbott Stock Investors?",
+   "t": "IBKR",
+   "title": "Is Interactive Brokers Group (IBKR) Fully Priced Following Its Recent Pullback?",
    "src": "Simply Wall St.",
-   "time": "2026-12-31T22:06:44Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/higher-medicare-test-payment-require-220644219.html",
-   "sum": "Abbott Laboratories recently received a higher than previously proposed Medicare reimbursement rate of US$745 for its Cologuard Plus colorectal cancer test, reducing policy uncertainty for this diagnostics franchise after the Exact Sciences acquisition. The improved Cologuard Plus pricing terms support a higher revenue potential for Abbott's cancer diagnostics unit at a time when the company is preparing to separate its Nutrition segment and manage ongoing legal exposures around infant..."
+   "time": "2027-01-01T03:14:37Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/interactive-brokers-group-ibkr-fully-031437919.html",
+   "sum": "Interactive Brokers Group (IBKR) has drawn extra attention after a recent session where the share price declined 1.87% and lagged the broader market, just weeks before its scheduled January 19, 2027 earnings release. That latest drop comes after a choppy spell for Interactive Brokers Group, with the share price down 6.4% over the past week and 12.15% over the past quarter, yet still showing a 2.07% 1 month share price return and a 15.38% year to date share price gain at a last close of..."
   },
   {
-   "t": "ABT",
-   "title": "Abbott (ABT) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+   "t": "DAL",
+   "title": "Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta",
+   "src": "24/7 Wall St.",
+   "time": "2027-01-01T00:07:18Z",
+   "url": "https://247wallst.com/investing/2026/12/31/warren-buffett-dumped-airline-stocks-in-2020-but-berkshire-now-owns-5-4-billion-of-delta/",
+   "sum": "Six years after Buffett sold every airline share Berkshire owned, the firm is buying one carrier again, and a CNBC analyst says it isn't really an airline bet at all. Fuel costs could still test the thesis."
+  },
+  {
+   "t": "FCX",
+   "title": "Why Freeport-McMoRan Stock Crushed it on Thursday",
+   "src": "Motley Fool",
+   "time": "2026-12-31T23:52:41Z",
+   "url": "https://www.fool.com/investing/2026/12/31/why-freeport-mcmoran-stock-crushed-it-on-thursday/",
+   "sum": "The copper and gold miner is sure to benefit from new tariffs on the metal."
+  },
+  {
+   "t": "MU",
+   "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
+   "src": "TIKR",
+   "time": "2026-12-31T22:36:28Z",
+   "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w",
+   "sum": "Key TakeawaysPresident Trump is letting a bill that bars licenses for the most powerful AI chips to China become law without his signature. It takes effect Jan."
+  },
+  {
+   "t": "ANT",
+   "title": "Anthropic's privacy problem just hit Wall Street",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-31T22:07:29Z",
+   "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
+   "sum": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing."
+  },
+  {
+   "t": "GE",
+   "title": "Here's Why GE Vernova (GEV) Fell More Than Broader Market",
    "src": "Zacks",
-   "time": "2026-12-31T22:00:03Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-sees-more-significant-220003721.html",
-   "sum": "In the most recent trading session, Abbott (ABT) closed at $110.01, indicating a -1.28% shift from the previous trading day."
+   "time": "2026-12-31T22:00:04Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-vernova-gev-220004062.html",
+   "sum": "GE Vernova (GEV) closed at $796.68 in the latest trading session, marking a -1.28% move from the prior day."
   },
   {
-   "t": "MRNA",
+   "t": "MU",
    "title": "These Were the Hottest S&P 500 Stocks of 2026",
    "src": "Kiplinger",
    "time": "2026-12-31T21:57:36Z",
@@ -43,12 +59,52 @@
    "sum": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you."
   },
   {
-   "t": "MRNA",
-   "title": "Moderna (MRNA) Suffers a Larger Drop Than the General Market: Key Insights",
+   "t": "FCX",
+   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+   "src": "Motley Fool",
+   "time": "2026-12-31T21:49:41Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+   "sum": "A sharp rise in oil prices and renewed geopolitical uncertainty rattled markets, complicating the outlook for stocks heading into the new year."
+  },
+  {
+   "t": "RCL",
+   "title": "Royal Caribbean (RCL) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
    "src": "Zacks",
-   "time": "2026-12-31T21:50:04Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-suffers-larger-drop-215004018.html",
-   "sum": "Moderna (MRNA) reached $255.01 at the closing of the latest trading day, reflecting a -1.87% change compared to its last close."
+   "time": "2026-12-31T21:45:03Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-rcl-sees-more-214503118.html",
+   "sum": "Royal Caribbean (RCL) reached $297.06 at the closing of the latest trading day, reflecting a -3.2% change compared to its last close."
+  },
+  {
+   "t": "ANT",
+   "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-31T21:28:12Z",
+   "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html",
+   "sum": "Octahedron Capital Founder &amp; CIO Ram Parameswaran joins Deirdre Bosa Live to break down his AI investing playbook for 2027, where he sees the biggest opportunities and why he's favoring AI intelligence while questioning the infrastructure trade."
+  },
+  {
+   "t": "ANT",
+   "title": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-31T21:12:29Z",
+   "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html",
+   "sum": "Anthropic (ANT) shares fell 5% on the final trading day of 2026, wiping roughly $144 billion off the AI giant's market value amid renewed privacy concerns.\n\nDespite the year-end sell-off, Deirdre Bosa breaks down why she sees Anthropic as the biggest winner of the AI race in 2026 and the company everyone else is chasing heading into 2027."
+  },
+  {
+   "t": "FCX",
+   "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+   "src": "Kiplinger",
+   "time": "2026-12-31T21:09:15Z",
+   "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today",
+   "sum": "Stocks closed out 2026 on a down note, with the S&P 500 notching its worst monthly losing streak since 2011. Still, the main indexes finished the year higher."
+  },
+  {
+   "t": "FCX",
+   "title": "Copper Tariffs Just Changed The Case For Freeport McMoRan Stock",
+   "src": "Simply Wall St.",
+   "time": "2026-12-31T21:08:37Z",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/copper-tariffs-just-changed-case-210837974.html",
+   "sum": "Copper just went from a background metal to front-page story, with new U.S. tariffs and a spike in COMEX prices suddenly reshaping how investors think about refined supply, domestic production and anything tied to this metal’s pricing power. That kind of shock can quickly reward or punish the wrong exposure. This article walks through three U.S.-listed copper stocks linked to the news and why each might deserve a closer look now. The three stocks covered below are just a small sample, and the..."
   },
   {
    "t": "",
@@ -59,28 +115,12 @@
    "sum": "If you have stopped working, or will soon, and much of your savings sits in a traditional IRA, the last days of the year decide this year's Roth conversion. What moves before the year ends counts as this year's income. The common advice is to convert up to the top of your tax bracket. That is a start, but the right amount also turns on your low-income years, Medicare, and what your children would pay on an inherited IRA."
   },
   {
-   "t": "ABT",
-   "title": "Own Abbott? Its Sensor Price Cuts Are The Risk",
-   "src": "Trefis",
-   "time": "2026-12-31T20:15:06Z",
-   "url": "https://www.trefis.com/stock/abt/articles/640683/own-abbott-its-sensor-price-cuts-are-the-risk/2026-12-31",
-   "sum": "Most owners of Abbott Laboratories see a spread-out health care company that no single problem can hurt much, with its glucose sensors for people with diabetes among the parts that keep growing. Yet on its October 21 earnings call, management said it expects that business to grow at only a low-to-mid single-digit pace for the next few quarters, partly because Abbott is cutting prices abroad. We think that price fight is the biggest risk to the stock, though one that builds over quarters rather t"
-  },
-  {
    "t": "",
    "title": "AI Boom Or Bust? Plan $1 Million For Both",
    "src": "Trefis",
    "time": "2026-12-31T20:10:24Z",
    "url": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31",
    "sum": "Say you have $1 million, and you are about to live on it. In 2027, AI stocks could boom or break. Prices could cool or keep rising. No one knows which. So we tested a plain mix of stocks, Treasuries and a little gold."
-  },
-  {
-   "t": "PANW",
-   "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-31T20:09:11Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/driving-palo-alto-networks-panw-200911996.html",
-   "sum": "Palo Alto Networks (NasdaqGS:PANW) trades higher as cybersecurity stocks rally after the Google Gemini AI code theft disclosure. Investors point to a sharp rise in AI-driven cyberattacks following the Gemini breach as a catalyst for fresh security demand. Public agencies and large enterprises are reported to be accelerating cybersecurity budgets, expanding the addressable market for Palo Alto Networks and peers. The surge linked to the Google Gemini code theft only tells part of the Palo..."
   },
   {
    "t": "",
@@ -107,44 +147,12 @@
    "sum": "In \"Home Alone,\" eight-year-old Kevin buys his own groceries for just under twenty dollars. The film opened in November 1990. Groceries that cost you $20 then cost about $48 today. But the average worker's hourly pay rose even more."
   },
   {
-   "t": "DDOG",
-   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-   "src": "MT Newswires",
-   "time": "2026-12-31T19:49:44Z",
-   "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-194944330.html",
-   "sum": "Tech stocks fell late Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XL"
-  },
-  {
    "t": "",
    "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
    "src": "Investing.com",
    "time": "2026-12-31T19:26:05Z",
    "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html",
    "sum": "Investing.com -- Airline and cruise stocks tumbled Thursday as oil prices jumped 6% on the last trading day of 2026, reviving fears that rising fuel bills will eat into profits on trips already booked for next year."
-  },
-  {
-   "t": "ABT",
-   "title": "These 2 Healthcare Giants Declared Dividend Raises in Time for 2027",
-   "src": "Motley Fool",
-   "time": "2026-12-31T19:20:02Z",
-   "url": "https://www.fool.com/investing/2026/12/31/these-2-healthcare-giants-declared-dividend-raises-in-time-for-2027/",
-   "sum": "Neither was a token or marginal hike."
-  },
-  {
-   "t": "PANW",
-   "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
-   "src": "Zacks",
-   "time": "2026-12-31T19:15:00Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html",
-   "sum": "Chevron, Palo Alto Networks and Intel offer promising growth opportunities, backed by portfolio expansion, AI-driven demand and operational improvements."
-  },
-  {
-   "t": "DDOG",
-   "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
-   "src": "Yahoo Finance",
-   "time": "2026-12-31T19:09:36Z",
-   "url": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html",
-   "sum": "Past hacks at Okta, SolarWinds, and F5 show what can happen next."
   },
   {
    "t": "",
@@ -155,44 +163,36 @@
    "sum": "President Donald Trump signed the Connected Vehicle Security Act of 2026 (H.R. 8730) into law on Wednesday, Dec. 30, to keep Chinese cars out of the U.S. market for at least 15 years, a White House official told Reuters. Even so, Chinese electric vehicle stocks showed little stress on Thursday, Dec. 31. BYD (BYDDF) closed up 1.10% at HK$59.90 in Hong Kong’s half-day session, while NIO (NIO) closed up 0.1% in Hong Kong and ticked 0.79% higher to $2.55 in early U.S. pre-market trading, TipRanks da"
   },
   {
-   "t": "CRWD",
-   "title": "Cyber Budgets Are “Going to Double” Over the Next 2 or 3 Years, per Dan Ives. That’s Great News for Palo Alto",
+   "t": "MU",
+   "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
    "src": "TIKR",
-   "time": "2026-12-31T18:22:14Z",
-   "url": "https://www.tikr.com/blog/cyber-budgets-are-going-to-double-over-the-next-2-or-3-years-per-dan-ives-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-pfw2hq7h",
-   "sum": "Key TakeawaysDan Ives forecasts that cybersecurity budgets will double over the next two or three years, after AI-assisted attacks hit Wyoming’s state systems and hackers reportedly stole code from Google’s Gemini models. Budgets that double in three years grow about 26% a year, well above the roughly 15% a year analysts expect from Palo Alto Networks after fiscal 2027."
+   "time": "2026-12-31T18:51:23Z",
+   "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg",
+   "sum": "Key TakeawaysA memory maker filed to buy $6. 9 billion of ASML DUV scanners for delivery through 2028, on top of an $8."
   },
   {
-   "t": "DDOG",
-   "title": "Sector Update: Tech Stocks Fall Thursday Afternoon",
-   "src": "MT Newswires",
-   "time": "2026-12-31T18:09:57Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-180957041.html",
-   "sum": "Tech stocks fell Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XLK) dr"
+   "t": "ANT",
+   "title": "Can insurance liability be the path to AI regulation?",
+   "src": "Yahoo Finance Video",
+   "time": "2026-12-31T18:34:12Z",
+   "url": "https://finance.yahoo.com/video/can-insurance-liability-be-the-path-to-ai-regulation-183412371.html",
+   "sum": "Yahoo Finance's Julie Hyman and her panel of experts weigh in on an insurance-based liability framework for AI companies and on whether any Washington regulation could slow growth amid global competition.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Callie Cox, Plancorp Wealth Management Director of Investment Strategy; and Cory Johnson, Epistrophy Capital Research Chief Market Strategist, \"The Quiet Period\" author, and The Drill Down Podcast host."
   },
   {
-   "t": "DDOG",
-   "title": "Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
+   "t": "MU",
+   "title": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
    "src": "Motley Fool",
-   "time": "2026-12-31T17:45:00Z",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/",
-   "sum": "Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year."
+   "time": "2026-12-31T18:32:01Z",
+   "url": "https://www.fool.com/investing/2026/12/31/micron-s-next-growth-opportunity-may-have-nothing-to-do-with-data-centers/",
+   "sum": "New segments of the tech sector could keep demand for memory chips strong for years."
   },
   {
-   "t": "",
-   "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday",
-   "src": "MT Newswires",
-   "time": "2026-12-31T17:01:59Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html",
-   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
-  },
-  {
-   "t": "LRCX",
-   "title": "SK hynix’s $15 Billion of ASML Orders This Year Says Korea Isn’t Planning for a Memory Peak",
-   "src": "TIKR",
-   "time": "2026-12-31T16:58:53Z",
-   "url": "https://www.tikr.com/blog/sk-hynixs-15-billion-of-asml-orders-this-year-says-korea-isnt-planning-for-a-memory-peak?ref=yahoofinance&tlnk=yf-261231-p7h5728c",
-   "sum": "Key TakeawaysSK hynix ordered about $7 billion more of ASML scanners, bringing its 2026 ASML orders to about $15 billion, with deliveries running through 2028. The orders show management expects AI memory demand to last past 2027, even though the stock trades at 2."
+   "t": "FCX",
+   "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+   "src": "Motley Fool",
+   "time": "2026-12-31T17:39:25Z",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
+   "sum": "Stocks are sliding midday, weighed down by rate-hike bets and rising crude amid concerns that tensions in Iran may re-escalate, today, Dec. 31, 2026."
   }
  ]
 }
