@@ -1,198 +1,198 @@
 {
- "generated": "2026-12-31T03:09:42+00:00",
+ "generated": "2027-01-01T01:35:00+00:00",
  "asof": "2026-12-30",
  "items": [
   {
    "t": "CRWD",
-   "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-   "src": "Stocktwits",
-   "time": "2026-12-31T01:55:15Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4",
-   "sum": "Zscaler CEO Jay Chaudhry said rising AI-powered cyberattacks prompted its proposed CrowdStrike merger."
-  },
-  {
-   "t": "FTNT",
-   "title": "Has Fortinet (FTNT) Run Too Far Following Its FortiAgent Launch?",
-   "src": "Simply Wall St.",
-   "time": "2026-12-31T01:09:19Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-run-too-far-010919458.html",
-   "sum": "Fortinet (FTNT) recently rolled out FortiAgent, an AI workspace that connects network and security operations across its AI Native Security Fabric, giving investors another concrete product to assess within the broader cybersecurity theme. Fortinet’s latest product launch lands on top of a sharp re-rating in the stock, with the share price at US$214.82 after a 1-month share price return of 48.75% and a year-to-date share price return of 175.83%, while the 5-year total shareholder return of..."
-  },
-  {
-   "t": "CRWD",
-   "title": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
+   "title": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”",
    "src": "TIKR",
-   "time": "2026-12-31T00:31:46Z",
-   "url": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
-   "sum": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts."
+   "time": "2027-01-01T01:13:12Z",
+   "url": "https://www.tikr.com/blog/anthropic-sinks-6-as-musk-ships-grok-5-beta-and-amodei-makes-security-its-top-priority?ref=yahoofinance&tlnk=yf-261231-xxcrh2gg",
+   "sum": "Key TakeawaysAnthropic shares fell 6% after CEO Dario Amodei made security its top priority for the new year, as a rival opened the beta of a new model. Moving top capabilities staff to security could slow model releases, giving rivals time to catch up."
   },
   {
-   "t": "FTNT",
-   "title": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock",
+   "t": "PANW",
+   "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+   "src": "TIKR",
+   "time": "2026-12-31T22:59:46Z",
+   "url": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c",
+   "sum": "Key TakeawaysPalo Alto Networks (PANW) closed at $514. 17 on December 31 after Bill Ackman warned that AI is intensifying cybersecurity threats."
+  },
+  {
+   "t": "ABT",
+   "title": "Should Higher Medicare Test Payment Require Action From Abbott Stock Investors?",
    "src": "Simply Wall St.",
-   "time": "2026-12-31T00:09:56Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/wyoming-cyberattack-attention-ai-launch-000956771.html",
-   "sum": "Fortinet recently launched FortiAgent, an AI workspace that ties together network and security operations across its AI-Native Security Fabric, while a cyberattack on Wyoming's government systems brought fresh attention to cybersecurity providers including Fortinet. The combination of FortiAgent's AI-driven operations tools and renewed focus on cyber risk from the Wyoming incident highlights how Fortinet's platform is positioned around complex, real world security failures rather than just..."
+   "time": "2026-12-31T22:06:44Z",
+   "url": "https://finance.yahoo.com/healthcare/articles/higher-medicare-test-payment-require-220644219.html",
+   "sum": "Abbott Laboratories recently received a higher than previously proposed Medicare reimbursement rate of US$745 for its Cologuard Plus colorectal cancer test, reducing policy uncertainty for this diagnostics franchise after the Exact Sciences acquisition. The improved Cologuard Plus pricing terms support a higher revenue potential for Abbott's cancer diagnostics unit at a time when the company is preparing to separate its Nutrition segment and manage ongoing legal exposures around infant..."
   },
   {
-   "t": "",
-   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-   "src": "Stocktwits",
-   "time": "2026-12-30T23:51:20Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
-   "sum": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027."
-  },
-  {
-   "t": "CRWD",
-   "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
-   "src": "Stocktwits",
-   "time": "2026-12-30T23:22:50Z",
-   "url": "https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc",
-   "sum": "Hedge funds have made roughly $6.7 billion in paper profits this December on long positions in ten cybersecurity stocks, including about $1.5 billion on Wednesday, S3 Partners said."
-  },
-  {
-   "t": "",
-   "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
-   "src": "GuruFocus.com",
-   "time": "2026-12-30T23:13:25Z",
-   "url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html",
-   "sum": "Investors Are Betting Big on These 5 Tech Stocks for a 2027 Comeback"
-  },
-  {
-   "t": "FTNT",
-   "title": "Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations",
-   "src": "Simply Wall St.",
-   "time": "2026-12-30T23:12:32Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveiled-fortiagent-ai-231232024.html",
-   "sum": "Fortinet (NasdaqGS:FTNT) introduced FortiAgent, a new agentic AI workspace, as part of its AI-Native Security Fabric. FortiAgent is designed to unify network and security operations for customers within a single AI driven console. The new workspace targets automated security posture management and collaborative threat investigations across Fortinet deployments. FortiAgent is only one part of the wider shift in how Fortinet is using AI across its security platform today. Our analysis turns up..."
-  },
-  {
-   "t": "",
-   "title": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
-   "src": "Motley Fool",
-   "time": "2026-12-30T22:57:02Z",
-   "url": "https://www.fool.com/investing/2026/12/30/if-i-only-had-usd100-per-month-to-invest-here-s-the-etf-i-d-buy-without-a-second-thought/",
-   "sum": "Is your index fund as diversified as it looks? My pick holds the whole S&P 500 at about 0.2% per stock."
-  },
-  {
-   "t": "PANW",
-   "title": "Palo Alto Networks Stock Climbs to Record High Despite Rare StoneX Downgrade",
-   "src": "GuruFocus.com",
-   "time": "2026-12-30T22:55:56Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stock-climbs-225556264.html",
-   "sum": "StoneX Sounds Alarm on Palo Alto Stock as Shares Smash 52-Week High"
-  },
-  {
-   "t": "FTNT",
-   "title": "What Moved SentinelOne Stock On Tuesday?",
-   "src": "Trefis",
-   "time": "2026-12-30T22:37:14Z",
-   "url": "https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30",
-   "sum": "SentinelOne stock climbed 5% to close at a 52-week high of $36.58 on Tuesday, December 29, far outpacing the S&P 500’s 0.3% dip and a modest 0.6% median gain across software peers. With no company-specific earnings or SEC filings driving the move, the rally followed Google’s disclosure that a hacker copied code from two of its Gemini AI models, lifting cybersecurity names broadly. The jump extends SentinelOne’s 1-year gain to roughly 144%, leaving the shares trading at 11 times trailing revenue"
-  },
-  {
-   "t": "CRWD",
-   "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
-   "src": "Motley Fool",
-   "time": "2026-12-30T22:35:28Z",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/",
-   "sum": "On Dec. 30, 2026, renewed fears of rate hikes pushed major indexes lower on thin holiday trading."
-  },
-  {
-   "t": "PANW",
-   "title": "StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target",
-   "src": "GuruFocus.com",
-   "time": "2026-12-30T22:15:24Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stonex-downgrades-palo-alto-networks-221524542.html",
-   "sum": "The firm moved to Hold over valuation, yet the shares rose 5.21% as security companies rallied for a second day."
-  },
-  {
-   "t": "PANW",
-   "title": "You Haven't Missed Cisco, But The Bar Is High",
-   "src": "Trefis",
-   "time": "2026-12-30T21:55:48Z",
-   "url": "https://www.trefis.com/stock/csco/articles/640297/you-haven-t-missed-cisco-but-the-bar-is-high/2026-12-30",
-   "sum": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late."
-  },
-  {
-   "t": "LRCX",
-   "title": "Lam Research (LRCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "t": "ABT",
+   "title": "Abbott (ABT) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
    "src": "Zacks",
-   "time": "2026-12-30T21:50:04Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-falls-more-215004601.html",
-   "sum": "In the closing of the recent trading day, Lam Research (LRCX) stood at $175.78, denoting a -3% move from the preceding trading day."
-  },
-  {
-   "t": "CEG",
-   "title": "Constellation Energy Corporation (CEG) Suffers a Larger Drop Than the General Market: Key Insights",
-   "src": "Zacks",
-   "time": "2026-12-30T21:45:03Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-suffers-214503252.html",
-   "sum": "In the latest trading session, Constellation Energy Corporation (CEG) closed at $270.99, marking a -2.81% move from the previous day."
-  },
-  {
-   "t": "PANW",
-   "title": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
-   "src": "CorpGov.com",
-   "time": "2026-12-30T21:42:09Z",
-   "url": "https://finance.yahoo.com/technology/ai/articles/6th-palm-beach-corpgov-forum-214209238.html",
-   "sum": "CorpGov is pleased to share full coverage of the sixth annual Palm Beach CorpGov Forum, which took place on Nov. 4-5, 2026, at the Palm Beach Lake Pavilion and The Cove Club, along with a reception at Cucina Palm Beach. The Forum featured a VC-focused keynote panel on Wednesday evening and a full day of panels on […]"
-  },
-  {
-   "t": "",
-   "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T21:32:35Z",
-   "url": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/",
-   "sum": "Baidu's balance sheet says the market is paying nothing for its search engine, cloud business, and robotaxis. So why does the stock keep sinking, and what could keep that cash out of shareholders' hands?"
-  },
-  {
-   "t": "",
-   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-   "src": "Trefis",
-   "time": "2026-12-30T20:35:03Z",
-   "url": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30",
-   "sum": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record."
-  },
-  {
-   "t": "",
-   "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
-   "src": "24/7 Wall St.",
-   "time": "2026-12-30T20:32:27Z",
-   "url": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/",
-   "sum": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings."
-  },
-  {
-   "t": "",
-   "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
-   "src": "Trefis",
-   "time": "2026-12-30T20:30:55Z",
-   "url": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30",
-   "sum": "When are people best with loans and credit cards? At about age 53, according to a large study. After that, costly mistakes slowly creep back up."
+   "time": "2026-12-31T22:00:03Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-sees-more-significant-220003721.html",
+   "sum": "In the most recent trading session, Abbott (ABT) closed at $110.01, indicating a -1.28% shift from the previous trading day."
   },
   {
    "t": "MRNA",
-   "title": "Moderna Stock (MRNA): Here’s Why BofA and UBS Remain Cautious",
+   "title": "These Were the Hottest S&P 500 Stocks of 2026",
+   "src": "Kiplinger",
+   "time": "2026-12-31T21:57:36Z",
+   "url": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026",
+   "sum": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you."
+  },
+  {
+   "t": "MRNA",
+   "title": "Moderna (MRNA) Suffers a Larger Drop Than the General Market: Key Insights",
+   "src": "Zacks",
+   "time": "2026-12-31T21:50:04Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-suffers-larger-drop-215004018.html",
+   "sum": "Moderna (MRNA) reached $255.01 at the closing of the latest trading day, reflecting a -1.87% change compared to its last close."
+  },
+  {
+   "t": "",
+   "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
+   "src": "Trefis",
+   "time": "2026-12-31T20:15:06Z",
+   "url": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31",
+   "sum": "If you have stopped working, or will soon, and much of your savings sits in a traditional IRA, the last days of the year decide this year's Roth conversion. What moves before the year ends counts as this year's income. The common advice is to convert up to the top of your tax bracket. That is a start, but the right amount also turns on your low-income years, Medicare, and what your children would pay on an inherited IRA."
+  },
+  {
+   "t": "ABT",
+   "title": "Own Abbott? Its Sensor Price Cuts Are The Risk",
+   "src": "Trefis",
+   "time": "2026-12-31T20:15:06Z",
+   "url": "https://www.trefis.com/stock/abt/articles/640683/own-abbott-its-sensor-price-cuts-are-the-risk/2026-12-31",
+   "sum": "Most owners of Abbott Laboratories see a spread-out health care company that no single problem can hurt much, with its glucose sensors for people with diabetes among the parts that keep growing. Yet on its October 21 earnings call, management said it expects that business to grow at only a low-to-mid single-digit pace for the next few quarters, partly because Abbott is cutting prices abroad. We think that price fight is the biggest risk to the stock, though one that builds over quarters rather t"
+  },
+  {
+   "t": "",
+   "title": "AI Boom Or Bust? Plan $1 Million For Both",
+   "src": "Trefis",
+   "time": "2026-12-31T20:10:24Z",
+   "url": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31",
+   "sum": "Say you have $1 million, and you are about to live on it. In 2027, AI stocks could boom or break. Prices could cool or keep rising. No one knows which. So we tested a plain mix of stocks, Treasuries and a little gold."
+  },
+  {
+   "t": "PANW",
+   "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?",
+   "src": "Simply Wall St.",
+   "time": "2026-12-31T20:09:11Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/driving-palo-alto-networks-panw-200911996.html",
+   "sum": "Palo Alto Networks (NasdaqGS:PANW) trades higher as cybersecurity stocks rally after the Google Gemini AI code theft disclosure. Investors point to a sharp rise in AI-driven cyberattacks following the Gemini breach as a catalyst for fresh security demand. Public agencies and large enterprises are reported to be accelerating cybersecurity budgets, expanding the addressable market for Palo Alto Networks and peers. The surge linked to the Google Gemini code theft only tells part of the Palo..."
+  },
+  {
+   "t": "",
+   "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
+   "src": "Trefis",
+   "time": "2026-12-31T20:05:12Z",
+   "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31",
+   "sum": "The US economy may be growing at just 0.8% a year, by the Atlanta Fed's latest estimate. You might expect the Fed to cut interest rates. It is raising them. In most past cases like this, stocks fell hard."
+  },
+  {
+   "t": "",
+   "title": "How the Mag 7 became the Lag 7 in 2026",
+   "src": "Investing.com",
+   "time": "2026-12-31T20:00:52Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html",
+   "sum": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year’s final trading day with a $31 loss."
+  },
+  {
+   "t": "",
+   "title": "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
+   "src": "Trefis",
+   "time": "2026-12-31T20:00:07Z",
+   "url": "https://www.trefis.com/stock/spy/articles/638630/20-of-home-alone-era-groceries-costs-48-now/2026-12-31",
+   "sum": "In \"Home Alone,\" eight-year-old Kevin buys his own groceries for just under twenty dollars. The film opened in November 1990. Groceries that cost you $20 then cost about $48 today. But the average worker's hourly pay rose even more."
+  },
+  {
+   "t": "DDOG",
+   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+   "src": "MT Newswires",
+   "time": "2026-12-31T19:49:44Z",
+   "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-194944330.html",
+   "sum": "Tech stocks fell late Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XL"
+  },
+  {
+   "t": "",
+   "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
+   "src": "Investing.com",
+   "time": "2026-12-31T19:26:05Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html",
+   "sum": "Investing.com -- Airline and cruise stocks tumbled Thursday as oil prices jumped 6% on the last trading day of 2026, reviving fears that rising fuel bills will eat into profits on trips already booked for next year."
+  },
+  {
+   "t": "ABT",
+   "title": "These 2 Healthcare Giants Declared Dividend Raises in Time for 2027",
+   "src": "Motley Fool",
+   "time": "2026-12-31T19:20:02Z",
+   "url": "https://www.fool.com/investing/2026/12/31/these-2-healthcare-giants-declared-dividend-raises-in-time-for-2027/",
+   "sum": "Neither was a token or marginal hike."
+  },
+  {
+   "t": "PANW",
+   "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
+   "src": "Zacks",
+   "time": "2026-12-31T19:15:00Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html",
+   "sum": "Chevron, Palo Alto Networks and Intel offer promising growth opportunities, backed by portfolio expansion, AI-driven demand and operational improvements."
+  },
+  {
+   "t": "DDOG",
+   "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+   "src": "Yahoo Finance",
+   "time": "2026-12-31T19:09:36Z",
+   "url": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html",
+   "sum": "Past hacks at Okta, SolarWinds, and F5 show what can happen next."
+  },
+  {
+   "t": "",
+   "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
    "src": "TipRanks",
-   "time": "2026-12-30T20:19:14Z",
-   "url": "https://finance.yahoo.com/healthcare/articles/moderna-stock-mrna-why-bofa-201914240.html",
-   "sum": "Banking giants Bank of America (BAC) and UBS (UBS) have continued to stay on the sidelines on U.S. biotech and pharma company Moderna (MRNA) in their latest research notes. BofA analyst Alec Stranahan notes that Moderna’s recent legal victory helps the company. However, investors continue to back MRNA stock due to the recent success of intismeran, the company’s personalized cancer-treatment vaccine. Four-star UBS analyst Michael Yee is also cautious because of Moderna’s delayed interim analysis,"
+   "time": "2026-12-31T19:06:49Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
+   "sum": "President Donald Trump signed the Connected Vehicle Security Act of 2026 (H.R. 8730) into law on Wednesday, Dec. 30, to keep Chinese cars out of the U.S. market for at least 15 years, a White House official told Reuters. Even so, Chinese electric vehicle stocks showed little stress on Thursday, Dec. 31. BYD (BYDDF) closed up 1.10% at HK$59.90 in Hong Kong’s half-day session, while NIO (NIO) closed up 0.1% in Hong Kong and ticked 0.79% higher to $2.55 in early U.S. pre-market trading, TipRanks da"
+  },
+  {
+   "t": "CRWD",
+   "title": "Cyber Budgets Are “Going to Double” Over the Next 2 or 3 Years, per Dan Ives. That’s Great News for Palo Alto",
+   "src": "TIKR",
+   "time": "2026-12-31T18:22:14Z",
+   "url": "https://www.tikr.com/blog/cyber-budgets-are-going-to-double-over-the-next-2-or-3-years-per-dan-ives-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-pfw2hq7h",
+   "sum": "Key TakeawaysDan Ives forecasts that cybersecurity budgets will double over the next two or three years, after AI-assisted attacks hit Wyoming’s state systems and hackers reportedly stole code from Google’s Gemini models. Budgets that double in three years grow about 26% a year, well above the roughly 15% a year analysts expect from Palo Alto Networks after fiscal 2027."
+  },
+  {
+   "t": "DDOG",
+   "title": "Sector Update: Tech Stocks Fall Thursday Afternoon",
+   "src": "MT Newswires",
+   "time": "2026-12-31T18:09:57Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-180957041.html",
+   "sum": "Tech stocks fell Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XLK) dr"
+  },
+  {
+   "t": "DDOG",
+   "title": "Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
+   "src": "Motley Fool",
+   "time": "2026-12-31T17:45:00Z",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/",
+   "sum": "Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year."
+  },
+  {
+   "t": "",
+   "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday",
+   "src": "MT Newswires",
+   "time": "2026-12-31T17:01:59Z",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html",
+   "sum": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
   },
   {
    "t": "LRCX",
-   "title": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer",
-   "src": "Insider Monkey",
-   "time": "2026-12-30T19:42:36Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html",
-   "sum": "Lumentum Holdings Inc. (NASDAQ:LITE) ranks ninth on our list of 10 newcomers to hedge funds’ Top 30 heading into 2027. Ten stocks appeared in hedge funds’ September Top 30 after missing the list at the end of 2025. Only five of them gained hedge fund holders in the third quarter of 2026. The other five […]"
-  },
-  {
-   "t": "LRCX",
-   "title": "How Lam Research (LRCX) Made Hedge Funds’ Top 30 Despite Losing 17 Holders in Q3",
-   "src": "Insider Monkey",
-   "time": "2026-12-30T19:40:51Z",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-made-hedge-194051867.html",
-   "sum": "Lam Research Corporation (NASDAQ:LRCX) ranks seventh among the 10 newcomers to hedge funds’ Top 30 heading into 2027. Philippe Laffont’s hedge fund tripled the number of shares it held in Elon Musk’s electric carmaker in the third quarter of 2026. It also added almost 900,000 shares of his rocket company. Neither purchase added a hedge […]"
+   "title": "SK hynix’s $15 Billion of ASML Orders This Year Says Korea Isn’t Planning for a Memory Peak",
+   "src": "TIKR",
+   "time": "2026-12-31T16:58:53Z",
+   "url": "https://www.tikr.com/blog/sk-hynixs-15-billion-of-asml-orders-this-year-says-korea-isnt-planning-for-a-memory-peak?ref=yahoofinance&tlnk=yf-261231-p7h5728c",
+   "sum": "Key TakeawaysSK hynix ordered about $7 billion more of ASML scanners, bringing its 2026 ASML orders to about $15 billion, with deliveries running through 2028. The orders show management expects AI memory demand to last past 2027, even though the stock trades at 2."
   }
  ]
 }
