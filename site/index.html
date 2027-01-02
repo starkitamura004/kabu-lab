@@ -629,31 +629,78 @@ function renderNews(){if(NJA&&NJA.generated&&(Date.now()-new Date(NJA.generated)
   $('#newsNote').textContent=N.some(x=>x.ja)?'見出しは機械翻訳です。タップで元の記事（英語）を開きます。':'見出しは英語のままです（和訳は翻訳キーの設定で有効になります）。タップで元の記事を開きます。'}
 
 /* ---------- ファンダメンタル判定 ---------- */
-function fundScore(o){const F=o.F,q=F.q||[],n=q.length,last=q[n-1],ya=n>=5?q[n-5]:null,ax=[];
-  const g=last&&ya?(last.rev/ya.rev-1):F.g,eA=(F.yr||[]).filter(x=>x.kind==='a'),eE=(F.yr||[]).filter(x=>x.kind==='e'),gN=eA.length&&eE.length?eE[0].rev/eA[eA.length-1].rev-1:null;
-  if(g!=null&&isFinite(g)){let s=g>=.3?20:g>=.15?16:g>=.08?12:g>=.03?8:g>=0?5:1;s+=gN==null?2:gN>=.15?5:gN>=.05?3:gN>=0?1:0;ax.push(['成長性',Math.min(25,s),25,`売上 前年比 ${pct(g*100)}${gN!=null?`、今期予想 ${pct(gN*100)}`:''}`])}else ax.push(['成長性',null,25,'データ不足']);
-  if(last&&last.gm!=null){const lv=last.gm>=.6?12:last.gm>=.4?9:last.gm>=.25?6:3,d=ya&&ya.gm!=null?(last.gm-ya.gm)*100:null;ax.push(['収益性',lv+(d==null?4:d>=2?8:d>=-2?5:2),20,`粗利率 ${Math.round(last.gm*100)}%${d!=null?`（前年比 ${(d>0?'+':'')+d.toFixed(1)}pt）`:''}`])}
+/* 一般企業と同じ物差しで測りにくい業種（点数は参考扱い） */
+function fundKind(o){const ind=String((o.raw&&o.raw.ind)||'');if(/REIT/i.test(ind))return'REIT';if(/Banks|Mortgage Finance|Insurance/i.test(ind))return'銀行・保険';return null}
+/* 割安さの比べ方をそろえる：実績PERは過去の実績PERと、予想PERは同業の予想PERと */
+function valCmp(o){const F=o.F,ph=F.peHist||[],ap=ph.length?avg(ph.map(x=>x.v)):null,fwdH=/^予想/.test(F.peLab||''),cur=fwdH?F.fwd:F.perT,curLab=fwdH?'予想PER':'実績PER',
+    pf=S.filter(x=>x.sector===o.sector&&x.t!==o.t&&x.F&&x.F.fwd>0).map(x=>x.F.fwd).sort((a,b)=>a-b),pm=pf.length>=3?pf[pf.length>>1]:null,
+    rH=cur>0&&ap>0?cur/ap:null,rP=F.fwd>0&&pm>0?F.fwd/pm:null,w=r=>r==null?'':r<.85?'より低い':r>1.15?'より高い':'と同じくらい';
+  return{cur,curLab,ap,pm,nPeer:pf.length,rH,rP,
+    txtH:rH!=null?`${curLab} ${cur.toFixed(1)}倍は、過去の${curLab}の平均 ${ap.toFixed(1)}倍${w(rH)}`:'',
+    txtP:rP!=null?`予想PER ${F.fwd.toFixed(1)}倍は、同業の予想PERの中央値 ${pm.toFixed(1)}倍${w(rP)}`:''}}
+const daysB=(a,b)=>Math.abs(a-b)/864e5;
+function fundScore(o){const F=o.F,q=F.q||[],n=q.length,last=q[n-1],kind=fundKind(o),ax=[],ref=[];
+  /* 成長性：同じ四半期どうし（ちょうど1年前）の売上を比べる。予想の伸びは比較の基準（決算期）が確かめられるときだけ */
+  const ya=n>=5&&last&&q[n-5]&&(F.demo||(daysB(last.d,q[n-5].d)>=340&&daysB(last.d,q[n-5].d)<=390))?q[n-5]:null;
+  const g=last&&ya&&ya.rev>0?last.rev/ya.rev-1:null,eA=(F.yr||[]).filter(x=>x.kind==='a'),eE=(F.yr||[]).filter(x=>x.kind==='e'),la=eA[eA.length-1];
+  const baseOk=!!(la&&eE.length&&(F.demo||(la.d&&q.some(x=>daysB(x.d,la.d)<=12)&&q.filter(x=>x.d>la.d).length<=3)));
+  const gN=baseOk&&eE[0].rev>0&&la.rev>0?eE[0].rev/la.rev-1:null;
+  const e0=eE[0]&&eE[0].eps,e1=eE[1]&&eE[1].eps,epsG=baseOk&&e0>0&&e1!=null?e1/e0-1:null;
+  ref.push(['来期の予想EPS成長',epsG!=null?pct(epsG*100):!baseOk&&eE.length?'決算期の対応が確認できず表示しない':e0!=null&&e0<=0?'今期の予想が赤字で算出できない':'—']);
+  if(g!=null&&isFinite(g)){let sc=g>=.3?20:g>=.15?16:g>=.08?12:g>=.03?8:g>=0?5:1;sc+=gN==null?2:gN>=.15?5:gN>=.05?3:gN>=0?1:0;
+    ax.push(['成長性',Math.min(25,sc),25,`売上 前年同期比 ${pct(g*100)}${gN!=null?`、今期の売上予想 ${pct(gN*100)}`:eE.length?'（今期の予想は決算期の対応が確認できず中間点）':''}`])}
+  else ax.push(['成長性',null,25,n>=5?'1年前の同じ四半期と比べられない（四半期が欠けている）':'データ不足']);
+  /* 収益性：粗利率の水準と改善（粗利の開示がなければ黒字・赤字だけ） */
+  if(kind==='銀行・保険')ax.push(['収益性',null,20,'銀行・保険は粗利率で比べられないため採点しない']);
+  else if(last&&last.gm!=null){const lv=last.gm>=.6?12:last.gm>=.4?9:last.gm>=.25?6:3,d=ya&&ya.gm!=null?(last.gm-ya.gm)*100:null;ax.push(['収益性',lv+(d==null?4:d>=2?8:d>=-2?5:2),20,`粗利率 ${Math.round(last.gm*100)}%${d!=null?`（前年同期比 ${(d>0?'+':'')+d.toFixed(1)}pt）`:''}`])}
   else{const e=last?last.gaap:null;ax.push(['収益性',e==null?null:e>0?12:3,20,e==null?'データ不足':e>0?'黒字（粗利率の開示なし）':'赤字'])}
-  const wq=q.filter(x=>x.eest!=null&&x.eps!=null);if(wq.length){const lw=wq[wq.length-1],sp=surp(lw.eps,lw.eest),k4=wq.slice(-4),b4=k4.filter(x=>x.eps>=x.eest).length;let s=(sp>=5?10:sp>=0?7:2)+Math.round(b4/k4.length*10);const rs=last&&last.rest!=null?surp(last.rev,last.rest):null;if(rs!=null)s=Math.round(s*.8+(rs>=0?4:0));
-    ax.push(['決算の質',Math.min(20,s),20,`EPS 予想比 ${pct(sp)}、直近${k4.length}回中${b4}回予想超え${rs!=null?`、売上 予想比 ${pct(rs)}`:''}`])}else ax.push(['決算の質',null,20,'予想データなし']);
-  const ph=F.peHist||[],ap=ph.length?avg(ph.map(x=>x.v)):null,pf=S.filter(x=>x.sector===o.sector&&x.t!==o.t&&x.F&&x.F.fwd>0).map(x=>x.F.fwd).sort((a,b)=>a-b),pm=pf.length?pf[pf.length>>1]:null;
-  /* 比べる物差しをそろえる：実績PERは過去の実績PERと、予想PERは同業の予想PERと */
-  if(F.fwd>0){const rs=[F.perT>0&&ap>0?F.perT/ap:null,pm>0?F.fwd/pm:null].filter(v=>v!=null),r=rs.length?avg(rs):null,s=r==null?8:r<=.8?15:r<=1?11:r<=1.2?7:r<=1.5?4:1;
-    ax.push(['割安度',s,15,[F.perT>0&&ap>0?`実績PER ${F.perT.toFixed(1)}倍（過去の平均 ${ap.toFixed(1)}倍）`:'',pm?`予想PER ${F.fwd.toFixed(1)}倍（同業の中央値 ${pm.toFixed(1)}倍）`:`予想PER ${F.fwd.toFixed(1)}倍`].filter(Boolean).join('、')])}else ax.push(['割安度',F.fwd==null?null:2,15,F.fwd==null?'データ不足':'予想利益が赤字'])
+  /* 決算評価：予想（調整後ベース）と同じ調整後EPSで比べる。GAAPのEPSしかない期は使わない */
+  const wq=q.filter(x=>x.eest!=null&&x.eps!=null&&(F.demo||x.adjOk)),gq=q.filter(x=>x.eest!=null&&x.eps!=null&&!(F.demo||x.adjOk));
+  if(wq.length&&wq[wq.length-1]===q.filter(x=>x.eest!=null&&x.eps!=null).slice(-1)[0]){const lw=wq[wq.length-1],sp=surp(lw.eps,lw.eest),big=Math.abs(sp)>50,k4=wq.slice(-4),b4=k4.filter(x=>x.eps>=x.eest).length;
+    let sc=(big?(sp>=0?7:2):sp>=5?10:sp>=0?7:2)+Math.round(b4/k4.length*10);const rs=last&&last.rest!=null?surp(last.rev,last.rest):null;if(rs!=null)sc=Math.round(sc*.8+(rs>=0?4:0));
+    ax.push(['決算評価',Math.min(20,sc),20,`調整後EPS 予想比 ${pct(sp)}${big?'（差が大きく一時的な要因の可能性。上振れ幅は加点しない）':''}、直近${k4.length}回中${b4}回予想超え${rs!=null?`、売上 予想比 ${pct(rs)}`:''}`])}
+  else ax.push(['決算評価',null,20,gq.length?'直近の調整後EPSが取れず、予想（調整後ベース）と比べられないため採点しない':'予想データなし']);
+  /* 割安性 */
+  const v=valCmp(o),rs_=[v.rH,v.rP].filter(x=>x!=null);
+  if(kind==='REIT')ax.push(['割安性',null,15,'REITは利益（EPS）より不動産の収益で測るため、PERでは採点しない']);
+  else if(F.fwd!=null&&F.fwd<=0&&!(F.perT>0))ax.push(['割安性',2,15,'予想利益が赤字']);
+  else if(rs_.length){const r=avg(rs_),sc=r<=.8?15:r<=1?11:r<=1.2?7:r<=1.5?4:1;ax.push(['割安性',sc,15,[v.txtH,v.txtP].filter(Boolean).join('。')])}
+  else ax.push(['割安性',null,15,'比べる相手（過去のPER・同業の予想PER）がない']);
+  /* キャッシュフロー */
   const f4=q.slice(-4).map(x=>x.fcf),p4=n>=8?q.slice(-8,-4).map(x=>x.fcf):null;
-  if(f4.length===4&&f4.every(v=>v!=null)){const fc=sum(f4),rv=sum(q.slice(-4).map(x=>x.rev)),pp=p4&&p4.every(v=>v!=null)?sum(p4):null;ax.push(['キャッシュ',(fc>0?5:0)+(fc/rv>.15?3:fc/rv>.05?1:0)+(pp==null?1:fc>pp?2:0),10,`直近12か月のフリーCF ${oku(fc)}（売上比 ${Math.round(fc/rv*100)}%）${pp!=null?`、前年 ${oku(pp)}`:''}`])}else ax.push(['キャッシュ',null,10,'データ不足']);
-  const A=F.an;if(A&&A.mean){const up=(A.mean/o.last-1)*100;ax.push(['アナリスト',(up>=25?6:up>=10?4:up>=0?2:0)+(A.rt<2?4:A.rt<2.6?3:A.rt<3.2?1:0),10,`目標株価の平均まで ${pct(up)}、評価 ${A.rt.toFixed(2)}（${A.n}人）`])}else ax.push(['アナリスト',null,10,'データなし']);
-  const av=ax.filter(a=>a[1]!=null),mx=sum(av.map(a=>a[2])),total=mx>=40?Math.round(sum(av.map(a=>a[1]))/mx*100):null;
-  const fill=av.length/ax.length;return{ax,total,fill,nOk:av.length,nAll:ax.length,lab:total==null?'データ不足':fill<.7?'参考（データが欠けている）':total>=70?'良好（業績・評価とも強い）':total>=50?'標準':'弱め（注意点が多い）',partial:av.length<ax.length}}
-function fundCard(o){const f=fundScore(o);
-  return`<div class="card"><h2>ファンダメンタル判定　${f.total==null?'—':f.total+' / 100'} <span class="chip ${f.total>=70?'':f.total>=50?'n':'neg'}" style="vertical-align:3px">${f.lab}</span></h2>
-   <p class="lead">売上の伸び・利益率・決算の出来・割安さ・お金の流れ・アナリストの見方を、決めたルールで点数にしたもの。</p>
-   <p class="note" style="margin:-4px 0 8px">データの充足：<b>${f.nOk} / ${f.nAll}項目</b>${f.nOk<f.nAll?`。欠けた項目（${f.ax.filter(a=>a[1]==null).map(a=>a[0]).join('・')}）は除いて100点に換算しているので、実際より高く・低く出ることがあるよ。`:''}</p>
+  if(kind==='銀行・保険')ax.push(['キャッシュフロー',null,10,'銀行・保険はフリーCFで比べられないため採点しない']);
+  else if(f4.length===4&&f4.every(x=>x!=null)){const fc=sum(f4),rv=sum(q.slice(-4).map(x=>x.rev)),pp=p4&&p4.every(x=>x!=null)?sum(p4):null;ax.push(['キャッシュフロー',(fc>0?5:0)+(fc/rv>.15?3:fc/rv>.05?1:0)+(pp==null?1:fc>pp?2:0),10,`直近12か月のフリーCF ${oku(fc)}（売上比 ${Math.round(fc/rv*100)}%）${pp!=null?`、前年 ${oku(pp)}`:''}`])}
+  else ax.push(['キャッシュフロー',null,10,'データ不足']);
+  /* 財務健全性：純有利子負債（借入−現金）÷EBITDA。EBITDAが赤字なら現金で何年もつか */
+  const B=(o.raw||{}).bs;
+  if(kind)ax.push(['財務健全性',null,10,`${kind}は借入が事業の一部のため、一般企業と同じ基準では採点しない`]);
+  else if(B&&B.cash!=null&&B.debt!=null){const nd=B.debt-B.cash,eb=B.ebitda,cd=`現金 ${oku(B.cash)}・有利子負債 ${oku(B.debt)}${B.d0?'（借入の記載なし）':''}`;
+    if(eb>0){const x=nd/eb,sc=x<=0?10:x<=1?8:x<=2?6:x<=3?4:x<=4?2:0;ax.push(['財務健全性',sc,10,`${x<=0?'実質無借金（現金が借入を上回る）':`純有利子負債／EBITDA ${x.toFixed(1)}倍`}。${cd}、EBITDA ${oku(eb)}`])}
+    else if(eb!=null){const fc=f4.length===4&&f4.every(x=>x!=null)?sum(f4):null,yrs=fc!=null&&fc<0?B.cash/-fc:null;
+      if(nd>0)ax.push(['財務健全性',0,10,`EBITDAが赤字（${oku(eb)}）で、借入が現金を上回る。${cd}`]);
+      else{const sc=fc!=null&&fc>=0?6:yrs==null?3:yrs>=3?5:yrs>=1.5?3:1;ax.push(['財務健全性',sc,10,`EBITDAが赤字（${oku(eb)}）。実質無借金${yrs!=null?`、今のペースの資金流出なら現金は約${yrs.toFixed(1)}年分`:''}。${cd}`])}}
+    else ax.push(['財務健全性',null,10,`EBITDAが取れず比べられない。${cd}`])}
+  else ax.push(['財務健全性',null,10,'データ不足']);
+  /* 合計：欠けた項目は中間点（満点の半分）として計算し、欠けが多いと判定不能 */
+  const av=ax.filter(a=>a[1]!=null),W=sum(av.map(a=>a[2])),miss=100-W,total=W>=60?Math.round(sum(av.map(a=>a[1]))+miss/2):null,isRef=total!=null&&(W<85||!!kind);
+  const A=F.an;if(A&&A.mean&&o.last)ref.push(['目標株価の平均まで',`${pct((A.mean/o.last-1)*100)}（${A.n}人）`]);
+  const m=byT(o.t),dv=m&&m.div?m.div.filter(x=>daysB(dt(x[0]),DATES[ND-1])<=365).reduce((a,x)=>a+x[1],0):0;if(dv>0&&o.last)ref.push(['配当利回り（直近1年）',(dv/o.last*100).toFixed(2)+'%']);
+  const lab=total==null?'判定不能（データが足りない）':isRef?(kind?`参考評価（${kind}）`:'参考評価（データが欠けている）'):total>=70?'良好（業績・評価とも強い）':total>=50?'標準':'弱め（注意点が多い）';
+  return{ax,total,ref:isRef,kind,W,refs:ref,fill:av.length/ax.length,nOk:av.length,nAll:ax.length,lab,partial:av.length<ax.length,reliable:total!=null&&!isRef}}
+function fundCard(o){const f=fundScore(o),cl=f.total==null||f.ref?'n':f.total>=70?'':f.total>=50?'n':'neg';
+  return`<div class="card"><h2>ファンダメンタル判定　${f.total==null?'—':f.total+' / 100'} <span class="chip ${cl}" style="vertical-align:3px">${f.lab}</span></h2>
+   <p class="lead">売上の伸び・利益率・決算の出来・割安さ・お金の流れ・財務の健全性を、決めたルールで点数にしたもの。</p>
+   <p class="note" style="margin:-4px 0 8px">データの充足：<b>${f.nOk} / ${f.nAll}項目（${f.W}点分）</b>${f.nOk<f.nAll?`。採点できない項目（${f.ax.filter(a=>a[1]==null).map(a=>a[0]).join('・')}）は中間点（満点の半分）として計算。${f.total==null?'採点できたのが60点分に満たないので、合計は出していないよ。':f.ref&&!f.kind?'85点分に満たないので参考評価で、注目銘柄には選ばないよ。':''}`:''}${f.kind?`${f.kind}は一般企業と同じ物差しで測りにくいので参考評価。`:''}</p>
    ${f.ax.map(([nm,v,m,t])=>`<div class="ax6"><span>${nm}（${m}）</span><span class="t"><i style="width:${v==null?0:v/m*100}%;background:var(--up)"></i></span><b class="r">${v==null?'—':v+' / '+m}</b></div><p class="note" style="margin:-2px 0 6px">${esc(t)}</p>`).join('')}
+   <div class="note" style="margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line)"><b>参考（点数には入れない）</b>：${f.refs.map(([a,b])=>`${a} ${esc(b)}`).join('／')}</div>
    <details><summary style="min-height:40px;display:flex;align-items:center;font-weight:600;cursor:pointer;font-size:14px">点数のつけ方</summary><ul class="note">
-    <li>成長性：直近四半期の売上の前年比（30%以上で満点に近い）＋今期の売上予想の伸び</li><li>収益性：粗利率の高さ（60%以上が最高）＋前年からの改善幅</li>
-    <li>決算の質：直近のEPSが予想をどれだけ上回ったか＋直近4回の予想超えの回数（売上の予想比があれば加味）</li><li>割安度：実績PERは過去の実績PERの平均と、予想PERは同業の予想PERの中央値と比べる（物差しをそろえて比較。低いほど高得点）</li>
-    <li>キャッシュ：直近12か月のフリーCFが黒字か、売上に対する割合、前年より増えたか</li><li>アナリスト：目標株価の平均までの上昇余地と、評価の平均</li></ul></details>
+    <li>成長性（25）：直近四半期の売上を、ちょうど1年前の同じ四半期と比べる（30%以上で満点に近い）＋今期の売上予想の伸び。予想は、決算期の対応が確かめられるときだけ使う。EPSの伸びは一時的な利益や会計基準の違いで振れるので、参考表示だけ</li>
+    <li>収益性（20）：粗利率の高さ（60%以上が最高）＋前年同期からの改善幅</li>
+    <li>決算評価（20）：調整後EPSが予想をどれだけ上回ったか＋直近4回の予想超えの回数（売上の予想比があれば加味）。予想は調整後ベースなので、GAAPのEPSしかない期とは比べない。差が±50%を超えるときは一時要因の可能性があるので、上振れ幅では加点しない</li>
+    <li>割安性（15）：実績PERは過去の実績PERの平均と、予想PERは同業（3社以上）の予想PERの中央値と比べる。低いほど高得点</li>
+    <li>キャッシュフロー（10）：直近12か月のフリーCFが黒字か、売上に対する割合、前年より増えたか</li>
+    <li>財務健全性（10）：純有利子負債（借入−現金）÷直近12か月のEBITDA。実質無借金で満点、4倍超で0点。EBITDAが赤字なら、借入が現金を上回ると0点、無借金なら現金が何年もつかで1〜5点（フリーCFが黒字なら6点）</li>
+    <li>合計：採点できない項目は中間点（半分）として計算。採点できたのが85点分未満、または銀行・保険・REITは「参考評価」、60点分未満は「判定不能」。どちらも注目銘柄には選ばない</li></ul></details>
    <p class="note">機械的な集計で、売買の推奨ではありません。</p></div>`}
 
 /* ---------- マクロ環境（Global Macro Terminal の要点） ---------- */
@@ -759,12 +806,12 @@ function renderChart(o){const P=[];if(o.up)P.push(['上昇トレンド','']);if(
 
 /* ---------- 銘柄：判定 ---------- */
 function stance(o){const F=o.F,q=F.q,n=q.length,last=q[n-1],ya=n>=5?q[n-5]:null,yoy=last&&ya?(last.rev/ya.rev-1)*100:F.g!=null?F.g*100:null,pAvg=F.peHist.length?avg(F.peHist.map(x=>x.v)):null;
-  const fs=fundScore(o).total,st=o.techLab.startsWith('CAUTION')?['CAUTION（警戒）','var(--dn)']:o.tech>=55&&fs!=null&&fs>=65?['注目（チャート・業績とも強い）','var(--up)']:fs!=null&&fs<40?['慎重（業績面に弱さ）','var(--s3)']:['WATCH（観察継続）','var(--b1)'];
+  const fsc=fundScore(o),fs=fsc.reliable?fsc.total:null,st=o.techLab.startsWith('CAUTION')?['CAUTION（警戒）','var(--dn)']:o.tech>=55&&fs!=null&&fs>=65?['注目（チャート・業績とも強い）','var(--up)']:fs!=null&&fs<40?['慎重（業績面に弱さ）','var(--s3)']:['WATCH（観察継続）','var(--b1)'];/* 参考評価・判定不能のときは業績で注目・慎重にしない */
   let good=last?`${last.lab.replace('|','')}期の売上 ${oku(last.rev)}${yoy!=null?`（前年比 ${pct(yoy)}）`:''}。`:'決算データなし。';
   if(last&&ya&&F.segs&&last.seg&&ya.seg)good+=`${esc(F.segs[0])}が ${oku(last.seg[0])}（${pct((last.seg[0]/ya.seg[0]-1)*100)}）${last.seg[0]===Math.max(...q.filter(x=>x.seg).map(x=>x.seg[0]))?'で過去最高':''}。`;
   else if(last&&last.gm!=null)good+=`売上総利益率は ${Math.round(last.gm*100)}%。`;
-  if(last&&last.eest!=null){const s=surp(last.eps,last.eest);if(s>=0)good+=`EPSは予想を ${pct(s)} 上回った。`}
-  let bad=last&&last.eest!=null&&last.eps<last.eest?`EPSが予想を ${pct(surp(last.eps,last.eest))} 下回った。`:last&&ya&&last.fcf!=null&&ya.fcf!=null&&ya.fcf>0&&last.fcf<ya.fcf*.85?`フリーCFが ${oku(last.fcf)} に減少（前年同期 ${oku(ya.fcf)}）。`:F.fwd&&pAvg&&F.fwd>pAvg*1.2?`予想PER ${F.fwd.toFixed(1)}倍は過去平均 ${pAvg.toFixed(1)}倍を ${Math.round((F.fwd/pAvg-1)*100)}% 上回る。`:yoy!=null&&yoy<3?`売上の伸びが ${pct(yoy)} と鈍い。`:`株価は52週高値から ${pct(o.offHi)}。`;
+  const adj=last&&last.eest!=null&&(F.demo||last.adjOk);if(adj){const s=surp(last.eps,last.eest);if(s>=0)good+=`調整後EPSは予想を ${pct(s)} 上回った。`}
+  const vc=valCmp(o);let bad=adj&&last.eps<last.eest?`調整後EPSが予想を ${pct(surp(last.eps,last.eest))} 下回った。`:last&&ya&&last.fcf!=null&&ya.fcf!=null&&ya.fcf>0&&last.fcf<ya.fcf*.85?`フリーCFが ${oku(last.fcf)} に減少（前年同期 ${oku(ya.fcf)}）。`:vc.rH!=null&&vc.rH>1.2?`${vc.curLab} ${vc.cur.toFixed(1)}倍は過去の平均 ${vc.ap.toFixed(1)}倍を ${Math.round((vc.rH-1)*100)}% 上回る。`:vc.rP!=null&&vc.rP>1.2?`予想PER ${F.fwd.toFixed(1)}倍は同業の中央値 ${vc.pm.toFixed(1)}倍を ${Math.round((vc.rP-1)*100)}% 上回る。`:yoy!=null&&yoy<3?`売上の伸びが ${pct(yoy)} と鈍い。`:`株価は52週高値から ${pct(o.offHi)}。`;
   if(o.ed&&o.earn>=0&&o.earn<=10)bad+=`決算発表が ${md(o.ed)} に控える。`;
   const px_=`52週高値から ${pct(o.offHi)}。20日線の${o.vs20>=0?'上':'下'}・50日線の${o.vs50>=0?'上':'下'}、200日線比 ${pct(o.vs200)}。ATR（値動きの目安）は株価の ${(o.atr/o.last*100).toFixed(1)}%。`;return{st,good,bad,px_,yoy}}
 function renderJudge(o){const ob=$('#optBox');if(ob&&$('#s-judge').contains(ob))$('#s-chart').appendChild(ob);/* 判定を描き直す前に退避 */try{renderJudge0(o)}finally{r3(o)}}
@@ -804,7 +851,7 @@ const qlab=d=>{const e=new Date(d);if(e.getDate()<=7)e.setDate(0);const m=e.getM
 const dt=s=>new Date(s+'T00:00:00');
 function priceAt(o,d){let i=-1;for(let k=0;k<ND;k++){if(o.d[k]<=d)i=k;else break}return i>=(o.ipo||0)+20?o.c[i]:null}
 function liveF(o){const R=o.raw||{},E=R.est||{},PE=R.pe||{},L=ND-1;
-  const q=(R.q||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>{const d=dt(x.d);return{d,y:d.getFullYear(),lab:qlab(d),rev:x.rev,gm:x.gp!=null?x.gp/x.rev:null,eps:x.adj!=null?x.adj:x.eps,eest:x.eest!=null?x.eest:null,rest:x.rest!=null?x.rest:null,rat:typeof x.rat==='string'?x.rat:null,fix:Array.isArray(x.fix)?x.fix:null,gaap:x.eps,fcf:x.fcf,seg:null,rd:x.rd?dt(x.rd):null}});
+  const q=(R.q||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>{const d=dt(x.d);return{d,y:d.getFullYear(),lab:qlab(d),rev:x.rev,gm:x.gp!=null?x.gp/x.rev:null,eps:x.adj!=null?x.adj:x.eps,adjOk:x.adj!=null,eest:x.eest!=null?x.eest:null,rest:x.rest!=null?x.rest:null,rat:typeof x.rat==='string'?x.rat:null,fix:Array.isArray(x.fix)?x.fix:null,gaap:x.eps,fcf:x.fcf,seg:null,rd:x.rd?dt(x.rd):null}});
   const n=q.length,l4=q.slice(-4),revTTM=n>=4?sum(l4.map(x=>x.rev)):null,epsTTM=n>=4&&l4.every(x=>x.gaap!=null)?sum(l4.map(x=>x.gaap)):null;
   const sh=R.shares?R.shares/1e9:o.cap/o.last;
   const yr=(R.a||[]).filter(x=>x.rev!=null&&x.rev>0).map(x=>({lab:'FY'+x.d.slice(0,4),y:+x.d.slice(0,4),d:dt(x.d),rev:x.rev,eps:x.eps,kind:'a'}));
@@ -915,10 +962,10 @@ function renderFund(o){const F=o.F,q=F.q,n=q.length,el=$('#s-fund');
 /* ---------- 銘柄：割安度 ---------- */
 function renderVal(o){const F=o.F,L=ND-1,A=F.an,ph=F.peHist,ps=F.psrHist,ap=ph.length?avg(ph.map(x=>x.v)):null,aps=ps.length?avg(ps.map(x=>x.v)):null;
   const peers=S.filter(x=>x.sector===o.sector).sort((a,b)=>b.cap-a.cap),pe=[o,...peers.filter(x=>x.t!==o.t)].slice(0,6);
-  const lv=F.fwd&&ap?F.fwd/ap:null,word=lv==null?'':lv>1.15?'で、過去平均より高い':lv<.85?'で、過去平均より低い':'で、過去平均と同じ水準';
+  const vc=valCmp(o);
   const ticks=[];o.d.slice(L-251).forEach((d,i,a)=>{if(i&&d.getMonth()!==a[i-1].getMonth())ticks.push(i)});
-  let h=`<div class="card"><h2>バリュエーション</h2><p class="lead">予想PERは<b>${xf(F.fwd)}</b>${word}。PSR（売上の倍率）は<b>${xf(F.psrNow)}</b>${aps&&F.psrNow?`で、過去平均${aps.toFixed(1)}倍の約${(F.psrNow/aps).toFixed(1)}倍`:''}。</p>`;
-  if(ph.length&&F.fwd)h+=`<h3>${F.peLab}の推移と現在の予想PER（破線は平均）</h3><div class="fig" style="min-height:210px"><svg id="vp"></svg></div>`;
+  let h=`<div class="card"><h2>バリュエーション</h2><p class="lead">${vc.curLab==='実績PER'?`実績PERは<b>${xf(F.perT)}</b>${vc.rH!=null?`で、過去の実績PERの平均（${vc.ap.toFixed(1)}倍）${vc.rH<.85?'より低い':vc.rH>1.15?'より高い':'と同じくらい'}`:''}。`:''}予想PERは<b>${xf(F.fwd)}</b>${vc.rP!=null?`で、同業の予想PERの中央値（${vc.pm.toFixed(1)}倍）${vc.rP<.85?'より低い':vc.rP>1.15?'より高い':'と同じくらい'}`:vc.curLab==='予想PER'&&vc.rH!=null?`で、過去の予想PERの平均${vc.rH<.85?'より低い':vc.rH>1.15?'より高い':'と同じくらい'}`:''}。PSR（売上の倍率）は<b>${xf(F.psrNow)}</b>${aps&&F.psrNow?`で、過去平均${aps.toFixed(1)}倍の約${(F.psrNow/aps).toFixed(1)}倍`:''}。</p>`;
+  if(ph.length&&vc.cur>0)h+=`<h3>${F.peLab}の推移と現在の${vc.curLab}（破線は平均）</h3><div class="fig" style="min-height:210px"><svg id="vp"></svg></div>`;
   if(F.perD.some(v=>v!=null)||F.fwdD.some(v=>v!=null))h+=`<h3>PERの推移（1年・日次）</h3><div class="fig" style="min-height:210px"><svg id="vd"></svg></div><div class="legend"><span><i style="background:var(--b1);height:3px"></i>実績PER（株価÷直近4四半期EPS）</span>${F.fwd>0?`<span>予想PER（今）：<b>${F.fwd.toFixed(1)}倍</b>。過去の予想EPSは記録がないので推移は出していないよ</span>`:''}</div>`;
   const pl=[...ps,...(F.psrNow?[{lab:'現在',v:F.psrNow}]:[])],pm=Math.max(...pl.map(x=>x.v),1);
   if(pl.length)h+=`<h3>PSR（時価総額÷売上）</h3>`+pl.map((x,i)=>`<div class="bar" style="grid-template-columns:5.6em minmax(0,1fr) 3.6em"><span>${esc(x.lab)}</span><span class="t"><i style="left:0;width:${x.v/pm*100}%;background:var(--${x.lab==='現在'?'acc':'b1'});opacity:${x.lab==='現在'?1:.55}"></i></span><b class="r">${x.v.toFixed(1)}倍</b></div>`).join('');
@@ -932,7 +979,7 @@ function renderVal(o){const F=o.F,L=ND-1,A=F.an,ph=F.peHist,ps=F.psrHist,ap=ph.l
   h+=`<div class="card"><h2>同業との比較（${esc(o.sector)}）</h2><div class="scroll"><table class="wide" style="min-width:560px"><thead><tr><th>会社</th><th class="r">時価総額</th><th class="r">予想PER</th><th class="r">PSR</th><th class="r">直近12か月の売上</th><th class="r">売上成長</th></tr></thead><tbody>
    ${pe.map(x=>`<tr class="${x===o?'me':''}"><td>${x===o?`<b>${esc(x.t)}</b>`:tk(x.t)}</td><td class="r">${oku(x.cap)}</td><td class="r">${xf(x.F.fwd)}</td><td class="r">${xf(x.F.psrNow)}</td><td class="r">${x.F.revTTM?oku(x.F.revTTM):'—'}</td><td class="r ${cls(x.F.g)}">${x.F.g==null?'—':pct(x.F.g*100,0)}</td></tr>`).join('')}</tbody></table></div></div>`;
   $('#s-val').innerHTML=h;
-  if(ph.length&&F.fwd)mount($('#vp'),(W,H)=>lineSVG(W,H,{xl:[...ph.map(x=>x.lab),'現在'],series:[{v:[...ph.map(x=>x.v),F.fwd],c:'var(--s3)'}],dots:true,avgV:ap,avgL:`平均 ${ap.toFixed(1)}倍`,fmt:v=>v.toFixed(1)}));
+  if(ph.length&&vc.cur>0)mount($('#vp'),(W,H)=>lineSVG(W,H,{xl:[...ph.map(x=>x.lab),'現在'],series:[{v:[...ph.map(x=>x.v),vc.cur],c:'var(--s3)'}],dots:true,avgV:ap,avgL:`平均 ${ap.toFixed(1)}倍`,fmt:v=>v.toFixed(1)}));
   if(F.perD.some(v=>v!=null)||F.fwdD.some(v=>v!=null))mount($('#vd'),(W,H)=>lineSVG(W,H,{xl:o.d.slice(L-251).map(d=>d.getMonth()+1+'月'),ticks,series:[{v:F.perD,c:'var(--b1)'},{v:F.fwdD,c:'var(--up)'}],fmt:v=>v.toFixed(0)+'x'}))}
 
 /* ---------- 銘柄：AI ---------- */

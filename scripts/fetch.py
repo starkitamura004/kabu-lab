@@ -335,6 +335,44 @@ def implied_vol(t, price, ed=None):
         return None, None
 
 
+def health(tk):
+    """財務の健全性：直近四半期末の現金・有利子負債・自己資本と、直近12か月のEBITDA（10億ドル単位）。"""
+    bs = {}
+    qb = tk.quarterly_balance_sheet
+    if qb is not None and not qb.empty:
+        col = sorted(qb.columns)[-1]
+
+        def bv(*names):
+            for nm in names:
+                if nm in qb.index and not pd.isna(qb.loc[nm, col]):
+                    return float(qb.loc[nm, col]) / 1e9
+            return None
+        bs["d"] = col.strftime("%Y-%m-%d")
+        bs["cash"] = r(bv("Cash Cash Equivalents And Short Term Investments", "Cash And Cash Equivalents",
+                          "Cash Financial"), 3)
+        debt = bv("Total Debt")
+        if debt is None:
+            parts = [bv("Long Term Debt And Capital Lease Obligation", "Long Term Debt"),
+                     bv("Current Debt And Capital Lease Obligation", "Current Debt")]
+            if any(v is not None for v in parts):
+                debt = sum(v or 0 for v in parts)
+            elif bv("Total Liabilities Net Minority Interest") is not None:
+                debt, bs["d0"] = 0.0, 1  # 決算書に借入の行がない＝借入なしとして扱う（画面にその旨を出す）
+        bs["debt"] = r(debt, 3)
+        bs["eq"] = r(bv("Stockholders Equity", "Common Stock Equity"), 3)
+    qi = tk.quarterly_income_stmt
+    eb = row(qi, "EBITDA", "Normalized EBITDA")
+    if eb is None:
+        oi, da = row(qi, "Operating Income", "EBIT"), row(qi, "Reconciled Depreciation", "Depreciation And Amortization In Income Statement")
+        if oi is not None and da is not None:
+            eb = oi + da
+    if eb is not None:
+        v = [float(eb[c]) for c in sorted(eb.index, reverse=True) if not pd.isna(eb[c])]
+        if len(v) >= 4:
+            bs["ebitda"] = r(sum(v[:4]) / 1e9, 3)
+    return bs
+
+
 def fundamentals(t):
     tk = yf.Ticker(ysym(t))
     f = {}
@@ -434,6 +472,10 @@ def fundamentals(t):
     except Exception:
         traceback.print_exc()
     f["est"] = est
+    try:
+        f["bs"] = health(tk)
+    except Exception:
+        traceback.print_exc()
     return f
 
 
@@ -739,6 +781,12 @@ def main():
             time.sleep(0.25)  # 取得先に負担をかけないよう少し待つ
         else:
             fund[t] = old
+            if old and old.get("f") and not old["f"].get("etf") and "bs" not in old["f"]:
+                try:  # 財務の健全性の項目がまだない銘柄は、貸借対照表だけ取りに行く
+                    old["f"]["bs"] = health(yf.Ticker(ysym(t)))
+                except Exception:
+                    traceback.print_exc()
+                time.sleep(0.25)
     print(f"決算を取り直した銘柄 {refreshed}", flush=True)
     try:  # 公式決算発表から補う数字（fund_fix.json）
         fix = json.loads((ROOT / "fund_fix.json").read_text(encoding="utf-8"))

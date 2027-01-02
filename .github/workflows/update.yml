@@ -65,6 +65,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
         run: node scripts/backtest.mjs
+      - name: ファンダメンタル判定を検証（改修前と比べる）
+        continue-on-error: true
+        timeout-minutes: 5
+        run: node scripts/fundcheck.mjs
       - name: 部門別の売上を取得（SEC の決算書類。新しい書類がある会社だけ読む）
         continue-on-error: true
         timeout-minutes: 20
@@ -83,6 +87,7 @@ jobs:
           [ -f export/gmt_cot.json ] && git add export/gmt_cot.json
           [ -f site/data/sectors.json ] && git add -f site/data/sectors.json
           [ -f site/data/backtest.json ] && git add -f site/data/backtest.json  # 検証結果を保存
+          [ -f site/data/fundcheck.json ] && git add -f site/data/fundcheck.json
           if ! git diff --cached --quiet; then
             git commit -m "ニュースを更新 $(date -u +%F)"
             git pull --rebase origin main && git push || echo "ニュースの保存に失敗（次回に再試行）"
