@@ -630,7 +630,7 @@ function renderNews(){if(NJA&&NJA.generated&&(Date.now()-new Date(NJA.generated)
 
 /* ---------- ファンダメンタル判定 ---------- */
 /* 一般企業と同じ物差しで測りにくい業種（点数は参考扱い） */
-function fundKind(o){const ind=String((o.raw&&o.raw.ind)||'');if(/REIT/i.test(ind))return'REIT';if(/Banks|Mortgage Finance|Insurance/i.test(ind))return'銀行・保険';return null}
+function fundKind(o){const ind=String((o.raw&&o.raw.ind)||'');if(/REIT/i.test(ind))return'REIT';if(/Banks|Mortgage Finance|Insurance/i.test(ind)&&!/Insurance Brokers/i.test(ind))return'銀行・保険';/* 保険の仲介会社は一般企業と同じ */return null}
 /* 割安さの比べ方をそろえる：実績PERは過去の実績PERと、予想PERは同業の予想PERと */
 function valCmp(o){const F=o.F,ph=F.peHist||[],ap=ph.length?avg(ph.map(x=>x.v)):null,fwdH=/^予想/.test(F.peLab||''),cur=fwdH?F.fwd:F.perT,curLab=fwdH?'予想PER':'実績PER',
     pf=S.filter(x=>x.sector===o.sector&&x.t!==o.t&&x.F&&x.F.fwd>0).map(x=>x.F.fwd).sort((a,b)=>a-b),pm=pf.length>=3?pf[pf.length>>1]:null,
@@ -645,8 +645,8 @@ function fundScore(o){const F=o.F,q=F.q||[],n=q.length,last=q[n-1],kind=fundKind
   const g=last&&ya&&ya.rev>0?last.rev/ya.rev-1:null,eA=(F.yr||[]).filter(x=>x.kind==='a'),eE=(F.yr||[]).filter(x=>x.kind==='e'),la=eA[eA.length-1];
   const baseOk=!!(la&&eE.length&&(F.demo||(la.d&&q.some(x=>daysB(x.d,la.d)<=12)&&q.filter(x=>x.d>la.d).length<=3)));
   const gN=baseOk&&eE[0].rev>0&&la.rev>0?eE[0].rev/la.rev-1:null;
-  const e0=eE[0]&&eE[0].eps,e1=eE[1]&&eE[1].eps,epsG=baseOk&&e0>0&&e1!=null?e1/e0-1:null;
-  ref.push(['来期の予想EPS成長',epsG!=null?pct(epsG*100):!baseOk&&eE.length?'決算期の対応が確認できず表示しない':e0!=null&&e0<=0?'今期の予想が赤字で算出できない':'—']);
+  const e0=eE[0]&&eE[0].eps,e1=eE[1]&&eE[1].eps,epsG=baseOk&&e0>0&&e1!=null?e1/e0-1:null,tiny=epsG!=null&&(e0<.1||Math.abs(epsG)>2);
+  ref.push(['来期の予想EPS成長',tiny?'今期の利益が小さく、伸び率は参考にならない':epsG!=null?pct(epsG*100)+(epsG<-.1&&gN>0?'（売上は伸びる予想。今期に一時的な利益が含まれる可能性）':''):!baseOk&&eE.length?'決算期の対応が確認できず表示しない':e0!=null&&e0<=0?'今期の予想が赤字で算出できない':'—']);
   if(g!=null&&isFinite(g)){let sc=g>=.3?20:g>=.15?16:g>=.08?12:g>=.03?8:g>=0?5:1;sc+=gN==null?2:gN>=.15?5:gN>=.05?3:gN>=0?1:0;
     ax.push(['成長性',Math.min(25,sc),25,`売上 前年同期比 ${pct(g*100)}${gN!=null?`、今期の売上予想 ${pct(gN*100)}`:eE.length?'（今期の予想は決算期の対応が確認できず中間点）':''}`])}
   else ax.push(['成長性',null,25,n>=5?'1年前の同じ四半期と比べられない（四半期が欠けている）':'データ不足']);
@@ -675,7 +675,9 @@ function fundScore(o){const F=o.F,q=F.q||[],n=q.length,last=q[n-1],kind=fundKind
   const B=(o.raw||{}).bs;
   if(kind)ax.push(['財務健全性',null,10,`${kind}は借入が事業の一部のため、一般企業と同じ基準では採点しない`]);
   else if(B&&B.cash!=null&&B.debt!=null){const nd=B.debt-B.cash,eb=B.ebitda,cd=`現金 ${oku(B.cash)}・有利子負債 ${oku(B.debt)}${B.d0?'（借入の記載なし）':''}`;
-    if(eb>0){const x=nd/eb,sc=x<=0?10:x<=1?8:x<=2?6:x<=3?4:x<=4?2:0;ax.push(['財務健全性',sc,10,`${x<=0?'実質無借金（現金が借入を上回る）':`純有利子負債／EBITDA ${x.toFixed(1)}倍`}。${cd}、EBITDA ${oku(eb)}`])}
+    const fcT=f4.length===4&&f4.every(x=>x!=null)?sum(f4):null;
+    if(eb>0&&fcT!=null&&fcT>eb*2)ax.push(['財務健全性',null,10,`EBITDA（${oku(eb)}）がフリーCF（${oku(fcT)}）と合わず、値が不確かなので採点しない。${cd}`]);
+    else if(eb>0){const x=nd/eb,sc=x<=0?10:x<=1?8:x<=2?6:x<=3?4:x<=4?2:0;ax.push(['財務健全性',sc,10,`${x<=0?'実質無借金（現金が借入を上回る）':`純有利子負債／EBITDA ${x.toFixed(1)}倍`}。${cd}、EBITDA ${oku(eb)}`])}
     else if(eb!=null){const fc=f4.length===4&&f4.every(x=>x!=null)?sum(f4):null,yrs=fc!=null&&fc<0?B.cash/-fc:null;
       if(nd>0)ax.push(['財務健全性',0,10,`EBITDAが赤字（${oku(eb)}）で、借入が現金を上回る。${cd}`]);
       else{const sc=fc!=null&&fc>=0?6:yrs==null?3:yrs>=3?5:yrs>=1.5?3:1;ax.push(['財務健全性',sc,10,`EBITDAが赤字（${oku(eb)}）。実質無借金${yrs!=null?`、今のペースの資金流出なら現金は約${yrs.toFixed(1)}年分`:''}。${cd}`])}}
