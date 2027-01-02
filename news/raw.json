@@ -1,7 +1,31 @@
 {
- "generated": "2027-01-02T01:31:07+00:00",
+ "generated": "2027-01-02T11:35:36+00:00",
  "asof": "2026-12-31",
  "items": [
+  {
+   "t": "ANT",
+   "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+   "src": "Motley Fool",
+   "time": "2027-01-02T09:05:02Z",
+   "url": "https://www.fool.com/investing/2027/01/02/anthropic-vs-spacex-which-2026-ipo-is-the-best-pick-for-2027/",
+   "sum": "Anthropic and SpaceX each have big years ahead for them."
+  },
+  {
+   "t": "MU",
+   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+   "src": "Motley Fool",
+   "time": "2027-01-02T01:41:01Z",
+   "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/",
+   "sum": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one."
+  },
+  {
+   "t": "MU",
+   "title": "Opinion: The AI Selloff Is “a Growth Scare,” Just Like 2022. Sold-Out Memory Makers Like Micron Shouldn’t Be Sold",
+   "src": "TIKR",
+   "time": "2027-01-02T01:30:05Z",
+   "url": "https://www.tikr.com/blog/opinion-the-ai-selloff-is-a-growth-scare-just-like-2022-sold-out-memory-makers-like-micron-shouldnt-be-sold?ref=yahoofinance&tlnk=yf-270102-65w7gjvq",
+   "sum": "Key TakeawaysMicron Technology (MU) closed at $680. 03 on December 31, down 10."
+  },
   {
    "t": "",
    "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
@@ -9,6 +33,14 @@
    "time": "2027-01-01T23:40:02Z",
    "url": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/",
    "sum": "A steady climb would have left an investor buying shares every month with far less money."
+  },
+  {
+   "t": "ANT",
+   "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+   "src": "Fortune",
+   "time": "2027-01-01T22:37:00Z",
+   "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+   "sum": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public."
   },
   {
    "t": "",
@@ -99,14 +131,6 @@
    "sum": "The bond fund built for safety has stumbled worse than a fund of wild growth stocks since 2021. Change the starting date, though, and the verdict flips, which reveals what risk actually means for your portfolio."
   },
   {
-   "t": "MU",
-   "title": "Robots Will Have “10 Times the Memory” of Today’s Self-Driving Cars, Says Micron’s CEO. That’s Micron’s Next Wave",
-   "src": "TIKR",
-   "time": "2027-01-01T17:56:32Z",
-   "url": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7",
-   "sum": "Key TakeawaysMicron CEO Sanjay Mehrotra says robots will carry 10 times the memory of today’s driver-assist cars. He expects that wave of memory demand by the end of the decade."
-  },
-  {
    "t": "",
    "title": "Five Brothers’ College Fund Was 20,000 Beanie Babies. Their Dad Spent About $100,000 on Them. Years After the Crash, They Were Still in the Garage",
    "src": "24/7 Wall St.",
@@ -121,14 +145,6 @@
    "time": "2027-01-01T17:01:02Z",
    "url": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/",
    "sum": "The last time Lilly strung together ten straight winning years, the eleventh one brought a brutal reversal and the company's first quarterly loss. Now the streak is back, and so are the questions about what could break it."
-  },
-  {
-   "t": "MU",
-   "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
-   "src": "24/7 Wall St.",
-   "time": "2027-01-01T16:07:44Z",
-   "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/",
-   "sum": "Micron closed 2026 with record sales and a sold-out 2027 order book, yet its shares sit well below their autumn peak. What is the market sensing in the company's own commentary that the headline numbers hide?"
   },
   {
    "t": "",
@@ -171,28 +187,12 @@
    "sum": "Hudbay Minerals stock trades at about 13 times its earnings over the past year, against more than 21 times for the typical S&P 500 company, and the shares have lost about a third of their value since the end of September. At that price you are buying a copper and gold miner whose management, through 2025, made a point of how fast it was paying down debt. On its November call it talked up something else. So what is management making the case for now, and what does it mean for you."
   },
   {
-   "t": "ANT",
-   "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-   "src": "Yahoo Finance",
-   "time": "2027-01-01T13:00:00Z",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
-   "sum": "It's a new year and a new day for your portfolio."
-  },
-  {
    "t": "",
    "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
    "src": "24/7 Wall St.",
    "time": "2027-01-01T12:58:40Z",
    "url": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/",
    "sum": "Anthropic's stock keeps climbing, yet the same rally may be building a roadblock to the S&P 500. An accounting quirk tied to Amazon's convertible notes turns every gain into a loss on paper, and index buyers are waiting."
-  },
-  {
-   "t": "IBKR",
-   "title": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
-   "src": "24/7 Wall St.",
-   "time": "2027-01-01T12:27:26Z",
-   "url": "https://247wallst.com/investing/2027/01/01/coinbase-fell-by-nearly-60-in-12-months-this-wainwright-analyst-predicts-190-gains-in-the-next-12-months/",
-   "sum": "Coinbase is building an Everything Exchange while Bitcoin bleeds, hackers strike, and a judge blocks a product. One bullish analyst's target may already be stale, so what does the recurring revenue floor really protect?"
   }
  ]
 }
